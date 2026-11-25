@@ -1,0 +1,173 @@
+# MMC Kitchen: plan (version 2)
+
+Status: DRAFT, waiting for Joseph's OK before Phase 1.
+Date: 25 Nov 2026. Branch: `ccr-ffc7ecdf-qpm9l1`.
+
+## 1. Decisions from Phase 0
+
+Joseph said "your call on all, 4c". These are the calls I made.
+
+| # | Topic | Decision | Why |
+|---|-------|----------|-----|
+| 1 | Stack | Python 3.12 pipeline (httpx, pydantic, pandas, scipy, PyYAML, pytest). App: Vite + TypeScript + Preact, uPlot for charts, built to a single HTML file plus a PWA build. | Small bundle for a phone, no server, and the calibration needs scipy. |
+| 2 | Where it runs | Mobile first, 360 px minimum. Two outputs from one build: (a) a claude.ai artifact, because Joseph uses the Claude mobile app, and (b) an installable offline PWA (GitHub Pages, if the repo plan allows it). | An artifact may not keep a service worker, so true offline needs (b). |
+| 3 | Backend | None. The pipeline output is committed as versioned JSON and bundled into the app. Personal state (meal log, edited assumptions, manual prices) is kept on the device, with JSON export and import as the backup. In the artifact build, state goes in the artifact's own database so it survives across devices. | Nothing to host or secure. |
+| 4 | Where scraping runs | 4c. MMC and FSANZ are fetched from this cloud session once their hosts are allowed. Woolworths, Coles, Aldi and Harris Farm are fetched by a script Joseph runs on his own computer (Playwright, his own browser profile), which writes to `data/raw/` and is pushed. | The supermarket sites are likely to want a real browser session. A real session is not a bypass. |
+| 5 | Stores | All four, plus "MMC at Woolworths" as a channel. Locations: Woolworths Ashfield, Coles Five Dock, Aldi Ashfield, Harris Farm Ashfield (postcodes 2131 and 2046). Store IDs are found at runtime and recorded. Aldi has no full online price search, so Aldi uses its online product pages where they show a price, plus the manual price-entry screen. | Honest coverage beats invented prices. |
+| 6 | Food | Nothing excluded by default. All 117 products are in the catalogue. The planner defaults to mains, with snacks, desserts and drinks filtered out. The app has an editable "won't eat" list for ingredients and products. | No dislikes stated. Easy to change later. |
+| 7 | Refresh | Weekly, on Wednesday after the specials change. Each run keeps a dated snapshot. MMC and FSANZ can run as a scheduled cloud task. The supermarket run is a one-line command on Joseph's computer, with an in-app "prices are N days old" banner. | Specials run Wednesday to Tuesday at Woolworths and Coles. |
+| 8 | Meal log, time value | Log each meal as cooked, eaten or skipped, with an optional 1 to 5 rating. The planner ranks meals Joseph actually cooks and rates well. Time value defaults to $0/h, with an editable rate (suggested $30/h) for the "is it worth it" view. | Keeps the logging quick enough to keep doing. |
+
+## 2. Rules that apply to all fetching
+
+- Raw responses are saved under `data/raw/<source>/<YYYY-MM-DD>/`. The same URL is never refetched within 24 h (cache check by URL hash and file time).
+- At most 1 request per second per host, using a single shared rate limiter.
+- User-Agent: `MMCKitchen/0.1 (personal, non-commercial meal-planning tool)`. The User-Agent and other headers are never spoofed.
+- If a site returns a bot challenge, a CAPTCHA, a 403 or 429 after warm-up, or an Akamai, Incapsula or Cloudflare interstitial:
+  - stop for that site
+  - write it to `data/blocked.json` and to the data-quality report
+  - ask Joseph for a manual export or another source.
+- No stealth plugins, proxy rotation or CAPTCHA solvers.
+- Every fetched number keeps its source URL, the fetch time and a confidence tag:
+  - `checked`: read directly from the source
+  - `derived`: computed from checked values
+  - `estimate`: assumed or typed in, with a reason
+
+## 3. Repository layout
+
+```
+mmc-kitchen/
+  PLAN.md
+  pipeline/                 Python package "mmck"
+    fetch/                  http client, cache, rate limiter, block detector
+    sources/
+      mmc.py                menu RSC parser, product pages, bundles, offers
+      woolworths.py         search API (run locally via Playwright session)
+      coles.py              _next/data search (one slow attempt)
+      aldi.py
+      harrisfarm.py
+      afcd.py               FSANZ AFCD loader
+    model/                  pydantic schemas: Product, Ingredient, Sku, Price, Recipe
+    calibrate.py            constrained least squares
+    ldl_smart.py            swap rules and per-recipe overrides
+    costing.py              cost model (pure functions, mirrored in TS)
+    report.py               data-quality report
+    cli.py                  `mmck fetch|build|report|all`
+  data/
+    raw/<source>/<date>/    raw responses (git LFS not needed, gzip JSON)
+    reviewed/
+      ingredients.csv       canonical ingredient master
+      ingredient_skus.csv   canonical -> store SKUs, preferred SKU
+      afcd_map.csv          canonical -> AFCD food ID, yield factor, reviewer note
+      offers.yaml           MMC offers with URL and date checked
+      manual_prices.csv     prices entered by hand (confidence: checked by Joseph)
+    recipes/<SKU>.yaml      one per product
+    snapshots/<date>/       built price and product snapshots (history)
+    build/app-data.json     what the app bundles
+  reports/data-quality-<date>.md
+  tests/                    pytest
+  local/                    scripts Joseph runs on his own computer
+    fetch_supermarkets.py   Playwright, his browser profile, same rules
+  app/                      Vite + Preact PWA
+```
+
+## 4. Phase 1: data pipeline
+
+1. **My Muscle Chef**
+   - Parse the `/menu` RSC payload (`self.__next_f.push([1,"..."])` lines as `id:JSON`).
+   - Walk the payload for objects with `sku`, `slug`, `netPrice`, `grossPrice`, `hasSubProducts`, `menuHierarchy` and `nutritionalInfo`.
+   - Expect 172 listings: 55 bundles and 117 singles.
+   - The count test runs against a pinned fixture. A live run that finds a different count is reported as a menu change, not a failure.
+   - From each `/products/<slug>` page, store the ingredient HTML (keeping the percentages), the serving size, the servings per pack and the per-serve panel.
+   - Flag the 2-serve packs (pies, protein meal bases, PP002, crunchy chicken bites) from `servingsPerPackage`, not from a hard-coded list. Any mismatch with that list is reported.
+   - Store bundle pack prices.
+   - BE031, PBE002 and CH003 are marked `reconstructed`.
+   - The offers in `offers.yaml` are re-checked against the homepage, FAQ and terms pages on each run. A changed offer is flagged. If an offer can't be found, it is marked `unverified` and excluded from defaults.
+2. **Woolworths.** Search API POST as specified, run from Joseph's Playwright session. Long-run costing uses `WasPrice` when present, otherwise `Price`. Specials are kept as a separate field. Per-kg is parsed from `CupString` and cross-checked.
+3. **Coles.** One slow attempt (`_next/data/<buildId>/.../search/products.json`), maximum 1 request per 3 s, from Joseph's session. If blocked, stop and offer (a) parsing cart or receipt exports, or (b) the manual entry screen (already planned).
+4. **Aldi and Harris Farm.** Same rules. Harris Farm will be checked for a public product JSON feed first.
+5. **Nutrition (AFCD).**
+   - Download the current AFCD release (release 2 unless a newer one is live) from foodstandards.gov.au.
+   - Every canonical ingredient maps to an AFCD food ID with a state (`raw`, `dry` or `as purchased`) and a cooked-yield factor. Starting yields: meat 0.75, rice 2.6, pasta 2.3, dried legumes 2.4. Each yield is cited or marked estimate.
+   - Branded items with no AFCD match (for example whey or high-protein yoghurt) use the Nutrition Information Panel from the store listing, tagged `checked` with the URL.
+6. **Ingredient master.** One canonical ingredient maps to many SKUs, with:
+   - a preferred SKU
+   - pack size
+   - pantry or perishable
+   - aisle.
+
+   Price per kg is always computed from a SKU and never typed in.
+
+Phase 1 tests: 117 singles parsed; every recipe ingredient has a price and an AFCD food; all prices are above 0; per-kg agrees with CupString within 2%; the cache refuses a refetch within 24 h; the block detector stops on challenge pages (tested on fixtures).
+
+## 5. Phase 2: recipe engine
+
+- `recipes/<SKU>.yaml` holds:
+  - sku and family
+  - clone ingredients (raw or dry g per serve, ordered as on the MMC list, with the stated %)
+  - method
+  - equipment (pressure cooker preferred for legumes and braises)
+  - prep and cook time
+  - fridge and freezer life
+  - `ldl_overrides`
+- Starting weights are derived from the MMC percentages and the serving size. Ingredients with no stated % are spread over the remainder in label order (descending).
+- Calibration uses scipy `lsq_linear` with bounds of ±30% per ingredient. It minimises weighted error on protein, energy, fat and carbs.
+- Pass criteria: protein ±2 g, energy ±8%, fat ±3 g, carbs ±5 g. Recipes that fail are listed in the test output and the report, never hidden.
+- Sodium is estimated from AFCD plus the added salt and sauces, and reported against the label.
+- The LDL-smart version applies the base swap rules from the brief, then the per-recipe overrides, then re-solves within bounds to keep protein at or above MMC and at least 40 g for mains. Targets are saturated fat 5 g or less and fibre 8 g or more where possible, with sodium reported.
+- Hard exclusions, enforced by test: no red yeast rice, berberine or niacin, and no ketogenic variant.
+- Health claims live in `claims.yaml`, each with an evidence tier (A, B or C) and a checkable citation, for example:
+  - Mensink 2016 WHO
+  - Hooper 2020 Cochrane
+  - Ha 2014 CMAJ
+
+  The app shows the tier on every claim. The footer says the app supplements, and does not replace, Joseph's GP at Campsie Medical Practice.
+
+## 6. Phase 3: app
+
+Features 1 to 9 as in the brief:
+1. verdict
+2. product catalogue
+3. weekly planner with Sunday and Wednesday sessions
+4. shopping list with the split-shop optimiser
+5. prep-day timeline
+6. price history and specials alerts
+7. long-run cost model
+8. meal log
+9. CSV, PDF and share export
+
+Mobile-first, 44 px tap targets, no horizontal scroll at 360 px. Every number has a source and date popover and a confidence tag.
+
+The cost model lives in `costing.py` and is mirrored in TypeScript. Both versions run the same JSON test vectors, so they can't drift apart. The vectors cover:
+- MMC week 1 = basket × 0.7
+- pantry rounding to whole packs
+- break-even week
+- the 15% bulk discount, only on eligible meals and only at 25 or more per order.
+
+## 7. Re-checking the version 1 findings
+
+These are treated as hypotheses and re-computed from the new data:
+- $73 vs $169 per week
+- break-even by week 3
+- about $4,800 a year
+
+The Phase 3 verdict screen shows the new figures. The report gives the old and new figures side by side with the reason for each difference.
+
+## 8. Quality gates and reporting
+
+- A data-quality report after every pipeline run covering missing prices, failed calibrations, changed MMC prices and offers, and blocked sources.
+- Small commits. At the end of each phase I send this plan's progress, the data-quality report and phone-width screenshots.
+- Final check: a separate subagent re-derives 10 random recipes by hand against the MMC labels and store prices, and lists any discrepancies.
+
+## 9. What I need from Joseph
+
+1. Approve the network change for this cloud environment, which adds `www.mymusclechef.com` and `www.foodstandards.gov.au`. A prompt will appear.
+2. After Phase 1 step 1, run `local/fetch_supermarkets.py` once on your computer. I will give exact steps: install, sign in, run, push.
+3. Your OK on this plan.
+
+## 10. Known risks
+
+- MMC could change its RSC payload shape. The parser walks by key names rather than position, and fails loudly if it can't find them.
+- Supermarket blocking. The fallbacks are manual entry and receipt parsing.
+- AFCD gaps for branded products. These use the store Nutrition Information Panel, tagged.
+- The ±30% bounds may stop some recipes from reaching tolerance. Those are reported, not forced.
