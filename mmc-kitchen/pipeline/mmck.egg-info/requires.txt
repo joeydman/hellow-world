@@ -1,0 +1,9 @@
+httpx
+pydantic>=2
+pandas
+scipy
+pyyaml
+openpyxl
+
+[test]
+pytest

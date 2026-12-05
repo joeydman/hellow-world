@@ -1,0 +1,161 @@
+id,name,kind,aisle,afcd_id,match,state,cooked_yield,yield_source,search,mmc_aliases,ldl_role,note
+chicken_breast,Chicken breast fillet,perishable,Meat,F002594,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",chicken breast fillets,"chicken breast|skinless chicken breast|marinated chicken breast|chicken|australian chicken|"" chicken breast",lean_protein,
+chicken_thigh,Chicken thigh fillet,perishable,Meat,F002806,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",chicken thigh fillets,,,
+chicken_mince,Chicken mince,perishable,Meat,F002739,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",chicken mince,,lean_protein,
+beef_mince_regular,"Beef mince, regular",perishable,Meat,F000678,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",beef mince,beef mince,swap_from,LDL-smart swaps to beef_mince_5star
+beef_mince_5star,"Beef mince, 5 star (lean)",perishable,Meat,F000666,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",5 star beef mince,,lean_protein,AFCD 'lower fat' mince
+beef_diced_lean,"Beef, lean diced (topside or round)",perishable,Meat,F000561,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",lean diced beef,beef|australian beef|angus beef|marinated beef,lean_protein,
+beef_chuck,"Beef chuck, casserole",perishable,Meat,F000527,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",beef chuck steak,,swap_from,LDL-smart swaps to beef_diced_lean
+beef_strips,"Beef stir-fry strips, lean",perishable,Meat,F000931,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",beef stir fry strips,beef strips,lean_protein,
+beef_rump,Beef rump steak,perishable,Meat,F000739,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",beef rump steak,,lean_protein,
+lamb_diced,"Lamb, lean diced",perishable,Meat,F004928,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",lamb diced,,,
+pork_fillet,Pork fillet,perishable,Meat,F006899,exact,raw,0.75,"estimate: brief, typical moisture loss 25%; verify by weighing",pork fillet,,lean_protein,
+chorizo,Chorizo,perishable,Meat,F008126,exact,raw,,,chorizo,chorizo,swap_from,LDL-smart: lean meat plus smoked paprika and fennel
+bacon,"Bacon, middle rasher",perishable,Meat,F000228,exact,raw,,,middle bacon rashers,bacon|beef rashers,swap_from,
+pepperoni,Pepperoni,perishable,Meat,F007819,exact,as_purchased,,,pepperoni,pepperoni,swap_from,
+eggs,"Eggs, whole",perishable,Dairy and eggs,F003729,exact,raw,,,free range eggs 12 pack,egg|whole egg powder,,Egg powder on MMC labels is treated as whole egg
+egg_whites,Egg whites,perishable,Dairy and eggs,F003706,exact,raw,,,liquid egg whites,,lean_protein,
+tofu_firm,"Tofu, firm",perishable,Dairy and eggs,F009176,exact,as_purchased,,,firm tofu,tofu,legume,
+haloumi,Haloumi,perishable,Dairy and eggs,F002466,exact,as_purchased,,,haloumi,haloumi,swap_from,
+parmesan,Parmesan,perishable,Dairy and eggs,F002479,exact,as_purchased,,,parmesan cheese block,parmesan cheese,,
+cheddar,Cheddar,perishable,Dairy and eggs,F002414,exact,as_purchased,,,tasty cheese block,cheddar cheese,swap_from,LDL-smart: halve or swap to parmesan
+mozzarella,Mozzarella,perishable,Dairy and eggs,F002472,exact,as_purchased,,,mozzarella cheese,mozzarella cheese,swap_from,
+fetta,Fetta,perishable,Dairy and eggs,F002452,exact,as_purchased,,,fetta cheese,fetta cheese,swap_from,
+cottage_cheese,Cottage cheese,perishable,Dairy and eggs,F002435,exact,as_purchased,,,cottage cheese,cottage cheese,,
+ricotta,Ricotta,perishable,Dairy and eggs,F002488,exact,as_purchased,,,ricotta,,,
+cream,"Cream, thickened",perishable,Dairy and eggs,F003270,exact,as_purchased,,,thickened cream,cream|pasteurised cream,swap_from,LDL-smart: light evaporated milk plus cornflour
+evap_milk_light,"Evaporated milk, light",pantry,Dairy and eggs,F005580,exact,as_purchased,,,light evaporated milk,,swap_to,
+milk,"Milk, full cream",perishable,Dairy and eggs,F005634,exact,as_purchased,,,full cream milk 2l,milk|milk solids,,
+milk_skim,"Milk, skim",perishable,Dairy and eggs,F005637,exact,as_purchased,,,skim milk 2l,skim milk powder,swap_to,
+sour_cream,Sour cream,perishable,Dairy and eggs,F003269,exact,as_purchased,,,sour cream,sour cream|sour cream powder,swap_from,LDL-smart: high-protein yoghurt
+sour_cream_light,"Sour cream, light",perishable,Dairy and eggs,F003267,exact,as_purchased,,,light sour cream,light sour cream,swap_from,
+greek_yoghurt,"Greek yoghurt, full fat",perishable,Dairy and eggs,F009694,proxy,as_purchased,,,greek yoghurt,yoghurt,swap_from,AFCD has no Greek yoghurt; proxy is natural regular fat. Override with store NIP.
+hp_yoghurt,"High-protein yoghurt, plain",perishable,Dairy and eggs,F009809,proxy,as_purchased,,,high protein yoghurt natural,high protein yoghurt,swap_to,Proxy is AFCD increased-protein flavoured yoghurt. Override with store NIP (e.g. YoPRO/Chobani).
+butter,Butter,perishable,Dairy and eggs,F001973,exact,as_purchased,,,butter salted 250g,butter|herb & garlic butter|chipotle butter|clarified butter|margarine|vegan margarine,swap_from,LDL-smart: EVOO at 80% of weight
+evoo,Extra virgin olive oil,pantry,Oils and vinegar,F006177,exact,as_purchased,,,extra virgin olive oil 1l,olive oil,swap_to,
+canola_oil,Canola oil,pantry,Oils and vinegar,F006159,exact,as_purchased,,,canola oil,vegetable oil|canola oil|vegetable oils,,
+sunflower_oil,Sunflower oil,pantry,Oils and vinegar,F006189,exact,as_purchased,,,sunflower oil,sunflower oil,,
+sesame_oil,Sesame oil,pantry,Oils and vinegar,F006187,exact,as_purchased,,,sesame oil,sesame oil,,
+coconut_oil,Coconut oil,pantry,Oils and vinegar,F006191,proxy,as_purchased,,,coconut oil,coconut oil,swap_from,Proxy: AFCD vegetable oil understates saturated fat; override with store NIP.
+coconut_cream,Coconut cream,pantry,Legumes and canned,F002982,exact,as_purchased,,,coconut cream 400ml,coconut cream|coconut milk powder,swap_from,LDL-smart: light coconut milk
+coconut_milk_light,"Coconut milk, light",pantry,Legumes and canned,F002990,exact,as_purchased,,,light coconut milk 400ml,,swap_to,
+coconut_milk,Coconut milk,pantry,Legumes and canned,F002991,exact,as_purchased,,,coconut milk 400ml,coconut milk,swap_from,
+basmati_rice,Basmati rice,pantry,Rice and pasta,F007682,proxy,dry,2.6,estimate: brief; verify by weighing,basmati rice 1kg,basmati rice,swap_from,AFCD has white rice only. LDL-smart: 30% red lentils
+brown_rice,Brown rice,pantry,Rice and pasta,F007648,exact,dry,2.6,estimate: brief; verify by weighing,brown rice 1kg,brown rice,,
+arborio_rice,Arborio rice,pantry,Rice and pasta,F007682,proxy,dry,2.8,estimate: risotto absorbs more liquid,arborio rice,arborio rice,,
+pasta_white,"Pasta, white (penne, spirals, shells)",pantry,Rice and pasta,F006458,exact,dry,2.3,estimate: brief; verify by weighing,penne pasta 500g,penne pasta|shell pasta|spiral pasta|spaghetti pasta|fettuccine|macaroni|lasagne sheets,swap_from,LDL-smart: wholemeal pasta
+pasta_wholemeal,"Pasta, wholemeal",pantry,Rice and pasta,F006465,exact,dry,2.3,estimate: brief; verify by weighing,wholemeal penne pasta,,swap_to,
+pasta_filled,Filled fresh pasta (ravioli or tortellini),perishable,Rice and pasta,F006460,proxy,as_purchased,,,beef ravioli fresh,beef ravioli|beef tortellini|spinach ricotta ravioli,,Proxy: fresh pasta; override with store NIP.
+noodles_hokkien,Hokkien noodles,perishable,Rice and pasta,F006048,exact,as_purchased,,,hokkien noodles,hokkien noodles|ramen noodles,,
+potato,"Potato, washed",perishable,Fruit and veg,F007386,exact,raw,,,washed potatoes 2kg,potato,,
+sweet_potato,Sweet potato,perishable,Fruit and veg,F009035,exact,raw,,,sweet potato,sweet potato,,
+quinoa,Quinoa,pantry,Rice and pasta,F007598,exact,dry,2.7,estimate: quinoa/barley typical; verify by weighing,quinoa,quinoa,fibre,
+oats,Rolled oats,pantry,Rice and pasta,F006143,exact,dry,,,rolled oats 1kg,australian oats|toasted muesli,fibre,
+flour_plain,Plain flour,pantry,Baking,F004007,exact,dry,,,plain flour 1kg,wheat flour,,
+flour_sr,Self-raising flour,pantry,Baking,F004009,exact,dry,,,self raising flour 1kg,self raising flour,,
+cornflour,Cornflour,pantry,Baking,F003988,exact,dry,,,cornflour,cornflour|thickener|corn starch|maize starch|modified corn starch|tapioca blend|wheat starch,,MMC thickeners are modelled as cornflour
+breadcrumbs,Breadcrumbs (panko),pantry,Baking,F001683,exact,dry,,,panko breadcrumbs,breadcrumbs|seasoned crumb,,
+filo,Filo pastry,frozen,Frozen,F006497,exact,as_purchased,,,filo pastry,,swap_to,
+puff_pastry,Puff pastry,frozen,Frozen,F006503,exact,as_purchased,,,puff pastry sheets,,swap_from,LDL-smart: EVOO-brushed filo
+wraps,"Wraps, white",pantry,Bakery,F001669,exact,as_purchased,,,wraps white 8 pack,flat bread,,
+red_lentils,Red lentils,pantry,Legumes and canned,F005184,exact,dry,2.4,estimate: dried legumes absorb about 1.4x their weight; verify by weighing,red lentils 500g,split peas,legume,
+chickpeas,"Chickpeas, canned",pantry,Legumes and canned,F002880,exact,as_purchased,,,chickpeas 400g can,chickpeas,legume,Drained weight
+black_beans,"Black beans, canned",pantry,Legumes and canned,F000448,proxy,as_purchased,,,black beans 400g can,black beans,legume,AFCD has no black beans; proxy is canned red kidney beans
+kidney_beans,"Red kidney beans, canned",pantry,Legumes and canned,F000448,exact,as_purchased,,,red kidney beans 400g can,kidney beans,legume,
+edamame,"Edamame, frozen, shelled",frozen,Frozen,F000459,proxy,as_purchased,,,edamame frozen,edamame beans,legume,Proxy: AFCD soy bean entry; override with store NIP.
+peas,"Green peas, frozen",frozen,Frozen,F006538,exact,as_purchased,,,frozen peas 1kg,green peas,legume,
+fava_beans,"Fava (broad) beans, dried",pantry,Legumes and canned,F000416,exact,dry,,,fava beans,fava beans,legume,
+onion,"Onion, brown",perishable,Fruit and veg,F006225,exact,raw,,,brown onions 1kg,onion|fried onion|onion powder,,
+garlic,Garlic,perishable,Fruit and veg,F004193,exact,raw,,,garlic bulb,garlic,,
+ginger,"Ginger, fresh",perishable,Fruit and veg,F004213,exact,raw,,,ginger,ginger,,
+carrot,Carrot,perishable,Fruit and veg,F002276,exact,raw,,,carrots 1kg,carrot,,
+celery,Celery,perishable,Fruit and veg,F002390,exact,raw,,,celery,celery,,
+capsicum,"Capsicum, red",perishable,Fruit and veg,F002247,exact,raw,,,red capsicum,capsicum|roasted capsicum,,
+broccoli,Broccoli,perishable,Fruit and veg,F001905,exact,raw,,,broccoli,broccoli,fibre,
+spinach,Baby spinach,perishable,Fruit and veg,F008749,exact,raw,,,baby spinach 120g,spinach|baby spinach,,
+kale,Kale,perishable,Fruit and veg,F004781,exact,raw,,,kale,kale,fibre,
+pumpkin,"Pumpkin, kent",perishable,Fruit and veg,F011004,exact,raw,,,kent pumpkin,pumpkin,,
+mushroom,"Mushrooms, cup",perishable,Fruit and veg,F005946,exact,raw,,,cup mushrooms,mushroom,,
+corn,"Corn kernels, frozen",frozen,Frozen,F003202,exact,as_purchased,,,frozen corn kernels,corn,,
+green_beans,Green beans,perishable,Fruit and veg,F000431,exact,raw,,,green beans,green beans,fibre,
+cabbage,"Cabbage, white",perishable,Fruit and veg,F002015,exact,raw,,,white cabbage,cabbage,,
+cauliflower,Cauliflower,perishable,Fruit and veg,F002378,exact,raw,,,cauliflower,cauliflower,,
+zucchini,Zucchini,perishable,Fruit and veg,F009775,exact,raw,,,zucchini,zucchini,,
+eggplant,Eggplant,perishable,Fruit and veg,F003761,exact,raw,,,eggplant,eggplant,,
+leek,Leek,perishable,Fruit and veg,F005164,exact,raw,,,leek,leek,,
+spring_onion,Spring onion,perishable,Fruit and veg,F006250,exact,raw,,,spring onions,spring onion|chive flakes,,
+chilli,"Chilli, fresh red",perishable,Fruit and veg,F002901,exact,raw,,,red chilli,chilli|green chilli|jalapeño|chilli flakes,,
+tomato,Tomato,perishable,Fruit and veg,F009193,exact,raw,,,tomatoes,tomato,,
+crushed_tomatoes,"Crushed tomatoes, canned",pantry,Legumes and canned,F009222,exact,as_purchased,,,crushed tomatoes 400g can,crushed tomatoes|tomato puree,,
+tomato_paste,Tomato paste,pantry,Legumes and canned,F009208,exact,as_purchased,,,tomato paste,tomato paste,,
+sundried_tomato,Sundried tomatoes,pantry,Legumes and canned,F009217,exact,as_purchased,,,sundried tomatoes,sundried tomatoes|sundried tomato,,
+gherkin,Gherkins,pantry,Sauces and condiments,F004206,exact,as_purchased,,,gherkins,gherkins,,
+bamboo_shoots,"Bamboo shoots, canned",pantry,Legumes and canned,F000253,exact,as_purchased,,,bamboo shoots,bamboo shoots,,
+avocado,Avocado,perishable,Fruit and veg,F000162,exact,raw,,,avocado,avocado,,
+pineapple,"Pineapple, canned in juice",pantry,Legumes and canned,F006708,exact,as_purchased,,,pineapple pieces in juice,pineapple,,
+lemon_juice,Lemon juice,perishable,Fruit and veg,F004726,exact,as_purchased,,,lemons,lemon juice,,
+lime_juice,Lime juice,perishable,Fruit and veg,F004729,exact,as_purchased,,,limes,lime juice,,
+coriander,"Coriander, fresh",perishable,Fruit and veg,F003192,exact,raw,,,coriander bunch,coriander,,
+parsley,"Parsley, fresh",perishable,Fruit and veg,F006321,exact,raw,,,parsley bunch,parsley,,
+basil,"Basil, fresh",perishable,Fruit and veg,F000396,exact,raw,,,basil,basil,,
+mint,"Mint, fresh",perishable,Fruit and veg,F005700,exact,raw,,,mint,mint,,
+soy_sauce,Soy sauce,pantry,Sauces and condiments,F008065,exact,as_purchased,,,soy sauce,soy sauce|light soy sauce|soy sauce powder|sweet soy sauce,swap_from,LDL-smart: salt-reduced soy
+soy_sauce_rs,"Soy sauce, salt reduced",pantry,Sauces and condiments,F008067,exact,as_purchased,,,salt reduced soy sauce,,swap_to,
+fish_sauce,Fish sauce,pantry,Sauces and condiments,F008004,exact,as_purchased,,,fish sauce,fish sauce,,
+oyster_sauce,Oyster sauce,pantry,Sauces and condiments,F008026,exact,as_purchased,,,oyster sauce,,,
+hoisin,Hoisin sauce,pantry,Sauces and condiments,F008026,proxy,as_purchased,,,hoisin sauce,hoisin sauce,,Proxy: oyster sauce; override with store NIP.
+worcestershire,Worcestershire sauce,pantry,Sauces and condiments,F008094,exact,as_purchased,,,worcestershire sauce,worcestershire sauce|worcestershire,,
+bbq_sauce,Barbecue sauce,pantry,Sauces and condiments,F007987,exact,as_purchased,,,bbq sauce,smokey bbq marinade|bbq spice glaze|bbq powder,,
+tomato_sauce,Tomato sauce,pantry,Sauces and condiments,F008085,exact,as_purchased,,,tomato sauce reduced salt,burger sauce,,
+dijon,Dijon mustard,pantry,Sauces and condiments,F005973,proxy,as_purchased,,,dijon mustard,dijon mustard|seeded mustard,,Proxy: AFCD cream-style mustard
+mayo_light,"Mayonnaise, light",pantry,Sauces and condiments,F005437,exact,as_purchased,,,light mayonnaise,mayonnaise|chimichurri mayo|garlic sauce,,
+pesto,Basil pesto,perishable,Sauces and condiments,F008029,exact,as_purchased,,,basil pesto,basil pesto,,
+curry_paste,"Curry paste (green, red, yellow, massaman)",pantry,Sauces and condiments,F005702,proxy,as_purchased,,,green curry paste,green curry paste|yellow curry paste|massaman curry paste|tandoori paste,,AFCD has no curry pastes; proxy is soybean paste. Override with store NIP per paste.
+gochujang,Gochujang,pantry,Sauces and condiments,F005702,proxy,as_purchased,,,gochujang,gochujang paste,,Proxy: soybean paste
+chipotle_adobo,Chipotle in adobo,pantry,Sauces and condiments,F008083,proxy,as_purchased,,,chipotle in adobo,chipotle pepper|chipotle sauce,,Proxy: tomato sauce
+tamarind,Tamarind paste,pantry,Sauces and condiments,F009081,exact,as_purchased,,,tamarind puree,tamarind paste,,
+satay_sauce,Satay sauce,pantry,Sauces and condiments,F006579,proxy,as_purchased,,,satay sauce,satay sauce,,Proxy: peanut butter; override with store NIP
+honey,Honey,pantry,Sauces and condiments,F004380,exact,as_purchased,,,honey 500g,honey,,
+brown_sugar,Brown sugar,pantry,Baking,F008969,exact,as_purchased,,,brown sugar,brown sugar|palm sugar|caramel sauce|molasses|golden syrup|brown rice syrup,,
+sugar,White sugar,pantry,Baking,F008976,exact,as_purchased,,,white sugar 1kg,sugar|glucose syrup|fructose,,
+maple_syrup,Maple syrup,pantry,Baking,F009052,exact,as_purchased,,,maple syrup,maple syrup,,
+vinegar_white,White vinegar,pantry,Oils and vinegar,F009498,exact,as_purchased,,,white vinegar,vinegar|white vinegar|rice vinegar|apple cider vinegar|red wine vinegar|sherry vinegar,,
+balsamic,Balsamic vinegar,pantry,Oils and vinegar,F009499,exact,as_purchased,,,balsamic vinegar,balsamic vinegar,,
+red_wine,Red wine (cooking),pantry,Liquor,F009573,exact,as_purchased,,,red cooking wine,red wine|cooking wine,,Cooked red wine: alcohol mostly lost
+white_wine,White wine (cooking),pantry,Liquor,F009580,exact,as_purchased,,,white cooking wine,white wine|rice wine|cooking sake|vodka,,
+peanut_butter,"Peanut butter, no added sugar or salt",pantry,Sauces and condiments,F006579,exact,as_purchased,,,natural peanut butter,peanut butter|peanut butter centre,,
+almond_butter,Almond butter,pantry,Sauces and condiments,F006077,proxy,as_purchased,,,almond butter,almond butter,,Proxy: almond meal
+tahini,Tahini,pantry,Sauces and condiments,F009076,exact,as_purchased,,,tahini,,,
+stock_chicken,"Stock powder, chicken",pantry,Sauces and condiments,F008933,exact,as_purchased,,,chicken stock powder,chicken stock powder|natural chicken flavour|mushroom seasoning|flavour stock,,AFCD generic stock powder
+stock_beef,"Stock powder, beef",pantry,Sauces and condiments,F008933,exact,as_purchased,,,beef stock powder,beef stock powder|natural beef flavour|beef jus powder|gravy powder,,
+stock_veg,"Stock powder, vegetable",pantry,Sauces and condiments,F008933,exact,as_purchased,,,vegetable stock powder,vegetable stock powder|vegetable powders|yeast extract|nutritional yeast,,
+salt,Salt,pantry,Herbs and spices,F007878,exact,as_purchased,,,iodised salt,salt|sea salt,,
+black_pepper,"Black pepper, ground",pantry,Herbs and spices,F006618,exact,as_purchased,,,black pepper ground,pepper|black pepper|white pepper|green peppercorns|lemon pepper seasoning|lemon pepper spice,,
+paprika,Smoked paprika,pantry,Herbs and spices,F006316,exact,as_purchased,,,smoked paprika,paprika|smoke flavour,swap_to,Used with fennel to replace chorizo and bacon flavour
+cumin,"Cumin, ground",pantry,Herbs and spices,F003327,exact,as_purchased,,,ground cumin,,,
+turmeric,"Turmeric, ground",pantry,Herbs and spices,F009335,exact,as_purchased,,,ground turmeric,turmeric,,
+curry_powder,Curry powder or garam masala,pantry,Herbs and spices,F003337,exact,as_purchased,,,curry powder,spices|curry powder|tandoori masala|tikka powder|butter chicken spice mix|peri peri spice|fenugreek leaves|imitation saffron,,Generic MMC 'spices' modelled as curry powder
+taco_seasoning,Taco or fajita seasoning,pantry,Herbs and spices,F009072,exact,as_purchased,,,taco seasoning,taco seasoning|fajita seasoning|cajun seasoning|seasoning|seasonings,,
+oregano,"Oregano, dried",pantry,Herbs and spices,F006281,exact,as_purchased,,,dried oregano,oregano|herbs|mixed herbs|herb|sage,,
+cinnamon,"Cinnamon, ground",pantry,Herbs and spices,F002963,exact,as_purchased,,,ground cinnamon,cinnamon|cinnamon powder,,
+fennel_seed,Fennel seeds,pantry,Herbs and spices,F003820,proxy,as_purchased,,,fennel seeds,,swap_to,"AFCD has fresh fennel only; seeds used in grams, nutrition negligible"
+whey,"Whey protein concentrate, unflavoured",pantry,Health foods,F007493,exact,as_purchased,,,whey protein unflavoured,whey protein concentrate|protein blend|whey protein isolate|milk protein concentrate|pea protein|wheat protein|wheat protein concentrate|textured soy protein|textured vegetable protein,lean_protein,Override with the NIP of the tub you buy
+cocoa,Cocoa powder,pantry,Baking,F002980,exact,as_purchased,,,cocoa powder,cocoa powder|alkalised cocoa powder,,
+dark_choc,"Dark chocolate, 70%",pantry,Baking,F002921,exact,as_purchased,,,dark chocolate 70%,no added sugar dark chocolate|choc|choc chip|chocolate biscuit crumb,,
+milk_choc_chips,Milk chocolate chips,pantry,Baking,F002929,exact,as_purchased,,,milk chocolate chips,milk choc chips|milk chocolate chips|no added sugar milk chocolate|no added sugar protein milk chocolate,,
+white_choc_chips,White chocolate chips,pantry,Baking,F002946,exact,as_purchased,,,white chocolate chips,white chocolate chips|white choc chips|white choc|no added sugar white chocolate|no added sugar protein white chocolate,,
+dates,"Dates, dried",pantry,Nuts and seeds,F003496,exact,as_purchased,,,pitted dates,dates,fibre,
+chia,Chia seeds,pantry,Nuts and seeds,F008209,exact,as_purchased,,,chia seeds,chia seeds,fibre,
+almonds,Almonds,pantry,Nuts and seeds,F006081,exact,as_purchased,,,raw almonds,almond,,
+cashews,Cashews,pantry,Nuts and seeds,F006088,exact,as_purchased,,,raw cashews,cashew,,
+peanuts,"Peanuts, roasted unsalted",pantry,Nuts and seeds,F006110,exact,as_purchased,,,roasted peanuts unsalted,peanut,,
+walnuts,Walnuts,pantry,Nuts and seeds,F006116,exact,as_purchased,,,walnuts,walnut|pecan|macadamia|hazelnut,,
+coconut_desiccated,Desiccated coconut,pantry,Baking,F002987,exact,as_purchased,,,desiccated coconut,desiccated coconut,,
+sesame_seeds,Sesame seeds,pantry,Nuts and seeds,F008214,exact,as_purchased,,,sesame seeds,sesame seeds,,
+vanilla,Vanilla extract,pantry,Baking,F009350,exact,as_purchased,,,vanilla extract,natural vanilla flavour|vanilla bean paste,,
+baking_powder,Baking powder,pantry,Baking,F000247,exact,as_purchased,,,baking powder,baking powder|raising agents,,
+popcorn_kernels,Popcorn kernels,pantry,Baking,F006844,proxy,as_purchased,,,popping corn,popcorn,,Proxy: commercial butter popcorn; override with NIP
+banana,Banana,perishable,Fruit and veg,F000262,exact,raw,,,bananas,,,
+raspberries,"Raspberries, frozen",frozen,Frozen,F007618,exact,as_purchased,,,frozen raspberries,raspberry mix|raspberry powder,,
+mango,"Mango, frozen",frozen,Frozen,F009887,exact,as_purchased,,,frozen mango,mango & passionfruit preparation,,
+apple,Apple,perishable,Fruit and veg,F000110,exact,raw,,,pink lady apples,dried apple|apple juice,,

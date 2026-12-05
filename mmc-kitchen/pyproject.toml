@@ -1,0 +1,22 @@
+[project]
+name = "mmck"
+version = "0.1.0"
+description = "MMC Kitchen data pipeline (personal, non-commercial)"
+requires-python = ">=3.11"
+dependencies = ["httpx", "pydantic>=2", "pandas", "scipy", "pyyaml", "openpyxl"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+mmck = "mmck.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

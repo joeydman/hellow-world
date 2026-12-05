@@ -1,0 +1,67 @@
+mmc_name,treatment,reason
+antioxidant,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+antioxidants,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+bamboo fibre,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+banana flavours and colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+barley malt extract,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+binder,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+butter flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+butter flavours and colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+cake softener,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+chocolate flavours and colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+coffee powder,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+colour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+creatine monohydrate,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+dietary fibre,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+emulsifier,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+flavours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+food acids,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+glaze,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+gluten,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+glycerine,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+humectant,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+isomalto-oligosaccharide,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+maltodextrin,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+marinade,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural beetroot flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural caramel flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural caramel flavours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural chocolate flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural colour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural flavours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+natural raspberry flavour,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+polydextrose,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+preservative,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+preservatives,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+raspberry flavours and colours,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+soluble tapioca fibre,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+soybean solids,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+stabiliser,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+stabilisers,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+sugar free caramel chips,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+sweetener,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+sweeteners,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+vegetable gum,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+water,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
+cake mix,composite,expanded into parts in the recipe YAML (Phase 2)
+caramel centre,composite,expanded into parts in the recipe YAML (Phase 2)
+caramel fudge,composite,expanded into parts in the recipe YAML (Phase 2)
+caramel fudge pieces,composite,expanded into parts in the recipe YAML (Phase 2)
+choc hazelnut centre,composite,expanded into parts in the recipe YAML (Phase 2)
+cookie pieces,composite,expanded into parts in the recipe YAML (Phase 2)
+crumbed chicken,composite,expanded into parts in the recipe YAML (Phase 2)
+hot & spicy crumbed chicken,composite,expanded into parts in the recipe YAML (Phase 2)
+lemongrass,composite,expanded into parts in the recipe YAML (Phase 2)
+marshmallow,composite,expanded into parts in the recipe YAML (Phase 2)
+miso sesame dressing,composite,expanded into parts in the recipe YAML (Phase 2)
+nam jim sauce,composite,expanded into parts in the recipe YAML (Phase 2)
+protein blend,composite,expanded into parts in the recipe YAML (Phase 2)
+soy crisp,composite,expanded into parts in the recipe YAML (Phase 2)
+strawberry centre,composite,expanded into parts in the recipe YAML (Phase 2)
+tabasco,composite,expanded into parts in the recipe YAML (Phase 2)
+vanilla biscuit crumb,composite,expanded into parts in the recipe YAML (Phase 2)
+vegetables,composite,expanded into parts in the recipe YAML (Phase 2)

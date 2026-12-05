@@ -1,0 +1,1589 @@
+afcd_id,name,energy_kj,protein_g,fat_g,sat_fat_g,carbs_g,sugars_g,fibre_g,sodium_mg,cholesterol_mg,classification,derivation
+F002258,"Cardamom seed, dried, ground",1236,10.8,6.7,2.2,34.4,4.4,28.0,18,0,31302,Borrowed
+F002963,"Cinnamon, dried, ground",1004,4.0,1.2,0.62,27.5,2.2,53.1,10,0,31302,Borrowed
+F002893,"Chilli (chili), dried, ground",1224,12.3,14.3,2.06,12.9,7.2,34.2,68,0,31302,Borrowed
+F002970,"Cloves, dried, ground",1389,6.0,13.0,5.49,31.6,2.4,33.9,277,0,31302,Borrowed
+F003190,"Coriander seed, dried, ground",1344,12.4,17.8,1.03,8.4,2.4,41.9,35,0,31302,Borrowed
+F003327,"Cumin (cummin) seed, dried, ground",1782,17.8,22.3,1.73,33.7,2.2,10.5,168,0,31302,Borrowed
+F003337,Curry powder,1231,14.3,14.0,1.64,2.8,2.8,53.2,52,0,31302,Borrowed
+F003821,"Fenugreek seed, dried",1080,23.0,6.4,1.03,4.2,0.6,47.6,67,0,31302,Borrowed
+F004210,"Ginger, dried, ground",1397,9.0,4.2,2.2,57.5,3.4,14.1,27,0,31302,Borrowed
+F005972,Mustard powder,2289,29.4,39.5,2.0,17.2,5.0,5.0,3,0,31302,Analysed
+F006118,"Nutmeg, dried, ground",2090,5.8,36.3,30.51,28.5,3.0,20.8,16,0,31302,Borrowed
+F006281,"Oregano, dried",1096,9.0,4.3,1.46,26.4,4.1,42.5,25,0,31302,Borrowed
+F006316,"Paprika, dry powder",1311,14.1,12.9,1.9,19.1,10.3,34.9,68,0,31302,Borrowed
+F006618,"Pepper, black, ground",1156,10.4,3.3,1.39,38.6,0.6,25.3,20,0,31302,Borrowed
+F007715,"Rosemary, dried",1314,4.9,15.2,7.05,20.4,19.6,42.6,50,0,31302,Borrowed
+F007726,"Sage, dried",1320,10.6,12.8,7.03,20.4,1.7,40.3,11,0,31302,Borrowed
+F009160,"Thyme, dried, ground",1182,9.1,7.4,3.7,26.9,1.7,37.0,55,0,31302,Borrowed
+F009335,"Turmeric, dried, ground",1219,9.7,3.2,1.88,44.4,3.2,22.7,27,0,31302,Borrowed
+F007870,"Salt substitute, potassium chloride",0,0.0,0.0,0.0,0.0,0.0,0.0,33,0,31301,Imputed
+F007878,"Salt, table, iodised",0,0.0,0.0,0.0,0.0,0.0,0.0,38168,0,31301,Analysed
+F007879,"Salt, table, non-iodised",0,0.0,0.0,0.0,0.0,0.0,0.0,38178,0,31301,Analysed
+F008933,"Stock, dry powder or cube",900,11.3,8.9,4.38,22.5,4.3,0.0,18400,0,31303,Analysed
+F008936,"Stock, liquid, all flavours (except fish), prepared from commercial powder or cube",18,0.2,0.2,0.08,0.4,0.1,0.0,362,0,31304,Recipe
+F009072,"Taco seasoning mix, chilli-based",1335,6.2,4.8,1.28,58.1,28.5,8.7,6238,0,31303,Analysed
+F000247,"Baking powder, dry powder",364,0.8,0.3,0.05,19.8,0.0,0.4,6868,0,31501,Recipe
+F000248,"Baking soda (bicarbonate), dry powder",0,0.0,0.0,0.0,0.0,0.0,0.0,27360,0,31501,Borrowed
+F003250,"Cream of tartar, dry powder",2,0.0,0.0,0.0,0.0,0.0,0.2,52,0,31501,Borrowed
+F005158,"Lecithin, soy, granules",2620,6.0,62.4,14.5,4.9,4.4,15.1,11,0,31501,Analysed
+F004196,"Gelatine, all types",1449,84.4,0.4,0.19,0.0,0.0,0.0,330,0,31502,Analysed
+F009351,"Vanilla, artificial or imitation",231,0.0,0.0,0.0,14.4,14.4,0.0,3,0,31401,Borrowed
+F009350,Vanilla bean extract,1203,0.1,0.1,0.02,12.6,12.6,0.0,9,0,31401,Borrowed
+F009606,"Yeast, dry powder",1126,36.4,5.0,0.75,6.3,0.0,26.9,170,0,31101,Analysed
+F000996,"Beer, high alcohol (5% v/v & above)",174,0.5,0.0,0.0,2.1,0.2,0.0,4,0,29101,Analysed
+F000994,"Beer, full strength (alcohol 4-4.9% v/v)",152,0.4,0.0,0.0,2.3,0.0,0.0,4,0,29101,Analysed
+F000995,"Beer, full strength (alcohol 4-4.9% v/v), carbohydrate modified",126,0.3,0.0,0.0,1.0,0.0,0.0,4,0,29101,Analysed
+F001006,"Beer, mid-strength (alcohol 3-3.9% v/v)",128,0.3,0.0,0.0,2.2,0.0,0.0,3,0,29102,Analysed
+F001004,"Beer, light (alcohol 1-2.9% v/v)",100,0.2,0.0,0.0,2.2,0.0,0.0,3,0,29102,Analysed
+F000050,"Alcoholic beverage, spirit, ~30% v/v, all (Brandy, Gin, Rum, Vodka and Whisky), cooked",302,0.0,0.0,0.0,0.3,0.3,0.0,2,0,29301,Imputed
+F000051,"Alcoholic beverage, spirit, ~40% v/v, all (Brandy, Gin, Rum, Vodka and Whisky)",892,0.0,0.0,0.0,0.1,0.1,0.0,3,0,29301,Analysed
+F002955,"Cider, apple (alcohol ~4-5% v/v)",209,0.0,0.0,0.0,5.6,5.6,0.0,3,0,29401,Analysed
+F005701,Mirin,706,0.3,0.0,0.0,26.6,26.6,0.0,3,0,29505,Borrowed
+F009571,"Wine, red",335,0.2,0.0,0.0,0.2,0.2,0.0,5,0,29201,Recipe
+F009572,"Wine, red, cabernet sauvignon",332,0.3,0.0,0.0,0.2,0.2,0.0,4,0,29201,Analysed
+F009574,"Wine, red, merlot",330,0.3,0.0,0.0,0.4,0.4,0.0,5,0,29201,Analysed
+F009575,"Wine, red, pinot noir",321,0.2,0.0,0.0,0.2,0.2,0.0,2,0,29201,Analysed
+F009577,"Wine, red, shiraz",342,0.2,0.0,0.0,0.2,0.2,0.0,7,0,29201,Analysed
+F009578,"Wine, red, sparkling",338,0.2,0.0,0.0,2.0,2.0,0.0,7,0,29201,Imputed
+F009573,"Wine, red, cooked",120,0.3,0.0,0.0,0.2,0.2,0.0,5,0,29201,Estimated
+F009579,"Wine, rose",289,0.2,0.0,0.0,0.7,0.7,0.0,5,0,29201,Analysed
+F009583,"Wine, white, sauvignon blanc",296,0.2,0.0,0.0,0.1,0.1,0.0,2,0,29202,Analysed
+F009584,"Wine, white, semillon",270,0.2,0.0,0.0,0.2,0.2,0.0,6,0,29202,Analysed
+F009582,"Wine, white, chardonnay",310,0.3,0.0,0.0,0.3,0.3,0.0,4,0,29202,Analysed
+F009586,"Wine, white, riesling",292,0.2,0.0,0.0,0.4,0.4,0.0,7,0,29202,Analysed
+F009581,"Wine, white",301,0.3,0.0,0.0,0.2,0.2,0.0,4,0,29202,Recipe
+F009580,"Wine, white, cooked",107,0.2,0.0,0.0,0.3,0.3,0.0,5,0,29202,Estimated
+F009590,"Wine, white, sparkling",306,0.2,0.0,0.0,1.0,1.0,0.0,2,0,29202,Analysed
+F009592,"Wine, white, sweet dessert style",497,0.4,0.0,0.0,14.7,14.7,0.0,13,0,29202,Analysed
+F009566,"Wine, fortified, port",600,0.2,0.0,0.0,12.4,12.4,0.0,15,0,29203,Analysed
+F009567,"Wine, fortified, sherry, dry style (~1% sugars)",435,0.1,0.0,0.0,1.2,1.2,0.0,19,0,29203,Analysed
+F009568,"Wine, fortified, sherry, sweet style (~11% sugars)",577,0.2,0.0,0.0,11.1,11.1,0.0,18,0,29203,Analysed
+F001029,"Beverage base, chocolate flavour, added vitamins & minerals (Milo)",1611,12.4,9.9,6.57,60.1,43.7,6.8,100,21,11902,Analysed
+F001032,"Beverage base, chocolate flavour, unfortified (Nesquik brand)",1574,5.3,2.8,1.38,83.2,81.0,5.8,0,0,11904,Analysed
+F001036,"Beverage base, drinking chocolate, unfortified",1508,5.6,4.8,2.88,76.3,74.3,1.5,160,0,11904,Analysed
+F002980,Cocoa powder,1335,22.1,15.2,9.17,10.5,1.5,27.7,81,0,11904,Analysed
+F001068,"Beverage, chocolate flavour, from Milo powder, with regular fat cow's milk",389,4.1,4.0,2.66,10.2,8.8,0.6,41,11,11901,Recipe
+F001073,"Beverage, chocolate flavour, from Nesquik powder, with regular fat cow's milk",342,3.4,3.4,2.23,9.7,9.6,0.3,33,9,11903,Recipe
+F001064,"Beverage, chocolate flavour, from drinking chocolate, with regular fat cow's milk",355,3.5,3.5,2.32,10.2,10.1,0.1,44,9,11903,Recipe
+F010642,"Protein powder, hemp seed based",1400,35.8,13.5,1.49,4.4,4.2,27.8,0,0,30105,Borrowed
+F007493,"Protein powder, whey based, protein >70%, unfortified",1568,85.0,2.2,1.23,1.6,1.3,1.8,200,61,30105,Analysed
+F009818,"Protein powder, whey based, protein >70%, unfortified, prepared with water",261,14.2,0.4,0.2,0.3,0.2,0.3,36,10,30104,Recipe
+F003060,"Coffee, instant, dry powder or granules",588,18.0,0.3,0.11,3.6,3.4,20.6,61,0,11205,Analysed
+F003061,"Coffee, instant, dry powder or granules, decaffeinated",588,18.0,0.3,0.11,3.6,3.4,20.6,61,0,11205,Imputed
+F003014,"Coffee mix, with beverage whitener & sugar, dry powder",1645,13.1,12.7,11.9,56.1,38.3,3.6,380,8,11209,Analysed
+F003084,"Coffee, prepared from coffee mix with sugar & whitener, no added milk",82,0.6,0.6,0.59,2.8,1.9,0.2,22,0,11208,Recipe
+F003017,"Coffee, black, from instant coffee powder",8,0.2,0.0,0.0,0.2,0.0,0.1,0,0,11201,Analysed
+F003018,"Coffee, black, from instant coffee powder, decaffeinated",8,0.2,0.0,0.0,0.2,0.0,0.1,0,0,11201,Imputed
+F003041,"Coffee, espresso, from ground coffee beans",40,1.7,0.3,0.11,0.0,0.0,0.0,2,0,11201,Analysed
+F003065,"Coffee, long black, from ground coffee beans",8,0.3,0.1,0.02,0.0,0.0,0.0,3,0,11201,Recipe
+F009796,"Coffee, flat white/latte/cappuccino, from ground coffee beans, with regular fat cow's milk",196,2.8,2.6,1.75,3.4,3.4,0.0,29,9,11202,Analysed
+F003130,"Cordial base, 25% citrus fruit juice, regular",606,0.0,0.0,0.0,37.3,37.3,0.0,12,0,11503,Analysed
+F003135,"Cordial base, 40% citrus fruit juice, regular",659,0.2,0.0,0.0,40.2,40.2,0.0,43,0,11503,Imputed
+F003128,"Cordial base, blackcurrant juice, regular",731,0.1,0.0,0.0,45.0,45.0,0.0,0,0,11503,Analysed
+F009928,"Cordial base, fruit juice/flavours, intense sweetened or diet",123,0.0,0.0,0.0,7.1,7.1,0.0,56,0,11504,Label Data
+F003158,"Cordial, 25% citrus fruit juice, regular, recommended dilution",142,0.0,0.0,0.0,8.7,8.7,0.0,5,0,11501,Recipe
+F003160,"Cordial, 40% citrus fruit juice, regular, recommended dilution",154,0.0,0.0,0.0,9.4,9.4,0.0,12,0,11501,Recipe
+F003156,"Cordial, blackcurrant juice, regular, recommended dilution",151,0.0,0.0,0.0,9.3,9.3,0.0,2,0,11501,Recipe
+F009927,"Cordial, fruit juice/flavours, recommended dilution",107,0.0,0.0,0.0,6.5,6.5,0.0,7,0,11501,Recipe
+F009931,"Cordial, fruit juice/flavours, intense sweetened or diet, recommended dilution",12,0.0,0.0,0.0,0.7,0.7,0.0,8,0,11502,Recipe
+F004663,"Juice, apple, commercial, added vitamin C",121,0.2,0.0,0.0,7.0,7.0,0.2,6,0,11301,Analysed
+F004656,"Juice, apple & blackcurrant, commercial",162,0.2,0.0,0.0,9.3,9.3,0.0,6,0,11301,Analysed
+F004726,"Juice, lemon",111,0.6,0.1,0.0,1.8,1.8,2.0,3,0,11301,Recipe
+F004729,"Juice, lime",117,0.8,0.1,0.0,1.2,1.2,3.6,2,0,11301,Recipe
+F004739,"Juice, orange, commercial",134,0.8,0.0,0.0,6.8,6.8,0.3,2,0,11301,Analysed
+F004731,"Juice, orange & mango, commercial",146,0.6,0.0,0.0,7.7,7.7,0.2,4,0,11301,Analysed
+F010307,"Juice, vegetable blend, commercial",71,0.9,0.0,0.0,2.7,2.1,0.6,240,0,11302,Analysed
+F004099,"Fruit drink, apple juice",137,0.1,0.0,0.0,8.2,7.8,0.0,5,0,11401,Analysed
+F004101,"Fruit drink, blackcurrant, commercial",160,0.2,0.0,0.0,9.8,9.8,0.0,0,0,11401,Borrowed
+F004102,"Fruit drink, cranberry",197,0.0,0.0,0.0,12.2,11.3,0.1,9,0,11401,Borrowed
+F004114,"Fruit drink, orange juice",164,0.2,0.0,0.0,9.6,9.6,0.1,9,0,11401,Analysed
+F008402,"Soft drink, cola flavour",206,0.0,0.2,0.0,12.3,12.3,0.0,2,0,11603,Analysed
+F008403,"Soft drink, cola flavour, decaffeinated",206,0.0,0.2,0.0,12.3,12.3,0.0,2,0,11603,Imputed
+F008404,"Soft drink, cola flavour, intense sweetened or diet",0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,11604,Analysed
+F008405,"Soft drink, cola flavour, intense sweetened or diet, decaffeinated",0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,11604,Imputed
+F008411,"Soft drink, dry ginger ale or ginger beer, regular",158,0.0,0.0,0.0,9.8,9.8,0.0,7,0,11601,Borrowed
+F008438,"Soft drink, fruit flavours",142,0.0,0.0,0.0,8.8,8.8,0.0,14,0,11601,Analysed
+F008460,"Soft drink, tonic water",142,0.0,0.0,0.0,8.8,8.8,0.0,12,0,11601,Borrowed
+F008439,"Soft drink, fruit flavours, intense sweetened or diet",1,0.0,0.0,0.0,0.0,0.0,0.0,14,0,11602,Imputed
+F008461,"Soft drink, tonic water, intense sweetened or diet",1,0.0,0.0,0.0,0.0,0.0,0.0,12,0,11602,Imputed
+F008421,"Soft drink, energy drink, Red Bull",182,0.1,0.0,0.0,10.8,10.8,0.0,71,0,11703,Analysed
+F008424,"Soft drink, energy drink, V",182,0.1,0.0,0.0,10.8,10.8,0.0,110,0,11703,Analysed
+F009795,"Kombucha, flavoured, added juice or intense sweeteners",28,0.0,0.0,0.0,0.9,0.8,0.1,0,0,11103,Analysed
+F009125,"Tea, regular, black, brewed from leaf or teabags, without milk",1,0.1,0.0,0.0,0.0,0.0,0.0,0,0,11101,Analysed
+F009115,"Tea, black, brewed from leaf or teabags, decaffeinated",1,0.1,0.0,0.0,0.0,0.0,0.0,0,0,11101,Imputed
+F009117,"Tea, green, plain, without milk",4,0.2,0.0,0.0,0.0,0.0,0.0,1,0,11101,Analysed
+F005696,"Mineral water, natural, unflavoured",0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,11802,Analysed
+F005694,"Mineral water, citrus flavoured",63,0.0,0.0,0.0,3.7,3.7,0.0,15,0,11605,Analysed
+F009516,"Water, bottled, still",0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,11802,Analysed
+F008377,"Water, soda",0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,11802,Estimated
+F009527,"Water, tap",0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,11801,Analysed
+F001115,"Biscuit, savoury, corn cake, plain, salted",1547,9.8,3.0,0.42,71.5,0.4,5.9,240,0,13204,Analysed
+F001152,"Biscuit, savoury, rice cracker, plain",1626,7.0,4.3,0.81,78.8,0.7,0.9,400,0,13203,Analysed
+F009833,"Biscuit, savoury, rice cracker, added vegetable powder",1651,6.6,7.4,1.6,73.8,4.9,2.0,470,0,13203,Analysed
+F001147,"Biscuit, savoury, rice cake, from brown rice, plain",1603,8.8,3.5,0.6,76.3,0.8,3.5,41,0,13203,Analysed
+F001151,"Biscuit, savoury, rice cracker, flavoured (excluding seaweed)",1646,7.1,6.7,0.98,74.1,0.2,1.5,554,0,13203,Analysed
+F001153,"Biscuit, savoury, rice cracker, seaweed flavoured",1500,9.6,1.2,0.39,75.3,1.7,1.6,660,0,13203,Analysed
+F001118,"Biscuit, savoury, from rye flour, crispbread",1356,8.8,1.3,0.17,60.6,2.8,16.5,240,0,13202,Analysed
+F009832,"Biscuit, savoury, seed based",2395,20.1,49.6,5.78,6.0,1.4,14.6,500,0,13205,Analysed
+F001123,"Biscuit, savoury, from white wheat flour, flaky cracker style",2067,11.5,20.7,9.68,63.6,3.6,3.0,639,7,13201,Analysed
+F001126,"Biscuit, savoury, from white wheat flour, plain snack cracker style",2058,8.1,20.7,9.08,66.3,6.7,3.4,609,1,13201,Analysed
+F001129,"Biscuit, savoury, from white wheat flour, Salada style",1785,9.2,14.2,3.8,63.1,1.2,3.6,830,16,13201,Analysed
+F001133,"Biscuit, savoury, from white wheat flour, water cracker style",1650,10.4,7.2,3.12,69.4,2.0,3.7,560,0,13201,Analysed
+F001122,"Biscuit, savoury, from white wheat flour, cheese-flavoured",2086,12.0,24.2,11.2,56.4,3.2,2.9,871,10,13201,Analysed
+F010958,"Biscuit, savoury, from white wheat flour, flavoured (excluding cheese)",2098,9.6,24.5,9.84,59.7,5.2,2.0,854,8,13201,Analysed
+F001137,"Biscuit, savoury, from wholemeal wheat flour, crispbread",1567,10.6,8.1,0.7,59.1,2.0,9.9,450,0,13201,Analysed
+F001135,"Biscuit, savoury, from wholemeal wheat flour & rye flour, crispbread, puffed",1611,14.0,3.8,0.72,69.1,1.5,7.6,364,0,13201,Analysed
+F001120,"Biscuit, savoury, from wheat flour, crispbread, puffed & toasted",1563,12.3,5.6,3.4,66.1,3.6,3.3,380,10,13201,Analysed
+F001164,"Biscuit, sweet, Anzac style, commercial",1940,5.8,22.1,13.35,60.3,32.0,3.8,300,8,13101,Analysed
+F001165,"Biscuit, sweet, Anzac style, homemade from basic ingredients",1987,4.6,22.6,15.85,64.0,41.2,3.1,210,31,13101,Recipe
+F001195,"Biscuit, sweet, ginger flavoured, commercial",1772,4.8,10.6,5.09,77.7,39.0,1.9,358,10,13101,Analysed
+F001215,"Biscuit, sweet, plain",1868,6.4,15.8,7.56,69.4,24.7,2.1,289,5,13101,Analysed
+F001227,"Biscuit, sweet, plain, with icing, commercial",1782,4.6,11.2,5.37,77.5,44.9,1.7,235,4,13103,Recipe
+F001244,"Biscuit, sweet, shortbread style, commercial",2110,6.2,26.3,16.06,60.8,20.4,2.3,270,63,13101,Analysed
+F001251,"Biscuit, sweet, wheatmeal",1728,7.8,11.7,1.28,67.0,21.6,5.6,423,18,13101,Analysed
+F001167,"Biscuit, sweet, biscuit base, caramel filling, chocolate-coated, commercial",1843,5.6,19.7,11.44,61.8,45.5,1.8,180,11,13105,Analysed
+F001168,"Biscuit, sweet, biscuit base, mint filling, chocolate-coated",2188,6.3,29.4,15.39,60.6,42.0,0.6,117,14,13105,Analysed
+F001170,"Biscuit, sweet, chocolate chip or coated",1979,5.8,22.7,12.79,61.9,35.8,3.0,210,8,13105,Analysed
+F001174,"Biscuit, sweet, chocolate chip, homemade from basic ingredients, fat not further defined",1981,5.1,21.7,13.92,66.0,40.7,1.0,261,59,13105,Recipe
+F001182,"Biscuit, sweet, chocolate flavoured, commercial",1954,6.2,17.2,8.38,72.4,31.0,1.9,308,14,13101,Analysed
+F009834,"Biscuit, sweet, cream filled, commercial",1944,5.4,21.5,10.6,62.8,33.6,2.7,330,4,13104,Analysed
+F001233,"Biscuit, sweet, sandwich, cream & jam filling",1974,4.0,22.5,11.24,64.1,33.5,1.8,260,24,13104,Analysed
+F001234,"Biscuit, sweet, sandwich, cream filling, chocolate-coated, tim tam style",2080,5.4,25.4,14.38,63.1,44.7,2.2,168,10,13105,Analysed
+F009839,"Biscuit, sweet, breakfast style, with or without dried fruit",1830,7.5,15.6,1.39,64.6,24.1,6.4,270,0,13102,Analysed
+F003095,"Cone, wafer style, for ice cream",1681,9.1,4.0,0.72,79.7,2.6,3.2,328,0,13101,Analysed
+F001401,"Bread, flat (pita or Lebanese), white, commercial",1102,9.5,2.1,0.62,49.1,3.1,3.7,498,0,12302,Analysed
+F001404,"Bread, flat (pita or Lebanese), wholemeal, commercial",1074,8.6,2.0,0.46,47.2,3.1,6.4,470,0,12302,Analysed
+F001647,"Bread, Naan, commercial",1224,8.0,7.1,1.35,47.8,6.0,2.6,630,4,12302,Analysed
+F001669,"Bread, tortilla, white, commercial",1263,7.3,9.0,3.97,46.3,4.3,2.0,750,0,12302,Analysed
+F001415,"Bread, wrap, white, commercial",1266,7.8,8.4,3.71,46.9,5.3,3.0,610,0,12302,Analysed
+F009854,"Bread, flat wrap or tortilla, corn, commercial",999,4.8,3.2,0.43,44.8,4.5,5.0,370,0,12303,Analysed
+F001683,"Breadcrumbs, white",1598,14.0,4.1,0.5,68.5,4.6,4.7,650,0,12201,Recipe
+F000233,"Bagel, from white flour, commercial",1109,10.4,1.4,0.2,50.7,6.2,3.1,490,0,12201,Analysed
+F000234,"Bagel, from white flour, commercial, toasted",1260,11.8,1.6,0.23,57.6,7.0,3.5,557,0,12201,Recipe
+F001387,"Bread, damper, from white flour, homemade",1084,7.5,5.5,3.27,42.9,2.9,3.3,630,21,12201,Analysed
+F009904,"Bread, damper, homemade, toasted",1275,8.8,6.5,3.85,50.5,3.4,3.9,741,25,12201,Recipe
+F001463,"Bread, from white flour",1050,9.5,2.0,0.28,46.2,3.1,3.2,439,0,12201,Analysed
+F001541,"Bread, from white flour, toasted",1241,10.8,2.8,0.35,54.3,3.7,4.3,512,0,12201,Analysed
+F001528,"Bread, from white flour, Italian-style, commercial",1070,9.0,2.5,0.44,46.8,2.0,3.9,500,0,12201,Analysed
+F001529,"Bread, from white flour, Italian-style, commercial, toasted",1274,10.7,3.0,0.53,55.7,2.4,4.6,595,0,12201,Recipe
+F001671,"Bread, from white flour, Turkish",1035,7.8,2.8,0.36,45.5,2.2,3.6,530,0,12201,Analysed
+F001672,"Bread, from white flour, Turkish, toasted",1233,9.2,3.3,0.43,54.2,2.6,4.3,631,0,12201,Recipe
+F001537,"Bread, from white flour, sour dough, commercial",961,8.8,1.4,0.45,42.9,1.2,3.1,490,0,12201,Analysed
+F001538,"Bread, from white flour, sour dough, toasted",1144,10.4,1.7,0.54,51.1,1.4,3.7,583,0,12201,Recipe
+F001545,"Bread, organic",1034,11.6,2.9,0.57,40.3,1.3,5.6,490,0,12201,Analysed
+F001548,"Bread, organic, toasted",1216,13.7,3.4,0.67,47.4,1.5,6.6,576,0,12201,Recipe
+F001653,"Bread, pizza base, commercial",1109,8.6,3.3,0.52,48.5,3.7,2.7,390,0,12201,Analysed
+F001353,"Bread roll, from white flour",1044,9.3,2.9,0.47,44.6,3.4,3.0,380,0,12201,Analysed
+F001553,"Bread, from wholemeal flour",993,10.4,2.5,0.39,39.2,3.2,6.9,418,0,12203,Analysed
+F001597,"Bread, from wholemeal flour, toasted",1168,12.2,2.9,0.46,46.1,3.7,8.1,492,0,12203,Recipe
+F001360,"Bread roll, from wholemeal flour",1095,10.1,3.0,0.53,45.2,3.0,5.8,560,0,12203,Analysed
+F001621,"Bread, mixed grain",1078,10.7,4.5,0.58,39.8,2.5,5.8,409,0,12202,Analysed
+F001644,"Bread, mixed grain, toasted",1268,12.6,5.3,0.68,46.8,3.0,6.9,481,0,12202,Recipe
+F001365,"Bread roll, mixed grain",1046,12.2,3.0,0.45,40.3,2.3,5.6,660,0,12202,Analysed
+F001450,"Bread, from rye flour, sour dough",980,9.2,1.6,0.31,42.7,2.0,5.2,510,0,12204,Analysed
+F001451,"Bread, from rye flour, sour dough, toasted",1153,10.8,1.9,0.36,50.2,2.4,6.1,600,0,12204,Recipe
+F001468,"Bread, from white flour, added fibre",1032,9.7,1.7,0.26,43.6,2.5,6.4,448,0,12206,Analysed
+F001479,"Bread, from white flour, added fibre, toasted",1229,11.5,2.0,0.31,51.9,3.0,7.7,534,0,12206,Recipe
+F001484,"Bread, from white flour, added omega-3 polyunsaturates",1054,9.1,2.1,0.5,46.6,2.4,3.1,448,0,12206,Analysed
+F001485,"Bread, from white flour, added omega-3 polyunsaturates, toasted",1226,10.6,2.4,0.58,54.2,2.8,3.6,521,0,12206,Recipe
+F001543,"Bread, from white Jackaroo flour, added fibre and vitamins B1 & folate & Fe",1052,8.3,2.3,0.35,45.7,3.8,6.5,410,0,12206,Analysed
+F001544,"Bread, from white Jackaroo flour, added fibre and vitamins B1 & folate & Fe, toasted",1238,9.8,2.7,0.41,53.8,4.5,7.6,482,0,12206,Recipe
+F001603,"Bread, gluten free",888,5.5,3.9,0.51,36.6,2.6,3.9,526,0,12205,Analysed
+F001609,"Bread, gluten free, toasted",1057,6.5,4.6,0.61,43.6,3.1,4.6,626,0,12205,Recipe
+F001600,"Bread, garlic, commercial, baked",1442,8.0,15.1,7.13,42.8,3.4,3.0,580,16,12306,Analysed
+F001601,"Bread, garlic or herb, homemade, cooked",1285,8.8,11.4,6.45,40.5,3.2,3.6,422,18,12306,Recipe
+F001372,"Bread roll, topped with cheese",1173,12.4,9.0,4.9,35.8,2.8,2.4,441,20,12304,Recipe
+F001373,"Bread roll, topped with cheese & bacon",1173,16.6,11.2,5.86,27.0,2.3,1.8,765,32,12304,Recipe
+F010407,"Bread, brioche",1353,9.5,10.6,3.62,46.5,11.8,2.4,400,46,12305,Analysed
+F001457,"Bread, from white flour, commercial, added dried fruit",1112,8.8,3.7,0.75,47.3,18.1,3.6,312,0,12305,Analysed
+F001458,"Bread, from white wheat flour, added dried fruit, toasted",1236,9.8,4.1,0.83,52.6,20.1,4.0,346,0,12305,Recipe
+F009792,"Bun, sweet, hot cross bun, with dried fruit",1108,7.2,3.2,0.6,50.2,21.0,4.1,230,0,12305,Analysed
+F001940,"Bun, sweet, with dried fruit, uniced",1236,6.5,5.0,0.93,55.2,22.3,3.0,337,0,12305,Imputed
+F001939,"Bun, sweet, with dried fruit, iced",1210,6.4,6.1,1.23,51.8,18.3,1.9,266,2,12305,Recipe
+F003313,"Crumpet, from white flour, toasted",930,7.1,1.2,0.31,43.3,2.6,3.0,860,0,13604,Analysed
+F005896,"Muffin, English style, from white flour",938,10.1,2.1,0.34,38.7,1.7,3.2,418,0,12301,Analysed
+F005898,"Muffin, English style, from white flour, toasted",1019,11.0,2.3,0.38,42.1,1.8,3.4,454,0,12301,Recipe
+F005897,"Muffin, English style, from white flour, added dried fruit, toasted",1055,9.7,2.0,0.33,46.4,11.6,3.6,391,0,12301,Recipe
+F001688,"Breakfast cereal, beverage, non-chocolate flavours, added vitamins & minerals (Up & Go)",321,3.1,1.5,0.2,12.4,7.0,0.8,49,0,11905,Analysed
+F001708,"Breakfast cereal, flakes of corn, unfortified",1558,7.3,2.9,0.39,75.6,7.7,4.6,270,0,12501,Analysed
+F001701,"Breakfast cereal, flakes of corn, added vitamins & minerals (Kellogg's Cornflakes)",1625,7.9,1.8,0.29,81.8,8.9,3.8,485,0,12502,Analysed
+F001788,"Breakfast cereal, mixed grain (wheat, rice & oat), flakes, honey, unfortified (Be Natural Honey Flakes)",1488,8.4,4.1,0.66,65.0,11.9,12.5,220,0,12509,Analysed
+F001720,"Breakfast cereal, mixed grain (rice & wheat), flakes, added vitamins & minerals (Kellogg's Special K)",1669,18.2,4.1,0.78,70.5,13.2,2.7,474,0,12510,Analysed
+F001767,"Breakfast cereal, mixed grain (wheat, oat & corn), added vitamins & minerals (Kellogg's Nutri-grain)",1551,23.3,2.5,0.4,62.8,28.0,2.5,602,0,12510,Analysed
+F001733,"Breakfast cereal, mixed grain (wheat & oat), flakes, apricot & sultana, added vitamins & minerals (Kellogg's Just Right)",1472,9.1,1.5,0.3,71.6,25.3,8.2,32,0,12512,Analysed
+F001811,"Breakfast cereal, puffed or popped rice, no added sugar or salt, unfortified",1604,8.5,3.0,0.52,77.6,0.6,2.3,5,0,12503,Analysed
+F001803,"Breakfast cereal, puffed or popped rice, added vitamins & minerals (Kellogg's Rice Bubbles)",1549,6.8,1.1,0.2,81.2,6.2,0.9,658,0,12504,Analysed
+F001807,"Breakfast cereal, puffed or popped rice, cocoa coating, added vitamins & minerals (Kellogg's Coco Pops)",1610,5.3,2.9,1.14,83.2,30.4,1.9,496,0,12504,Analysed
+F001871,"Breakfast cereal, whole wheat, puffed, no added sugar or salt, unfortified",1414,10.0,2.8,0.39,62.4,0.8,9.2,2,0,12505,Analysed
+F001849,"Breakfast cereal, whole wheat, biscuit, no added sugar, unfortified",1460,10.4,2.7,0.35,63.7,1.1,11.5,370,0,12505,Analysed
+F001829,"Breakfast cereal, wheat bran, pellets, added vitamins & minerals (Kellogg's All Bran)",1348,14.2,5.0,0.78,41.7,15.4,27.3,390,0,12506,Analysed
+F001818,"Breakfast cereal, wheat bran, flakes, added vitamins & minerals (Kellogg's Bran Flakes)",1477,12.2,3.6,0.56,58.4,11.0,19.3,360,0,12506,Analysed
+F001844,"Breakfast cereal, whole wheat, biscuit, added vitamins & minerals (Sanitarium Weet Bix)",1418,11.9,2.3,0.3,61.0,2.4,11.0,299,0,12506,Analysed
+F001845,"Breakfast cereal, whole wheat, biscuit, bran, added vitamins & minerals (Sanitarium Weet-Bix Hi-Bran)",1521,12.5,5.6,3.04,56.5,7.9,17.5,362,0,12506,Analysed
+F001860,"Breakfast cereal, whole wheat, flakes, added vitamins & minerals (Weeties style)",1467,11.5,2.0,0.3,65.0,3.4,11.7,375,0,12506,Analysed
+F001862,"Breakfast cereal, whole wheat, flakes, dried fruit & nuts, added vitamins & minerals (Uncle Toby's Fibre Plus)",1490,9.1,3.3,0.38,65.6,25.0,15.5,98,0,12508,Analysed
+F001823,"Breakfast cereal, wheat bran, flakes, sultanas, added vitamins & minerals (Kellogg's Sultana Bran)",1391,9.8,1.5,0.26,63.3,24.5,14.8,269,0,12508,Analysed
+F009807,"Muesli, granola, toasted, added nuts & seeds, unfortified",1776,11.2,17.6,2.93,52.3,16.3,7.6,68,0,12511,Analysed
+F009808,"Muesli, granola, non-oat based, toasted, added nuts & seeds, unfortified",1851,11.9,18.8,2.01,53.5,8.7,6.6,59,0,12511,Analysed
+F005856,"Muesli, toasted, added dried fruit & nuts, unfortified",1680,8.9,13.3,2.41,56.6,21.7,11.4,33,0,12511,Analysed
+F005857,"Muesli, untoasted or natural style, added dried fruit, unfortified",1646,10.8,10.8,2.77,59.2,18.7,9.4,41,0,12511,Analysed
+F007164,"Porridge, rolled oats, prepared with water",374,3.0,2.9,0.51,11.4,0.3,2.9,1,0,12601,Analysed
+F007156,"Porridge, rolled oats, prepared with regular fat cow's milk",527,5.3,4.9,2.47,14.5,5.3,1.6,34,10,12601,Recipe
+F007143,"Porridge, rolled oats mixed with sugar or honey & other flavours, prepared with cow's milk",585,4.6,4.4,2.17,19.8,9.8,1.7,31,8,12601,Recipe
+F001374,"Bread, banana, commercial",1228,5.7,11.1,1.95,43.1,25.1,1.5,360,43,13302,Analysed
+F001376,"Bread, banana, homemade",1400,5.3,12.7,8.14,50.0,27.4,1.3,245,78,13302,Recipe
+F008273,"Slice, brownie, chocolate, without nuts, commercial",1735,7.1,23.1,12.98,45.6,36.3,2.6,130,24,13304,Analysed
+F008272,"Slice, brownie, chocolate, with nuts, homemade",1929,6.5,25.5,12.88,52.7,35.8,1.9,510,112,13304,Recipe
+F008278,"Slice, caramel",1856,5.3,24.6,16.9,52.4,41.8,0.8,193,41,13304,Recipe
+F002021,"Cake mix, plain, dry powder",1603,4.8,8.2,4.3,73.5,42.5,1.4,670,1,13307,Analysed
+F002100,"Cake, carrot, commercial, iced",1620,4.4,20.4,4.64,47.6,30.5,1.5,305,43,13302,Analysed
+F002102,"Cake, carrot, homemade, uniced",1433,4.8,16.0,8.32,45.3,31.3,2.1,358,87,13302,Recipe
+F002101,"Cake, carrot, homemade, iced",1442,3.9,15.0,8.19,49.5,37.8,1.7,308,74,13302,Recipe
+F002112,"Cake, chocolate, homemade, uniced",1560,7.9,19.4,12.5,41.3,17.9,2.9,422,113,13301,Recipe
+F002111,"Cake, chocolate, homemade, iced",1560,6.6,18.0,11.68,46.4,27.0,2.6,361,96,13301,Recipe
+F002150,"Cake, fruit, homemade, uniced",1286,3.8,10.0,5.75,49.4,40.1,2.8,135,51,13302,Recipe
+F002159,"Cake, lamington, unfilled",1233,4.7,9.4,6.93,48.0,31.5,2.4,218,31,13302,Analysed
+F002163,"Cake, mud, dark chocolate, commercial, chocolate ganache icing",1480,5.1,15.6,4.52,48.7,33.1,2.6,290,24,13301,Analysed
+F002165,"Cake, mud, dark chocolate, homemade, uniced",1909,5.6,34.6,22.08,32.5,25.5,0.5,308,183,13301,Recipe
+F002164,"Cake, mud, dark chocolate, homemade, chocolate ganache icing",1930,5.2,34.1,21.59,35.5,28.3,0.6,256,152,13301,Recipe
+F002169,"Cake, plain butter cake, commercial, uniced",1486,8.2,15.2,2.68,46.9,25.3,1.3,480,75,13302,Analysed
+F002168,"Cake, plain butter cake, commercial, iced",1555,5.0,16.1,2.85,52.7,36.7,1.4,420,54,13302,Analysed
+F002171,"Cake, plain butter cake, homemade, uniced",1592,6.7,16.3,10.43,52.5,23.5,0.9,481,103,13302,Recipe
+F002170,"Cake, plain butter cake, homemade, iced",1569,5.4,15.2,9.88,55.2,31.5,0.7,406,87,13302,Recipe
+F002178,"Cake, sponge, plain, commercial, uniced, unfilled",1370,7.5,8.2,2.54,56.5,32.5,1.2,320,134,13302,Analysed
+F002177,"Cake, sponge, plain, commercial, uniced, filled with jam & cream",1526,6.7,12.2,5.51,58.0,37.6,1.2,278,130,13302,Recipe
+F002088,"Cake or cupcake, sponge, plain, commercial, iced, unfilled",1497,5.0,11.0,7.02,61.6,46.4,0.7,195,81,13302,Recipe
+F005877,"Muffin, cake-style, berry, commercial",1408,5.2,15.6,3.67,44.4,26.1,1.9,367,41,13303,Analysed
+F005882,"Muffin, cake-style, chocolate chip, commercial",1567,6.4,17.7,3.65,48.1,29.5,1.4,344,24,13303,Analysed
+F003573,"Doughnut, dusted with cinnamon & sugar",1583,6.6,19.5,8.7,43.9,13.7,2.0,487,34,13603,Analysed
+F003574,"Doughnut, iced",1517,6.7,15.9,6.86,48.2,22.9,1.7,414,33,13603,Analysed
+F003575,"Doughnut, jam filled, sugar coated",1535,6.0,17.6,7.83,46.2,19.0,1.9,440,31,13603,Recipe
+F006298,"Pancake, plain, homemade",927,7.4,7.6,4.51,30.3,4.2,0.8,79,76,13601,Recipe
+F006701,"Pikelet, plain, homemade",1160,7.5,5.9,3.38,47.9,13.4,1.7,470,45,13601,Analysed
+F006700,"Pikelet or pancake, sweet, commercial",912,5.7,4.3,0.64,38.4,13.8,2.1,359,17,13601,Analysed
+F007507,"Pudding, chocolate, homemade",771,3.6,2.6,1.58,37.0,23.4,1.1,162,5,13306,Recipe
+F007512,"Pudding, plum, steamed or boiled, homemade",1398,4.3,11.1,6.92,54.1,41.1,2.4,233,66,13306,Recipe
+F007529,"Pudding, sticky date, homemade",1474,3.0,16.8,11.09,48.5,38.6,1.6,337,73,13306,Recipe
+F008173,"Scone, plain, commercial",1399,7.9,8.5,3.09,55.2,6.5,2.1,968,11,13305,Analysed
+F008174,"Scone, plain, homemade",1353,8.0,9.5,5.98,50.7,6.8,1.4,560,33,13305,Recipe
+F008172,"Scone, fruit, commercial",1369,6.4,6.6,2.41,59.9,23.6,2.5,710,8,13305,Recipe
+F008176,"Scone, pumpkin, homemade",1219,7.4,7.4,4.44,47.9,9.3,1.7,417,53,13305,Recipe
+F000061,"Amaranth, grain, whole, uncooked",1527,15.2,6.4,1.62,55.6,3.8,11.1,2,0,12101,Analysed
+F000379,"Barley, pearl, uncooked",1424,9.9,3.1,0.5,60.6,1.0,13.1,10,0,12101,Analysed
+F000378,"Barley, pearl, boiled, no added fat or salt",590,4.1,1.3,0.21,25.1,0.4,5.4,10,0,12101,Recipe
+F001919,"Buckwheat groats, uncooked",1364,12.8,3.2,0.57,58.0,1.4,5.0,1,0,12101,Analysed
+F001918,"Buckwheat groats, cooked in water, no added salt",290,2.7,0.7,0.12,12.3,0.3,1.1,2,0,12101,Recipe
+F001929,"Bulgur, uncooked",1434,10.3,2.0,0.29,66.1,1.0,7.8,3,0,12101,Analysed
+F001928,"Bulgur, soaked in water, no added fat or salt",756,5.4,1.3,0.19,34.4,0.5,4.1,2,0,12101,Analysed
+F007729,"Sago, dry, uncooked",1468,0.2,0.2,0.07,85.5,0.0,0.4,3,0,12101,Borrowed
+F007728,"Sago, cooked in water, no added salt",231,0.0,0.0,0.01,13.5,0.0,0.1,3,0,12101,Recipe
+F003230,"Cornmeal (polenta), uncooked",1421,8.5,1.7,0.23,70.0,0.7,3.0,0,0,12101,Analysed
+F003227,"Cornmeal (polenta), boiled, no added fat or salt",452,2.7,0.5,0.07,22.3,0.2,1.0,2,0,12101,Recipe
+F003239,"Couscous, uncooked",1523,13.8,0.2,0.03,73.6,3.4,4.2,2,0,12101,Analysed
+F003235,"Couscous, boiled, no added fat or salt",677,6.1,0.1,0.01,32.7,1.5,1.9,3,0,12101,Recipe
+F005692,"Millet, uncooked",1483,10.2,3.5,0.33,67.4,0.6,3.7,1,0,12101,Analysed
+F005690,"Millet, boiled, no added fat or salt",487,3.3,1.1,0.11,22.1,0.2,1.2,2,0,12101,Recipe
+F005279,"Maize, grits, uncooked",1461,8.1,1.3,0.16,73.3,0.0,2.7,0,0,12101,Analysed
+F006134,"Oat bran, unprocessed, uncooked",1525,16.7,9.3,1.68,45.0,1.5,16.7,4,0,12101,Borrowed
+F006136,"Oats, hulled, uncooked",1589,12.5,9.8,1.79,55.5,1.2,8.6,4,0,12101,Analysed
+F006143,"Oats, rolled, uncooked",1564,12.2,9.5,1.73,54.5,1.0,9.5,2,0,12101,Analysed
+F006141,"Oats, rolled, mixed with sugar or honey & other flavours, uncooked",1629,8.3,7.5,1.37,69.1,24.0,7.5,8,0,12601,Analysed
+F007502,"Psyllium, uncooked",826,3.0,1.3,0.26,1.0,0.0,88.7,55,0,22102,Analysed
+F007593,"Quinoa, black, uncooked",1455,13.1,6.6,0.81,50.6,4.3,16.1,6,0,12101,Analysed
+F007597,"Quinoa, red, uncooked",1538,14.1,6.9,0.81,55.0,5.8,13.8,4,0,12101,Analysed
+F007599,"Quinoa, white, uncooked",1572,12.2,6.3,0.72,61.8,4.2,10.5,8,0,12101,Analysed
+F007598,"Quinoa, uncooked",1550,12.9,6.5,0.76,58.6,4.7,12.0,7,0,12101,Recipe
+F007596,"Quinoa, cooked in water, no added salt",432,3.6,1.8,0.21,16.3,1.3,3.4,4,0,12101,Recipe
+F007722,"Rye, grain, whole, uncooked",1296,11.1,2.6,0.36,51.3,1.7,17.3,5,0,12101,Analysed
+F007724,"Rye, rolled, uncooked",1278,10.4,2.6,0.29,50.8,1.4,17.3,3,0,12101,Analysed
+F008474,"Sorghum, grain, uncooked",1465,8.2,3.6,0.36,65.8,1.2,8.6,1,0,12101,Analysed
+F009860,"Teff, uncooked",1030,13.3,2.4,0.36,38.4,1.8,8.0,12,0,12103,Borrowed
+F009260,"Triticale, grain, uncooked",1361,9.6,2.4,0.29,58.3,1.8,14.4,5,0,12101,Analysed
+F008222,"Semolina, uncooked",1298,10.7,1.2,0.17,61.6,0.0,3.2,3,0,12103,Analysed
+F008220,"Semolina, boiled, no added fat or salt",413,3.4,0.4,0.06,19.6,0.0,1.0,3,0,12103,Recipe
+F008745,"Spelt, uncooked",1388,11.7,3.0,0.36,59.2,1.4,8.8,3,0,12101,Analysed
+F008744,"Spelt, boiled, no added fat or salt",576,4.8,1.2,0.15,24.5,0.6,3.6,7,0,12101,Recipe
+F009090,"Tapioca, pearl or seed style, uncooked",1359,0.2,0.2,0.08,79.3,0.0,0.0,1,0,12103,Analysed
+F009089,"Tapioca, pearl or seed style, boiled, no added fat or salt",197,0.0,0.0,0.01,11.5,0.0,0.0,3,0,12103,Recipe
+F009535,"Wheat bran, unprocessed, uncooked",1119,14.8,4.1,0.66,22.6,2.7,41.8,6,0,12101,Analysed
+F009537,"Wheat, whole, uncooked",1362,11.2,2.4,0.36,58.3,1.3,11.4,2,0,12101,Analysed
+F009536,Wheat germ,1285,20.6,6.1,1.08,32.7,7.4,20.1,4,0,12101,Analysed
+F007682,"Rice, white, uncooked",1422,7.0,0.9,0.17,74.0,0.0,0.8,1,0,12102,Analysed
+F007661,"Rice, white, boiled or rice cooker, no added salt",659,3.1,0.2,0.04,34.7,0.1,0.8,0,0,12102,Analysed
+F007678,"Rice, white, purchased as 'instant', microwaved",643,3.4,0.6,0.16,32.5,0.0,1.0,21,0,12102,Analysed
+F007648,"Rice, brown, uncooked",1452,7.6,3.1,0.56,69.1,1.1,3.5,2,0,12102,Analysed
+F007641,"Rice, brown, boiled, no added salt",693,4.1,1.1,0.25,33.5,0.3,1.7,2,0,12102,Analysed
+F007684,"Rice, wild, uncooked",1505,14.7,1.1,0.14,68.7,2.5,6.2,7,0,12102,Borrowed
+F007683,"Rice, wild, boiled, no added salt",426,4.0,0.3,0.04,19.5,0.7,1.8,3,0,12102,Borrowed
+F007639,"Rice paper wrapper, soaked in water",646,3.3,0.9,0.16,32.2,0.2,1.0,766,0,12102,Recipe
+F007666,"Rice, white, fried with bacon or ham, egg, prawns & vegetables ",827,5.5,5.2,0.9,31.0,1.0,1.2,490,22,13511,Analysed
+F003983,"Flour, arrowroot",1378,0.4,0.2,0.05,78.6,0.0,3.4,2,0,12103,Analysed
+F003988,"Flour, cornflour, from maize starch",1458,0.4,0.6,0.11,84.1,0.0,0.0,16,0,12103,Analysed
+F003989,"Flour, cornflour, from maize & wheat starch",1466,0.6,0.4,0.08,84.4,0.0,0.5,10,0,12103,Analysed
+F003986,"Flour, chickpea (besan)",1373,19.7,5.5,0.56,38.5,2.2,20.8,11,0,25201,Borrowed
+F003990,"Flour, gluten free, plain",1480,3.4,1.1,0.14,80.5,0.3,1.7,21,0,12103,Analysed
+F003998,"Flour, rice",1437,7.3,2.0,0.36,71.6,0.6,2.2,1,0,12103,Recipe
+F004000,"Flour, rye",1348,11.4,2.3,0.29,54.9,1.4,17.3,4,0,12103,Analysed
+F004002,"Flour, soya (soy)",1543,49.8,8.9,1.53,14.6,9.3,16.0,9,0,25201,Borrowed
+F004004,"Flour, spelt",1470,18.7,2.4,0.27,59.1,0.9,7.4,2,0,12103,Analysed
+F004006,"Flour, wheat, white, high protein or bread making flour",1464,11.7,1.7,0.23,69.6,1.8,2.5,3,0,12104,Analysed
+F004007,"Flour, wheat, white, plain",1479,10.0,1.3,0.18,73.2,1.9,2.2,3,0,12103,Analysed
+F004008,"Flour, wheat, white, plain, added vitamins B1, B2, B3, B6, E & folate & Fe, Mg & Zn (Jackaroo)",1417,11.1,1.5,0.23,67.3,1.1,3.8,4,0,12104,Analysed
+F004009,"Flour, wheat, white, self-raising",1479,10.0,1.3,0.18,73.2,1.9,2.2,740,0,12103,Analysed
+F004013,"Flour, wheat, white, self-raising, added vitamins B1, B2, B3, B6, E & folate & Fe, Mg & Zn (Jackaroo)",1373,10.7,1.4,0.22,65.2,1.1,3.7,852,0,12104,Recipe
+F004014,"Flour, wheat, wholemeal, plain",1371,11.6,1.6,0.22,61.6,2.0,8.8,2,0,12103,Analysed
+F004015,"Flour, wheat, wholemeal, self-raising",1471,11.4,2.1,0.3,65.3,0.9,11.3,655,0,12103,Analysed
+F004220,"Gluten, from wheat (vital wheat gluten)",1507,75.2,0.0,0.0,13.2,0.0,0.6,29,0,12103,Borrowed
+F008831,"Starch, potato",1332,0.0,0.5,0.18,74.5,0.0,5.9,9,0,24102,Borrowed
+F004358,"Hamburger, white roll, beef patty, with cheese, onion, pickles & sauce, fast food chain",1133,14.7,12.6,6.02,23.2,3.6,1.8,565,28,13506,Analysed
+F004362,"Hamburger, white roll, beef patty, with salad, independent takeaway outlet",871,12.1,9.2,3.71,18.0,1.3,2.6,439,26,13506,Analysed
+F004389,"Hot dog, bread roll, frankfurt & sauce filling",949,10.6,7.6,2.64,27.4,4.0,2.5,610,23,13504,Recipe
+F006725,"Pizza, cheese & tomato, commercial",1194,16.2,11.0,4.82,28.7,2.7,2.8,440,19,13502,Analysed
+F006761,"Pizza, ham & pineapple, purchased frozen, baked",961,11.5,6.0,2.58,28.2,4.8,3.1,468,18,13502,Analysed
+F006762,"Pizza, ham & pineapple, takeaway style",939,12.8,8.3,3.94,23.1,2.7,3.1,632,18,13502,Analysed
+F006800,"Pizza, supreme, takeaway style",954,13.0,9.8,4.3,20.5,0.6,3.0,570,21,13502,Analysed
+F006795,"Pizza, supreme, fast food chain",1044,12.9,9.0,4.31,27.6,2.4,2.5,550,15,13502,Analysed
+F006797,"Pizza, supreme, purchased frozen, baked",1142,14.0,11.6,4.1,26.3,0.9,3.2,350,19,13502,Analysed
+F006805,"Pizza, vegetable, fast food chain",863,9.3,6.0,3.03,27.2,2.8,2.8,389,19,13502,Analysed
+F006038,"Noodle, rice stick, boiled, drained",498,2.5,0.0,0.0,26.1,0.0,0.7,3,0,12403,Analysed
+F006043,"Noodle, soba, dry",1503,11.9,1.3,0.22,71.2,0.0,5.3,563,0,12403,Estimated
+F006042,"Noodle, soba, boiled, drained",455,3.6,0.4,0.07,21.5,0.0,1.6,170,0,12403,Analysed
+F006048,"Noodle, wheat, fresh, soaked, drained",608,6.3,1.0,0.44,26.5,0.0,1.7,100,0,12401,Analysed
+F006055,"Noodle, wheat, instant, flavoured, dry, uncooked",1842,11.0,19.1,8.35,54.0,0.9,3.7,1108,0,12402,Estimated
+F006066,"Noodle, wheat, instant, unflavoured, boiled, drained",601,3.8,6.2,2.71,17.6,0.3,1.2,200,0,12402,Analysed
+F006067,"Noodle, wheat, instant, unflavoured, boiled, undrained",226,1.4,2.3,1.02,6.6,0.1,0.4,77,0,12402,Recipe
+F006068,"Noodle, wheat, instant, unflavoured, dry, uncooked",1842,11.0,19.1,8.35,54.0,0.9,3.7,572,0,12402,Imputed
+F006053,"Noodle, wheat, instant, flavoured, boiled, drained",601,3.8,6.2,2.71,17.6,0.3,1.2,360,0,12402,Analysed
+F006054,"Noodle, wheat, instant, flavoured, boiled, undrained",226,1.4,2.3,1.02,6.6,0.1,0.4,137,0,12402,Recipe
+F006044,"Noodle, wheat with egg, plain, boiled, no added fat",694,7.5,1.4,0.21,29.1,0.6,2.6,4,11,12401,Imputed
+F006429,"Pasta, gluten free, boiled from dry, no added salt",639,3.1,0.7,0.27,32.4,0.0,1.2,1,0,12403,Analysed
+F009835,"Pasta, legume based, boiled, no added salt",629,14.4,1.7,0.22,16.1,1.2,6.2,16,0,12403,Analysed
+F006458,"Pasta, white wheat flour, dry",1458,12.7,1.4,0.24,68.5,0.0,3.2,5,0,12401,Analysed
+F006456,"Pasta, white wheat flour, boiled from dry, no added salt",572,5.3,0.4,0.06,26.2,0.2,2.2,2,0,12401,Analysed
+F006460,"Pasta, white wheat flour, fresh, uncooked",1122,10.5,2.1,0.32,49.4,0.9,3.3,11,73,12401,Analysed
+F006459,"Pasta, white wheat flour, fresh, boiled, no added salt",630,5.9,1.3,0.2,27.1,1.1,2.7,78,33,12401,Analysed
+F006445,"Pasta, white wheat flour & egg, dry",1522,10.6,1.6,0.26,74.4,1.9,2.2,9,18,12401,Recipe
+F006444,"Pasta, white wheat flour & egg, boiled from dry, no added salt",694,7.5,1.4,0.21,29.1,0.6,2.6,4,11,12401,Analysed
+F006453,"Pasta, white wheat flour & spinach, dry",1525,11.9,1.3,0.22,73.1,2.7,4.4,38,0,12401,Analysed
+F006451,"Pasta, white wheat flour & spinach, boiled from dry, no added salt",554,3.8,0.4,0.06,27.3,0.2,1.4,48,0,12401,Analysed
+F006465,"Pasta, wholemeal wheat flour, dry",1404,12.5,2.2,0.33,60.6,0.0,9.9,11,0,12401,Analysed
+F006464,"Pasta, wholemeal wheat flour, boiled from dry, no added salt",586,5.4,0.8,0.11,24.6,0.0,5.7,5,0,12401,Analysed
+F006409,"Pasta in cream based sauce, dry mix",1546,13.1,3.1,1.65,69.7,9.3,3.6,690,7,13508,Analysed
+F009830,"Pasta in cream based sauce, prepared from dry mix",599,5.6,2.6,1.12,23.6,5.1,1.1,240,4,13508,Recipe
+F005145,"Lasagne, beef, commercial, purchased frozen, baked",572,6.6,6.6,3.47,11.8,1.6,2.1,290,16,13509,Analysed
+F005146,"Lasagne, beef, homemade",752,9.9,8.0,4.4,16.2,3.0,1.4,112,24,13508,Recipe
+F005259,"Macaroni & cheese, homemade, cooked unfilled pasta, homemade cheese sauce",698,6.4,5.5,3.48,21.5,1.0,1.7,59,16,13508,Recipe
+F006393,"Pasta dish, homemade, cooked unfilled pasta, homemade beef bolognese sauce & added vegetables",504,7.3,2.8,0.89,15.2,1.7,1.7,62,11,13508,Recipe
+F008737,"Spaghetti in tomato & cheese sauce, canned",227,2.5,0.0,0.0,10.7,4.0,0.8,330,0,13509,Analysed
+F008738,"Spaghetti in tomato & cheese sauce, canned, reduced salt",227,2.5,0.0,0.0,10.7,4.0,0.8,287,0,13509,Imputed
+F003305,"Croissant, plain",1505,10.0,19.1,12.0,35.6,5.1,2.7,462,18,13401,Analysed
+F006497,"Pastry, filo, commercial, raw",1283,10.2,3.8,0.53,55.8,1.3,2.5,581,0,13401,Analysed
+F006496,"Pastry, filo, commercial, baked",1631,12.2,3.1,0.42,75.1,2.1,4.3,766,0,13401,Analysed
+F006505,"Pastry, puff, with butter, commercial, raw",1383,5.5,19.0,11.9,32.9,1.0,3.4,160,34,13401,Analysed
+F006504,"Pastry, puff, with butter, commercial, baked",1796,7.1,24.7,15.45,42.7,1.3,4.4,208,44,13401,Recipe
+F006503,"Pastry, puff, vegetable oil, commercial, raw",1321,5.5,16.4,7.5,35.0,1.0,3.4,387,0,13401,Analysed
+F006502,"Pastry, puff, vegetable oil, commercial, baked",1694,7.0,21.0,9.62,44.9,1.3,4.4,497,0,13401,Recipe
+F006507,"Pastry, shortcrust style, commercial, raw",1653,6.4,21.4,9.37,41.3,1.2,6.4,446,29,13401,Analysed
+F006506,"Pastry, shortcrust style, commercial, baked",2015,7.8,26.1,11.43,50.4,1.5,7.8,544,35,13401,Recipe
+F006493,"Pastry, filled with spinach & cheese, purchased frozen, baked",1214,9.4,16.4,8.3,24.7,2.7,2.5,490,32,13405,Analysed
+F006656,"Pie, savoury, chicken & vegetable, commercial",988,8.2,11.0,5.36,25.0,1.2,2.1,400,22,13405,Analysed
+F006665,"Pie, savoury, meat, commercial, ready to eat",952,8.9,11.4,5.67,21.2,1.3,2.4,500,19,13405,Analysed
+F006667,"Pie, savoury, meat, purchased frozen, baked",909,8.6,11.3,5.49,19.3,0.0,2.0,478,20,13405,Analysed
+F008098,"Sausage roll, commercial, ready to eat",1190,9.7,14.6,8.05,27.2,2.8,3.0,667,20,13405,Analysed
+F008101,"Sausage roll, purchased frozen, baked",1118,9.7,12.7,6.34,27.2,2.8,3.0,628,20,13405,Analysed
+F008794,"Spring roll, meat & vegetable filling, commercial, deep fried",1047,7.5,11.7,3.27,27.5,4.3,2.8,501,11,13406,Analysed
+F010173,"Pastry, danish, sweet, all types",1300,7.5,15.0,8.8,35.6,16.4,3.7,264,35,13403,Analysed
+F006679,"Pie, sweet, apple, commercial",1059,3.0,12.9,6.18,31.4,15.1,1.3,200,14,13402,Analysed
+F009102,"Tart, custard, commercial",1014,6.3,10.7,5.17,30.2,11.4,1.0,270,54,13403,Analysed
+F003607,"Dressing, French or Italian, regular fat, commercial",948,0.1,19.6,2.02,11.7,11.4,0.0,970,0,23303,Analysed
+F003612,"Dressing, thousand island, regular fat, commercial",1494,1.0,31.8,3.37,16.6,14.7,1.4,878,27,23301,Analysed
+F005441,"Mayonnaise, traditional (>65% fat), commercial",2651,0.8,67.2,8.28,8.7,7.9,0.5,480,24,23301,Analysed
+F005437,"Mayonnaise, low fat, commercial",514,0.5,1.8,0.23,27.1,20.5,0.0,678,24,23302,Label Data
+F004263,"Gravy powder, dry mix",1311,8.9,6.2,2.89,54.7,0.7,0.1,6020,0,23107,Analysed
+F004265,"Gravy, prepared from dry powder with water",109,0.7,0.5,0.24,4.5,0.0,0.0,502,0,23101,Recipe
+F005973,"Mustard, cream style",348,5.8,3.1,0.14,6.2,3.6,4.1,1420,0,23102,Analysed
+F006471,"Paste, Indian style curry, commercial",864,2.9,14.1,1.46,14.2,7.3,5.4,1802,1,23106,Analysed
+F006469,"Paste, green curry, commercial",461,2.4,7.9,1.39,6.3,3.4,3.0,1807,1,23106,Analysed
+F005702,"Paste, soybean",766,12.9,5.1,0.74,19.7,10.4,4.3,3800,0,25201,Analysed
+F006476,"Paste, shrimp",394,21.0,1.0,0.38,0.0,0.0,0.0,6000,163,15505,Borrowed
+F007987,"Sauce, barbecue, commercial",725,0.8,0.1,0.0,42.2,38.4,0.9,710,0,23102,Analysed
+F007992,"Sauce, butter chicken, commercial",412,1.3,7.6,3.13,5.8,3.6,1.9,462,18,23104,Analysed
+F008000,"Sauce, cranberry, commercial",649,0.0,0.0,0.0,40.0,40.0,1.1,50,0,23102,Borrowed
+F008004,"Sauce, fish, commercial",213,6.8,0.3,0.0,4.4,4.4,1.2,8255,0,23102,Analysed
+F008008,"Sauce, hoi sin (hoisin), commercial",922,1.6,5.4,0.82,37.2,33.5,10.4,1550,0,23102,Analysed
+F008026,"Sauce, oyster, commercial",471,2.8,1.0,0.16,21.0,15.6,0.3,3790,0,23102,Analysed
+F008028,"Sauce, pasta or simmer, commercial, low fat",240,0.8,2.9,0.3,6.6,3.5,1.3,281,0,23102,Analysed
+F008029,"Sauce, pasta, basil pesto, commercial",1598,5.3,37.1,6.93,7.4,2.1,1.5,1251,8,23102,Analysed
+F008032,"Sauce, pasta, bolognese, homemade using beef mince & homemade tomato based sauce",388,8.8,4.5,1.47,3.8,3.2,1.4,56,19,18701,Analysed
+F008031,"Sauce, pasta, bolognese, homemade using beef mince & commercial tomato based sauce",471,10.0,6.2,2.0,3.9,3.3,1.1,180,26,18701,Analysed
+F008036,"Sauce, pasta, cheese or cream-based, commercial",363,1.4,6.8,2.77,5.3,2.7,0.1,482,13,23102,Analysed
+F008050,"Sauce, pasta, tomato-based, commercial, heated",226,1.6,1.5,0.17,7.5,6.2,1.8,375,0,23104,Analysed
+F008054,"Sauce, plum, commercial",958,0.1,0.8,0.41,56.5,48.2,0.6,950,0,23102,Analysed
+F008055,"Sauce, rogan josh, commercial",295,1.5,4.1,1.9,6.2,3.1,1.9,508,4,23102,Analysed
+F008056,"Sauce, salsa, tomato-based, commercial",146,1.3,0.0,0.0,6.3,4.9,1.6,480,0,23104,Analysed
+F008062,"Sauce, simmer for chicken, commercial",383,0.8,7.5,0.93,4.8,3.3,1.7,212,0,23102,Analysed
+F008063,"Sauce, simmer, curry flavoured, commercial",494,2.1,6.9,3.12,10.7,7.1,2.3,510,4,23102,Analysed
+F008065,"Sauce, soy, commercial",209,6.8,0.0,0.0,3.2,2.2,0.0,5600,0,23102,Analysed
+F008067,"Sauce, soy, commercial, reduced salt",209,6.8,0.0,0.0,3.2,2.2,0.0,3934,0,23102,Imputed
+F008077,"Sauce, tabasco, commercial",57,1.3,0.8,0.12,0.1,0.1,0.6,633,0,23102,Borrowed
+F008083,"Sauce, tomato, commercial",437,1.3,0.0,0.0,24.1,23.7,1.3,870,0,23104,Analysed
+F008085,"Sauce, tomato, commercial, reduced salt",437,1.3,0.0,0.0,24.1,23.7,1.3,529,0,23104,Imputed
+F010105,"Sauce, tomato, reduced sugar & salt, commercial",231,1.3,0.0,0.0,11.3,10.9,1.3,507,0,23104,Label Data
+F008090,"Sauce, white, savoury, homemade",750,3.9,13.5,9.26,10.8,5.1,0.2,130,30,23103,Recipe
+F008094,"Sauce, Worcestershire, commercial",311,1.3,0.2,0.04,17.6,16.9,0.0,1060,0,23102,Analysed
+F009498,Vinegar (except balsamic vinegar),65,0.0,0.0,0.0,0.0,0.0,0.0,5,0,23305,Analysed
+F009499,"Vinegar, balsamic",330,0.5,0.0,0.0,15.0,15.0,2.1,23,0,23305,Borrowed
+F006577,"Peanut butter, smooth & crunchy, added sugar & salt",2495,22.2,49.6,8.75,14.3,8.6,5.8,477,0,22202,Analysed
+F006579,"Peanut butter, smooth & crunchy, no added sugar or salt",2628,24.3,54.3,9.44,9.4,5.2,6.5,12,0,22202,Imputed
+F008783,"Spread, yeast, marmite",624,13.3,0.9,0.14,16.6,11.8,11.8,3400,0,31102,Analysed
+F008785,"Spread, yeast, vegemite",683,24.4,0.9,0.14,10.9,1.6,6.5,3000,0,31102,Analysed
+F002405,"Cheese, blue vein",1552,19.1,32.9,21.94,0.3,0.3,0.0,780,103,19401,Analysed
+F002406,"Cheese, bocconcini",1032,16.6,20.2,14.45,0.0,0.0,0.0,210,60,19403,Analysed
+F002407,"Cheese, brie",1517,18.6,31.8,20.64,0.0,0.0,0.0,580,93,19405,Analysed
+F002408,"Cheese, camembert",1374,18.6,27.9,18.24,0.0,0.0,0.0,570,93,19405,Analysed
+F002414,"Cheese, cheddar, natural, regular fat",1686,24.6,33.4,22.65,0.3,0.3,0.0,686,102,19401,Analysed
+F002413,"Cheese, cheddar, natural, reduced fat (~25%)",1356,27.9,23.4,15.1,0.0,0.0,0.0,550,85,19402,Analysed
+F002428,"Cheese, cheddar, processed, regular fat",1254,18.2,23.9,16.04,1.9,1.5,0.0,1420,68,19406,Analysed
+F002425,"Cheese, cheddar, processed, reduced fat (~15%), added vitamin D",1054,22.4,15.4,10.26,4.9,4.9,0.0,1171,50,19407,Analysed
+F002435,"Cheese, cottage",556,17.0,5.7,3.47,1.8,1.8,0.0,277,22,19403,Analysed
+F002444,"Cheese, cream, plain",1420,8.5,34.2,22.07,0.2,0.2,0.0,320,110,19403,Analysed
+F002448,"Cheese, edam",1500,27.4,27.2,17.22,0.0,0.0,0.0,900,78,19401,Analysed
+F002452,"Cheese, fetta (feta)",1073,16.6,20.6,13.08,0.4,0.4,0.0,1100,75,19401,Analysed
+F002462,"Cheese, goat, firm",1502,18.6,31.3,20.73,0.8,0.8,0.0,538,134,19401,Analysed
+F002463,"Cheese, goat, soft",1194,21.2,21.7,14.38,0.9,0.9,0.0,430,93,19401,Analysed
+F002466,"Cheese, haloumi (halloumi)",1277,20.5,24.6,17.16,1.0,1.0,0.0,1100,76,19401,Analysed
+F010020,"Cheese, haloumi (halloumi), reduced salt",1281,19.0,25.3,17.64,1.3,1.1,0.0,825,76,19401,Imputed
+F002472,"Cheese, mozzarella",1212,22.2,22.1,14.35,0.0,0.0,0.0,522,71,19401,Analysed
+F002478,"Cheese, parmesan, dried, finely grated",1949,40.6,33.3,21.06,0.0,0.0,0.0,1300,88,19401,Analysed
+F002479,"Cheese, parmesan, fresh, regular fat",1565,32.0,27.0,18.73,0.0,0.0,0.0,1000,90,19401,Analysed
+F002488,"Cheese, ricotta",636,10.4,11.0,7.2,2.7,2.7,0.0,170,50,19403,Analysed
+F010574,"Cheese, hard, dairy alternative",1230,0.9,23.3,19.66,19.1,0.0,2.6,800,0,20301,Analysed
+F003270,"Cream, thickened, regular fat (~35%)",1422,2.0,36.5,23.52,2.4,2.4,0.0,27,110,19301,Analysed
+F003269,"Cream, sour, regular fat",1414,1.9,36.3,23.46,2.0,2.0,0.0,19,91,19303,Analysed
+F003267,"Cream, sour, light (~18% fat)",868,3.6,19.7,12.73,4.5,4.5,0.0,19,91,19304,Analysed
+F003255,"Cream, imitation (non-dairy)",1108,1.0,21.8,19.34,17.7,16.3,0.0,57,0,19305,Analysed
+F004508,"Ice cream, vanilla flavour, regular fat",806,3.7,11.1,7.5,20.5,18.4,0.0,48,35,19501,Analysed
+F004507,"Ice cream, vanilla flavour, premium or rich (~15% fat)",916,3.2,13.5,8.94,22.5,19.7,0.0,37,46,19501,Analysed
+F004419,"Ice confection, stick, milk-based, various flavours",563,2.9,5.3,3.58,19.8,19.8,0.2,40,12,19503,Analysed
+F004421,"Ice confection, stick, water-based, various flavours",280,0.2,0.0,0.0,17.1,17.1,0.0,6,0,27303,Analysed
+F004415,"Ice confection, stick or tub, fruit juice or fruit flavoured",306,0.2,0.1,0.0,18.7,18.7,0.0,6,0,27303,Analysed
+F005634,"Milk, cow, fluid, regular fat (~3.5%)",270,3.3,3.4,2.28,5.4,5.4,0.0,35,10,19101,Analysed
+F005602,"Milk, cow, fluid, prepared from dry powder, regular fat, standard dilution",292,3.6,3.6,2.4,6.1,6.1,0.0,47,16,19101,Recipe
+F005635,"Milk, cow, fluid, regular fat (~3.5%), added omega 3 polyunsaturates",253,3.1,3.2,2.08,5.1,5.1,0.0,40,5,19104,Analysed
+F005614,"Milk, cow, fluid, reduced fat (~1%)",181,3.3,1.2,0.85,4.8,4.8,0.0,36,5,19102,Analysed
+F005621,"Milk, cow, fluid, reduced fat (~1.5%), added omega 3 polyunsaturates",213,4.5,1.4,0.48,5.1,5.1,0.0,40,5,19104,Analysed
+F005637,"Milk, cow, fluid, skim (~0.15% fat)",146,3.6,0.0,0.0,5.3,5.3,0.0,38,3,19103,Analysed
+F005605,"Milk, cow, fluid, prepared from dry powder, skim, standard dilution",163,3.7,0.1,0.05,6.0,6.0,0.0,48,3,19103,Recipe
+F005599,"Milk, cow, fluid, lactose free, regular fat (~3.5%)",246,3.1,3.1,2.1,4.7,4.5,0.0,35,11,19101,Analysed
+F005598,"Milk, cow, fluid, lactose free, reduced fat (~1%)",179,3.3,1.1,0.76,4.9,4.7,0.1,42,5,19102,Label Data
+F005581,"Milk, cow, canned, evaporated, regular",588,7.5,8.2,5.23,10.0,10.0,0.0,104,24,19105,Analysed
+F005580,"Milk, cow, canned, evaporated, reduced fat (~2%)",380,7.8,2.1,1.35,10.6,10.6,0.0,104,10,19105,Analysed
+F005582,"Milk, cow, canned, sweetened, condensed, regular",1362,8.3,9.2,6.03,55.0,55.0,0.0,106,31,19105,Analysed
+F005587,"Milk, cow, fluid, flavoured, chocolate, reduced fat",264,3.3,1.9,1.25,8.6,8.6,0.0,46,8,19802,Analysed
+F005648,"Milk, cow, powder, regular fat",2064,25.3,25.6,17.11,43.0,43.0,0.0,310,110,19106,Recipe
+F005650,"Milk, cow, powder, regular fat, unfortified",2048,25.3,25.2,16.83,43.0,43.0,0.0,310,110,19106,Analysed
+F005649,"Milk, cow, powder, regular fat, added vitamins A & D",2128,25.3,27.3,18.26,43.0,43.0,0.0,310,110,19106,Analysed
+F005652,"Milk, cow, powder, skim",1519,34.9,0.8,0.51,56.0,56.0,0.0,420,29,19106,Analysed
+F005647,"Milk, human/breast, mature, fluid",286,1.3,4.2,1.9,6.8,6.8,0.0,17,14,32103,Borrowed
+F003442,"Custard, vanilla, regular fat",411,3.2,3.0,1.96,14.6,12.3,1.2,54,10,19601,Analysed
+F003426,"Custard powder, vanilla, dry mix",1414,0.5,0.4,0.08,81.5,0.4,0.5,392,0,12103,Recipe
+F003441,"Custard, vanilla, prepared from dry mix",428,3.6,3.7,2.48,13.9,9.6,0.0,59,11,19601,Recipe
+F009694,"Yoghurt, natural, regular fat (~3%)",306,5.1,3.2,2.17,5.0,4.9,0.1,58,15,19201,Analysed
+F009919,"Yoghurt, natural, sheep's milk",393,5.9,6.5,4.56,2.2,2.2,0.0,49,16,19201,Analysed
+F009811,"Yoghurt, flavoured, high fat (~5%)",483,4.4,4.9,3.32,12.9,12.5,0.6,47,20,19203,Analysed
+F009608,"Yoghurt, apricot pieces or flavoured, regular fat (~3%)",386,4.2,3.2,2.03,11.1,11.1,0.1,65,8,19204,Analysed
+F009741,"Yoghurt, strawberry pieces or flavoured, regular fat (~3%)",405,4.9,3.1,2.0,11.6,11.6,0.1,60,10,19204,Analysed
+F009810,"Yoghurt, flavoured, low fat (~2%)",341,4.6,1.3,0.89,12.2,11.3,0.3,60,9,19204,Analysed
+F009749,"Yoghurt, vanilla flavoured (~2%)",408,5.0,1.9,1.28,14.5,13.5,0.2,52,8,19204,Analysed
+F009809,"Yoghurt, flavoured, low fat (0.2%), intense sweetened, increased protein",227,9.6,0.3,0.2,2.3,1.6,0.4,35,5,19208,Analysed
+F009752,"Yoghurt, vanilla flavoured, low fat (<0.5%)",368,5.9,0.5,0.34,13.9,12.7,0.2,66,6,19205,Analysed
+F009797,"Yoghurt, almond based, flavoured",384,2.6,4.5,0.41,9.2,5.5,1.8,5,0,20502,Analysed
+F009798,"Yoghurt, coconut based, flavoured",519,1.1,9.0,8.07,9.2,4.7,1.3,18,0,20502,Analysed
+F009738,"Yoghurt, soy based, berry flavoured, regular fat (~3%)",416,3.6,3.7,0.49,12.6,8.4,0.2,55,0,20502,Analysed
+F009739,"Yoghurt, soy based, vanilla flavoured, reduced fat (~1%)",309,3.6,0.8,0.1,12.6,8.4,0.2,55,0,20502,Analysed
+F003488,"Dairy or yoghurt dessert, chocolate, regular fat",473,2.6,4.5,3.14,14.6,11.6,1.4,34,11,19701,Analysed
+F009825,"Almond beverage, added sugar, unfortified",115,0.5,1.4,0.12,3.0,2.2,0.6,53,0,20105,Analysed
+F009824,"Almond beverage, no added sugar, unfortified",65,0.5,1.4,0.12,0.0,0.0,0.5,40,0,20105,Analysed
+F009827,"Almond beverage, added sugar & Ca",115,0.5,1.4,0.12,3.0,2.2,0.6,43,0,20106,Analysed
+F009826,"Almond beverage, no added sugar, added Ca",65,0.5,1.4,0.12,0.0,0.0,0.5,43,0,20106,Analysed
+F009828,"Almond beverage, added sugar & vitamins B1, B2, B12, C & Ca",115,0.5,1.4,0.12,3.0,2.2,0.6,33,0,20106,Analysed
+F009812,"Coconut beverage, unfortified",106,0.2,1.7,1.48,2.4,1.0,0.0,47,0,20105,Analysed
+F009813,"Coconut beverage, added Ca",106,0.2,1.7,1.48,2.4,1.0,0.0,17,0,20106,Analysed
+F006132,"Oat beverage, fluid, unfortified",224,1.3,0.8,0.16,10.2,3.1,0.3,38,0,20103,Analysed
+F006131,"Oat beverage, fluid, added Ca",224,1.3,0.8,0.16,10.2,3.1,0.3,38,0,20104,Analysed
+F011006,"Oat beverage, fluid, added calcium & vitamins",172,0.5,1.6,0.34,5.9,1.6,0.5,46,0,20104,Analysed
+F009980,"Rice beverage, unfortified",197,0.6,1.0,0.16,9.0,3.1,0.0,65,0,20103,Label Data
+F007632,"Rice beverage, fluid, added calcium",255,0.3,1.0,0.16,12.7,3.7,0.0,62,0,20104,Analysed
+F008721,"Soy beverage, regular fat (~3%), unfortified",246,3.7,2.7,0.43,4.6,2.6,0.6,44,0,20101,Analysed
+F008719,"Soy beverage, regular fat (~3%), added Ca",246,3.7,2.7,0.43,4.6,2.6,0.6,44,0,20102,Analysed
+F008720,"Soy beverage, regular fat (~3%), added Ca & vitamins A, B1, B2 & B12",257,4.4,2.7,0.43,4.6,2.6,0.6,44,0,20102,Analysed
+F008704,"Soy beverage, reduced fat (~1%), added Ca & vitamins A, B1, B2 & B12",187,3.0,0.9,0.14,5.7,1.7,0.6,45,0,20102,Analysed
+F009147,Textured vegetable protein/soy granules,1339,51.5,1.2,0.17,15.2,4.8,17.5,20,0,20601,Borrowed
+F009176,"Tofu (soy bean curd), firm, as purchased",543,12.8,8.3,1.16,0.0,0.0,1.0,22,0,20601,Analysed
+F009799,"Meat alternative, mycoprotein/fungus base, commercial, as purchased",478,13.8,4.1,0.85,2.5,0.0,5.6,170,0,20602,Analysed
+F010550,"Meat alternative, mycoprotein/fungus base, schnitzels/fish alternative/patty/sausages, as purchased",838,12.3,8.7,1.81,16.0,1.8,4.2,170,0,20602,Analysed
+F009821,"Meat alternative, mycoprotein/fungus base, cooked",655,18.8,5.6,1.17,3.4,0.0,7.7,233,0,20602,Recipe
+F009822,"Meat alternative, protein (soy/wheat/pea) base, as purchased",944,19.4,13.4,5.56,3.2,0.8,4.4,520,0,20602,Analysed
+F009823,"Meat alternative, protein (soy/wheat/pea) base, cooked",1165,23.9,16.5,6.86,4.0,1.0,5.4,642,0,20602,Recipe
+F010472,"Meat alternative, protein (soy/wheat/pea) base, added vitamins & minerals, as purchased",944,19.4,13.4,5.56,3.2,0.8,4.4,520,0,20602,Analysed
+F009814,"Meat alternative, legume and/or vegetable base, as purchased",755,7.5,5.9,0.81,21.3,4.9,5.5,360,0,20603,Analysed
+F009816,"Meat alternative, legume and/or vegetable base, cooked",932,9.2,7.3,1.0,26.3,6.0,6.8,311,0,20603,Recipe
+F008155,"Sausage, vegetarian style, unfortified, raw",807,19.0,9.4,0.85,7.4,1.9,1.5,600,0,20603,Analysed
+F008151,"Sausage, vegetarian style, added Fe, Zn and vitamin B12, raw",807,19.0,9.4,0.85,7.4,1.9,1.5,461,0,20603,Analysed
+F008153,"Sausage, vegetarian style, fried, no added fat",849,20.0,9.9,0.9,7.8,2.0,1.6,529,0,20603,Recipe
+F008509,"Soup, broth style, with meat, instant dry mix",1350,4.8,3.3,1.61,65.7,5.7,4.3,5020,4,21201,Analysed
+F008508,"Soup, broth style, with meat & noodles, instant dry mix",1520,10.8,6.3,1.12,64.1,6.0,2.2,4536,10,21201,Analysed
+F008571,"Soup, cream variety, instant dry mix",1628,5.3,13.2,5.89,59.1,8.1,6.5,4230,3,21201,Analysed
+F008670,"Soup, vegetable, instant dry mix",1201,6.7,2.1,0.91,58.3,10.3,3.3,7130,3,21201,Analysed
+F008661,"Soup, vegetable & noodle, instant dry mix",1514,8.7,6.3,2.59,65.5,16.0,3.9,2030,3,21201,Analysed
+F008513,"Soup, chicken & noodle, cup of soup, prepared from instant dry mix with water",79,0.7,0.2,0.07,3.4,0.4,0.3,440,1,21301,Analysed
+F001973,"Butter, plain, salted",3069,1.1,82.2,56.91,0.6,0.6,0.0,776,167,14101,Analysed
+F001972,"Butter, plain, reduced salt",3085,1.1,82.6,57.21,0.6,0.6,0.0,350,167,14101,Label Data
+F001971,"Butter, plain, no added salt",3069,1.1,82.2,56.91,0.6,0.6,0.0,10,167,14101,Analysed
+F004205,"Ghee, clarified butter",3701,0.3,99.9,65.69,0.0,0.0,0.0,2,290,14102,Analysed
+F003466,"Dairy blend, butter & edible oil spread (~80% fat), sodium 600 mg/100 g",2915,0.5,78.1,33.88,1.0,0.6,0.0,611,150,14201,Analysed
+F003464,"Dairy blend, butter & edible oil spread (~80% fat), reduced salt (sodium 400 mg/100 g)",2915,0.5,78.1,35.46,1.0,0.6,0.0,410,150,14201,Analysed
+F005309,"Margarine spread, monounsaturated (>65% fat)",2500,0.5,67.3,14.86,0.0,0.0,0.0,358,0,14303,Analysed
+F005310,"Margarine spread, monounsaturated (>65% fat), reduced salt (sodium 360 mg/100 g)",2565,1.0,68.9,15.83,0.0,0.0,0.0,280,0,14303,Analysed
+F005345,"Margarine spread, monounsaturated, reduced fat (<65%)",1793,1.0,48.0,10.44,0.0,0.0,0.0,340,0,14304,Analysed
+F005352,"Margarine spread, monounsaturated, reduced fat (~55%) & salt (sodium 380 mg/100 g)",1922,1.0,51.5,11.52,0.0,0.0,0.0,338,0,14304,Analysed
+F005319,"Margarine spread, monounsaturated (~70% fat), reduced salt (sodium 350 mg/100 g), added phytosterols",2820,0.7,75.9,16.62,0.0,0.0,0.0,356,0,14303,Analysed
+F005370,"Margarine spread, polyunsaturated (~70% fat)",2552,0.0,69.0,14.79,0.0,0.0,0.0,562,0,14301,Analysed
+F005373,"Margarine spread, polyunsaturated (~70% fat), reduced salt (sodium 280 mg/100 g)",2636,1.0,70.8,17.34,0.0,0.0,0.0,283,0,14301,Analysed
+F006154,"Oil, almond",3700,0.0,100.0,6.02,0.0,0.0,0.0,0,0,14402,Borrowed
+F010968,"Oil, avocado",3700,0.0,100.0,14.63,0.0,0.0,0.0,0,0,14402,Borrowed
+F006159,"Oil, canola",3700,0.0,100.0,7.3,0.0,0.0,0.0,0,0,14402,Analysed
+F006163,"Oil, coconut",3689,0.0,99.7,87.25,0.0,0.0,0.0,0,0,14502,Borrowed
+F006165,"Oil, copha",3700,0.2,99.9,92.41,0.0,0.0,0.0,1,0,14502,Analysed
+F006166,"Oil, cottonseed",3700,0.0,100.0,25.9,0.0,0.0,0.0,0,0,14401,Borrowed
+F006167,"Oil, grapeseed",3700,0.0,100.0,11.38,0.0,0.0,0.0,0,0,14401,Analysed
+F009855,"Oil, hemp",3696,0.0,99.9,9.09,0.0,0.0,0.0,0,0,14401,Borrowed
+F006168,"Oil, linseed or flaxseed",3699,0.0,100.0,9.0,0.0,0.0,0.0,0,0,14401,Borrowed
+F006169,"Oil, macadamia",3700,0.0,100.0,13.58,0.0,0.0,0.0,0,0,14402,Imputed
+F006170,"Oil, maize",3700,0.0,100.0,13.19,0.0,0.0,0.0,0,0,14401,Analysed
+F006172,"Oil, mustard seed",3700,0.0,100.0,12.04,0.0,0.0,0.0,0,0,14402,Borrowed
+F006177,"Oil, olive",3695,0.0,99.9,15.52,0.0,0.0,0.0,0,0,14402,Analysed
+F006181,"Oil, palm",3700,0.0,100.0,49.3,0.0,0.0,0.0,0,0,14502,Borrowed
+F006183,"Oil, peanut",3700,0.0,100.0,17.36,0.0,0.0,0.0,0,0,14402,Analysed
+F006185,"Oil, rice bran",3700,0.0,100.0,22.94,0.0,0.0,0.0,0,0,14402,Analysed
+F006186,"Oil, safflower",3700,0.0,100.0,9.37,0.0,0.0,0.0,0,0,14401,Analysed
+F006187,"Oil, sesame",3700,0.0,100.0,15.2,0.0,0.0,0.0,0,0,14401,Analysed
+F006188,"Oil, soybean",3700,0.0,100.0,14.29,0.0,0.0,0.0,0,0,14401,Analysed
+F006189,"Oil, sunflower",3700,0.0,100.0,10.16,0.0,0.0,0.0,0,0,14401,Analysed
+F006156,"Oil, blend of polyunsaturated vegetable oils",3700,0.0,100.0,13.1,0.0,0.0,0.0,0,0,14401,Analysed
+F006155,"Oil, blend of monounsaturated vegetable oils",3700,0.0,100.0,6.88,0.0,0.0,0.0,0,0,14402,Analysed
+F006191,"Oil, vegetable",3700,0.0,100.0,9.99,0.0,0.0,0.0,0,0,14401,Recipe
+F003627,"Dripping, beef",3703,0.2,100.0,52.1,0.0,0.0,0.0,0,90,14501,Analysed
+F003817,"Fat, solid, vegetable oil based",3702,0.2,100.0,49.02,0.0,0.0,0.0,0,0,14502,Analysed
+F003729,"Egg, chicken, whole, raw",533,12.6,8.5,2.3,0.3,0.3,0.0,150,488,17101,Analysed
+F003725,"Egg, chicken, whole, poached",555,13.1,8.8,2.39,0.3,0.3,0.0,156,508,17101,Recipe
+F003721,"Egg, chicken, whole, hard-boiled",569,12.4,9.4,2.53,0.7,0.3,0.0,127,488,17101,Analysed
+F003718,"Egg, chicken, whole, fried, no fat added",606,14.3,9.6,2.61,0.3,0.3,0.0,170,554,17101,Recipe
+F003724,"Egg, chicken, whole, omega-3 polyunsaturate enriched, raw",557,12.4,9.2,2.44,0.3,0.3,0.0,120,340,17101,Analysed
+F003723,"Egg, chicken, whole, omega-3 polyunsaturate enriched, boiled",568,12.7,9.4,2.5,0.3,0.3,0.0,122,347,17101,Recipe
+F003737,"Egg, chicken, yolk, raw",1311,15.6,28.2,8.57,0.2,0.2,0.0,58,1050,17101,Analysed
+F003736,"Egg, chicken, yolk, hard-boiled",1450,16.1,31.7,9.63,0.2,0.2,0.0,47,1250,17101,Analysed
+F003706,"Egg, chicken, white (albumen), raw",196,11.2,0.0,0.0,0.4,0.4,0.0,175,0,17101,Analysed
+F003705,"Egg, chicken, white (albumen), hard-boiled",204,11.6,0.0,0.0,0.4,0.4,0.0,175,0,17101,Analysed
+F003732,"Egg, chicken, whole, scrambled, with regular fat cow's milk, no fat added",504,10.8,7.7,2.55,2.1,2.0,0.0,128,379,17201,Recipe
+F000086,"Apple, bonza, unpeeled, raw",244,0.3,0.3,0.0,12.0,11.5,3.2,0,0,16101,Analysed
+F000091,"Apple, fuji, unpeeled, raw",245,0.3,0.3,0.0,12.5,12.1,2.4,2,0,16101,Analysed
+F000092,"Apple, golden delicious, unpeeled, raw",217,0.3,0.0,0.0,11.8,11.6,2.4,1,0,16101,Analysed
+F000098,"Apple, green skin, unpeeled, raw",212,0.3,0.0,0.0,11.4,11.1,2.5,1,0,16101,Recipe
+F000095,"Apple, granny-smith, unpeeled, raw",208,0.3,0.0,0.0,11.0,10.6,2.5,1,0,16101,Analysed
+F000099,"Apple, jonathan, unpeeled, raw",226,0.3,0.0,0.0,12.3,11.8,2.3,1,0,16101,Analysed
+F000105,"Apple, pink lady, unpeeled, raw",242,0.2,0.0,0.0,12.8,12.2,3.0,1,0,16101,Analysed
+F000107,"Apple, red delicious, unpeeled, raw",248,0.3,0.0,0.0,13.8,13.0,2.3,1,0,16101,Analysed
+F000111,"Apple, royal gala, unpeeled, raw",222,0.4,0.0,0.0,12.1,11.1,2.1,1,0,16101,Analysed
+F000108,"Apple, red skin, peeled, raw",242,0.2,0.0,0.0,13.6,12.7,1.8,0,0,16101,Analysed
+F000110,"Apple, red skin, unpeeled, raw",242,0.2,0.0,0.0,13.1,12.4,2.5,1,0,16101,Analysed
+F000089,"Apple, dried",1078,1.2,0.0,0.0,60.4,59.4,8.5,260,0,16802,Analysed
+F000134,"Apricot, raw",166,0.2,0.4,0.0,7.3,7.2,1.8,1,0,16403,Analysed
+F000130,"Apricot, dried",972,4.2,0.4,0.0,48.4,42.3,8.3,22,0,16802,Analysed
+F000122,"Apricot, canned in pear juice",192,0.8,0.0,0.0,9.6,8.2,1.8,4,0,16404,Recipe
+F000123,"Apricot, canned in pear juice, drained",196,1.0,0.0,0.0,8.9,7.8,3.1,3,0,16404,Analysed
+F000124,"Apricot, canned in pear juice, juice only",187,0.5,0.0,0.0,10.5,8.7,0.0,5,0,16404,Analysed
+F000262,"Banana, cavendish, peeled, raw",399,1.4,0.2,0.0,19.9,13.4,2.2,0,0,16502,Analysed
+F000267,"Banana, lady finger or sugar, peeled, raw",489,1.0,0.0,0.0,26.9,16.9,3.0,0,0,16502,Analysed
+F009884,"Banana, frozen",410,1.4,0.2,0.0,20.5,13.7,2.3,0,0,16502,Recipe
+F000257,Banana chip,2171,2.3,33.6,29.12,50.7,35.3,7.7,5,0,16802,Borrowed
+F009880,"Currant, fresh",191,1.4,0.3,0.0,7.6,7.4,4.3,2,0,16201,Borrowed
+F001267,"Blackberry, raw",192,1.2,0.3,0.0,7.4,7.4,4.5,1,0,16201,Analysed
+F001266,"Blackberry, purchased frozen",192,1.2,0.3,0.0,7.4,7.4,4.5,1,0,16201,Recipe
+F001290,"Blueberry, raw",203,0.5,0.0,0.0,10.4,10.0,3.0,2,0,16201,Analysed
+F001289,"Blueberry, purchased frozen",208,0.5,0.0,0.0,10.7,10.3,3.0,2,0,16201,Recipe
+F002522,"Cherry, raw",308,1.1,0.0,0.0,16.9,15.2,1.4,0,0,16403,Analysed
+F002513,"Cherry, black, canned in syrup",299,0.7,0.0,0.0,17.0,15.8,0.9,4,0,16404,Recipe
+F002514,"Cherry, black, canned in syrup, drained",310,0.9,0.1,0.0,17.0,15.7,1.7,5,0,16404,Analysed
+F002517,"Cherry, black, canned in syrup, syrup only",288,0.5,0.0,0.0,17.1,16.0,0.0,3,0,16404,Analysed
+F009883,"Cherry, pitted, frozen",316,1.1,0.0,0.0,17.4,15.6,1.4,0,0,16403,Recipe
+F003249,"Cranberry, raw",131,0.5,0.1,0.0,4.3,4.3,3.6,2,0,16201,Borrowed
+F003248,"Cranberry, dried, sweetened",1330,0.2,1.1,0.13,77.5,72.6,5.3,5,0,16802,Borrowed
+F003331,"Currant, dried",1218,2.7,0.5,0.0,69.0,67.1,4.8,25,0,16801,Analysed
+F003328,"Cumquat (kumquat), raw",266,1.9,0.9,0.16,9.4,9.4,6.5,10,0,16303,Borrowed
+F003423,"Custard apple, African pride, peeled, raw",335,1.4,0.5,0.0,16.3,13.1,3.2,10,0,16502,Analysed
+F003496,"Date, dried",1212,2.0,0.2,0.0,67.2,65.9,9.7,14,0,16802,Analysed
+F003818,"Feijoa, raw",176,0.6,0.4,0.0,8.0,7.7,3.0,2,0,16502,Borrowed
+F003834,"Fig, fresh, unpeeled, raw",195,1.4,0.3,0.0,8.1,8.1,3.3,3,0,16501,Analysed
+F003832,"Fig, dried",1082,3.6,0.7,0.12,54.5,52.6,14.3,39,0,16802,Analysed
+F004244,"Goji berry, dried",1244,11.9,3.7,0.64,49.1,47.7,11.2,450,0,16802,Analysed
+F004253,"Grape, black muscatel (muscat), raw",349,1.1,0.1,0.0,18.8,18.8,2.7,8,0,16601,Analysed
+F004254,"Grape, black sultana, raw",278,1.2,0.1,0.0,14.0,14.0,3.3,3,0,16601,Analysed
+F004256,"Grape, cornichon, raw",257,1.3,0.1,0.0,12.7,12.7,2.5,3,0,16601,Analysed
+F004260,"Grape, green, raw",277,0.8,0.0,0.0,15.8,15.4,1.0,0,0,16601,Analysed
+F004259,"Grape, red globe, raw",314,0.8,0.1,0.0,17.1,17.1,2.2,2,0,16601,Analysed
+F004261,"Grape, waltham cross, raw",281,0.8,0.1,0.0,14.4,14.4,3.5,6,0,16601,Analysed
+F011002,"Grapefruit, pink flesh, peeled, raw",168,0.8,0.0,0.0,7.7,7.7,1.4,1,0,16303,Analysed
+F004262,"Grapefruit, yellow flesh, peeled, raw",164,0.9,0.2,0.0,6.5,6.5,2.2,4,0,16303,Analysed
+F004286,"Guava, Hawaiian, raw",144,0.7,0.5,0.0,3.5,3.4,5.4,4,0,16502,Analysed
+F004594,"Jackfruit, peeled, raw",347,2.2,0.3,0.0,16.7,16.3,3.0,3,0,16502,Analysed
+F004816,"Kiwifruit, green (hayward), peeled, raw",230,1.2,0.7,0.17,9.1,8.8,3.0,2,0,16601,Analysed
+F004815,"Kiwifruit, gold, peeled, raw",244,1.2,0.5,0.0,11.1,10.9,1.8,3,0,16601,Analysed
+F005174,"Lemon, peeled, raw",111,0.6,0.1,0.0,1.8,1.8,2.0,3,0,16302,Analysed
+F005172,"Lemon peel, raw",121,1.5,0.3,0.0,0.0,0.0,10.6,6,0,16302,Borrowed
+F005175,"Lemon, preserved",99,0.7,0.1,0.0,1.3,1.3,3.2,4449,0,16804,Recipe
+F005199,"Lime, peeled, raw",117,0.8,0.1,0.0,1.2,1.2,3.6,2,0,16302,Analysed
+F005198,"Lime, native, fruit",137,0.1,2.7,1.02,0.4,0.4,3.6,4,0,16302,Analysed
+F005244,"Loquat, peeled, raw",122,1.0,0.2,0.0,4.9,4.9,1.7,2,0,16103,Analysed
+F005255,"Lychee, peeled, raw",298,0.8,0.0,0.0,16.8,16.8,1.2,0,0,16502,Analysed
+F009886,"Lychee, peeled, frozen",307,0.9,0.0,0.0,17.3,17.3,1.3,0,0,16502,Recipe
+F005293,"Mandarin, peeled, raw",197,0.8,0.2,0.0,9.8,9.8,1.6,3,0,16303,Analysed
+F005288,"Mandarin, canned in syrup",240,0.4,0.1,0.0,13.5,13.4,0.6,5,0,16304,Recipe
+F005289,"Mandarin, canned in syrup, drained",254,0.5,0.2,0.0,13.8,13.6,1.1,6,0,16304,Analysed
+F005292,"Mandarin, canned in syrup, syrup only",223,0.2,0.0,0.0,13.2,13.2,0.0,4,0,16304,Analysed
+F005299,"Mango, peeled, raw",224,0.4,0.0,0.0,12.6,12.1,1.3,0,0,16502,Analysed
+F009887,"Mango, peeled, frozen",231,0.4,0.0,0.0,12.9,12.4,1.3,0,0,16502,Recipe
+F005300,"Mango, pulped, canned",246,0.4,0.0,0.0,14.0,13.6,1.2,0,0,16503,Recipe
+F005516,"Melon, honey dew, white skin, peeled, raw",149,0.7,0.3,0.0,7.1,7.1,1.0,44,0,16601,Analysed
+F005517,"Melon, honey dew, yellow skin, peeled, raw",107,0.8,0.3,0.0,4.4,4.4,0.9,40,0,16601,Analysed
+F005515,"Melon, honey dew, peeled, raw",126,0.4,0.0,0.0,6.9,6.9,0.8,24,0,16601,Analysed
+F005519,"Melon, rockmelon, peeled, raw",100,0.6,0.0,0.0,4.8,4.8,1.0,16,0,16601,Analysed
+F005520,"Melon, watermelon, peeled, raw",130,0.6,0.0,0.0,7.1,6.8,0.4,3,0,16601,Analysed
+F005916,"Mulberry, raw",139,2.2,0.2,0.0,4.3,4.3,2.2,6,0,16201,Analysed
+F009882,"Nectarine, white, unpeeled, raw",150,0.8,0.0,0.0,6.7,6.7,2.8,0,0,16401,Analysed
+F006021,"Nectarine, yellow, unpeeled, raw",161,0.8,0.0,0.0,7.9,7.9,1.6,0,0,16401,Analysed
+F006276,"Orange, navel, peeled, raw",173,1.0,0.0,0.0,8.2,8.2,2.2,1,0,16301,Analysed
+F006279,"Orange, valencia, peeled, raw",175,1.0,0.0,0.0,8.2,8.2,2.4,0,0,16301,Analysed
+F006277,"Orange, peeled, raw",174,1.0,0.0,0.0,8.2,8.2,2.3,0,0,16301,Recipe
+F006333,"Passionfruit, raw",331,2.8,1.4,0.13,6.9,6.9,11.0,13,0,16502,Analysed
+F009888,"Passionfruit, pulp, frozen",340,2.9,1.5,0.13,7.1,7.1,11.2,14,0,16502,Recipe
+F006332,"Passionfruit, pulp, canned",438,1.4,0.7,0.06,20.4,20.4,5.5,8,0,16503,Recipe
+F006528,"Pawpaw (papaya), peeled, raw",167,0.4,0.0,0.0,8.4,8.4,2.1,4,0,16502,Analysed
+F011001,"Papaya, red, peeled, raw",225,0.5,0.0,0.0,11.8,11.8,2.2,2,0,16502,Analysed
+F011000,"Papaya, yellow, peeled, raw",126,0.5,0.0,0.0,6.4,6.4,1.9,2,0,16502,Analysed
+F006571,"Peach, white, unpeeled, raw",145,0.7,0.0,0.0,7.5,7.2,1.6,0,0,16401,Analysed
+F006573,"Peach, yellow, unpeeled, raw",161,0.7,0.0,0.0,8.0,7.4,1.6,0,0,16401,Analysed
+F006553,"Peach, canned in pear juice",184,0.6,0.0,0.0,9.5,8.3,1.3,8,0,16402,Recipe
+F006554,"Peach, canned in pear juice, drained",191,0.8,0.1,0.0,9.4,8.2,2.0,7,0,16402,Analysed
+F006555,"Peach, canned in pear juice, juice only",174,0.4,0.0,0.0,9.6,8.5,0.3,10,0,16402,Analysed
+F006606,"Pear, Packham's triumph, unpeeled, raw",231,0.4,0.0,0.0,12.5,12.4,3.0,0,0,16103,Analysed
+F006612,"Pear, William Bartlett, unpeeled, raw",228,0.3,0.0,0.0,11.8,9.0,3.7,1,0,16103,Analysed
+F006601,"Pear, green skin, unpeeled, raw",248,0.4,0.0,0.0,13.3,10.8,3.0,0,0,16102,Analysed
+F006585,"Pear, brown skin, unpeeled, raw",234,0.4,0.0,0.0,12.1,9.6,3.8,0,0,16102,Analysed
+F006593,"Pear, canned in pear juice",194,0.5,0.0,0.0,10.6,8.7,1.7,6,0,16104,Recipe
+F006594,"Pear, canned in pear juice, drained",200,0.6,0.0,0.0,10.3,8.6,2.8,6,0,16104,Analysed
+F006595,"Pear, canned in pear juice, juice only",185,0.2,0.0,0.0,11.0,8.8,0.2,6,0,16104,Analysed
+F006604,"Pear, nashi, unpeeled, raw",206,0.2,0.0,0.0,11.2,9.3,2.1,3,0,16102,Analysed
+F006628,"Persimmon, peeled, raw",294,0.6,0.1,0.0,16.0,16.0,2.7,4,0,16501,Analysed
+F006702,"Pineapple, peeled, raw",165,0.5,0.0,0.0,8.6,8.6,1.3,0,0,16502,Analysed
+F009885,"Pineapple, peeled, frozen",169,0.5,0.0,0.0,8.8,8.8,1.3,0,0,16502,Recipe
+F006707,"Pineapple, canned in pineapple juice",236,0.5,0.6,0.16,12.0,12.0,0.8,5,0,16503,Analysed
+F006708,"Pineapple, canned in juice, drained",190,0.0,0.0,0.0,10.9,10.9,1.1,1,0,16503,Analysed
+F006710,"Pineapple, canned in pineapple juice, juice only",187,0.3,0.0,0.0,10.6,10.6,0.0,1,0,16503,Analysed
+F006711,"Pineapple, canned in syrup",360,0.3,0.6,0.16,19.8,19.8,0.7,6,0,16503,Analysed
+F006712,"Pineapple, canned in syrup, drained",296,0.0,0.0,0.0,17.5,17.5,1.2,1,0,16503,Analysed
+F006713,"Pineapple, canned in syrup, syrup only",370,0.3,0.0,0.0,22.0,22.0,0.0,1,0,16503,Analysed
+F006832,"Plum, unpeeled, raw",209,0.6,0.0,0.0,10.2,9.0,2.0,1,0,16403,Analysed
+F006825,"Plum, dark, canned in syrup",371,0.4,0.0,0.0,21.6,21.1,1.0,3,0,16404,Recipe
+F006826,"Plum, dark, canned in syrup, drained",386,0.5,0.1,0.0,21.8,21.0,2.0,4,0,16404,Analysed
+F006827,"Plum, dark, canned in syrup, syrup only",354,0.3,0.0,0.0,21.3,21.2,0.0,2,0,16404,Analysed
+F006828,"Plum, davidson (native), flesh",280,1.0,0.2,0.0,14.3,3.9,2.0,45,0,16601,Analysed
+F006830,"Plum, salted",857,3.7,0.0,0.0,44.9,33.6,9.3,8400,0,16804,Analysed
+F006842,"Pomegranate, peeled, raw",329,1.9,0.2,0.0,13.5,13.5,6.4,4,0,16502,Analysed
+F007457,"Prickly pear, peeled, raw",204,0.4,0.3,0.0,8.8,8.8,4.6,1,0,16502,Analysed
+F007494,Prune (dried plum),865,2.6,0.4,0.0,45.0,31.0,7.7,4,0,16802,Analysed
+F007571,"Quandong, fruit, flesh",213,2.5,0.0,0.0,8.1,8.1,4.2,116,0,16601,Analysed
+F007591,"Quince, peeled, raw",242,0.5,0.2,0.0,11.0,11.0,5.2,16,0,16103,Analysed
+F007610,Raisin,1282,2.1,0.9,0.0,74.4,74.1,2.2,5,0,16801,Analysed
+F007612,"Rambutan, raw",312,1.0,0.4,0.0,15.7,15.7,2.8,2,0,16502,Analysed
+F007619,"Raspberry, raw",201,1.1,0.3,0.0,7.0,6.7,4.8,1,0,16201,Analysed
+F007618,"Raspberry, purchased frozen",201,1.1,0.3,0.0,7.0,6.7,4.8,1,0,16201,Recipe
+F007614,"Raspberry, canned in syrup",315,0.6,0.1,0.0,17.0,16.8,2.5,5,0,16202,Recipe
+F007615,"Raspberry, canned in syrup, drained",343,1.0,0.2,0.0,16.2,15.9,6.0,6,0,16202,Analysed
+F007616,"Raspberry, canned in syrup, syrup only",296,0.2,0.0,0.0,17.5,17.5,0.0,4,0,16202,Analysed
+F007628,"Rhubarb, stalk, raw",94,1.5,0.2,0.0,1.7,1.7,2.2,12,0,16601,Analysed
+F007630,"Rhubarb, stewed, sugar sweetened, no added fat",275,1.4,0.2,0.0,13.3,13.3,2.1,11,0,16601,Recipe
+F008983,Sultana,1308,2.6,0.3,0.0,75.8,74.0,3.3,6,0,16801,Analysed
+F008952,"Strawberry, raw",132,0.7,0.2,0.0,5.6,5.5,2.1,0,0,16201,Analysed
+F008951,"Strawberry, purchased frozen",132,0.7,0.2,0.0,5.6,5.5,2.1,0,0,16201,Recipe
+F008945,"Strawberry, canned in syrup",335,0.4,0.2,0.0,18.9,18.7,1.5,8,0,16202,Recipe
+F008946,"Strawberry, canned in syrup, drained",353,0.9,0.1,0.0,18.7,18.5,3.5,10,0,16202,Analysed
+F008947,"Strawberry, canned in syrup, syrup only",321,0.1,0.2,0.0,19.0,18.8,0.0,7,0,16202,Analysed
+F009080,"Tamarillo, peeled, raw",150,2.0,0.1,0.0,3.4,3.4,4.7,1,0,16501,Analysed
+F009081,"Tamarind, paste, pure",1048,2.8,0.6,0.26,57.4,38.8,5.1,28,0,16804,Borrowed
+F009087,"Tangelo, peeled, raw",172,0.6,0.1,0.0,7.8,7.8,2.0,4,0,16303,Analysed
+F009088,"Tangerine or tangor, peeled, raw",180,1.0,0.2,0.0,8.1,8.1,1.5,2,0,16303,Analysed
+F009534,"Wax jambu, raw",109,0.7,0.2,0.0,4.5,4.5,1.9,1,0,16501,Analysed
+F004141,"Fruit salad, canned in fruit juice",200,0.7,0.1,0.0,10.4,9.8,1.4,4,0,16702,Recipe
+F004142,"Fruit salad, canned in fruit juice, drained",207,0.8,0.2,0.0,10.1,9.5,2.3,4,0,16702,Analysed
+F004143,"Fruit salad, canned in fruit juice, juice only",191,0.4,0.0,0.0,11.0,10.2,0.2,4,0,16702,Analysed
+F009881,"Mixed berry, frozen",200,0.6,0.1,0.0,9.6,9.2,3.3,2,0,16201,Recipe
+F005712,Mixed dried fruit,1273,2.2,0.7,0.03,73.6,71.2,3.3,12,0,16802,Recipe
+F000243,"Baked beans, canned in tomato sauce",381,4.8,0.3,0.04,13.0,5.0,4.8,298,0,25201,Analysed
+F000244,"Baked beans, canned in tomato sauce, reduced salt",381,4.8,0.3,0.04,13.0,5.0,4.8,258,0,25201,Imputed
+F000416,"Bean, broad, dried",1300,24.3,2.1,0.32,37.0,2.7,18.6,21,0,24502,Analysed
+F000419,"Bean, broad, fresh, raw",235,6.9,0.5,0.0,2.2,0.7,7.1,4,0,24502,Analysed
+F000418,"Bean, broad, fresh, boiled, drained",252,7.4,0.5,0.0,2.4,0.8,7.6,3,0,24502,Recipe
+F000422,"Bean, butter, fresh, raw",104,2.3,0.2,0.0,2.3,1.8,2.3,3,0,24502,Analysed
+F000421,"Bean, butter, fresh, boiled, drained",112,2.5,0.2,0.0,2.5,1.9,2.5,2,0,24502,Recipe
+F000436,"Bean, haricot, dried",1220,21.9,2.2,0.27,34.8,3.5,18.5,4,0,25101,Analysed
+F000437,"Bean, haricot, dried, boiled, drained",464,8.2,0.7,0.09,12.6,4.7,8.8,8,0,25101,Analysed
+F000441,"Bean, lima, dried",1299,21.4,1.7,0.39,40.6,3.7,17.7,3,0,25101,Analysed
+F000442,"Bean, lima, dried, boiled, drained",355,6.4,0.3,0.07,10.2,0.6,5.3,7,0,25101,Analysed
+F000446,"Bean, mung, whole, dried, uncooked",1320,24.5,2.0,0.64,41.9,2.1,13.7,1,0,24502,Analysed
+F000449,"Bean, red kidney, dried",1250,22.5,1.8,0.27,35.6,3.4,21.5,3,0,25101,Analysed
+F000451,"Bean, red kidney, dried, boiled, drained",382,7.9,0.5,0.07,9.1,0.6,7.2,8,0,25101,Analysed
+F000453,"Bean, red kidney, fresh, raw",561,12.8,0.4,0.0,14.7,1.2,9.1,3,0,24502,Analysed
+F000452,"Bean, red kidney, fresh, boiled, drained",604,13.8,0.4,0.0,15.8,1.3,9.8,2,0,24502,Recipe
+F000448,"Bean, red kidney, canned, drained",441,6.6,0.6,0.22,14.0,2.4,6.5,320,0,25102,Analysed
+F000458,"Bean, soya (soy), dried",1681,31.3,20.2,2.95,12.5,6.7,20.1,6,0,25101,Analysed
+F000459,"Bean, soya (soy), dried, boiled, drained",614,13.5,7.7,1.12,1.4,1.4,7.2,9,0,25101,Analysed
+F002881,"Chickpea, dried",1373,19.7,5.5,0.56,38.5,2.2,20.8,11,0,25101,Analysed
+F002882,"Chickpea, dried, boiled, drained",499,7.2,2.0,0.2,14.0,0.8,7.6,4,0,25101,Recipe
+F002880,"Chickpea, canned, drained",474,6.3,2.1,0.21,13.3,0.6,5.7,250,0,25102,Analysed
+F003539,"Dip, hummus (hommus), commercial",1039,6.9,19.5,1.83,9.4,0.8,3.9,410,0,23503,Analysed
+F005178,"Lentil, French, hulled, dry",1353,28.3,2.0,0.24,38.8,1.0,15.0,2,0,25101,Analysed
+F005181,"Lentil, green, hulled, dry",1330,25.3,1.7,0.24,40.9,1.5,14.6,13,0,25101,Analysed
+F005184,"Lentil, red, hulled, dry",1364,23.0,1.9,0.24,45.7,2.7,13.7,2,0,25101,Analysed
+F005182,"Lentil, hulled, dry",1349,25.5,1.9,0.24,41.8,1.7,14.4,6,0,25101,Recipe
+F005177,"Lentil, dried, boiled, drained",385,7.3,0.5,0.07,11.9,0.5,4.1,1,0,25101,Recipe
+F005249,"Lupin, dehulled, splits, uncooked",1320,37.5,7.9,1.08,10.0,2.8,27.8,50,0,25101,Analysed
+F005248,"Lupin, dehulled, flakes, uncooked",1295,36.9,7.7,1.06,10.0,3.6,27.0,50,0,25101,Analysed
+F005250,"Lupin, whole, uncooked",1182,28.6,6.5,0.89,7.4,2.3,41.5,50,0,25101,Analysed
+F006543,"Pea, split, dried",1427,23.0,2.0,0.23,50.5,2.5,10.1,7,0,25101,Analysed
+F006544,"Pea, split, dried, boiled, drained",364,6.6,0.4,0.05,9.1,2.9,8.3,9,0,25101,Analysed
+F006541,"Pea, green, whole, dried",1297,22.0,2.1,0.24,40.9,2.4,16.8,5,0,24501,Analysed
+F006545,"Pea, yellow, whole, dried",1361,23.3,2.3,0.32,43.6,2.6,17.7,12,0,24501,Analysed
+F000473,"Beef, all cuts, separable fat, raw",2478,12.1,61.4,25.68,0.0,0.0,0.0,25,60,18101,Analysed
+F000472,"Beef, all cuts, separable fat, cooked, no added fat",2317,15.3,55.6,21.58,0.0,0.0,0.0,29,65,18101,Analysed
+F000514,"Beef, casserole meat, boneless or bone-in, shin, lean, raw",394,21.9,0.6,0.2,0.0,0.0,0.0,69,57,18101,Analysed
+F000513,"Beef, casserole meat, boneless or bone-in, shin, lean, casseroled, no added fat",682,33.8,2.8,1.04,0.0,0.0,0.5,60,91,18101,Analysed
+F000518,"Beef, casserole meat, boneless or bone-in, shin, untrimmed, raw",519,21.3,4.2,1.73,0.0,0.0,0.0,66,57,18101,Recipe
+F000517,"Beef, casserole meat, boneless or bone-in, shin, untrimmed, casseroled, no added fat",960,30.6,11.8,4.53,0.0,0.0,0.4,55,86,18101,Recipe
+F000523,"Beef, casserole meat, boneless, chuck, lean, raw",517,23.0,3.4,1.21,0.0,0.0,0.0,62,67,18101,Analysed
+F000522,"Beef, casserole meat, boneless, chuck, lean, casseroled, no added fat",953,33.0,10.6,3.54,0.0,0.0,0.0,53,54,18101,Analysed
+F000527,"Beef, casserole meat, boneless, chuck, untrimmed, raw",755,21.7,10.4,4.19,0.0,0.0,0.0,58,66,18101,Recipe
+F000526,"Beef, casserole meat, boneless, chuck, untrimmed, casseroled, no added fat",1089,31.2,15.1,5.34,0.0,0.0,0.0,51,55,18101,Recipe
+F000561,"Beef, diced, lean, raw ",574,27.9,2.7,0.96,0.0,0.0,0.0,38,54,18101,Analysed
+F000560,"Beef, diced, lean, dry-fried, no added fat ",653,32.1,2.9,0.93,0.0,0.0,0.0,47,77,18101,Analysed
+F000559,"Beef, diced, lean, casseroled, no added fat",750,36.5,3.5,1.26,0.0,0.0,0.0,27,70,18101,Recipe
+F000564,"Beef, diced, untrimmed, raw",614,27.6,3.9,1.48,0.0,0.0,0.0,38,54,18101,Recipe
+F000563,"Beef, diced, untrimmed, dry-fried, no added fat",678,31.8,3.7,1.24,0.0,0.0,0.0,47,77,18101,Recipe
+F000562,"Beef, diced, untrimmed, casseroled, no added fat",774,36.2,4.3,1.56,0.0,0.0,0.0,27,70,18101,Recipe
+F000931,"Beef, stir-fry strips, lean, raw ",536,27.2,2.0,0.71,0.0,0.0,0.0,38,54,18101,Analysed
+F000929,"Beef, stir-fry strips, lean, dry-fried, no added fat ",644,30.9,3.2,1.02,0.0,0.0,0.0,47,77,18101,Analysed
+F000934,"Beef, strips, lean, casseroled, no added fat",740,37.5,2.8,0.98,0.0,0.0,0.0,29,74,18101,Recipe
+F000933,"Beef, stir-fry strips, untrimmed, raw",559,27.0,2.7,1.01,0.0,0.0,0.0,38,54,18101,Recipe
+F000932,"Beef, stir-fry strips, untrimmed, dry-fried, no added fat",657,30.8,3.6,1.19,0.0,0.0,0.0,47,77,18101,Recipe
+F000935,"Beef, strips, untrimmed, casseroled, no added fat",752,37.3,3.2,1.15,0.0,0.0,0.0,29,74,18101,Recipe
+F000666,"Beef, mince, lower fat, raw ",541,22.9,4.1,1.76,0.0,0.0,0.0,68,76,18101,Analysed
+F000667,"Beef, mince, lower fat, stir-fried, no added fat",849,32.3,8.1,3.55,0.0,0.0,0.0,82,92,18101,Analysed
+F000678,"Beef, mince, regular fat, raw ",710,22.4,8.9,3.83,0.0,0.0,0.0,68,76,18101,Analysed
+F000679,"Beef, mince, regular fat, stir-fried, no added fat",1108,29.5,16.4,7.52,0.0,0.0,0.0,82,92,18101,Analysed
+F000655,"Beef, mince, higher fat, raw ",767,22.5,10.4,4.74,0.0,0.0,0.0,51,78,18101,Analysed
+F000656,"Beef, mince, higher fat, stir-fried, no added fat",968,27.6,13.5,5.99,0.0,0.0,0.0,60,92,18101,Analysed
+F000739,"Beef, rump steak, lean, raw",450,20.4,2.8,1.0,0.0,0.0,0.0,50,62,18101,Analysed
+F000738,"Beef, rump steak, lean, grilled, no added fat",710,32.0,4.5,1.5,0.0,0.0,0.0,43,75,18101,Analysed
+F000765,"Beef, rump steak, untrimmed, raw",546,20.0,5.6,2.16,0.0,0.0,0.0,49,62,18101,Recipe
+F000764,"Beef, rump steak, untrimmed, grilled, no added fat",910,29.9,10.8,4.0,0.0,0.0,0.0,41,74,18101,Recipe
+F000810,"Beef, sirloin steak, lean, raw",480,24.1,1.9,0.71,0.0,0.0,0.0,57,58,18101,Analysed
+F000809,"Beef, sirloin steak, lean, grilled, no added fat",659,30.5,3.8,1.24,0.0,0.0,0.0,49,70,18101,Analysed
+F000825,"Beef, sirloin steak, untrimmed, raw",599,23.4,5.4,2.21,0.0,0.0,0.0,55,58,18101,Recipe
+F000824,"Beef, sirloin steak, untrimmed, grilled, no added fat",1007,27.3,14.7,5.51,0.0,0.0,0.0,45,69,18101,Recipe
+F000836,"Beef, steak, boneless, fillet or tenderloin, lean, raw",570,22.2,5.2,1.95,0.0,0.0,0.0,57,58,18101,Analysed
+F000835,"Beef, steak, boneless, fillet or tenderloin, lean, grilled, no added fat",746,31.9,5.5,1.8,0.0,0.0,0.0,49,70,18101,Analysed
+F000839,"Beef, steak, boneless, fillet or tenderloin, untrimmed, raw",710,21.4,9.3,3.7,0.0,0.0,0.0,55,58,18101,Recipe
+F000838,"Beef, steak, boneless, fillet or tenderloin, untrimmed, grilled, no added fat",849,30.8,8.8,3.1,0.0,0.0,0.0,48,70,18101,Recipe
+F000826,"Beef, steak, boneless or bone-in, blade, lean, raw",474,22.2,2.6,0.93,0.0,0.0,0.0,56,45,18101,Analysed
+F000877,"Beef, steak, boneless or bone-in, blade, lean, grilled, no added fat",650,31.9,2.9,0.97,0.0,0.0,0.0,48,81,18101,Analysed
+F000828,"Beef, steak, boneless or bone-in, blade, untrimmed, raw",707,21.0,9.5,3.82,0.0,0.0,0.0,52,47,18101,Recipe
+F000879,"Beef, steak, with bone, blade, untrimmed, grilled, no added fat",791,30.5,7.4,2.72,0.0,0.0,0.0,46,80,18101,Recipe
+F000841,"Beef, steak, boneless, round, lean, raw",420,21.0,1.7,0.58,0.0,0.0,0.0,50,62,18101,Analysed
+F000840,"Beef, steak, boneless, round, lean, grilled, no added fat",615,31.8,2.0,0.69,0.0,0.0,0.0,43,75,18101,Analysed
+F000845,"Beef, steak, boneless, round, untrimmed, raw",568,20.4,6.0,2.38,0.0,0.0,0.0,48,62,18101,Recipe
+F000844,"Beef, steak, boneless, round, untrimmed, grilled, no added fat",697,31.0,4.6,1.69,0.0,0.0,0.0,42,74,18101,Recipe
+F000847,"Beef, steak, boneless, scotch fillet, lean, raw",508,23.8,2.8,1.05,0.0,0.0,0.0,57,58,18101,Analysed
+F000846,"Beef, steak, boneless, scotch fillet, lean, grilled, no added fat",707,31.9,4.5,1.46,0.0,0.0,0.0,49,70,18101,Analysed
+F000851,"Beef, steak, boneless, scotch fillet, untrimmed, raw",751,22.4,10.0,4.09,0.0,0.0,0.0,53,58,18101,Recipe
+F000850,"Beef, steak, boneless, scotch fillet, untrimmed, grilled, no added fat",953,29.4,12.3,4.53,0.0,0.0,0.0,46,69,18101,Recipe
+F000887,"Beef, steak, with bone, T-bone, lean, raw",487,24.4,2.0,0.74,0.0,0.0,0.0,57,58,18101,Analysed
+F000886,"Beef, steak, with bone, T-bone, lean, grilled, no added fat",637,29.2,3.8,1.25,0.0,0.0,0.0,49,70,18101,Analysed
+F000891,"Beef, steak, with bone, T-bone, untrimmed, raw",988,21.3,16.9,7.02,0.0,0.0,0.0,49,58,18101,Recipe
+F000890,"Beef, steak, with bone, T-bone, untrimmed, grilled, no added fat",984,26.3,14.5,5.44,0.0,0.0,0.0,45,69,18101,Recipe
+F000792,"Beef, silverside roast, lean, raw ",495,24.1,2.3,0.83,0.0,0.0,0.0,44,35,18101,Analysed
+F000793,"Beef, silverside roast, lean, roasted, no added fat",664,26.9,5.6,1.55,0.0,0.0,0.0,54,62,18101,Analysed
+F000798,"Beef, silverside roast, untrimmed, raw",710,22.8,8.7,3.54,0.0,0.0,0.0,42,38,18101,Recipe
+F000799,"Beef, silverside roast, untrimmed, roasted, no added fat",797,26.0,9.6,3.16,0.0,0.0,0.0,52,62,18101,Recipe
+F000961,"Beef, topside roast, lean, raw ",490,22.3,3.0,1.09,0.0,0.0,0.0,44,35,18101,Analysed
+F000962,"Beef, topside roast, lean, roasted, no added fat",660,32.7,2.8,0.78,0.0,0.0,0.0,54,62,18101,Analysed
+F000966,"Beef, topside roast, untrimmed, raw",681,21.3,8.6,3.45,0.0,0.0,0.0,42,37,18101,Recipe
+F000967,"Beef, topside roast, untrimmed, roasted, no added fat",793,31.3,7.1,2.46,0.0,0.0,0.0,52,62,18101,Recipe
+F010944,"Meatball or rissole, beef mince, commercial, raw",920,15.5,16.3,7.64,2.0,0.3,1.0,530,48,18706,Analysed
+F005484,"Meatball or rissole, beef, commercial, cooked",1243,20.9,22.0,10.33,2.7,0.4,1.4,716,65,18706,Recipe
+F009360,"Veal, all cuts, separable fat, raw",1403,19.4,29.0,13.99,0.0,0.0,0.0,25,70,18101,Analysed
+F009359,"Veal, all cuts, separable fat, cooked",1573,20.7,33.0,17.04,0.0,0.0,0.0,32,39,18101,Analysed
+F009370,"Veal, cutlet, with bone, lean, raw ",459,24.6,1.1,0.4,0.0,0.0,0.0,45,35,18101,Analysed
+F009369,"Veal, cutlet, with bone, lean, grilled, no added fat ",552,28.1,2.0,0.84,0.0,0.0,0.0,46,41,18101,Analysed
+F009374,"Veal, cutlet, with bone, untrimmed, raw",523,24.2,3.0,1.32,0.0,0.0,0.0,44,37,18101,Recipe
+F009373,"Veal, cutlet, with bone, untrimmed, grilled, no added fat",632,27.5,4.4,2.12,0.0,0.0,0.0,45,41,18101,Recipe
+F009379,"Veal, diced, lean, raw ",448,23.1,1.5,0.52,0.0,0.0,0.0,46,55,18101,Analysed
+F009380,"Veal, diced, lean, stir-fried, no added fat ",653,31.9,3.0,1.13,0.0,0.0,0.0,85,110,18101,Analysed
+F009381,"Veal, diced, untrimmed, raw",466,23.0,2.0,0.77,0.0,0.0,0.0,46,55,18101,Recipe
+F009382,"Veal, diced, untrimmed, stir-fried, no added fat",679,31.6,3.8,1.58,0.0,0.0,0.0,84,108,18101,Recipe
+F009438,"Veal, stir-fry strips, lean, raw ",536,27.2,2.0,0.7,0.0,0.0,0.0,56,55,18101,Analysed
+F009439,"Veal, stir-fry strips, lean, stir-fried, no added fat ",614,30.0,2.8,1.06,0.0,0.0,0.0,79,99,18101,Analysed
+F009440,"Veal, stir-fry strips, untrimmed, raw",551,27.1,2.5,0.93,0.0,0.0,0.0,55,55,18101,Recipe
+F009441,"Veal, stir-fry strips, untrimmed, stir-fried, no added fat",623,29.9,3.1,1.22,0.0,0.0,0.0,78,98,18101,Recipe
+F009433,"Veal, steak, boneless, leg, lean, raw ",470,24.4,1.5,0.44,0.0,0.0,0.0,56,57,18101,Analysed
+F009432,"Veal, steak, boneless, leg, lean, grilled, no added fat ",655,34.4,1.9,0.53,0.0,0.0,0.0,49,85,18101,Analysed
+F009435,"Veal, steak, boneless, leg, untrimmed, raw",482,24.3,1.8,0.61,0.0,0.0,0.0,56,57,18101,Recipe
+F009434,"Veal, steak, boneless, leg, untrimmed, grilled, no added fat",675,34.1,2.6,0.89,0.0,0.0,0.0,49,84,18101,Recipe
+F004831,"Lamb, all cuts, separable fat, raw",2315,10.8,57.6,25.75,0.0,0.0,0.0,22,62,18102,Analysed
+F004830,"Lamb, all cuts, separable fat, cooked",2251,16.2,53.4,24.72,0.0,0.0,0.0,28,74,18102,Analysed
+F004899,"Lamb, chop, with bone, chump, lean, raw ",542,22.5,4.3,1.4,0.0,0.0,0.0,65,65,18102,Analysed
+F004898,"Lamb, chop, with bone, chump, lean, grilled, no added fat",957,34.1,10.2,3.62,0.0,0.0,0.0,65,93,18102,Analysed
+F004911,"Lamb, chop, with bone, chump, untrimmed, raw",981,19.6,17.5,7.43,0.0,0.0,0.0,54,64,18102,Recipe
+F004910,"Lamb, chop, with bone, chump, untrimmed, grilled, no added fat",1251,30.0,20.0,8.4,0.0,0.0,0.0,57,89,18102,Recipe
+F004885,"Lamb, chop, with bone, forequarter, lean, raw ",559,20.5,5.7,1.99,0.0,0.0,0.0,72,60,18102,Analysed
+F004884,"Lamb, chop, with bone, forequarter, lean, grilled, no added fat",898,28.0,11.4,4.3,0.0,0.0,0.0,67,82,18102,Analysed
+F004888,"Lamb, chop, with bone, forequarter, untrimmed, raw",1126,17.4,22.4,9.65,0.0,0.0,0.0,56,61,18102,Recipe
+F004883,"Lamb, chop, with bone, forequarter, grilled, no added fat",1172,25.6,19.9,8.44,0.0,0.0,0.0,59,80,18102,Recipe
+F005027,"Lamb, loin chop, lean, raw ",671,28.6,5.0,1.8,0.0,0.0,0.0,71,73,18102,Analysed
+F005026,"Lamb, loin chop, lean, grilled, no added fat",843,29.8,9.1,3.35,0.0,0.0,0.0,74,92,18102,Analysed
+F005044,"Lamb, loin chop, untrimmed, raw",1276,22.0,24.4,10.61,0.0,0.0,0.0,53,69,18102,Recipe
+F005043,"Lamb, loin chop, untrimmed, grilled, no added fat",1154,26.8,18.9,8.06,0.0,0.0,0.0,64,88,18102,Recipe
+F004919,"Lamb, cutlet or frenched cutlet, with bone, lean, raw",585,20.9,6.2,2.24,0.0,0.0,0.0,64,67,18102,Analysed
+F004918,"Lamb, cutlet or frenched cutlet, with bone, lean, grilled, no added fat ",837,30.5,8.6,3.16,0.0,0.0,0.0,66,96,18102,Analysed
+F004923,"Lamb, cutlet or frenched cutlet, with bone, untrimmed, raw",976,18.6,17.8,7.56,0.0,0.0,0.0,54,66,18102,Recipe
+F004922,"Lamb, cutlet or frenched cutlet, with bone, untrimmed, grilled, no added fat",1163,27.2,18.9,8.13,0.0,0.0,0.0,57,91,18102,Recipe
+F004928,"Lamb, diced, lean, raw ",554,21.3,5.2,1.82,0.0,0.0,0.0,53,78,18102,Analysed
+F004929,"Lamb, diced, lean, stir-fried, no added fat",773,31.3,6.5,2.45,0.0,0.0,0.0,59,96,18102,Analysed
+F004927,"Lamb, diced, lean, casseroled, no added fat",776,32.2,6.2,2.0,0.0,0.0,0.0,43,115,18102,Recipe
+F004931,"Lamb, diced, untrimmed, raw",588,21.1,6.2,2.27,0.0,0.0,0.0,52,78,18102,Recipe
+F004932,"Lamb, diced, untrimmed, stir-fried, no added fat",806,31.0,7.6,2.95,0.0,0.0,0.0,58,96,18102,Recipe
+F004930,"Lamb, diced, untrimmed, casseroled, no added fat",809,31.8,7.2,2.51,0.0,0.0,0.0,42,114,18102,Recipe
+F005121,"Lamb, stir-fry strips, lean, raw",528,21.9,4.2,1.36,0.0,0.0,0.0,53,78,18102,Analysed
+F005122,"Lamb, stir-fry strips, lean, stir-fried, no added fat",763,28.1,7.7,2.73,0.0,0.0,0.0,59,96,18102,Analysed
+F005120,"Lamb, stir-fry strips, lean, casseroled, no added fat",776,32.2,6.2,2.0,0.0,0.0,0.0,43,115,18102,Recipe
+F005125,"Lamb, stir-fry strips, untrimmed, raw",578,21.6,5.7,2.05,0.0,0.0,0.0,52,78,18102,Recipe
+F005126,"Lamb, stir-fry strips, untrimmed, stir-fried, no added fat",781,28.0,8.3,3.0,0.0,0.0,0.0,59,96,18102,Recipe
+F005124,"Lamb, stir-fry strips, untrimmed, casseroled, no added fat",794,32.0,6.8,2.28,0.0,0.0,0.0,43,114,18102,Recipe
+F005049,"Lamb, mince, raw",602,20.4,6.9,2.32,0.0,0.0,0.0,57,60,18102,Analysed
+F005050,"Lamb, mince, stir-fried, no added fat",729,24.4,8.5,3.12,0.0,0.0,0.0,74,82,18102,Analysed
+F005013,"Lamb, leg roast, lean, raw ",477,21.1,3.2,1.04,0.0,0.0,0.0,68,71,18102,Analysed
+F005014,"Lamb, leg roast, lean, roasted, no added fat",742,30.6,6.0,2.13,0.0,0.0,0.0,65,80,18102,Analysed
+F005017,"Lamb, leg roast, untrimmed, raw",786,19.4,12.3,5.19,0.0,0.0,0.0,60,69,18102,Recipe
+F005018,"Lamb, leg roast, untrimmed, roasted, no added fat",958,28.5,12.8,5.37,0.0,0.0,0.0,60,79,18102,Recipe
+F005053,"Lamb, mini roast, lean, roasted, no added fat",680,27.8,5.6,1.98,0.0,0.0,0.0,58,85,18102,Analysed
+F005055,"Lamb, mini roast, untrimmed, roasted, no added fat",858,26.5,11.0,4.56,0.0,0.0,0.0,55,84,18102,Recipe
+F005074,"Lamb, roasting piece, shoulder, lean, raw ",468,18.2,4.3,1.5,0.0,0.0,0.0,53,54,18102,Analysed
+F005067,"Lamb, roasting piece, shoulder, lean, roasted, no added fat",703,29.6,5.4,2.04,0.0,0.0,0.0,69,86,18102,Analysed
+F005077,"Lamb, roasting piece, shoulder, untrimmed, raw",894,16.5,16.6,7.09,0.0,0.0,0.0,46,56,18102,Recipe
+F005078,"Lamb, roasting piece, shoulder, untrimmed, roasted, no added fat",1095,26.2,17.5,7.78,0.0,0.0,0.0,59,83,18102,Recipe
+F004948,"Lamb, eye of loin, lean, raw",498,20.8,3.9,1.79,0.0,0.0,0.0,69,62,18102,Analysed
+F004947,"Lamb, eye of loin, lean, microwaved, no added fat ",663,26.8,5.6,2.68,0.0,0.0,0.0,63,81,18102,Analysed
+F004951,"Lamb, eye of loin, untrimmed, raw",545,20.6,5.3,2.42,0.0,0.0,0.0,68,62,18102,Recipe
+F004950,"Lamb, eye of loin, untrimmed, microwaved, no added fat",691,26.6,6.5,3.08,0.0,0.0,0.0,62,81,18102,Recipe
+F004954,"Lamb, fillet, lean, raw",485,19.8,4.0,1.84,0.0,0.0,0.0,69,70,18102,Analysed
+F004953,"Lamb, fillet, lean, grilled, no added fat",671,27.5,5.5,2.63,0.0,0.0,0.0,75,87,18102,Analysed
+F004956,"Lamb, fillet, untrimmed, raw",584,19.3,6.9,3.13,0.0,0.0,0.0,66,70,18102,Recipe
+F004955,"Lamb, fillet, untrimmed, grilled, no added fat",707,27.2,6.6,3.14,0.0,0.0,0.0,74,87,18102,Recipe
+F005095,"Lamb, steak, boneless, lean, raw",546,21.9,4.7,1.52,0.0,0.0,0.0,63,70,18102,Analysed
+F005094,"Lamb, steak, boneless, lean, grilled, no added fat",769,30.8,6.6,2.15,0.0,0.0,0.0,75,98,18102,Recipe
+F005099,"Lamb, steak, boneless, untrimmed, raw",782,20.4,11.8,4.76,0.0,0.0,0.0,58,69,18102,Recipe
+F005098,"Lamb, steak, boneless, untrimmed, grilled, no added fat",937,29.2,11.9,4.7,0.0,0.0,0.0,70,96,18102,Recipe
+F005139,"Lamb, with bone, shin, lean, raw",477,23.9,1.9,0.82,0.0,0.0,0.0,110,71,18102,Analysed
+F005138,"Lamb, with bone, shin, lean, casseroled, no added fat",755,34.6,4.5,2.0,0.0,0.0,0.0,83,80,18102,Analysed
+F005143,"Lamb, with bone, shin, untrimmed, raw",785,21.7,11.2,5.0,0.0,0.0,0.0,95,69,18102,Recipe
+F005142,"Lamb, with bone, shin, untrimmed, casseroled, no added fat",965,32.0,11.4,5.2,0.0,0.0,0.0,75,79,18102,Recipe
+F005977,"Mutton, all cuts, separable fat, raw",2522,8.2,64.4,28.61,0.0,0.0,0.0,33,78,18102,Analysed
+F005976,"Mutton, all cuts, separable fat, cooked",2694,10.7,67.9,28.4,0.0,0.0,0.0,64,77,18102,Analysed
+F005979,"Mutton, boneless dice or strips, shoulder, lean, raw",518,21.3,4.2,1.57,0.0,0.0,0.0,61,76,18102,Analysed
+F005978,"Mutton, boneless dice or strips, shoulder, lean, casseroled, no added fat",1041,36.4,11.4,3.92,0.0,0.0,0.0,66,130,18102,Analysed
+F005980,"Mutton, boneless dice or strips, shoulder, semi-trimmed, casseroled, no added fat",1115,35.2,13.9,5.03,0.0,0.0,0.0,66,128,18102,Recipe
+F005983,"Mutton, boneless dice or strips, shoulder, untrimmed, raw",716,20.0,10.2,4.25,0.0,0.0,0.0,58,76,18102,Recipe
+F005982,"Mutton, boneless dice or strips, shoulder, untrimmed, casseroled, no added fat",1137,34.9,14.7,5.36,0.0,0.0,0.0,66,127,18102,Recipe
+F005997,"Mutton, roasting piece, with bone, leg, lean, raw ",509,21.6,3.8,1.33,0.0,0.0,0.0,80,56,18102,Analysed
+F005998,"Mutton, roasting piece, with bone, leg, lean, roasted, no added fat ",792,29.8,7.7,2.72,0.0,0.0,0.0,56,63,18102,Analysed
+F006001,"Mutton, roasting piece, with bone, leg, untrimmed, raw",811,19.6,12.9,5.41,0.0,0.0,0.0,73,59,18102,Recipe
+F006002,"Mutton, roasting piece, with bone, leg, untrimmed, roasted, no added fat",1092,26.8,17.2,6.78,0.0,0.0,0.0,57,65,18102,Recipe
+F001920,"Buffalo, riverine, cube roll, raw",650,23.9,6.6,3.7,0.0,0.0,0.0,56,46,18202,Analysed
+F001921,"Buffalo, riverine, topside, raw",496,24.4,2.2,1.06,0.0,0.0,0.0,56,46,18202,Analysed
+F001922,"Buffalo, swamp, cube roll, raw",507,24.4,2.5,1.04,0.0,0.0,0.0,45,42,18202,Analysed
+F001923,"Buffalo, swamp, topside, raw",448,24.6,0.8,0.33,0.0,0.0,0.0,41,46,18202,Analysed
+F002205,"Camel, cube roll, raw",630,20.3,7.7,4.37,0.0,0.0,0.0,46,42,18202,Analysed
+F002206,"Camel, rump, raw",475,21.4,3.0,1.31,0.0,0.0,0.0,52,47,18202,Analysed
+F009789,"Camel, steak, as purchased, raw",514,20.8,4.3,2.2,0.0,0.0,0.0,53,48,18202,Analysed
+F009829,"Camel, steak, as purchased, fried, no added fat",790,32.0,6.7,3.39,0.0,0.0,0.0,69,74,18202,Recipe
+F004230,"Goat, all cuts, separable fat, raw ",1855,12.2,44.6,24.28,0.0,0.0,0.0,45,129,18202,Analysed
+F004229,"Goat, all cuts, separable fat, baked, no added fat",2556,10.0,64.5,32.7,0.0,0.0,0.0,40,75,18202,Analysed
+F004233,"Goat, forequarter, lean, raw ",432,21.6,1.8,0.75,0.0,0.0,0.0,74,72,18202,Analysed
+F004232,"Goat, forequarter, lean, baked, no added fat ",676,30.8,4.2,1.65,0.0,0.0,0.0,74,145,18202,Analysed
+F004235,"Goat, leg, lean, raw",456,22.2,2.1,1.02,0.0,0.0,0.0,64,77,18202,Analysed
+F004234,"Goat, leg, lean, baked, no added fat",695,33.8,3.2,1.46,0.0,0.0,0.0,60,116,18202,Analysed
+F004237,"Goat, loin, lean, raw",432,22.2,1.4,0.59,0.0,0.0,0.0,76,70,18202,Analysed
+F004236,"Goat, loin, lean, baked, no added fat",612,29.2,3.1,1.46,0.0,0.0,0.0,84,98,18202,Analysed
+F004240,"Goat, meat, all cuts, lean, raw",440,22.0,1.8,0.79,0.0,0.0,0.0,72,73,18202,Recipe
+F004238,"Goat, meat, all cuts, lean, baked, no added fat",661,31.3,3.5,1.52,0.0,0.0,0.0,73,120,18202,Recipe
+F004239,"Goat, meat, all cuts, lean, casseroled, no added fat",871,43.6,3.5,1.56,0.0,0.0,0.0,78,145,18202,Recipe
+F004243,"Goat, meat, all cuts, untrimmed, raw",566,21.2,5.6,2.88,0.0,0.0,0.0,69,78,18202,Recipe
+F004241,"Goat, meat, all cuts, untrimmed, baked, no added fat",847,29.2,9.5,4.58,0.0,0.0,0.0,70,115,18202,Recipe
+F004242,"Goat, meat, all cuts, untrimmed, casseroled, no added fat ",1011,37.8,10.0,5.15,0.0,0.0,0.0,68,140,18202,Recipe
+F007601,"Rabbit, farmed, whole, raw",472,23.2,2.1,0.77,0.0,0.0,0.0,53,67,18202,Analysed
+F007602,"Rabbit, flesh, casseroled, no added fat",712,29.3,5.7,2.09,0.2,0.2,0.0,56,92,18202,Analysed
+F009465,"Venison, leg medallion, lean, raw",457,23.5,1.5,0.65,0.0,0.0,0.0,49,61,18202,Analysed
+F009464,"Venison, leg medallion, lean, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",557,28.7,1.9,0.79,0.0,0.0,0.0,51,74,18202,Analysed
+F009467,"Venison, mince, premium, raw",465,21.0,2.9,1.57,0.0,0.0,0.0,71,66,18202,Analysed
+F009466,"Venison, mince, premium, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",644,29.8,3.7,1.98,0.0,0.0,0.0,101,94,18202,Analysed
+F006862,"Pork, belly, rind removed, raw",1286,18.6,26.2,9.51,0.0,0.0,0.0,58,60,18103,Analysed
+F006860,"Pork, belly, rind removed, baked, no added fat",1606,27.4,30.8,11.19,0.0,0.0,0.0,68,71,18103,Estimated
+F006880,"Pork, crackling, roasted, salted",2786,8.9,71.2,27.02,0.0,0.0,0.0,29,56,18103,Recipe
+F006883,"Pork, diced, untrimmed, raw",502,22.8,3.1,1.02,0.0,0.0,0.0,59,69,18103,Analysed
+F006881,"Pork, diced, untrimmed, fried, no added fat",647,31.3,3.1,1.02,0.0,0.0,0.0,90,82,18103,Analysed
+F007128,"Pork, strips, untrimmed, raw",466,22.4,2.3,0.75,0.0,0.0,0.0,46,50,18103,Analysed
+F007127,"Pork, strips, untrimmed, fried, no added fat",623,31.2,2.5,0.82,0.0,0.0,0.0,58,59,18103,Analysed
+F006906,"Pork, forequarter (chop, roast, neck), separable fat, raw",2042,9.6,50.8,19.51,0.0,0.0,0.0,47,92,18103,Analysed
+F006940,"Pork, forequarter, separable fat, BBQ'd, no added fat",2179,11.5,53.6,20.43,0.0,0.0,0.0,86,90,18103,Analysed
+F006922,"Pork, forequarter chop, lean, raw",476,19.5,3.9,1.42,0.0,0.0,0.0,73,62,18103,Analysed
+F006921,"Pork, forequarter chop, lean, BBQ'd, no added fat",680,26.3,6.3,2.41,0.0,0.0,0.0,73,83,18103,Analysed
+F006910,"Pork, forequarter chop, untrimmed, raw",785,17.5,13.2,5.0,0.0,0.0,0.0,68,68,18103,Recipe
+F006908,"Pork, forequarter chop, untrimmed, BBQ'd, no added fat",988,23.3,16.0,6.1,0.0,0.0,0.0,76,84,18103,Recipe
+F007016,"Pork, loin chop, separable fat, raw",2694,7.9,69.2,27.29,0.0,0.0,0.0,24,46,18103,Analysed
+F007015,"Pork, loin chop, separable fat, BBQ'd, no added fat",2765,8.8,70.7,27.88,0.0,0.0,0.0,33,41,18103,Analysed
+F007019,"Pork, loin chop, lean, raw",461,23.2,1.8,0.62,0.0,0.0,0.0,52,48,18103,Analysed
+F007017,"Pork, loin chop, lean, BBQ'd, no added fat",687,30.6,4.5,1.56,0.0,0.0,0.0,58,71,18103,Analysed
+F006993,"Pork, loin chop, untrimmed, raw",705,21.5,9.2,3.53,0.0,0.0,0.0,49,48,18103,Recipe
+F006991,"Pork, loin chop, untrimmed, BBQ'd, no added fat",930,28.0,12.2,4.64,0.0,0.0,0.0,55,67,18103,Recipe
+F007028,"Pork, loin cutlet, untrimmed, raw",843,21.0,13.1,4.6,0.0,0.0,0.0,42,46,18103,Recipe
+F007027,"Pork, loin cutlet, untrimmed, fried, no added fat",1240,30.9,19.3,6.77,0.0,0.0,0.0,61,68,18103,Recipe
+F007057,"Pork, mince, untrimmed, raw",748,20.9,10.6,4.0,0.0,0.0,0.0,58,54,18103,Analysed
+F007055,"Pork, mince, as purchased, fried, no added fat",929,25.9,13.2,4.98,0.0,0.0,0.0,59,57,18103,Analysed
+F006875,"Pork, butterfly steak, lean, raw",469,24.1,1.6,0.54,0.0,0.0,0.0,46,48,18103,Analysed
+F006874,"Pork, butterfly steak, lean, grilled, no added fat",656,32.5,2.8,1.07,0.0,0.0,0.0,46,130,18103,Analysed
+F006866,"Pork, butterfly steak, untrimmed, raw",643,22.7,7.0,2.43,0.0,0.0,0.0,44,47,18103,Recipe
+F006864,"Pork, butterfly steak, untrimmed, grilled, no added fat",825,30.6,8.2,3.21,0.0,0.0,0.0,45,123,18103,Recipe
+F007046,"Pork, medallion or loin steak, separable fat, raw",2642,6.3,68.5,24.09,0.0,0.0,0.0,22,38,18103,Analysed
+F007045,"Pork, medallion or loin steak, separable fat, fried, no added fat",2307,14.9,55.5,19.52,0.0,0.0,0.0,47,46,18103,Analysed
+F007049,"Pork, medallion or loin steak, lean, raw",469,24.1,1.6,0.54,0.0,0.0,0.0,46,48,18103,Analysed
+F007048,"Pork, medallion or loin steak, lean, fried, no added fat",631,29.5,3.5,1.19,0.0,0.0,0.0,52,63,18103,Analysed
+F007043,"Pork, medallion or loin steak, untrimmed, raw",615,22.9,6.1,2.12,0.0,0.0,0.0,44,47,18103,Recipe
+F007042,"Pork, medallion or loin steak, untrimmed, fried, no added fat",891,33.2,8.8,3.08,0.0,0.0,0.0,58,68,18103,Recipe
+F006965,"Pork, leg steak (rump), separable fat, raw",2603,8.6,66.4,23.86,0.0,0.0,0.0,23,38,18103,Analysed
+F006964,"Pork, leg steak (rump), separable fat, fried, no added fat",2191,12.0,53.7,19.29,0.0,0.0,0.0,36,32,18103,Analysed
+F007085,"Pork, rump steak, lean, raw",508,25.3,2.1,0.7,0.0,0.0,0.0,50,45,18103,Analysed
+F007084,"Pork, rump steak, lean, fried, no added fat",627,28.6,3.8,1.26,0.0,0.0,0.0,52,57,18103,Analysed
+F007082,"Pork, rump steak, untrimmed, raw",568,24.8,4.0,1.37,0.0,0.0,0.0,49,45,18103,Recipe
+F007081,"Pork, rump steak, untrimmed, fried, no added fat",836,36.5,5.8,2.01,0.0,0.0,0.0,65,66,18103,Recipe
+F006899,"Pork, fillet, lean, raw",433,23.1,1.1,0.38,0.0,0.0,0.0,42,47,18103,Analysed
+F006892,"Pork, fillet, fully-trimmed, baked, no added fat",566,28.5,2.2,0.76,0.0,0.0,0.0,44,56,18103,Analysed
+F006933,"Pork, forequarter shoulder roast, lean, raw",447,19.6,3.1,1.13,0.0,0.0,0.0,75,60,18103,Analysed
+F006932,"Pork, forequarter shoulder roast, lean, BBQ'd, no added fat",658,24.8,6.4,2.45,0.0,0.0,0.0,76,69,18103,Analysed
+F006929,"Pork, forequarter shoulder roast, untrimmed, raw",762,17.6,12.5,4.76,0.0,0.0,0.0,69,66,18103,Recipe
+F006927,"Pork, forequarter shoulder roast, untrimmed, BBQ'd, no added fat",901,22.6,14.0,5.32,0.0,0.0,0.0,78,72,18103,Recipe
+F006953,"Pork, leg roast, untrimmed, raw",685,21.6,8.6,3.05,0.0,0.0,0.0,48,69,18103,Recipe
+F006951,"Pork, leg roast, untrimmed, baked, no added fat",926,31.2,10.7,3.76,0.0,0.0,0.0,54,84,18103,Recipe
+F007035,"Pork, loin roast, separable fat, raw",2941,5.2,77.1,29.02,0.0,0.0,0.0,27,38,18103,Analysed
+F007034,"Pork, loin roast, separable fat, baked, no added fat",2629,8.8,67.0,25.22,0.0,0.0,0.0,40,33,18103,Analysed
+F007037,"Pork, loin roast, lean, raw",478,23.3,2.2,0.75,0.0,0.0,0.0,52,46,18103,Analysed
+F007036,"Pork, loin roast, lean, baked, no added fat",860,31.9,8.6,2.93,0.0,0.0,0.0,57,57,18103,Analysed
+F007030,"Pork, loin roast, untrimmed, raw",943,19.9,16.4,6.1,0.0,0.0,0.0,47,44,18103,Recipe
+F007029,"Pork, loin roast, untrimmed, baked, no added fat",1093,28.8,16.3,5.87,0.0,0.0,0.0,55,54,18103,Recipe
+F007074,"Pork, round mini roast, separable fat, raw",1842,11.3,44.6,16.02,0.0,0.0,0.0,38,76,18103,Analysed
+F007073,"Pork, round mini roast, separable fat, baked, no added fat",1961,16.3,45.5,16.35,0.0,0.0,0.0,54,65,18103,Analysed
+F007077,"Pork, round mini roast, lean, raw",444,23.7,1.1,0.35,0.0,0.0,0.0,50,68,18103,Analysed
+F007076,"Pork, round mini roast, lean, baked, no added fat",682,34.7,2.5,0.79,0.0,0.0,0.0,54,89,18103,Analysed
+F007092,"Pork, scotch roast, separable fat, raw",2124,10.7,52.5,22.16,0.0,0.0,0.0,30,48,18103,Analysed
+F007091,"Pork, scotch roast, separable fat, baked, no added fat",2076,12.2,50.5,21.32,0.0,0.0,0.0,41,46,18103,Analysed
+F007094,"Pork, scotch roast, lean, raw",631,20.6,7.6,2.68,0.0,0.0,0.0,49,50,18103,Analysed
+F007093,"Pork, scotch roast, lean, baked, no added fat",964,30.6,12.0,4.23,0.0,0.0,0.0,57,74,18103,Analysed
+F007089,"Pork, scotch roast, untrimmed, raw",893,18.9,15.4,6.09,0.0,0.0,0.0,46,50,18103,Recipe
+F007087,"Pork, scotch roast, untrimmed, baked, no added fat",1024,29.6,14.1,5.15,0.0,0.0,0.0,56,72,18103,Recipe
+F007117,"Pork, spare ribs, untrimmed, raw",1198,18.1,24.0,9.42,0.0,0.0,0.0,43,47,18103,Recipe
+F007113,"Pork, spare ribs, untrimmed, baked, no added fat",1663,27.4,32.4,12.68,0.0,0.0,0.0,54,70,18103,Recipe
+F007108,"Pork, spare ribs, marinated, baked, roasted, fried, grilled or BBQ'd, fat not further defined",1480,23.4,27.0,9.79,5.1,4.3,0.1,487,48,18103,Estimated
+F002769,"Chicken, separable fat, composite, raw",2392,5.1,62.3,18.96,0.0,0.0,0.0,22,78,18301,Analysed
+F002767,"Chicken, separable fat, composite, baked or roasted, no added fat",1891,9.8,46.6,14.71,0.0,0.0,0.0,51,130,18301,Analysed
+F002768,"Chicken, separable fat, composite, cooked, no added fat",2899,6.2,75.5,22.98,0.0,0.0,0.0,19,94,18301,Recipe
+F002773,"Chicken, skin, composite, raw",1515,12.7,35.1,10.75,0.0,0.0,0.0,43,100,18301,Analysed
+F002771,"Chicken, skin, composite, baked, no added fat",1818,22.3,38.9,11.84,0.0,0.0,0.0,78,180,18301,Analysed
+F002772,"Chicken, skin, composite, casseroled, no added fat",1742,18.0,38.8,11.44,0.0,0.0,0.0,51,170,18301,Analysed
+F002568,"Chicken, barbecued, with skin",806,27.5,8.9,2.47,0.0,0.0,1.1,430,160,18301,Analysed
+F002594,"Chicken, breast, lean flesh, raw",412,22.5,0.8,0.25,0.0,0.0,0.0,48,68,18301,Analysed
+F002590,"Chicken, breast, lean flesh, baked, no added fat",637,29.0,3.9,1.25,0.0,0.0,0.0,46,84,18301,Analysed
+F002593,"Chicken, breast, lean flesh, grilled, no added fat",598,29.8,2.5,0.82,0.0,0.0,0.0,43,98,18301,Analysed
+F002592,"Chicken, breast, lean flesh, fried, no added fat",663,34.5,1.8,0.55,0.7,0.7,0.0,55,86,18301,Analysed
+F002591,"Chicken, breast, lean flesh, casseroled, no added fat",596,27.0,3.7,1.2,0.0,0.0,0.0,41,69,18301,Analysed
+F002597,"Chicken, breast, lean flesh, skin & fat, raw",666,20.2,8.7,2.66,0.0,0.0,0.0,46,72,18301,Recipe
+F002595,"Chicken, breast, lean flesh, skin & fat, baked, no added fat",808,27.8,9.1,2.82,0.0,0.0,0.0,48,93,18301,Recipe
+F002647,"Chicken, drumstick, lean flesh, raw",492,18.5,4.8,1.4,0.0,0.0,0.0,71,84,18301,Analysed
+F002645,"Chicken, drumstick, lean flesh, baked, no added fat",830,29.9,8.5,2.54,0.4,0.4,0.0,120,160,18301,Analysed
+F002646,"Chicken, drumstick, lean flesh, casseroled, no added fat",730,28.6,6.6,2.15,0.0,0.0,0.0,74,130,18301,Analysed
+F002650,"Chicken, drumstick, lean flesh, skin & fat, raw",645,17.6,9.3,2.8,0.0,0.0,0.0,67,86,18301,Recipe
+F002648,"Chicken, drumstick, lean flesh, skin & fat, baked, no added fat",993,28.5,13.6,4.09,0.3,0.3,0.0,113,162,18301,Recipe
+F002649,"Chicken, drumstick, lean flesh, skin & fat, casseroled, no added fat",889,26.9,11.6,3.62,0.0,0.0,0.0,70,134,18301,Recipe
+F002739,"Chicken, mince, raw",404,21.4,1.1,0.31,0.0,0.0,0.0,49,82,18301,Analysed
+F009831,"Chicken, mince, fried, no added fat",532,28.1,1.4,0.41,0.0,0.0,0.0,52,108,18301,Recipe
+F002806,"Chicken, thigh, lean flesh, raw",436,19.1,3.0,0.86,0.0,0.0,0.0,64,88,18301,Analysed
+F002804,"Chicken, thigh, lean flesh, baked, no added fat",733,24.2,8.7,2.69,0.0,0.0,0.0,76,120,18301,Analysed
+F002805,"Chicken, thigh, lean flesh, casseroled, no added fat",810,26.3,9.8,3.05,0.0,0.0,0.0,62,100,18301,Analysed
+F009806,"Chicken, thigh, lean flesh, fried, no added fat",662,27.6,5.2,1.7,0.0,0.0,0.0,84,150,18301,Analysed
+F002809,"Chicken, thigh, lean flesh, skin & fat, raw",898,16.0,16.9,5.12,0.0,0.0,0.0,54,88,18301,Recipe
+F002807,"Chicken, thigh, lean flesh, skin & fat, baked, no added fat",987,23.1,16.1,4.93,0.0,0.0,0.0,74,127,18301,Recipe
+F002808,"Chicken, thigh, lean flesh, skin & fat, casseroled, no added fat",1044,24.1,17.1,5.2,0.0,0.0,0.0,58,110,18301,Recipe
+F002849,"Chicken, wing, lean flesh, raw",470,18.7,4.1,1.24,0.0,0.0,0.0,66,79,18301,Analysed
+F002847,"Chicken, wing, lean flesh, baked, no added fat",810,30.9,7.7,2.35,0.0,0.0,0.0,84,160,18301,Analysed
+F002848,"Chicken, wing, lean flesh, casseroled, no added fat",800,27.9,8.8,2.74,0.0,0.0,0.0,70,130,18301,Analysed
+F002852,"Chicken, wing, lean flesh, skin & fat, raw",917,16.1,17.4,5.32,0.0,0.0,0.0,56,87,18301,Recipe
+F002850,"Chicken, wing, lean flesh, skin & fat, baked, no added fat",1116,28.2,17.2,5.24,0.0,0.0,0.0,81,164,18301,Recipe
+F002851,"Chicken, wing, lean flesh, skin & fat, casseroled, no added fat",1085,24.9,17.9,5.39,0.0,0.0,0.0,64,140,18301,Recipe
+F002755,"Chicken, nugget, purchased frozen, baked, no added fat",1124,14.1,15.2,1.89,17.8,0.8,1.6,610,41,18906,Analysed
+F002752,"Chicken, nugget, purchased from independent takeaway & fast food chain, fried, undefined oil",1103,13.1,15.8,5.63,16.8,0.0,1.1,740,41,18906,Imputed
+F002751,"Chicken, nugget, purchased from fast food chain, grilled",818,14.8,5.9,1.19,19.9,0.9,1.3,434,41,18906,Imputed
+F002559,"Chicken piece, flesh, skin & fat, coated, fast food outlet, fried",1097,23.2,14.4,2.54,9.5,0.0,1.0,670,77,18906,Analysed
+F009790,"Chicken, schnitzel, baked without fat",868,16.5,9.6,1.3,13.1,2.1,1.7,529,39,18905,Analysed
+F009307,"Turkey, breast, lean flesh, raw",490,21.6,3.3,0.89,0.0,0.0,0.0,240,45,18302,Analysed
+F009306,"Turkey, breast, lean flesh, baked, no added fat",648,29.4,4.0,1.08,0.0,0.0,0.0,210,65,18302,Analysed
+F009309,"Turkey, breast, lean flesh, skin & fat, raw",663,20.4,8.5,2.39,0.0,0.0,0.0,217,50,18302,Analysed
+F009308,"Turkey, breast, lean flesh, skin & fat, baked, no added fat",809,27.7,9.2,2.56,0.0,0.0,0.0,199,72,18302,Analysed
+F009320,"Turkey, hindquarter, lean flesh, raw",510,18.4,5.3,1.82,0.0,0.0,0.0,260,58,18302,Analysed
+F009319,"Turkey, hindquarter, lean flesh, baked, no added fat",714,26.8,7.0,2.41,0.0,0.0,0.0,170,88,18302,Analysed
+F009322,"Turkey, hindquarter, lean flesh, skin & fat, raw",782,18.6,12.6,4.3,0.0,0.0,0.0,237,66,18302,Analysed
+F009321,"Turkey, hindquarter, lean flesh, skin & fat, baked, no added fat",911,25.6,12.9,4.4,0.0,0.0,0.0,165,90,18302,Analysed
+F003642,"Duck, skin & fat, raw",2352,9.5,59.2,18.12,0.0,0.0,0.0,34,73,18302,Analysed
+F003641,"Duck, skin & fat, baked, no added fat",2016,13.4,48.3,14.79,0.0,0.0,0.0,60,100,18302,Analysed
+F009805,"Duck, breast, lean flesh, raw",383,21.2,0.6,0.19,0.0,0.0,0.0,60,130,18302,Analysed
+F009819,"Duck, breast, lean, fried, no added fat",504,28.0,0.8,0.25,0.0,0.0,0.0,63,171,18302,Recipe
+F003632,"Duck, lean flesh, raw",506,17.8,5.5,1.71,0.0,0.0,0.0,91,110,18302,Analysed
+F003631,"Duck, lean flesh, baked, no added fat",511,28.3,0.8,0.25,0.0,0.0,0.0,64,173,18302,Recipe
+F003634,"Duck, lean flesh, skin & fat, raw",1585,13.0,36.9,11.31,0.0,0.0,0.0,58,88,18302,Recipe
+F003633,"Duck, lean flesh, skin & fat, baked, no added fat",1750,17.3,39.4,10.77,0.0,0.0,0.0,62,94,18302,Estimated
+F007570,"Quail, lean flesh & skin, raw",722,18.5,11.0,3.3,0.0,0.0,0.0,45,99,18303,Analysed
+F007569,"Quail, lean flesh & skin, baked, no added fat",826,27.7,9.6,2.88,0.0,0.0,0.0,58,130,18303,Analysed
+F003776,"Emu, fan fillet, raw",486,24.7,1.8,0.64,0.0,0.0,0.0,43,50,18303,Analysed
+F003779,"Emu, steak, as purchased, raw",490,23.4,2.5,0.73,0.0,0.0,0.0,50,61,18303,Analysed
+F003778,"Emu, steak, as purchased, fried, no added fat",644,30.8,3.3,0.96,0.0,0.0,0.0,53,80,18303,Recipe
+F004787,"Kangaroo, loin fillet, raw",397,21.4,0.9,0.26,0.0,0.0,0.0,40,65,18201,Analysed
+F004786,"Kangaroo, loin fillet, grilled, no added fat",556,30.1,1.2,0.38,0.0,0.0,0.0,44,71,18201,Analysed
+F004790,"Kangaroo, rump, raw",373,20.3,0.8,0.22,0.0,0.0,0.0,47,57,18201,Analysed
+F004789,"Kangaroo, rump, baked, no added fat",669,33.9,2.5,0.93,0.0,0.0,0.0,51,75,18201,Analysed
+F009791,"Kangaroo, steak, as purchased, raw",426,22.5,1.0,0.3,0.4,0.4,0.0,40,73,18201,Analysed
+F009815,"Kangaroo, steak, as purchased, fried, no added fat",655,34.6,1.5,0.46,0.6,0.6,0.0,52,112,18201,Recipe
+F004793,"Kangaroo, tail, raw",381,20.0,1.1,0.29,0.0,0.0,0.0,140,120,18201,Analysed
+F004792,"Kangaroo, tail, cooked, no added fat",464,24.4,1.3,0.36,0.0,0.0,0.0,145,146,18201,Recipe
+F006282,"Ostrich, fan fillet, raw",424,23.4,0.7,0.22,0.0,0.0,0.0,53,54,18303,Analysed
+F006283,"Ostrich, moon steak, raw",455,23.7,1.4,0.46,0.0,0.0,0.0,52,53,18303,Analysed
+F006698,"Pigeon (squab), whole, raw",1219,16.2,25.5,6.84,0.0,0.0,0.0,68,84,18303,Analysed
+F010381,"Pigeon (squab), meat, cooked",1681,22.3,35.2,9.44,0.0,0.0,0.0,75,116,18303,Recipe
+F003299,"Crocodile, back leg, raw",455,22.0,2.2,0.64,0.0,0.0,0.0,70,68,33101,Analysed
+F003301,"Crocodile, tail fillet, raw",442,22.5,1.6,0.47,0.0,0.0,0.0,51,72,33101,Analysed
+F009793,"Crocodile, steak, as purchased, raw",406,20.6,1.5,0.38,0.0,0.0,0.0,53,78,33101,Analysed
+F009817,"Crocodile, steak, as purchased, fried, no added fat",677,34.4,2.5,0.64,0.0,0.0,0.0,88,130,33101,Recipe
+F002709,"Chicken, liver, raw",466,16.9,4.8,1.56,0.0,0.0,0.0,66,345,18401,Analysed
+F002708,"Chicken, liver, fried, added butter",746,20.2,10.9,5.41,0.0,0.0,0.0,115,420,18401,Recipe
+F005021,"Lamb, liver, grilled, no added fat",788,21.5,10.2,3.02,2.6,0.0,0.0,73,585,18401,Analysed
+F000228,"Bacon, middle rasher, untrimmed, raw",1310,15.4,28.2,10.95,0.2,0.2,0.0,1274,60,18601,Analysed
+F000227,"Bacon, middle rasher, untrimmed, baked, roasted, fried, grilled or BBQ'd, no added fat",1747,20.6,37.6,14.6,0.3,0.3,0.0,1528,79,18601,Recipe
+F000224,"Bacon, middle rasher, separable lean, fried, no added fat",858,31.2,8.5,3.14,0.8,0.8,0.0,2200,89,18601,Analysed
+F000223,"Bacon, middle rasher, separable fat, fried, no added fat",3204,11.6,81.1,32.07,0.4,0.4,0.0,1000,93,18601,Analysed
+F000231,"Bacon, shortcut, as purchased without rind, fried, no added fat",1046,30.4,13.9,5.25,0.9,0.9,0.0,2000,57,18601,Analysed
+F004299,"Ham, leg, lean",467,17.0,2.5,0.85,2.0,0.8,1.8,1250,70,18602,Analysed
+F007459,Prosciutto,1224,30.8,18.8,6.68,0.3,0.3,0.0,1700,180,18602,Analysed
+F004025,"Frankfurt, cooked",942,14.3,17.0,6.39,3.4,0.2,1.8,770,58,18502,Analysed
+F008112,"Sausage, beef, raw",987,14.5,18.7,8.67,2.9,0.4,0.0,740,51,18501,Analysed
+F008106,"Sausage, beef, fried, no added fat",1031,16.4,18.4,8.66,4.0,0.4,0.4,788,56,18501,Analysed
+F008107,"Sausage, beef, grilled, no added fat",911,17.2,14.9,6.99,3.8,0.4,0.2,795,62,18501,Analysed
+F008119,"Sausage, chicken, plain, fried, no added fat",841,18.2,12.0,3.67,4.9,0.8,0.6,736,90,18501,Analysed
+F008116,"Sausage, chicken, flavoured, fried, no added fat",841,18.2,12.0,3.67,4.9,0.8,0.6,844,90,18501,Estimated
+F008137,"Sausage, lamb, plain, fried, no added fat",946,15.6,16.1,7.43,4.9,1.3,0.4,1050,56,18501,Analysed
+F008136,"Sausage, lamb, flavoured, fried, no added fat",946,15.6,16.1,7.43,4.9,1.3,0.4,770,56,18501,Analysed
+F008143,"Sausage, pork, fried, no added fat",1083,16.5,19.4,7.87,4.5,0.7,1.4,763,60,18501,Analysed
+F008126,"Sausage, chorizo, uncooked",1183,20.1,22.1,8.0,1.2,0.8,0.5,1100,140,18603,Analysed
+F008125,"Sausage, chorizo, fried, no added fat",1245,21.2,23.3,8.42,1.3,0.8,0.5,868,147,18603,Recipe
+F007814,"Salami, danish",1858,19.6,40.2,13.75,1.2,0.8,0.0,1485,108,18603,Analysed
+F007815,"Salami, hungarian",1783,21.6,37.4,12.08,0.9,0.0,0.0,1730,96,18603,Analysed
+F007816,"Salami, mettwurst",1791,21.9,37.5,12.47,0.8,0.5,0.0,1535,90,18603,Analysed
+F007817,"Salami, milano",1781,21.7,36.9,11.57,2.2,1.0,0.0,1495,102,18603,Analysed
+F007819,"Salami, pepperoni",1774,23.5,36.1,13.38,1.6,0.8,0.0,1400,114,18603,Analysed
+F007818,"Salami, all varieties, raw",1445,21.9,28.3,9.22,0.4,0.0,0.5,1500,91,18603,Analysed
+F002756,"Chicken, processed luncheon meat, low or reduced fat",483,20.0,1.2,0.39,4.4,0.2,0.2,760,82,18605,Analysed
+F000544,"Beef, corned, canned",957,21.5,15.7,7.39,0.3,0.3,0.7,750,150,18606,Analysed
+F001322,"Braised steak & onions, canned",264,7.2,1.6,0.72,4.5,1.0,0.8,380,25,18606,Analysed
+F006675,"Pie, steak & kidney, canned",693,10.0,7.7,3.86,13.6,0.6,0.9,230,110,13405,Analysed
+F009450,"Sausages & vegetables, canned",283,4.0,2.1,0.86,7.8,2.2,0.9,320,20,18606,Analysed
+F008740,"Spam, canned",1238,14.2,26.1,8.6,1.9,1.2,0.0,920,97,18606,Analysed
+F009452,"Steak & vegetables, canned",258,4.4,1.9,0.91,6.2,1.8,1.2,320,15,18606,Analysed
+F002983,"Coconut, fresh, mature fruit, flesh",1396,3.8,32.8,28.95,3.3,2.9,8.1,5,0,22203,Analysed
+F002985,"Coconut, fresh, young or immature, flesh",353,1.6,5.6,4.94,7.0,4.0,0.5,6,0,22203,Analysed
+F002984,"Coconut, fresh, mature, water or juice",87,0.5,0.1,0.09,4.7,4.7,0.0,17,0,22203,Analysed
+F002986,"Coconut, fresh, young or immature, water or juice",109,0.2,0.0,0.0,6.6,6.6,0.0,5,0,22203,Analysed
+F009794,"Water, coconut, commercial",54,0.2,0.0,0.0,3.2,3.2,0.0,36,0,22203,Analysed
+F002987,"Coconut, grated & desiccated",2777,6.9,65.4,57.72,7.3,6.6,15.4,15,0,22203,Analysed
+F002982,"Coconut, cream, regular fat",908,1.6,23.2,18.82,1.4,1.4,0.0,16,0,22203,Analysed
+F002991,"Coconut, milk, canned, regular fat",620,1.4,15.4,12.49,1.7,1.7,0.0,26,0,22203,Analysed
+F002990,"Coconut, milk, canned, reduced fat",288,0.6,7.1,6.39,0.9,0.9,0.0,15,0,22203,Analysed
+F006081,"Nut, almond, with skin, raw, unsalted",2386,19.7,50.5,3.81,5.4,5.2,11.0,0,0,22204,Analysed
+F006082,"Nut, almond, with skin, roasted, unsalted",2462,19.7,52.5,4.02,5.4,5.2,11.0,0,0,22204,Recipe
+F006077,"Nut, almond meal",2386,19.7,50.5,3.81,5.4,5.2,11.0,0,0,22204,Imputed
+F006087,"Nut, brazil, raw or blanched, unsalted",2886,14.4,68.5,14.8,2.4,2.1,8.5,2,0,22204,Analysed
+F006088,"Nut, cashew, raw, unsalted",2540,17.0,49.2,8.37,22.9,5.5,5.9,11,0,22204,Analysed
+F006092,"Nut, cashew, roasted, unsalted",2530,17.0,47.7,8.16,26.8,6.5,3.4,7,0,22204,Analysed
+F006090,"Nut, cashew, roasted, salted",2554,17.0,48.5,9.0,26.7,6.4,3.0,270,0,22204,Analysed
+F006095,"Nut, chestnut, raw, unsalted",727,3.4,0.2,0.04,32.1,3.3,14.9,1,0,22204,Analysed
+F006096,"Nut, chestnut, roasted, unsalted",765,3.4,1.2,0.22,35.7,7.4,8.0,0,0,22204,Analysed
+F006098,"Nut, hazelnut, raw, unsalted",2689,14.8,61.4,2.7,5.1,4.4,10.4,3,0,22204,Analysed
+F006099,"Nut, macadamia, raw, unsalted",3086,6.5,76.7,11.8,4.6,4.6,7.9,1,0,22204,Analysed
+F006107,"Nut, peanut, with skin, raw, unsalted",2376,24.7,47.1,8.19,8.9,5.1,8.2,1,0,22201,Analysed
+F006108,"Nut, peanut, with skin, roasted, with oil, salted",2635,24.4,51.7,8.98,14.4,4.7,8.3,380,0,22201,Analysed
+F006110,"Nut, peanut, without skin, roasted, with oil, unsalted",2667,25.1,52.8,9.18,14.1,4.4,6.2,1,0,22201,Imputed
+F006109,"Nut, peanut, without skin, roasted, with oil, salted",2667,25.1,52.8,9.18,14.1,4.4,6.2,335,0,22201,Analysed
+F006111,"Nut, pecan, raw, unsalted",2973,9.8,71.9,4.54,4.9,4.3,8.4,3,0,22204,Analysed
+F006112,"Nut, pine, raw, unsalted",2925,13.0,70.0,4.22,4.5,3.4,5.1,3,0,22204,Analysed
+F006113,"Nut, pistachio, raw, unsalted",2283,17.0,48.6,5.67,7.8,7.1,7.7,0,0,22204,Analysed
+F006116,"Nut, walnut, raw, unsalted",2904,14.4,69.2,4.43,3.0,2.7,6.4,3,0,22204,Analysed
+F008209,"Seed, chia, dried",1825,23.8,29.8,2.54,3.1,0.7,33.2,0,0,22101,Analysed
+F009977,"Seed, hemp, dried",2452,29.8,50.6,4.5,2.5,2.3,4.2,0,0,22101,Borrowed
+F008210,"Seed, linseed or flaxseed",1883,21.6,32.6,3.33,2.8,1.5,32.9,60,0,22101,Analysed
+F008211,"Seed, poppy",2143,18.0,41.6,4.59,8.6,3.0,19.5,26,0,22101,Borrowed
+F008212,"Seed, pumpkin, hulled & dried",2249,30.2,45.0,7.31,2.1,1.3,4.6,1,0,22101,Analysed
+F008215,"Seed, sunflower",2362,24.7,48.3,4.39,3.1,2.1,13.0,0,0,22101,Analysed
+F008214,"Seed, sesame, unsalted",2620,22.2,55.6,6.8,6.2,0.6,10.1,24,0,22101,Analysed
+F009533,"Wattle seed (acacia), ground",1183,20.3,6.1,0.84,10.5,0.0,54.2,102,0,22101,Analysed
+F010328,"Flour, hemp",1228,22.3,11.1,1.21,2.7,2.5,49.4,7,0,22102,Borrowed
+F009076,"Tahini, sesame seed pulp",2717,20.4,60.7,7.54,1.0,0.7,13.5,79,0,22102,Analysed
+F000386,"Barramundi, aquacultured, fillet, raw",523,19.2,5.3,1.19,0.0,0.0,0.0,56,86,15101,Analysed
+F000385,"Barramundi, aquacultured, fillet, grilled, no added fat",717,26.4,7.3,1.64,0.0,0.0,0.0,76,118,15101,Recipe
+F000387,"Barramundi, aquacultured, fillet, steamed with no added fat",623,22.9,6.3,1.42,0.0,0.0,0.0,56,102,15101,Recipe
+F000402,"Bassa (basa), fillet, raw",332,15.7,1.8,0.5,0.0,0.0,0.0,84,74,15101,Analysed
+F000401,"Bassa (basa), fillet, baked, no added fat",455,21.5,2.4,0.69,0.0,0.0,0.0,115,101,15101,Recipe
+F000403,"Bassa (basa), fillet, steamed, no added fat",396,18.7,2.1,0.6,0.0,0.0,0.0,85,88,15101,Recipe
+F001277,"Blue grenadier (hoki), fillet, raw",350,18.0,1.2,0.24,0.0,0.0,0.0,63,38,15101,Borrowed
+F001276,"Blue grenadier (hoki), fillet, baked, no added fat",480,24.6,1.6,0.33,0.0,0.0,0.0,86,52,15101,Recipe
+F001278,"Blue grenadier (hoki), fillet, steamed, no added fat",417,21.4,1.4,0.29,0.0,0.0,0.0,64,45,15101,Recipe
+F001884,"Bream, fillet, raw",521,19.6,5.1,1.76,0.0,0.0,0.0,84,74,15101,Analysed
+F001881,"Bream, fillet, baked, no added fat",714,26.8,7.0,2.41,0.0,0.0,0.0,115,101,15101,Recipe
+F001885,"Bream, fillet, steamed, no added fat",581,22.4,5.4,1.7,0.0,0.0,0.0,82,85,15101,Analysed
+F003973,"Flathead, fillet, raw",395,21.1,1.0,0.28,0.0,0.0,0.0,97,57,15101,Analysed
+F003970,"Flathead, fillet, baked, no added fat",541,28.8,1.4,0.38,0.0,0.0,0.0,133,78,15101,Recipe
+F003974,"Flathead, fillet, steamed, no added fat",487,26.1,1.2,0.34,0.0,0.0,0.0,91,78,15101,Analysed
+F004202,"Gemfish, fillet, raw",335,14.0,2.6,0.72,0.1,0.1,0.0,40,39,15101,Analysed
+F004201,"Gemfish, fillet, baked, no added fat",460,19.2,3.6,0.99,0.1,0.1,0.0,54,53,15101,Recipe
+F004203,"Gemfish, fillet, steamed, no added fat",569,26.4,3.1,0.87,0.3,0.3,0.0,72,55,15101,Analysed
+F004811,"Kingfish, yellowtail, aquacultured, fillet, with skin, raw",858,22.9,12.7,3.06,0.0,0.0,0.0,36,70,15101,Analysed
+F004810,"Kingfish, yellowtail, aquacultured, fillet, with skin, grilled, no added fat",1175,31.3,17.4,4.19,0.0,0.0,0.0,49,95,15101,Recipe
+F004812,"Kingfish, yellowtail, aquacultured, fillet, with skin, steamed, no added fat",1021,27.2,15.1,3.64,0.0,0.0,0.0,36,83,15101,Recipe
+F005268,"Mackerel, raw",561,19.3,6.3,2.03,0.0,0.0,0.0,59,76,15101,Borrowed
+F005267,"Mackerel, grilled, no added fat",768,26.4,8.6,2.78,0.0,0.0,0.0,81,104,15101,Recipe
+F005270,"Mackerel, steamed, no added fat",668,23.0,7.5,2.42,0.0,0.0,0.0,60,90,15101,Recipe
+F005659,"Milkfish, aquacultured, fillet, raw",795,23.4,10.7,3.79,0.0,0.0,0.0,84,74,15101,Analysed
+F005658,"Milkfish, aquacultured, fillet, grilled, no added fat",1089,32.0,14.7,5.19,0.0,0.0,0.0,115,101,15101,Recipe
+F005660,"Milkfish, aquacultured, fillet, steamed, no added fat",946,27.8,12.8,4.51,0.0,0.0,0.0,85,88,15101,Recipe
+F005824,"Morwong, fillet, raw",544,19.4,5.8,1.99,0.0,0.0,0.0,89,63,15101,Analysed
+F005823,"Morwong, fillet, grilled, no added fat",745,26.5,7.9,2.72,0.0,0.0,0.0,122,86,15101,Recipe
+F005825,"Morwong, fillet, steamed, no added fat",528,23.0,3.7,1.37,0.0,0.0,0.0,86,70,15101,Analysed
+F005922,"Mullet, yelloweye, fillet, raw",549,19.2,6.0,2.67,0.0,0.0,0.0,131,95,15101,Analysed
+F005921,"Mullet, yelloweye, fillet, baked, no added fat",752,26.4,8.2,3.65,0.0,0.0,0.0,179,130,15101,Recipe
+F005923,"Mullet, yelloweye, fillet, steamed, no added fat",559,22.0,5.0,2.0,0.0,0.0,0.0,144,91,15101,Analysed
+F005930,"Mulloway, fillet, raw",435,20.6,2.3,0.78,0.0,0.0,0.0,54,63,15101,Analysed
+F005926,"Mulloway, fillet baked, no added fat",595,28.2,3.2,1.07,0.0,0.0,0.0,74,86,15101,Recipe
+F005932,"Mulloway, fillet, steamed, no added fat",540,23.2,3.9,1.36,0.0,0.0,0.0,63,83,15101,Analysed
+F007827,"Salmon, Atlantic, fillet, raw",965,20.5,16.7,3.77,0.0,0.0,0.0,32,63,15101,Analysed
+F007826,"Salmon, Atlantic, fillet, grilled, no added fat",1078,22.9,18.6,4.21,0.0,0.0,0.0,36,71,15101,Recipe
+F007828,"Salmon, Atlantic, fillet, steamed, no added fat",1135,24.1,19.6,4.44,0.0,0.0,0.0,32,74,15101,Recipe
+F007849,"Salmon, Pacific King, fillet, skinless, raw",1149,18.1,22.8,5.65,0.0,0.0,0.0,30,63,15101,Analysed
+F007848,"Salmon, Pacific King, fillet, skinless, grilled, no added fat",1284,20.2,25.4,6.32,0.0,0.0,0.0,33,70,15101,Recipe
+F007850,"Salmon, Pacific King, fillet, steamed, no added fat",1352,21.3,26.8,6.65,0.0,0.0,0.0,30,74,15101,Recipe
+F007973,"Sardine, Australian, whole, raw",442,19.7,2.9,1.17,0.0,0.0,0.0,665,129,15101,Analysed
+F007972,"Sardine, Australian, whole, fried, no added fat",444,22.0,1.9,0.59,0.0,0.0,0.0,794,162,15101,Recipe
+F008775,"Sprat, blue, wild caught, flesh, skin & bones, raw",378,18.7,1.6,0.5,0.0,0.0,0.0,675,138,15101,Analysed
+F008774,"Sprat, blue, wild caught, flesh, skin & bones, fried, no added fat",444,22.0,1.9,0.59,0.0,0.0,0.0,794,162,15101,Recipe
+F008237,"Shark, fillet, without skin, raw",434,24.6,0.4,0.1,0.0,0.0,0.0,180,61,15101,Analysed
+F008236,"Shark, fillet, without skin, baked, no added fat",595,33.8,0.6,0.13,0.0,0.0,0.0,246,84,15101,Recipe
+F008238,"Shark, fillet, without skin, steamed, no added fat",488,27.7,0.5,0.11,0.0,0.0,0.0,162,69,15101,Recipe
+F008233,"Shark, battered, deep-fried, takeaway outlet",1008,21.1,12.8,1.69,9.9,0.2,0.9,300,31,15502,Analysed
+F008263,"Silver perch, aquacultured, raw",924,19.5,16.0,4.27,0.0,0.0,0.0,70,74,15101,Analysed
+F008258,"Silver perch, aquacultured, baked, no added fat",1266,26.7,22.0,5.85,0.0,0.0,0.0,96,101,15101,Recipe
+F008264,"Silver perch, aquacultured, steamed, no added fat",1100,23.2,19.1,5.09,0.0,0.0,0.0,71,88,15101,Recipe
+F008359,"Snapper, fillet, raw",404,20.3,1.6,0.46,0.0,0.0,0.0,85,61,15101,Analysed
+F008358,"Snapper, fillet, baked, no added fat",554,27.8,2.2,0.64,0.0,0.0,0.0,116,84,15101,Recipe
+F008360,"Snapper, fillet, steamed, no added fat",554,27.8,2.2,0.64,0.0,0.0,0.0,93,84,15101,Recipe
+F009163,"Tilapia, fillet, raw",477,18.5,4.4,1.37,0.0,0.0,0.0,84,74,15101,Analysed
+F009161,"Tilapia, fillet, baked, no added fat",654,25.3,6.0,1.88,0.0,0.0,0.0,115,101,15101,Recipe
+F009164,"Tilapia, fillet, steamed, no added fat",568,22.0,5.2,1.63,0.0,0.0,0.0,85,88,15101,Recipe
+F009268,"Trout, ocean, aquacultured, fillet, without skin, raw",1205,17.4,24.6,6.24,0.0,0.0,0.0,247,109,15101,Analysed
+F009267,"Trout, ocean, aquacultured, fillet, without skin, baked, no added fat",1651,23.8,33.7,8.55,0.0,0.0,0.0,338,149,15101,Recipe
+F009269,"Trout, ocean, aquacultured, fillet, without skin, steamed, no added fat",1435,20.7,29.3,7.43,0.0,0.0,0.0,250,130,15101,Recipe
+F009271,"Trout, rainbow, aquacultured, raw",645,19.6,8.4,2.51,0.0,0.0,0.0,70,63,15101,Analysed
+F009270,"Trout, rainbow, aquacultured, baked, no added fat",883,26.8,11.6,3.44,0.0,0.0,0.0,96,87,15101,Recipe
+F009273,"Trout, rainbow, aquacultured, steamed, no added fat",767,23.3,10.0,2.99,0.0,0.0,0.0,71,75,15101,Recipe
+F009303,"Tuna, yellowfin, fillet, raw",435,23.4,1.0,0.24,0.0,0.0,0.0,37,45,15101,Borrowed
+F009302,"Tuna, yellowfin, fillet, baked, no added fat",596,32.0,1.4,0.33,0.0,0.0,0.0,51,62,15101,Recipe
+F009304,"Tuna, yellowfin, fillet, steamed, no added fat",518,27.8,1.2,0.28,0.0,0.0,0.0,37,54,15101,Recipe
+F009560,"Whiting, King George, fillet, raw",362,19.8,0.7,0.18,0.0,0.0,0.0,70,95,15101,Analysed
+F009557,"Whiting, King George, fillet, baked, no added fat",517,28.2,1.0,0.26,0.0,0.0,0.0,100,136,15101,Recipe
+F009561,"Whiting, King George, fillet, steamed, no added fat",437,23.3,1.1,0.28,0.0,0.0,0.0,69,104,15101,Analysed
+F003920,"Fish, eel, raw",745,18.4,11.7,2.36,0.0,0.0,0.0,51,126,15302,Borrowed
+F003897,"Fish finger, crumbed, purchased frozen, raw",924,12.1,11.6,1.56,16.6,1.5,1.1,300,28,15502,Analysed
+F003896,"Fish finger, crumbed, purchased frozen, grilled, no added fat",1050,13.8,13.2,1.78,18.9,1.7,1.2,341,32,15502,Recipe
+F003950,"Fish, white flesh, battered, packaged frozen, baked, no added fat",820,12.2,7.0,0.77,20.6,1.6,0.5,383,27,15502,Analysed
+F003954,"Fish, white flesh, crumbed, packaged frozen, baked, no added fat",932,13.6,10.0,1.0,18.8,0.8,1.5,310,23,15502,Analysed
+F000002,"Abalone, black lip, aquacultured, raw",332,16.2,0.8,0.16,1.6,0.4,0.0,390,136,15202,Analysed
+F000003,"Abalone, black lip, wild, raw",380,19.4,0.6,0.14,1.6,0.4,0.0,268,152,15202,Analysed
+F000005,"Abalone, green lip, aquacultured, raw",345,17.1,0.8,0.17,1.6,0.4,0.0,792,139,15202,Analysed
+F000006,"Abalone, green lip, wild, raw",363,18.7,0.5,0.13,1.6,0.4,0.0,255,174,15202,Analysed
+F000004,"Abalone, brown lip, wild, raw",352,17.8,0.6,0.15,1.6,0.4,0.0,280,123,15202,Analysed
+F003243,"Crab, flesh, purchased steamed or boiled",370,20.2,0.7,0.14,0.0,0.0,0.0,420,97,15201,Analysed
+F005228,"Lobster, southern rock, wild, flesh, raw",370,20.2,0.7,0.12,0.0,0.0,0.0,283,236,15201,Analysed
+F005227,"Lobster or crayfish, flesh, purchased steamed, poached or boiled, no added fat",411,22.5,0.8,0.13,0.0,0.0,0.0,283,262,15201,Recipe
+F005968,"Mussel, blue, steamed",438,16.0,2.3,0.37,4.7,0.0,0.0,353,94,15202,Analysed
+F006150,"Octopus, raw",292,14.9,1.0,0.22,0.0,0.0,0.0,230,48,15202,Borrowed
+F006148,"Octopus, boiled, no added fat",324,16.6,1.2,0.25,0.0,0.0,0.0,204,53,15202,Recipe
+F006288,"Oyster, native, aquacultured, raw",198,7.3,1.7,0.41,0.6,0.0,0.0,585,76,15202,Analysed
+F006289,"Oyster, Pacific, aquacultured, raw",278,10.8,2.2,0.48,0.6,0.0,0.0,541,61,15202,Analysed
+F006291,"Oyster, Sydney rock, aquacultured, raw",293,10.6,2.8,0.6,0.6,0.0,0.0,491,76,15202,Analysed
+F006285,"Oyster, aquacultured, raw",267,10.1,2.3,0.5,0.6,0.0,0.0,535,68,15202,Recipe
+F007422,"Prawn, banana, wild, flesh, raw",247,13.2,0.6,0.13,0.0,0.0,0.0,509,507,15201,Analysed
+F007421,"Prawn, banana, aquacultured, purchased cooked",429,23.2,1.0,0.18,0.0,0.0,0.0,805,204,15201,Analysed
+F007424,"Prawn, brown tiger, wild, flesh, raw",432,23.4,0.9,0.17,0.0,0.0,0.0,273,445,15201,Analysed
+F007423,"Prawn, black tiger, aquacultured, purchased cooked",382,20.2,1.0,0.2,0.0,0.0,0.0,918,218,15201,Analysed
+F007431,"Prawn, endeavour, wild, flesh, raw",408,22.4,0.7,0.15,0.0,0.0,0.0,330,210,15201,Analysed
+F007451,"Prawn, school, wild, flesh, raw",345,17.8,1.1,0.24,0.0,0.0,0.0,114,204,15201,Analysed
+F007454,"Prawn, Western king, wild, flesh, raw",437,23.9,0.8,0.16,0.0,0.0,0.0,268,461,15201,Analysed
+F007433,"Prawn, flesh, raw (green)",381,20.7,0.8,0.15,0.0,0.0,0.0,345,406,15201,Recipe
+F007432,"Prawn, flesh, cooked from raw, no added fat",507,27.1,1.2,0.24,0.0,0.0,0.0,1077,264,15201,Recipe
+F008166,"Scallop, raw",351,15.6,0.8,0.14,3.4,0.8,0.0,150,42,15202,Analysed
+F008165,"Scallop, fried, no added fat",439,19.5,1.0,0.18,4.2,1.1,0.0,188,52,15202,Recipe
+F008828,"Squid or calamari, raw",328,16.7,1.2,0.31,0.0,0.0,0.0,284,199,15202,Analysed
+F008825,"Squid or calamari, fried, no added fat",410,20.9,1.5,0.39,0.0,0.0,0.0,355,249,15202,Recipe
+F000074,"Anchovy, canned in oil, drained",762,25.4,8.9,1.97,0.0,0.0,0.0,5480,77,15401,Analysed
+F003009,"Cod, smoked, raw",356,18.8,1.0,0.25,0.0,0.0,0.0,655,49,15102,Analysed
+F003003,"Cod or hake, smoked, steamed",396,20.1,1.5,0.36,0.0,0.0,0.0,548,59,15102,Analysed
+F007853,"Salmon, pink, canned in brine, drained",579,20.7,6.2,1.4,0.0,0.0,0.0,382,74,15401,Analysed
+F007860,"Salmon, red, canned in brine, drained",617,24.4,5.5,1.14,0.0,0.0,0.0,350,63,15401,Analysed
+F007847,"Salmon, flavoured, canned",538,15.5,5.0,0.69,5.5,4.1,0.0,420,74,15401,Analysed
+F007864,"Salmon, smoked, sliced",787,24.3,10.1,1.74,0.0,0.0,0.0,1015,55,15102,Analysed
+F009300,"Tuna, unflavoured, canned in water, drained",540,26.1,2.6,1.03,0.0,0.0,0.0,250,53,15401,Analysed
+F009285,"Tuna, canned in brine, drained",540,26.1,2.6,1.03,0.0,0.0,0.0,400,53,15401,Analysed
+F009293,"Tuna, flavoured, canned in oil",577,18.0,5.8,1.12,3.3,2.5,0.3,430,53,15401,Analysed
+F009804,"Snack ball, date based",1389,8.8,11.7,4.26,45.0,41.0,9.9,35,0,28302,Analysed
+F000333,"Bar, muesli, plain or with dried fruit",1586,8.3,11.5,3.2,59.2,15.9,7.0,144,8,28301,Analysed
+F000337,"Bar, muesli, plain or with dried fruit, chocolate-coated",1653,6.1,11.5,6.65,64.1,20.1,6.4,70,7,28301,Analysed
+F010956,"Bar, muesli, plain or with dried fruit, yoghurt-coated",1675,6.6,14.0,8.85,59.5,23.1,6.4,74,12,28301,Analysed
+F000344,"Bar, muesli, with nuts",1861,9.4,19.9,5.3,54.2,14.0,6.8,162,4,28301,Label Data
+F009803,"Bar, snack, oat based, baked",1910,8.0,26.7,16.72,44.8,21.2,5.7,170,47,28301,Analysed
+F000368,"Bar, snack, fruit filled, baked",1400,3.9,3.0,1.27,71.1,31.4,4.5,199,12,28302,Analysed
+F009801,"Bar, snack, with >55% nuts",2163,18.8,34.6,4.86,31.0,15.9,6.8,39,0,28303,Analysed
+F009802,"Bar, snack, with >35% nuts, added protein",2138,25.0,31.9,6.85,30.0,15.0,4.8,270,7,28303,Analysed
+F003802,"Extruded snack, cheese flavoured",2038,8.8,25.8,11.3,53.5,2.5,3.2,1000,9,26301,Analysed
+F004248,"Snack, grain based, extruded, flavoured",1934,7.4,22.6,1.86,54.2,6.6,6.9,320,0,26301,Analysed
+F006030,"Noodle snack, wheat, flavoured, dry",2080,10.4,23.6,10.72,60.0,1.8,1.7,938,0,26401,Analysed
+F003198,"Corn chips, plain, salted",2053,7.5,25.0,5.81,56.0,0.6,5.2,420,0,26201,Analysed
+F009073,"Taco shell, from corn flour, plain",1948,6.8,21.8,1.81,56.3,1.1,7.3,80,0,26201,Analysed
+F006844,"Popcorn, commercial, butter flavoured, salted",2053,9.1,26.5,15.22,49.6,0.6,8.8,626,6,26202,Analysed
+F007193,"Potato crisps or chips, plain, salted",2140,6.0,33.3,7.5,45.8,0.9,3.2,592,0,26101,Analysed
+F007201,"Potato crisps or chips, salt & vinegar flavoured",2097,6.8,32.6,7.84,43.6,1.4,3.6,970,0,26101,Analysed
+F007189,"Potato crisps or chips, flavoured (other than salt & vinegar)",2092,6.8,32.5,7.1,43.6,1.4,3.6,664,0,26101,Analysed
+F007198,"Potato crisps or chips, reformed, salted",2095,5.7,28.1,6.46,55.1,1.9,2.8,591,0,26101,Analysed
+F007204,"Potato straws, French fries, plain",2165,6.9,31.0,13.37,51.6,0.2,3.2,748,0,26101,Analysed
+F009836,"Vegetable crisps or chips, sweet potato & taro, flavoured",2051,3.0,31.1,10.14,47.7,12.4,6.3,440,0,26102,Analysed
+F000279,"Bar, cherry & coconut centre, dark chocolate-coated",1785,4.4,22.4,16.31,52.6,48.6,4.7,46,2,28102,Analysed
+F000285,"Bar, coconut cream centre, milk chocolate-coated",1778,4.5,22.4,17.39,52.1,44.3,7.4,130,8,28102,Analysed
+F000296,"Bar, honeycomb centre, milk chocolate-coated",1772,2.6,16.2,14.91,70.0,64.2,0.3,260,0,28103,Analysed
+F000348,"Bar, nougat & caramel centre, milk chocolate-coated",1770,3.4,15.9,8.25,68.9,58.8,1.4,130,6,28103,Analysed
+F000372,"Bar, wafer & cream layers, chocolate-coated",2090,6.2,27.2,15.7,59.7,51.6,1.9,86,13,28103,Analysed
+F002916,"Chocolate, compound, cooking",2140,4.0,30.3,27.72,57.0,55.3,4.6,45,3,28101,Analysed
+F009837,"Chocolate, dark, no added sugar",2118,6.9,38.3,23.07,32.1,0.5,9.9,3,2,28101,Analysed
+F002921,"Chocolate, dark, high cocoa solids",2210,3.9,30.3,18.35,62.6,52.0,1.2,55,0,28101,Analysed
+F002929,"Chocolate, milk",2179,7.6,30.6,18.77,56.0,54.6,2.3,68,21,28101,Analysed
+F002934,"Chocolate, milk, fondant or caramel filled",2002,6.0,24.7,15.23,61.4,53.6,2.0,79,15,28103,Analysed
+F002937,"Chocolate, milk, with dried fruit & nuts",2083,7.8,28.0,15.11,55.4,53.4,2.9,62,16,28102,Recipe
+F002939,"Chocolate, milk, with nuts",2325,9.9,39.5,13.99,40.7,39.6,4.7,48,15,28102,Recipe
+F002946,"Chocolate, white",2273,7.1,34.5,21.4,54.6,54.6,0.2,78,20,28101,Analysed
+F003097,"Confectionery, almond, chocolate-coated",2210,9.4,33.5,16.53,48.4,47.2,3.6,58,18,28102,Recipe
+F003100,"Confectionery, chocolate centre, sugar-coated",2032,4.8,18.8,11.56,76.7,64.9,1.8,55,8,28103,Analysed
+F003105,"Confectionery, dried fruit & nuts, chocolate-coated",2090,9.5,29.6,11.54,49.6,47.0,3.8,36,10,28102,Recipe
+F003114,"Confectionery, peanut, chocolate-coated",2334,13.3,37.7,15.44,41.9,37.6,4.3,174,14,28102,Recipe
+F003118,"Confectionery, sultana, chocolate-coated",1918,6.1,21.5,13.14,61.9,60.4,2.6,50,15,28103,Recipe
+F005215,"Liquorice, chocolate-coated",1552,6.3,9.7,6.02,66.0,44.8,3.2,104,6,28103,Recipe
+F002220,"Capers, pickled, canned, drained",126,2.4,0.9,0.27,1.7,0.4,3.2,2348,0,23201,Borrowed
+F002953,"Chutney or relish, commercial",752,0.5,0.3,0.0,43.1,41.5,2.2,690,0,23201,Analysed
+F004600,"Jam, berry",1100,0.3,0.0,0.0,67.3,67.2,1.6,12,0,27201,Analysed
+F004604,"Jam, plum",1050,0.2,0.0,0.0,64.4,64.3,0.9,14,0,27201,Analysed
+F004607,"Jam, stone fruit",1050,0.2,0.0,0.0,64.4,64.3,0.9,14,0,27201,Analysed
+F005421,"Marmalade, orange",1060,0.1,0.0,0.0,65.5,65.4,0.8,33,0,27201,Analysed
+F008777,"Spread, hazelnut & chocolate flavoured",2192,6.8,30.3,7.96,57.8,57.2,3.7,42,2,27204,Analysed
+F008969,"Sugar, brown",1552,0.2,0.0,0.0,96.8,96.8,0.0,21,0,27101,Analysed
+F008973,"Sugar, raw",1597,0.0,0.0,0.0,99.8,99.8,0.0,1,0,27101,Analysed
+F008976,"Sugar, white, granulated or lump",1600,0.0,0.0,0.0,100.0,100.0,0.0,0,0,27101,Analysed
+F008980,"Sugar, white, icing",1600,0.0,0.0,0.0,100.0,100.0,0.0,0,0,27101,Imputed
+F008981,"Sugar, white, icing mixture",1598,0.0,0.0,0.0,99.6,95.6,0.0,0,0,27101,Label Data
+F004219,"Glucose, liquid or syrup",1268,0.0,0.0,0.0,87.5,33.0,0.0,150,0,27102,Borrowed
+F004380,Honey,1162,0.3,0.0,0.0,72.3,72.3,0.0,8,0,27102,Analysed
+F009049,"Syrup, golden",1203,0.2,0.0,0.0,74.9,74.9,0.0,130,0,27102,Analysed
+F009052,"Syrup, maple, pure",1082,0.0,0.1,0.01,67.0,60.4,0.0,12,0,27102,Borrowed
+F009949,"Syrup, malt",1331,6.2,0.0,0.0,75.0,49.0,0.0,35,0,27102,Borrowed
+F009937,"Syrup, rice malt",1355,0.3,0.0,0.0,82.6,54.5,0.0,14,0,27102,Borrowed
+F009956,Treacle or molasses,1122,0.6,0.0,0.0,69.2,69.2,0.4,66,0,27102,Borrowed
+F004611,"Jelly crystals, sugar sweetened, all flavours",1582,7.1,0.0,0.0,90.7,90.7,0.0,520,0,27301,Analysed
+F004615,"Jelly, sugar sweetened, all flavours, prepared",230,1.0,0.0,0.0,13.2,13.2,0.0,78,0,27301,Recipe
+F002257,"Caramels, soft & hard",1620,2.5,11.4,8.65,74.5,54.6,1.5,250,14,28401,Analysed
+F005213,"Liquorice, allsorts",1473,2.3,0.3,0.22,88.1,76.2,1.4,48,0,28401,Recipe
+F005214,"Liquorice, black",1283,5.7,0.8,0.56,70.3,40.6,3.5,120,0,28401,Analysed
+F005235,"Lolly, hard varieties",1566,0.0,0.0,0.0,98.4,93.2,0.0,250,0,28401,Analysed
+F005236,"Lolly, jelly varieties",1260,3.9,0.0,0.0,75.1,45.3,0.0,39,0,28401,Analysed
+F005241,"Lolly, mint flavoured, sugar sweetened",1588,0.1,2.0,0.12,93.3,74.3,0.0,48,0,28401,Analysed
+F010772,"Lolly, with fruit juice",1384,2.2,0.0,0.0,82.2,57.4,0.0,30,0,28401,Imputed
+F005522,"Meringue, all flavours, commercial",1538,2.6,1.4,0.13,90.1,89.4,0.0,40,0,27301,Analysed
+F000396,"Basil, green, fresh, raw",94,2.6,0.5,0.03,0.2,0.0,3.3,10,0,24403,Analysed
+F002907,"Chives, raw",120,1.5,0.3,0.0,2.6,2.6,4.7,7,0,24403,Analysed
+F003192,"Coriander, fresh, raw",132,3.1,0.6,0.02,1.9,1.2,3.2,45,0,24403,Analysed
+F003509,"Dill, fresh, raw",170,3.4,1.2,0.06,2.5,1.2,3.3,42,0,24403,Borrowed
+F010451,"Marjoram, fresh, raw",396,3.3,5.9,2.72,0.6,0.4,14.1,26,0,24403,Borrowed
+F005700,"Mint, fresh, raw",225,3.1,1.1,0.26,4.4,0.9,7.2,28,0,24403,Analysed
+F010452,"Oregano, fresh, raw",396,3.3,5.9,2.72,0.6,0.4,14.1,26,0,24403,Borrowed
+F006321,"Parsley, continental, fresh, raw",150,3.9,0.7,0.0,1.1,1.0,5.0,150,0,24403,Analysed
+F006322,"Parsley, curly, fresh, raw",96,1.9,0.2,0.0,0.4,0.4,5.8,48,0,24403,Analysed
+F007716,"Rosemary, fresh, raw",396,3.3,5.9,2.72,0.6,0.4,14.1,26,0,24403,Borrowed
+F010439,"Sage, fresh, raw",396,3.3,5.9,2.72,0.6,0.4,14.1,26,0,24403,Borrowed
+F010466,"Thyme, fresh, raw",287,5.6,1.7,0.0,1.1,1.0,14.0,150,0,24403,Analysed
+F000144,"Artichoke, globe, raw",145,2.8,0.2,0.0,1.3,0.9,8.1,6,0,24402,Analysed
+F000142,"Artichoke, globe, boiled, drained",170,3.3,0.2,0.0,1.5,1.0,9.5,7,0,24402,Recipe
+F000146,"Artichoke, jerusalem, peeled, raw",245,2.1,0.1,0.0,10.5,2.7,3.0,5,0,24402,Analysed
+F000145,"Artichoke, jerusalem, peeled, boiled, drained",263,2.2,0.1,0.0,11.3,2.9,3.2,5,0,24402,Recipe
+F000141,"Artichoke heart, canned in brine, drained",104,1.9,0.3,0.0,1.2,1.1,4.7,280,0,24402,Analysed
+F000155,"Asparagus, green, raw",88,2.5,0.1,0.0,1.4,1.4,2.2,2,0,24402,Analysed
+F000151,"Asparagus, green, boiled, drained",104,2.9,0.1,0.0,1.6,1.6,2.5,2,0,24402,Recipe
+F000153,"Asparagus, green, fresh or frozen, baked, roasted, stir-fried or fried, grilled or BBQ'd, no added fat",107,3.0,0.1,0.0,1.7,1.7,2.6,2,0,24402,Recipe
+F000149,"Asparagus, canned in brine, drained",101,1.9,0.1,0.0,1.5,1.5,3.9,240,0,24402,Analysed
+F000162,"Avocado, hass, raw",653,1.6,14.6,2.14,2.2,0.0,5.9,8,0,24705,Analysed
+F010994,"Avocado, shepard, raw",640,1.6,14.6,4.26,2.2,0.0,4.3,2,0,24705,Analysed
+F000253,"Bamboo shoot, canned in water, heated, drained",57,0.8,0.0,0.0,1.3,0.8,2.8,10,0,24402,Analysed
+F000431,"Bean, green, fresh, raw",106,1.8,0.0,0.0,3.3,2.6,2.8,0,0,24502,Analysed
+F000430,"Bean, green, fresh, boiled, drained",114,1.9,0.0,0.0,3.5,2.8,3.0,0,0,24502,Recipe
+F000434,"Bean, green, frozen, boiled, drained",108,1.4,0.2,0.0,2.8,1.3,3.8,2,0,24502,Analysed
+F000428,"Bean, green, fresh, cooked, no added fat",125,2.1,0.0,0.0,3.9,3.0,3.2,0,0,24502,Recipe
+F001015,"Beetroot, fresh, purple, peeled, raw",232,2.0,0.6,0.0,9.4,9.3,3.4,32,0,24302,Analysed
+F001013,"Beetroot, fresh, purple, peeled, baked, no added fat",284,2.4,0.7,0.0,11.4,11.3,4.2,38,0,24302,Recipe
+F001014,"Beetroot, fresh, purple, peeled, boiled, drained",250,2.1,0.6,0.0,10.0,10.0,3.7,32,0,24302,Recipe
+F001010,"Beetroot, canned in brine, drained",184,1.2,0.0,0.0,8.7,8.7,2.0,220,0,24302,Analysed
+F001301,"Bok choy, raw",79,2.5,0.2,0.0,0.6,0.6,2.4,57,0,24201,Analysed
+F001300,"Bok choy, fried, no added fat",113,3.6,0.3,0.0,0.8,0.8,3.5,81,0,24201,Recipe
+F001302,"Bok choy, steamed",82,2.6,0.2,0.0,0.6,0.6,2.6,56,0,24201,Recipe
+F001905,"Broccoli, fresh, raw",134,4.0,0.4,0.0,1.2,1.2,3.5,20,0,24202,Analysed
+F001904,"Broccoli, fresh, microwaved",112,3.2,0.4,0.0,1.3,1.3,2.9,13,0,24202,Analysed
+F001900,"Broccoli, fresh, boiled, drained",100,2.9,0.3,0.07,1.2,1.1,2.5,13,0,24202,Analysed
+F001899,"Broccoli, fresh, baked, no added fat",163,4.9,0.4,0.0,1.4,1.4,4.3,24,0,24202,Recipe
+F001909,"Broccolini, fresh, raw",122,3.2,0.4,0.0,2.0,1.3,2.5,16,0,24202,Analysed
+F001908,"Broccolini, fresh, boiled, drained",127,3.3,0.4,0.0,2.1,1.4,2.6,16,0,24202,Recipe
+F001914,"Brussels sprout, fresh, raw",184,3.8,0.3,0.0,4.2,3.4,4.6,31,0,24201,Analysed
+F001913,"Brussels sprout, fresh, boiled, drained",192,4.0,0.3,0.0,4.3,3.6,4.8,31,0,24201,Recipe
+F011003,"Brussels sprout, fresh, baked, no added fat",204,4.2,0.4,0.0,4.6,3.8,5.1,34,0,24201,Recipe
+F001996,"Cabbage, Chinese, raw",44,1.1,0.0,0.0,0.9,0.9,1.1,6,0,24201,Analysed
+F001993,"Cabbage, Chinese, boiled, drained",46,1.1,0.0,0.0,0.9,0.9,1.1,6,0,24201,Recipe
+F001990,"Cabbage, Chinese flowering, raw",71,1.3,0.3,0.0,0.9,0.8,2.8,13,0,24201,Analysed
+F001988,"Cabbage, Chinese flowering, boiled, drained",74,1.4,0.3,0.0,0.9,0.8,2.9,13,0,24201,Recipe
+F001998,"Cabbage, mustard, raw",77,2.3,0.3,0.0,0.7,0.7,1.8,3,0,24201,Analysed
+F001997,"Cabbage, mustard, boiled, drained",80,2.4,0.3,0.0,0.7,0.7,1.9,3,0,24201,Recipe
+F002006,"Cabbage, red, raw",128,2.2,0.3,0.0,3.2,3.2,3.1,16,0,24201,Analysed
+F002003,"Cabbage, red, boiled, drained",133,2.3,0.3,0.0,3.3,3.3,3.2,16,0,24201,Recipe
+F002010,"Cabbage, savoy, raw",90,1.7,0.1,0.0,2.3,2.3,2.3,23,0,24201,Analysed
+F002009,"Cabbage, savoy, boiled, drained",93,1.8,0.1,0.0,2.4,2.4,2.4,23,0,24201,Recipe
+F002015,"Cabbage, white, raw",101,1.2,0.0,0.0,3.8,3.8,2.2,16,0,24201,Analysed
+F002014,"Cabbage, white, boiled, drained",105,1.2,0.0,0.0,3.9,3.9,2.3,15,0,24201,Recipe
+F002239,"Capsicum, green, fresh, raw",69,0.9,0.0,0.0,2.5,2.5,1.5,1,0,24705,Analysed
+F002238,"Capsicum, green, fresh, fried, no added fat",76,1.0,0.0,0.0,2.8,2.8,1.7,1,0,24705,Recipe
+F002247,"Capsicum, red, fresh, raw",115,1.1,0.4,0.0,4.4,4.4,1.1,3,0,24705,Analysed
+F002246,"Capsicum, red, fresh, fried, no added fat",128,1.2,0.4,0.0,4.9,4.9,1.2,3,0,24705,Recipe
+F010259,"Capsicum, yellow, fresh, raw",117,1.1,0.4,0.0,4.3,4.3,1.5,2,0,24705,Analysed
+F002266,"Carrot, baby, peeled, fresh, raw",134,0.7,0.1,0.0,5.5,5.5,3.3,51,0,24301,Analysed
+F002265,"Carrot, baby, peeled, fresh, boiled, drained",144,0.8,0.1,0.0,5.9,5.9,3.5,52,0,24301,Recipe
+F002263,"Carrot, baby, baked, no added fat",146,0.8,0.1,0.0,6.0,6.0,3.6,55,0,24301,Recipe
+F002276,"Carrot, mature, peeled, fresh, raw",145,0.6,0.0,0.0,6.6,6.2,3.2,51,0,24301,Analysed
+F002274,"Carrot, mature, peeled, fresh, baked, no added fat",177,0.7,0.0,0.0,8.0,7.6,3.9,63,0,24301,Recipe
+F002275,"Carrot, mature, peeled, fresh, boiled, drained",139,1.1,0.3,0.0,5.1,4.6,3.3,67,0,24301,Analysed
+F002286,"Cassava, peeled, fresh, raw",587,1.1,0.2,0.0,30.4,1.2,4.6,2,0,24302,Recipe
+F002285,"Cassava, peeled, fresh, boiled, drained",632,1.2,0.3,0.0,32.7,1.3,5.0,2,0,24302,Recipe
+F002288,"Cassava, white flesh, peeled, fresh, raw",644,0.6,0.3,0.0,34.1,1.2,4.6,2,0,24302,Analysed
+F002287,"Cassava, white flesh, peeled, fresh, boiled, drained",692,0.6,0.3,0.0,36.7,1.3,4.9,2,0,24302,Recipe
+F002290,"Cassava, yellow flesh, peeled, fresh, raw",531,1.6,0.2,0.0,26.7,1.2,4.7,2,0,24302,Analysed
+F002289,"Cassava, yellow flesh, peeled, fresh, boiled, drained",571,1.7,0.2,0.0,28.7,1.3,5.0,2,0,24302,Recipe
+F002378,"Cauliflower, fresh, raw",102,1.9,0.2,0.0,3.3,2.8,1.2,40,0,24202,Analysed
+F002377,"Cauliflower, fresh, boiled, drained",106,2.0,0.2,0.0,3.4,2.9,1.2,40,0,24202,Recipe
+F002374,"Cauliflower, fresh, baked, no added fat",125,2.3,0.2,0.0,4.0,3.4,1.5,49,0,24202,Recipe
+F002384,"Celeriac, peeled, raw",162,1.6,0.2,0.0,5.0,2.8,5.1,21,0,24302,Analysed
+F002383,"Celeriac, peeled, boiled, drained",174,1.7,0.2,0.0,5.4,3.0,5.5,21,0,24302,Recipe
+F002390,"Celery, fresh, raw",74,0.6,0.1,0.0,2.8,1.8,1.6,90,0,24402,Analysed
+F002389,"Celery, fresh, fried, no added fat",90,0.8,0.1,0.0,3.4,2.1,1.9,110,0,24402,Recipe
+F002884,"Chicory, raw",67,1.8,0.2,0.0,0.8,0.7,1.8,36,0,24302,Analysed
+F002883,"Chicory, boiled, drained",78,2.1,0.2,0.0,0.9,0.8,2.1,40,0,24302,Recipe
+F002896,"Chilli (chili), green, raw",181,2.8,0.3,0.0,1.0,1.0,12.9,4,0,24705,Analysed
+F002894,"Chilli (chili), green, fried, no added fat",201,3.1,0.3,0.0,1.1,1.1,14.3,4,0,24705,Recipe
+F002901,"Chilli (chili), red, raw",193,1.4,0.7,0.0,4.8,4.8,7.2,3,0,24705,Analysed
+F002900,"Chilli (chili), red, fried, no added fat",214,1.6,0.8,0.0,5.3,5.3,8.0,3,0,24705,Recipe
+F002949,"Choko, peeled, fresh, raw",87,0.5,0.2,0.0,3.6,3.1,1.4,8,0,24705,Analysed
+F002948,"Choko, peeled, fresh, boiled, drained",103,0.6,0.2,0.0,4.3,3.7,1.7,9,0,24705,Recipe
+F003209,"Corn, fresh on cob, raw",369,3.6,1.8,0.43,12.5,5.4,4.2,19,0,24704,Analysed
+F003200,"Corn, fresh on cob, boiled, drained",384,3.8,1.9,0.45,13.0,5.6,4.4,19,0,24704,Recipe
+F003213,"Sweetcorn, fresh or frozen on cob, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",410,4.0,2.0,0.48,13.9,6.0,4.7,21,0,24704,Recipe
+F003202,"Corn, kernels, purchased frozen, raw",390,3.0,0.9,0.24,16.8,3.0,2.5,5,0,24704,Analysed
+F003201,"Corn, kernels, purchased frozen, boiled, drained",452,3.1,0.9,0.24,19.9,2.6,3.5,8,0,24704,Analysed
+F003220,"Corn, kernels, canned in brine, drained",391,2.9,1.0,0.25,16.8,3.5,2.7,170,0,24704,Analysed
+F003319,"Cucumber, common, peeled, raw",50,0.4,0.1,0.0,2.1,2.1,0.6,21,0,24705,Analysed
+F003320,"Cucumber, common, unpeeled, raw",50,0.8,0.1,0.0,1.2,1.2,1.4,10,0,24705,Analysed
+F010995,"Cucumber, Lebanese, peeled, raw",48,0.7,0.0,0.0,1.9,1.8,0.7,6,0,24705,Analysed
+F003321,"Cucumber, Lebanese, unpeeled, raw",46,0.7,0.0,0.0,1.8,1.7,0.6,4,0,24705,Analysed
+F003324,"Cucumber, telegraph, unpeeled, raw",56,1.2,0.1,0.0,1.4,1.4,0.9,16,0,24705,Analysed
+F003761,"Eggplant, unpeeled, fresh, raw",85,1.0,0.2,0.0,2.6,2.6,2.6,7,0,24705,Analysed
+F003753,"Eggplant, unpeeled, fresh, roasted, no added fat",134,1.4,0.2,0.0,4.2,4.2,4.5,12,0,24705,Analysed
+F003784,"Endive, fresh, raw",58,1.5,0.2,0.0,0.4,0.3,2.2,76,0,24401,Analysed
+F003820,"Fennel, fresh, raw",92,1.0,0.1,0.0,3.3,3.3,1.8,38,0,24801,Analysed
+F003819,"Fennel, fresh, boiled, drained",108,1.2,0.1,0.0,3.9,3.9,2.1,42,0,24801,Recipe
+F004193,"Garlic, peeled, fresh, raw",522,6.1,2.8,0.78,10.2,1.5,16.9,8,0,24802,Analysed
+F004192,"Garlic, peeled, fresh, fried, no added fat",842,9.8,4.5,1.26,16.4,2.4,27.2,13,0,24802,Recipe
+F004206,"Gherkin, pickled, drained, commercial",441,0.4,0.3,0.0,24.4,23.6,0.9,520,0,23202,Analysed
+F004213,"Ginger, peeled, fresh, raw",132,0.8,0.4,0.0,4.8,1.7,2.8,11,0,24302,Analysed
+F004212,"Ginger, peeled, fresh, fried, no added fat",160,1.0,0.5,0.0,5.8,2.1,3.4,13,0,24302,Recipe
+F004781,"Kale, raw",107,3.3,0.0,0.0,0.3,0.3,5.2,86,0,24201,Analysed
+F004780,"Kale, fried, no added fat",153,4.7,0.0,0.0,0.4,0.4,7.5,122,0,24201,Recipe
+F004820,"Kohlrabi, peeled, fresh, raw",163,3.7,0.1,0.0,4.2,4.2,3.3,16,0,24201,Analysed
+F004819,"Kohlrabi, peeled, fresh, boiled, drained",170,3.8,0.1,0.0,4.4,4.4,3.4,16,0,24201,Recipe
+F005164,"Leek, fresh, raw",128,1.6,0.2,0.0,4.1,4.1,3.1,12,0,24802,Analysed
+F005163,"Leek, fresh, fried, no added fat",154,2.0,0.2,0.0,4.9,4.9,3.8,14,0,24802,Recipe
+F005162,"Leek, fresh, boiled, drained",142,1.8,0.2,0.0,4.6,4.6,3.5,12,0,24802,Recipe
+F005191,"Lettuce, cos, raw",72,1.2,0.2,0.0,1.8,1.8,1.8,16,0,24401,Analysed
+F005192,"Lettuce, iceberg, raw",60,1.0,0.0,0.0,2.1,2.1,1.1,12,0,24401,Analysed
+F005193,"Lettuce, mignonette, raw",64,1.3,0.3,0.0,1.1,1.1,1.4,18,0,24401,Analysed
+F005513,"Melon, bitter, fresh, raw",46,0.9,0.0,0.0,0.2,0.1,3.3,3,0,24705,Analysed
+F005514,"Melon, hairy, fresh, raw",61,0.7,0.0,0.0,2.0,1.7,2.1,2,0,24705,Analysed
+F005946,"Mushroom, common, fresh, raw",114,2.2,0.8,0.16,2.0,0.8,1.4,7,0,24703,Analysed
+F005945,"Mushroom, common, fresh, fried, no added fat",208,5.0,1.4,0.28,3.1,3.1,2.7,11,0,24703,Analysed
+F005949,"Mushroom, common, vitamin D enhanced, fresh, raw",87,2.2,0.4,0.08,1.3,0.0,1.4,9,0,24703,Analysed
+F005948,"Mushroom, common, vitamin D enhanced, fresh, fried, no added fat",156,4.0,0.7,0.14,2.3,0.0,2.5,15,0,24703,Recipe
+F006195,"Okra, raw",112,3.1,0.2,0.06,1.4,1.4,3.7,2,0,24705,Analysed
+F006194,"Okra, boiled, drained",120,3.3,0.2,0.06,1.5,1.5,4.0,2,0,24705,Recipe
+F006198,"Olive, green or black, drained",868,2.2,21.7,2.71,0.0,0.0,3.2,1460,0,23202,Analysed
+F006225,"Onion, mature, brown skinned, peeled, raw",136,1.3,0.0,0.0,5.8,5.8,2.3,8,0,24802,Analysed
+F006224,"Onion, mature, brown skinned, peeled, fresh, fried, no added fat",219,2.1,0.0,0.0,9.4,9.4,3.8,12,0,24802,Recipe
+F009800,"Onion, mature, red skinned, raw",116,0.8,0.0,0.0,5.5,5.5,1.8,5,0,24802,Analysed
+F009820,"Onion, mature, red skinned, peeled, fried, no added fat",188,1.2,0.0,0.0,8.9,8.9,2.8,8,0,24802,Recipe
+F006243,"Onion, mature, white skinned, peeled, fresh, raw",128,1.7,0.1,0.0,4.7,4.7,2.1,8,0,24802,Analysed
+F006250,"Onion, spring, fresh, raw",127,1.7,0.2,0.0,4.6,4.5,1.9,13,0,24802,Analysed
+F006249,"Onion, spring, fresh, fried, no added fat",204,2.7,0.3,0.0,7.4,7.2,3.1,21,0,24802,Recipe
+F006328,"Parsnip, peeled, fresh, raw",246,1.6,0.4,0.0,10.1,5.6,4.1,17,0,24302,Analysed
+F006326,"Parsnip, peeled, fresh, baked, no added fat",300,2.0,0.5,0.0,12.3,6.8,5.0,21,0,24302,Recipe
+F006327,"Parsnip, peeled, fresh, boiled, drained",264,1.8,0.4,0.0,10.9,6.0,4.4,17,0,24302,Recipe
+F006536,"Pea, green, fresh, raw",311,6.5,0.5,0.0,7.7,3.4,6.6,1,0,24501,Analysed
+F006535,"Pea, green, fresh, boiled, drained",251,4.8,0.4,0.0,6.4,2.7,5.2,1,0,24501,Analysed
+F006538,"Pea, green, frozen, boiled, drained",261,5.2,0.3,0.0,6.4,2.5,6.1,3,0,24501,Analysed
+F007247,"Potato, coliban, peeled, raw",242,2.0,0.0,0.0,11.5,1.0,1.1,4,0,24101,Analysed
+F007244,"Potato, coliban, peeled, baked, no added fat",368,3.0,0.0,0.0,17.4,1.5,1.7,7,0,24101,Recipe
+F007245,"Potato, coliban, peeled, boiled, drained",234,1.0,0.0,0.0,11.6,0.0,2.0,10,0,24101,Analysed
+F007254,"Potato, desiree, peeled, raw",240,2.3,0.0,0.0,10.7,1.7,1.7,5,0,24101,Analysed
+F007250,"Potato, desiree, peeled, baked, no added fat",364,3.5,0.0,0.0,16.2,2.6,2.6,8,0,24101,Recipe
+F007252,"Potato, desiree, peeled, boiled, drained",245,2.3,0.0,0.0,10.9,1.7,1.7,5,0,24101,Recipe
+F007308,"Potato, new, peeled, raw",272,2.3,0.1,0.0,12.8,0.6,1.1,3,0,24101,Analysed
+F007305,"Potato, new, peeled, baked, no added fat",413,3.5,0.2,0.0,19.4,0.8,1.7,4,0,24101,Recipe
+F007306,"Potato, new, peeled, boiled, drained",282,2.5,0.1,0.0,12.8,0.4,2.3,3,0,24101,Analysed
+F007325,"Potato, pale skin, peeled, raw",242,2.0,0.0,0.0,11.5,1.0,1.1,4,0,24101,Analysed
+F007320,"Potato, pale skin, peeled, boiled, drained",258,1.5,0.1,0.0,12.1,0.3,2.0,8,0,24101,Analysed
+F007314,"Potato, pale skin, peeled, baked, no added fat",368,3.0,0.0,0.0,17.4,1.5,1.7,7,0,24101,Recipe
+F007361,"Potato, pontiac, peeled, raw",278,2.4,0.1,0.0,12.6,0.7,2.1,2,0,24101,Analysed
+F007358,"Potato, pontiac, peeled, baked, no added fat",421,3.6,0.2,0.0,19.1,1.1,3.2,3,0,24101,Recipe
+F007359,"Potato, pontiac, peeled, boiled, drained",283,2.4,0.1,0.0,12.8,0.7,2.1,2,0,24101,Recipe
+F007368,"Potato, red skin, peeled, raw",240,2.3,0.0,0.0,10.7,1.7,1.7,5,0,24101,Analysed
+F007364,"Potato, red skin, peeled, baked, no added fat",364,3.5,0.0,0.0,16.2,2.6,2.6,8,0,24101,Recipe
+F007366,"Potato, red skin, peeled, boiled, drained",298,2.0,0.0,0.0,14.2,0.2,2.4,11,0,24101,Analysed
+F007386,"Potato, sebago, peeled, raw",303,2.5,0.2,0.0,13.8,0.4,2.2,4,0,24101,Analysed
+F007383,"Potato, sebago, peeled, baked, no added fat",460,3.8,0.2,0.0,20.8,0.7,3.3,7,0,24101,Recipe
+F007384,"Potato, sebago, peeled, boiled, drained",304,2.5,0.4,0.0,13.1,1.0,2.5,8,0,24101,Analysed
+F007235,"Potato, chips, regular, fast food outlet, deep fried, blended oil, salted",944,3.8,10.1,4.44,28.2,0.0,3.0,228,8,24102,Analysed
+F007236,"Potato, chips, regular, fast food outlet, deep fried, monounsaturated oil, salted",1020,3.8,12.2,1.65,28.2,0.0,3.0,192,8,24102,Analysed
+F007238,"Potato, chips, regular, independent takeaway outlet, deep fried, blended oil, salted",997,3.8,11.6,3.01,28.2,0.0,3.0,180,8,24102,Analysed
+F007242,"Potato, chips, regular, purchased frozen, baked, no added fat",733,3.8,5.9,0.5,24.1,0.0,3.8,148,0,24102,Imputed
+F007269,"Potato, fries, fast food outlet, deep fried, monounsaturated oil, salted",1322,4.8,16.4,1.63,35.7,0.2,3.1,193,0,24102,Analysed
+F007279,"Potato, fries, independent takeaway outlet, deep fried, blended oil, salted",1361,4.8,17.4,4.02,35.7,0.2,3.1,210,0,24102,Analysed
+F007411,"Potato, wedges, regular, purchased frozen, baked or roasted, no added fat",733,3.8,5.9,0.5,24.1,0.0,3.8,230,0,24102,Analysed
+F007535,"Pumpkin, butternut, peeled, fresh, raw",189,2.1,0.6,0.14,6.9,5.2,1.8,1,0,24701,Analysed
+F007533,"Pumpkin, butternut, peeled, fresh, baked, no added fat",222,2.5,0.7,0.16,8.1,6.1,2.1,1,0,24701,Recipe
+F007534,"Pumpkin, butternut, peeled, fresh, boiled, drained",197,2.2,0.6,0.14,7.2,5.4,1.9,1,0,24701,Recipe
+F007540,"Pumpkin, golden nugget, peeled, fresh, raw",124,2.2,0.3,0.0,4.0,2.6,1.1,1,0,24701,Analysed
+F007538,"Pumpkin, golden nugget, peeled, fresh, baked, no added fat",146,2.6,0.4,0.0,4.7,3.0,1.3,1,0,24701,Recipe
+F007539,"Pumpkin, golden nugget, peeled, fresh, boiled, drained",129,2.3,0.3,0.0,4.2,2.7,1.1,1,0,24701,Recipe
+F007545,"Pumpkin, jarrahdale, peeled, fresh, raw",112,0.7,0.1,0.0,5.2,4.3,1.6,0,0,24701,Analysed
+F007543,"Pumpkin, jarrahdale, peeled, fresh, baked, no added fat",132,0.8,0.1,0.0,6.1,5.0,1.9,0,0,24701,Recipe
+F007544,"Pumpkin, jarrahdale, peeled, fresh, boiled, drained",116,0.7,0.1,0.0,5.4,4.5,1.7,0,0,24701,Recipe
+F011004,"Pumpkin, kent/jap, peeled, fresh, raw",114,1.0,0.3,0.0,4.3,3.8,1.8,0,0,24701,Analysed
+F010998,"Pumpkin, kent/jap, peeled, fresh, boiled, drained, no added fat",119,1.0,0.3,0.0,4.5,4.0,1.9,0,0,24701,Recipe
+F011005,"Pumpkin, kent/jap, peeled, fresh, baked, no added fat",134,1.2,0.4,0.0,5.0,4.5,2.1,0,0,24701,Recipe
+F007559,"Pumpkin, Queensland blue, peeled, fresh, raw",208,2.0,0.3,0.0,8.4,4.9,2.7,2,0,24701,Analysed
+F007557,"Pumpkin, Queensland blue, peeled, fresh, baked, no added fat",244,2.4,0.4,0.0,9.9,5.8,3.2,2,0,24701,Recipe
+F007558,"Pumpkin, Queensland blue, peeled, fresh, boiled, drained",216,2.1,0.3,0.0,8.8,5.1,2.8,2,0,24701,Recipe
+F007555,"Pumpkin, peeled, fresh, raw",144,1.2,0.0,0.0,6.7,6.0,1.9,0,0,24701,Analysed
+F007553,"Pumpkin, peeled, fresh, baked, no added fat",170,1.5,0.0,0.0,7.9,7.0,2.2,0,0,24701,Recipe
+F007554,"Pumpkin, peeled, fresh, boiled, drained",150,1.3,0.0,0.0,7.0,6.2,2.0,0,0,24701,Recipe
+F007606,"Radish, red skinned, unpeeled, raw",62,0.8,0.2,0.0,1.9,1.9,1.1,20,0,24302,Analysed
+F007608,"Radish, white skinned, peeled, raw",86,0.7,0.3,0.0,2.9,2.9,1.8,28,0,24302,Analysed
+F007712,"Rocket, fresh, raw",91,3.3,0.3,0.0,0.3,0.3,2.4,47,0,24401,Analysed
+F008204,"Seaweed, nori, dried",1266,46.7,4.3,0.88,2.3,0.3,34.3,470,0,24404,Analysed
+F008203,"Seaweed, boiled, drained",228,8.4,0.8,0.16,0.4,0.0,6.2,83,0,24404,Recipe
+F008227,"Shallot, peeled, fresh, raw",107,1.5,0.1,0.0,3.1,3.1,2.9,6,0,24802,Analysed
+F008226,"Shallot, peeled, fresh, fried, no added fat",172,2.4,0.2,0.0,5.0,5.0,4.7,9,0,24802,Recipe
+F008267,"Silverbeet, fresh, raw",87,2.1,0.2,0.0,1.4,1.4,2.3,158,0,24401,Analysed
+F008266,"Silverbeet, fresh, boiled, drained",103,2.5,0.3,0.0,1.7,1.7,2.7,176,0,24401,Recipe
+F008373,"Snow pea, fresh, raw",163,3.0,0.0,0.0,5.6,4.0,2.6,1,0,24501,Analysed
+F008372,"Snow pea, fresh, fried, no added fat",204,3.8,0.0,0.0,7.0,5.0,3.2,2,0,24501,Recipe
+F008371,"Snow pea, fresh, boiled, drained",176,3.2,0.0,0.0,6.0,4.3,2.8,1,0,24501,Recipe
+F008749,"Spinach, baby, fresh, raw",68,2.8,0.0,0.0,0.0,0.0,2.5,86,0,24401,Analysed
+F008761,"Spinach, Mature English, fresh, raw",82,2.4,0.3,0.0,0.6,0.6,2.5,21,0,24401,Analysed
+F008760,"Spinach, Mature English, fresh, boiled, drained",97,2.8,0.4,0.0,0.7,0.7,2.9,23,0,24401,Recipe
+F008763,"Spinach, water, fresh, raw",110,2.9,0.5,0.0,1.0,0.5,2.8,25,0,24401,Analysed
+F008803,"Sprout, alfalfa, fresh, raw",91,3.2,0.3,0.0,0.5,0.5,2.2,39,0,24503,Analysed
+F008806,"Sprout, bean, fresh, raw",94,3.1,0.1,0.0,1.6,1.0,1.3,1,0,24503,Analysed
+F008811,"Squash, button, fresh, raw",110,2.7,0.2,0.0,3.2,2.9,0.5,1,0,24702,Analysed
+F008810,"Squash, button, fresh, boiled, drained",130,3.2,0.2,0.0,3.8,3.4,0.6,1,0,24702,Recipe
+F008813,"Squash, scallopini, fresh, raw",84,2.2,0.2,0.0,2.1,2.0,0.5,9,0,24702,Analysed
+F008812,"Squash, scallopini, fresh, boiled, drained",100,2.6,0.2,0.0,2.5,2.4,0.6,10,0,24702,Recipe
+F009021,"Swede, peeled, fresh, raw",93,0.9,0.0,0.0,3.7,3.4,2.2,12,0,24302,Analysed
+F009020,"Swede, peeled, fresh, boiled, drained",100,1.0,0.0,0.0,4.0,3.6,2.4,12,0,24302,Recipe
+F009035,"Sweet potato, orange flesh, peeled, fresh, raw",273,1.4,0.2,0.0,13.2,5.8,2.6,6,0,24302,Analysed
+F010942,"Sweet potato, orange flesh, unpeeled, raw",274,1.4,0.2,0.0,13.2,5.8,2.7,6,0,24302,Analysed
+F009033,"Sweet potato, orange flesh, peeled, fresh, baked, no added fat",333,1.8,0.2,0.0,16.1,7.1,3.2,7,0,24302,Recipe
+F009034,"Sweet potato, orange flesh, peeled, fresh, boiled, drained",294,1.6,0.2,0.0,14.2,6.2,2.8,6,0,24302,Recipe
+F010943,"Sweet potato, purple flesh, peeled, raw",485,1.4,0.2,0.0,25.5,4.2,2.7,6,0,24302,Analysed
+F010999,"Sweet potato, purple flesh, peeled, baked, no added fat",591,1.8,0.2,0.0,31.1,5.1,3.3,7,0,24302,Recipe
+F009037,"Sweet potato, white flesh, peeled or unpeeled, fresh or frozen, baked, roasted, fried, stir-fried, grilled or BBQ'd, no added fat",569,1.8,0.2,0.0,29.5,5.6,3.9,38,0,24302,Recipe
+F009039,"Sweet potato, white flesh, peeled, raw",466,1.4,0.2,0.0,24.2,4.6,3.2,31,0,24302,Analysed
+F009094,"Taro, peeled, fresh, raw",469,1.9,0.2,0.0,23.4,1.1,3.5,6,0,24302,Analysed
+F009093,"Taro, peeled, fresh, boiled, drained",504,2.0,0.2,0.0,25.2,1.2,3.8,6,0,24302,Recipe
+F009190,"Tomato, cherry, raw",90,0.9,0.0,0.0,3.5,3.5,1.7,6,0,24601,Analysed
+F009193,"Tomato, common, raw",73,0.6,0.0,0.0,3.0,2.5,1.1,4,0,24601,Analysed
+F009208,"Tomato, paste, with added salt",277,3.1,0.3,0.0,10.4,9.9,3.5,630,0,24602,Analysed
+F009206,"Tomato, paste, no added salt",266,3.4,0.5,0.0,10.1,9.6,3.6,36,0,24602,Label Data
+F009209,"Tomato, puree, commercial",98,1.2,0.1,0.0,3.8,3.8,1.5,249,0,24602,Label Data
+F009217,"Tomato, sundried",1101,11.2,4.6,0.51,35.2,33.9,14.7,73,0,24602,Analysed
+F009222,"Tomato, whole, canned in tomato juice, undrained",79,0.9,0.0,0.0,3.0,3.0,1.0,52,0,24602,Analysed
+F009221,"Tomato, whole, canned in tomato juice, drained",88,0.8,0.3,0.0,3.0,3.0,1.3,86,0,24602,Analysed
+F010071,"Tomato, whole, canned in tomato juice, no added salt, undrained",79,0.9,0.0,0.0,3.0,3.0,1.0,10,0,24602,Analysed
+F009340,"Turnip, white, peeled, fresh, raw",94,1.3,0.0,0.0,3.4,3.2,1.7,24,0,24302,Analysed
+F009339,"Turnip, white, peeled, fresh, boiled, no added fat",101,1.4,0.0,0.0,3.6,3.4,1.8,24,0,24302,Recipe
+F009491,"Vine leaf, grape, canned",254,4.3,2.0,0.36,1.8,1.8,9.9,2853,0,24401,Borrowed
+F009514,"Water chestnut, peeled, canned, drained",218,0.6,0.9,0.27,9.3,5.1,2.7,10,0,24801,Analysed
+F009532,"Watercress, raw",110,2.9,0.4,0.0,0.8,0.7,3.8,48,0,24401,Analysed
+F009604,"Yam, wild harvested, cooked",448,3.2,0.3,0.0,20.9,0.5,3.5,4,0,24001,Analysed
+F009775,"Zucchini, green skin, fresh, unpeeled, raw",69,1.0,0.2,0.0,2.2,2.2,1.0,0,0,24702,Analysed
+F009774,"Zucchini, green skin, fresh, unpeeled, fried, no added fat",98,1.5,0.2,0.0,3.1,3.1,1.5,1,0,24702,Recipe
+F009773,"Zucchini, green skin, fresh, unpeeled, boiled, drained",82,1.2,0.2,0.0,2.6,2.6,1.2,1,0,24702,Recipe
+F009766,"Zucchini, golden, fresh, unpeeled, raw",78,2.2,0.3,0.0,1.1,1.1,1.0,1,0,24702,Analysed
+F009764,"Zucchini, golden, fresh, unpeeled, boiled, drained",93,2.6,0.4,0.0,1.3,1.3,1.2,1,0,24702,Recipe
+F009788,"Mixed leafy greens, pre-packaged, all types",54,2.2,0.0,0.0,0.0,0.0,2.0,91,0,24401,Analysed
+F005813,"Mixed vegetables, purchased frozen, carrot, corn & pea/bean, boiled, drained",187,1.8,0.3,0.0,5.9,2.7,5.9,25,0,24803,Analysed

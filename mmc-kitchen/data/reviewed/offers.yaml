@@ -1,0 +1,95 @@
+# My Muscle Chef offers used by the cost model.
+# Each offer is re-checked on every pipeline run by searching the listed URL for `check_text`.
+# status: verified | changed | unverified. Unverified offers are OFF by default in the app.
+# Last manual review: 2026-12-05.
+
+offers:
+  - id: first_order_30
+    label: 30% off the first order
+    pct: 30
+    applies: first_order
+    min_order: 99
+    source_url: https://www.mymusclechef.com/
+    check_text: "30% off your first order"
+    checked: 2026-12-05
+    status: verified
+    default_on: true
+    note: >
+      Shown on 5 Dec 2026 as a "Black Friday Offer" ("UP TO 40% off. 30% off your first order,
+      40% off your second"). The same page also shows a standing "15% OFF YOUR FIRST ORDER" banner.
+      No end date found. Treat 30% as time-limited. The app also models 15% as the fallback.
+
+  - id: first_order_15
+    label: 15% off the first order (standing banner)
+    pct: 15
+    applies: first_order
+    source_url: https://www.mymusclechef.com/
+    check_text: "15% OFF YOUR FIRST ORDER"
+    checked: 2026-12-05
+    status: verified
+    default_on: false
+    note: Fallback if the Black Friday 30% has ended when the order is placed.
+
+  - id: second_order_40
+    label: 40% off a second order within 14 days, minimum $99
+    pct: 40
+    applies: second_order
+    min_order: 99
+    window_days: 14
+    source_url: https://www.mymusclechef.com/
+    check_text: "Second order must be placed within 14 days of first order to claim 40% discount"
+    checked: 2026-12-05
+    status: verified
+    default_on: false
+    note: Part of the same Black Friday promotion. Optional in the model.
+
+  - id: subscription_free_shipping
+    label: Free shipping on subscription (recurring) orders
+    applies: subscription
+    min_order: 99
+    region: NSW
+    source_url: https://www.mymusclechef.com/black-friday
+    check_text: "Free Shipping* on recurring deliveries"
+    checked: 2026-12-05
+    status: verified
+    default_on: true
+    note: >
+      Free shipping on recurring deliveries is stated. The $99 minimum and the NSW condition were
+      NOT found on the pages fetched. Shipping cost for one-off orders is also not yet sourced.
+
+  - id: bulk_15_25_meals
+    label: 15% off 25 or more eligible ready-to-eat meals in one order
+    pct: 15
+    applies: bulk
+    min_items: 25
+    eligibility: listing flag isBulkDiscountable (72 of 117 singles on 2026-12-05)
+    source_url: https://www.mymusclechef.com/menu
+    check_text: "showBulkDiscountBar"
+    checked: 2026-12-05
+    status: unverified
+    default_on: false
+    note: >
+      The menu data marks 72 products as isBulkDiscountable and shows a bulk discount bar on the
+      meals pages. The 15% rate and the 25-meal threshold were NOT found as text in the pages
+      fetched (the bar text is rendered client side). Needs a manual check at checkout.
+
+  - id: shelf_life_7_10
+    label: MMC meals keep 7 to 10 days
+    applies: info
+    source_url: https://www.mymusclechef.com/menu
+    checked: 2026-12-05
+    status: unverified
+    default_on: false
+    note: >
+      Product pages say "Keep refrigerated ... Freeze within use by date. Once frozen consume within
+      3 months". No 7 to 10 day figure found. The model uses the printed use-by date, with 7 days as
+      an editable estimate.
+
+  - id: woolworths_channel
+    label: Some MMC meals sold at Woolworths in store
+    applies: channel
+    source_url: https://www.woolworths.com.au/
+    checked: null
+    status: unverified
+    default_on: false
+    note: Woolworths cannot be reached from the cloud session. To be checked in the local supermarket run.
