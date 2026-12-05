@@ -18,7 +18,7 @@ def write(name: str, obj, date: str | None = None) -> Path:
     d = SNAP / (date or today())
     d.mkdir(parents=True, exist_ok=True)
     p = d / f"{name}.json"
-    p.write_text(json.dumps(obj, indent=1, ensure_ascii=False, sort_keys=True))
+    p.write_text(json.dumps(obj, indent=1, ensure_ascii=False, sort_keys=True, default=str))
     return p
 
 

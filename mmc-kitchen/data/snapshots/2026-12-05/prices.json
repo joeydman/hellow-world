@@ -1,0 +1,21 @@
+{
+ "built": "2026-12-05T05:28:56+00:00",
+ "stores": {
+  "aldi": {
+   "items": {},
+   "status": "no_data"
+  },
+  "coles": {
+   "items": {},
+   "status": "no_data"
+  },
+  "harrisfarm": {
+   "items": {},
+   "status": "no_data"
+  },
+  "woolworths": {
+   "items": {},
+   "status": "no_data"
+  }
+ }
+}

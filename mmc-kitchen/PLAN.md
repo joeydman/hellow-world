@@ -1,6 +1,6 @@
 # MMC Kitchen: plan (version 2)
 
-Status: DRAFT, waiting for Joseph's OK before Phase 1.
+Status: approved 25 Nov 2026. Phase 1 (cloud part) done 5 Dec 2026; supermarket prices wait for the local run.
 Date: 25 Nov 2026. Branch: `ccr-ffc7ecdf-qpm9l1`.
 
 ## 1. Decisions from Phase 0
@@ -54,7 +54,7 @@ mmc-kitchen/
     report.py               data-quality report
     cli.py                  `mmck fetch|build|report|all`
   data/
-    raw/<source>/<date>/    raw responses (git LFS not needed, gzip JSON)
+    raw/<source>/<date>/    raw responses, gzip JSON (not committed: about 5.5 MB per MMC run)
     reviewed/
       ingredients.csv       canonical ingredient master
       ingredient_skus.csv   canonical -> store SKUs, preferred SKU
@@ -171,3 +171,24 @@ The Phase 3 verdict screen shows the new figures. The report gives the old and n
 - Supermarket blocking. The fallbacks are manual entry and receipt parsing.
 - AFCD gaps for branded products. These use the store Nutrition Information Panel, tagged.
 - The ±30% bounds may stop some recipes from reaching tolerance. Those are reported, not forced.
+
+## 11. Phase 1 status (5 Dec 2026)
+
+Done in the cloud session:
+- Fetch layer: 24 h cache, 1 request per second, honest User-Agent, stops on challenge pages. Tested.
+- MMC: 172 listings (55 bundles, 117 singles), every product page, bundle pack prices, offers re-checked.
+- AFCD Release 3 (Dec 2025, newer than the release 2 in the brief): 1,588 foods in `data/afcd/afcd_r3.csv`.
+- Ingredient master: 160 canonical ingredients, all mapped to AFCD (17 as proxies with notes).
+  All 1,526 MMC label lines are mapped, ignored as additives, or marked composite.
+- Supermarket parsers, SKU chooser, price snapshot builder, `local/fetch_supermarkets.py`.
+- `mmck all` and the data-quality report. 42 tests pass. 3 price tests skip until the local run.
+
+Changes from the plan:
+- Raw responses are not committed (size). Built snapshots in `data/snapshots/<date>/` are committed.
+- BE031, PBE002 and CH003 do have ingredient lists. They sit behind an RSC `$id` reference that v1
+  did not follow. None needs "reconstructed".
+- The 30% first-order offer is currently a Black Friday promotion. The standing offer is 15%.
+- Bulk 15% at 25 meals, free-shipping conditions ($99, NSW) and 7 to 10 day shelf life are not
+  confirmed on the site text. They are marked unverified and off by default.
+
+Waiting on Joseph: the first local supermarket run (steps in `local/fetch_supermarkets.py`).

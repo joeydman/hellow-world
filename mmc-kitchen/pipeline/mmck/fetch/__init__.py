@@ -79,6 +79,28 @@ class Fetched:
     from_cache: bool
 
 
+def save_raw(source: str, key: str, url: str, method: str, body, status: int, text: str,
+             user_agent: str = USER_AGENT, raw_root: Path = RAW) -> Path:
+    now = dt.datetime.now(dt.timezone.utc)
+    day_dir = raw_root / source / now.date().isoformat()
+    day_dir.mkdir(parents=True, exist_ok=True)
+    path = day_dir / f"{key}.json.gz"
+    rec = {"url": url, "method": method, "body": body, "status": status,
+           "fetched_at": now.isoformat(timespec="seconds"), "user_agent": user_agent, "text": text}
+    path.write_bytes(gzip.compress(json.dumps(rec).encode()))
+    return path
+
+
+def read_raw(path: Path) -> dict:
+    return json.loads(gzip.decompress(path.read_bytes()))
+
+
+def latest_raw_dir(source: str, raw_root: Path = RAW) -> Path | None:
+    base = raw_root / source
+    dirs = sorted(d for d in base.glob("????-??-??") if d.is_dir()) if base.exists() else []
+    return dirs[-1] if dirs else None
+
+
 class Fetcher:
     def __init__(self, source: str, min_interval: float = 1.0, raw_root: Path = RAW,
                  client: httpx.Client | None = None, now=time.time):
@@ -133,13 +155,8 @@ class Fetcher:
                          "Bot challenge or refusal. Stopped. Needs manual export or another source.")
             raise BlockedError(f"{self.source}: challenge or refusal ({resp.status_code}) at {url}")
         resp.raise_for_status()
-        day_dir = self.raw_root / self.source / now.date().isoformat()
-        day_dir.mkdir(parents=True, exist_ok=True)
-        path = day_dir / f"{k}.json.gz"
-        rec = {"url": url, "method": method, "body": body, "status": resp.status_code,
-               "fetched_at": now.isoformat(timespec="seconds"), "user_agent": USER_AGENT, "text": text}
-        path.write_bytes(gzip.compress(json.dumps(rec).encode()))
-        return Fetched(url, resp.status_code, text, rec["fetched_at"], path, False)
+        path = save_raw(self.source, k, url, method, body, resp.status_code, text, raw_root=self.raw_root)
+        return Fetched(url, resp.status_code, text, now.isoformat(timespec="seconds"), path, False)
 
 
     def download(self, url: str, name: str | None = None) -> Path:
