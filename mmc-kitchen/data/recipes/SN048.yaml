@@ -1,0 +1,241 @@
+sku: SN048
+name: 'Crisp Bar: Raspberry & White Choc'
+family: bar
+category: SNACKS
+serving_g: 50.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 9.4
+    energy_cal: 174
+    energy_kj: 732
+    fat_g: 3.7
+    fibre_g: 8.8
+    protein_g: 20.4
+    sat_fat_g: 2.9
+    sodium_mg: 254
+    sugars_g: 3.4
+  ingredients_text: Protein Blend (53%) (Soy Protein Crisp (Soy Protein Isolate, Tapioca Starch), Pea Protein) Soluble
+    Tapioca Fibre White Choc (13%) (Tapioca Starch, Sustainable Palm Oil, Coconut Milk Powder, Rice Flour, Emulsifier
+    (Sunflower Lecithin), Natural Vanilla Flavour, Sweetener (Steviol Glycosides)) Brown Rice Syrup Butter (Milk)
+    Marshmallow (Gelatine (Pork)) Humectant (Vegetable Glycerine) Raspberry Powder (1%) Natural Beetroot Flavour
+    Antioxidant (Vitamin E) Natural Raspberry Flavour Preservative (202) Peanut Almond Cashew
+  url: https://www.mymusclechef.com/products/crisp-bar-raspberry-white-choc-sn048
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+    label_pct: 53.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 25.9
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 8.5
+    state: as_purchased
+    label_pct: 13.0
+    pct_stated_on_label: true
+    from_label:
+    - White Choc
+    start_grams: 6.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.8
+    state: as_purchased
+    label_pct: 4.34
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 2.1
+  - id: butter
+    name: Butter
+    grams: 2.3
+    state: as_purchased
+    label_pct: 3.68
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 1.8
+  - id: sugar
+    name: White sugar
+    grams: 2.0
+    state: as_purchased
+    label_pct: 3.13
+    pct_stated_on_label: false
+    from_label:
+    - Marshmallow
+    start_grams: 1.5
+  - id: raspberries
+    name: Raspberries, frozen
+    grams: 0.6
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Raspberry Powder
+    start_grams: 0.5
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Peanut
+    start_grams: 0.1
+  - id: almonds
+    name: Almonds
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Almond
+    start_grams: 0.1
+  - id: cashews
+    name: Cashews
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 724.4
+    protein_g: 21.1
+    fat_g: 5.5
+    sat_fat_g: 3.4
+    carbs_g: 9.8
+    sugars_g: 9.7
+    fibre_g: 0.5
+    sodium_mg: 73.1
+  calibration:
+    pass: true
+    ingoing_scale: 0.98
+    checks:
+      protein_g:
+        target: 20.4
+        got: 21.1
+        err: 0.7
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 732.0
+        got: 724.4
+        err: -7.6
+        limit: 58.6
+        ok: true
+      fat_g:
+        target: 3.7
+        got: 5.5
+        err: 1.8
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 9.4
+        got: 9.8
+        err: 0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 254
+      estimate: 73.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 8.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.8
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 1.8
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 2.0
+    state: as_purchased
+  - id: raspberries
+    name: Raspberries, frozen
+    grams: 0.6
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.1
+    state: as_purchased
+  - id: almonds
+    name: Almonds
+    grams: 0.1
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 0.1
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 720.3
+    protein_g: 21.1
+    fat_g: 5.4
+    sat_fat_g: 2.4
+    carbs_g: 9.8
+    sugars_g: 9.7
+    fibre_g: 0.5
+    sodium_mg: 55.2
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 2.3
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  targets:
+    protein_g_min: 20.4
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, butter, white sugar, frozen
+    raspberries, roasted unsalted peanuts, almonds and cashews. Press firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

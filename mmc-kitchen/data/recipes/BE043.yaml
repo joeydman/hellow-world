@@ -1,0 +1,397 @@
+sku: BE043
+name: Creamy Beef Tortellini
+family: ravioli
+category: MEALS
+serving_g: 415.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 52.9
+    energy_cal: 629
+    energy_kj: 2630
+    fat_g: 27.7
+    fibre_g: 2.6
+    protein_g: 40.3
+    sat_fat_g: 11.9
+    sodium_mg: 1470
+    sugars_g: 13.5
+  ingredients_text: Beef Tortellini (32%) (Durum Semolina (Wheat), Water, Wheat Flour, Beef, Breadcrumbs (Wheat
+    Flour, Yeast, Sugar, Salt, Wheat Gluten), Parmesan Cheese (Milk, Salt, Culture, Enzyme (Non-Animal Rennet),
+    Anticaking Agent (Tapioca Starch), Preservative (200)), Vegetable Oil, Yeast Extract (Yeast Extract, Salt, Maltodextrin
+    (Maize), Molasses, Flavour, Vegetable Oil (Rice Bran)), Onion, Iodised Salt, Modified Maize Starch, Spice, Vegetable
+    Stock) Vegetables (26%) (Crushed Tomatoes (13%) (Tomatoes, Tomato Juice, Acidity Regulator (Citric Acid)), Onion,
+    Spinach (5%), Tomato Paste, Garlic) Beef Mince (19%) Milk Cream (5%) (Pasteurised Cream (Milk), Mineral Salts
+    (450, 500), Thickener (400)) Vegetable Oil Wheat Protein (Soy) Worcestershire Sauce (Fish, Anchovy) Salt Brown
+    Sugar Beef Stock Powder Spices Oregano Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/creamy-beef-tortellini-be043
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_filled
+    name: Filled fresh pasta (ravioli or tortellini)
+    grams: 82.0
+    state: as_purchased
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Tortellini
+    start_grams: 112.9
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 60.0
+    state: as_purchased
+    label_pct: 13.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 45.9
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+    label_pct: 4.08
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 14.4
+  - id: spinach
+    name: Baby spinach
+    grams: 23.0
+    state: raw
+    label_pct: 5.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 17.6
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 11.0
+    state: as_purchased
+    label_pct: 2.45
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 8.6
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+    label_pct: 1.47
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 5.2
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 87.0
+    state: raw
+    cooked_grams: 65
+    label_pct: 19.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 67.0
+  - id: milk
+    name: Milk, full cream
+    grams: 35.0
+    state: as_purchased
+    label_pct: 7.67
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 27.0
+  - id: cream
+    name: Cream, thickened
+    grams: 23.0
+    state: as_purchased
+    label_pct: 5.0
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 17.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 7.0
+    state: as_purchased
+    label_pct: 2.02
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 7.1
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 8.0
+    state: as_purchased
+    label_pct: 1.71
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 6.0
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 3.6
+    state: as_purchased
+    label_pct: 1.46
+    pct_stated_on_label: false
+    from_label:
+    - Worcestershire Sauce
+    start_grams: 5.1
+  - id: salt
+    name: Salt
+    grams: 3.1
+    state: as_purchased
+    label_pct: 1.24
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 4.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.6
+    state: as_purchased
+    label_pct: 1.05
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 3.7
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 2.2
+    state: as_purchased
+    label_pct: 0.9
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 3.2
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.5
+    state: as_purchased
+    label_pct: 0.76
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 2.7
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.0
+    state: as_purchased
+    label_pct: 0.65
+    pct_stated_on_label: false
+    from_label:
+    - Oregano
+    start_grams: 2.3
+  - id: cornflour
+    name: Cornflour
+    grams: 1.4
+    state: dry
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.9
+  nutrition_per_serve:
+    energy_kj: 2657.9
+    protein_g: 39.7
+    fat_g: 27.3
+    sat_fat_g: 10.7
+    carbs_g: 53.2
+    sugars_g: 10.5
+    fibre_g: 9.0
+    sodium_mg: 1854.1
+  calibration:
+    pass: true
+    ingoing_scale: 0.85
+    checks:
+      protein_g:
+        target: 40.3
+        got: 39.7
+        err: -0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2630.0
+        got: 2657.9
+        err: 27.9
+        limit: 210.4
+        ok: true
+      fat_g:
+        target: 27.7
+        got: 27.3
+        err: -0.4
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 52.9
+        got: 53.2
+        err: 0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1470
+      estimate: 1854.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_filled
+    name: Filled fresh pasta (ravioli or tortellini)
+    grams: 82.0
+    state: as_purchased
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 60.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 23.0
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 11.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 87.0
+    state: raw
+    cooked_grams: 65
+  - id: milk
+    name: Milk, full cream
+    grams: 35.0
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 23.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.1
+    state: dry
+  - id: canola_oil
+    name: Canola oil
+    grams: 7.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 8.0
+    state: as_purchased
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 3.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.3
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.6
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 1.6
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.0
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2548.9
+    protein_g: 46.0
+    fat_g: 15.5
+    sat_fat_g: 3.8
+    carbs_g: 64.7
+    sugars_g: 12.9
+    fibre_g: 11.7
+    sodium_mg: 1456.5
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 87.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 23.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.8
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_beef
+    grams: 0.6
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.3
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 2
+freeze_note: Filled pasta can go soft after freezing. Best eaten from the fridge.
+method:
+- text: Weigh everything. Brown regular beef mince if used, 6 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 1
+- text: Add baby spinach, brown onion and garlic and canned crushed tomatoes, full cream milk, thickened cream,
+    tomato paste, unflavoured whey protein concentrate, canola oil, worcestershire sauce, brown sugar, beef stock
+    powder and cornflour. Simmer 15 min.
+  equipment: stovetop
+  minutes: 15
+  passive: true
+  n: 2
+- text: Cook the filled fresh pasta 1 min under packet time, drain and fold through the sauce.
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 3
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

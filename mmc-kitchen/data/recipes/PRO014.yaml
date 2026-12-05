@@ -1,0 +1,346 @@
+sku: PRO014
+name: Braised Beef Steak With Vegetables & Caramelised Onion Gravy
+family: tray_roast
+category: MEALS
+serving_g: 380.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 32.9
+    energy_cal: 452
+    energy_kj: 1890
+    fat_g: 14.9
+    fibre_g: 6
+    protein_g: 43.1
+    sat_fat_g: 4.6
+    sodium_mg: 1310
+    sugars_g: 11.9
+  ingredients_text: Vegetables (54%) (Sweet Potato (31%), Kale (9%), Spinach (9%), Onion (6%), Garlic (0.5%)) Beef
+    (32%) Water Gravy Powder (1.5%) Vegetable Oil Fried Onion Caramel Sauce (Soy, Wheat) Worcestershire Sauce (Fish,
+    Anchovy) Salt Vinegar Dijon Mustard Herbs Onion Powder Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/braised-beef-steak-with-vegetables-caramelised-onion-gravy-pro014
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: sweet_potato
+    name: Sweet potato
+    grams: 106.0
+    state: raw
+    label_pct: 16.74
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sweet Potato
+    start_grams: 81.3
+  - id: kale
+    name: Kale
+    grams: 31.0
+    state: raw
+    label_pct: 4.86
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Kale
+    start_grams: 23.6
+  - id: spinach
+    name: Baby spinach
+    grams: 16.5
+    state: raw
+    label_pct: 4.86
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 23.6
+  - id: onion
+    name: Onion, brown
+    grams: 24.0
+    state: raw
+    label_pct: 3.77
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    - Fried Onion
+    - Onion Powder
+    start_grams: 18.3
+  - id: garlic
+    name: Garlic
+    grams: 1.7
+    state: raw
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 1.3
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 145.0
+    state: raw
+    cooked_grams: 109
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 155.3
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 9.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Gravy Powder
+    start_grams: 7.3
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.0
+    state: as_purchased
+    label_pct: 0.47
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 2.3
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Caramel Sauce
+    start_grams: 1.6
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 1.8
+    state: as_purchased
+    label_pct: 0.29
+    pct_stated_on_label: false
+    from_label:
+    - Worcestershire Sauce
+    start_grams: 1.4
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.2
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.21
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.0
+  - id: dijon
+    name: Dijon mustard
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.18
+    pct_stated_on_label: false
+    from_label:
+    - Dijon Mustard
+    start_grams: 0.9
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 0.7
+  - id: cornflour
+    name: Cornflour
+    grams: 0.7
+    state: dry
+    label_pct: 0.11
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 1467.0
+    protein_g: 45.1
+    fat_g: 8.1
+    sat_fat_g: 2.1
+    carbs_g: 21.0
+    sugars_g: 10.5
+    fibre_g: 6.0
+    sodium_mg: 2193.3
+  calibration:
+    pass: false
+    ingoing_scale: 1.28
+    checks:
+      protein_g:
+        target: 43.1
+        got: 45.1
+        err: 2.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1890.0
+        got: 1467.0
+        err: -423.0
+        limit: 151.2
+        ok: false
+      fat_g:
+        target: 14.9
+        got: 8.1
+        err: -6.8
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 32.9
+        got: 21.0
+        err: -11.9
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 1310
+      estimate: 2193.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: sweet_potato
+    name: Sweet potato
+    grams: 106.0
+    state: raw
+  - id: kale
+    name: Kale
+    grams: 31.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 16.5
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 24.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 1.7
+    state: raw
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 145.0
+    state: raw
+    cooked_grams: 109
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 7.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.1
+    state: as_purchased
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 1.8
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 1.1
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.9
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.7
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1728.9
+    protein_g: 48.6
+    fat_g: 9.1
+    sat_fat_g: 2.1
+    carbs_g: 28.4
+    sugars_g: 10.7
+    fibre_g: 9.5
+    sodium_mg: 1806.9
+  swaps:
+  - from: stock_beef
+    grams: 2.4
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 43.1
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut sweet potato and kale, brown onion, baby spinach
+    and garlic into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss sweet potato and kale, brown onion, baby spinach and garlic with the oil and seasoning. Roast 30 to
+    35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season lean diced beef with dried oregano and salt. Pan-sear 3 min a side, then finish in the oven 8 to
+    12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: beef stock powder, canola oil, brown sugar, worcestershire sauce, white vinegar,
+    dijon mustard and cornflour.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,262 @@
+sku: PMB005
+name: Massaman Beef Protein Meal Base
+family: meal_base
+category: PROTEIN_MEAL_BASE
+serving_g: 245.0
+mmc:
+  price_pack: 15.95
+  servings_per_pack: 2
+  price_per_serve: 7.97
+  label_per_serve:
+    carbs_g: 16.2
+    energy_cal: 425
+    energy_kj: 1780
+    fat_g: 21.8
+    fibre_g: 2.7
+    protein_g: 40.4
+    sat_fat_g: 11.8
+    sodium_mg: 980
+    sugars_g: 10.5
+  ingredients_text: Marinated Beef (69%) (Beef (90%), Water, Canola Oil, Marinade (Mineral Salt (500), Rice Starch,
+    Sugar, Seasoning (Mineral Salts (451, 450), Natural Flavours, Vegetable Gum (407a), Smoke Flavour))) Massaman
+    Sauce (33%) (Coconut Cream (31%) (Coconut Extract, Water, Stabiliser (Guar Gum)), Water, Onion, Massaman Paste
+    (13.8%) (Soybean Oil, Red Chilli, Tamarind Juice, Shallot, Lemongrass, Spices, Kaffir Lime, Galangal), Brown
+    Sugar, Tamarind Puree (Acidity Regulator (Citric Acid)), Modified Starch (1422), Ginger, Canola Oil, Lemongrass
+    Puree, Vinegar, Kaffir Lime Leaf, Thickener (Guar Gum))
+  url: https://www.mymusclechef.com/products/massaman-beef-pmb005
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 145.0
+    state: raw
+    cooked_grams: 109
+    label_pct: 62.1
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Beef > Beef
+    start_grams: 154.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+    label_pct: 2.45
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Beef > Canola Oil
+    - Massaman Sauce > Canola Oil
+    start_grams: 6.1
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 33.0
+    state: as_purchased
+    label_pct: 10.23
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Coconut Cream
+    start_grams: 25.4
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+    label_pct: 4.39
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Onion
+    start_grams: 10.9
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.6
+    state: raw
+    label_pct: 0.81
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Massaman Paste > Lemongrass
+    - Massaman Sauce > Ginger
+    start_grams: 2.0
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Massaman Paste > Spices
+    start_grams: 0.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 8.5
+    state: as_purchased
+    label_pct: 2.63
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Brown Sugar
+    start_grams: 6.5
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Vinegar
+    start_grams: 0.3
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.04
+    pct_stated_on_label: false
+    from_label:
+    - Massaman Sauce > Thickener
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 1590.2
+    protein_g: 41.3
+    fat_g: 19.7
+    sat_fat_g: 8.2
+    carbs_g: 9.7
+    sugars_g: 9.6
+    fibre_g: 0.7
+    sodium_mg: 63.9
+  calibration:
+    pass: false
+    ingoing_scale: 1.01
+    checks:
+      protein_g:
+        target: 40.4
+        got: 41.3
+        err: 0.9
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1780.0
+        got: 1590.2
+        err: -189.8
+        limit: 142.4
+        ok: false
+      fat_g:
+        target: 21.8
+        got: 19.7
+        err: -2.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 16.2
+        got: 9.7
+        err: -6.5
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 980
+      estimate: 63.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 145.0
+    state: raw
+    cooked_grams: 109
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 33.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.6
+    state: raw
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 8.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1670.0
+    protein_g: 44.7
+    fat_g: 15.6
+    sat_fat_g: 4.2
+    carbs_g: 17.5
+    sugars_g: 9.8
+    fibre_g: 4.1
+    sodium_mg: 213.5
+  swaps:
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 33.0
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 4.1 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Use light coconut milk where the recipe says coconut cream.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice lean diced beef.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 1
+- text: Brown lean diced beef on saute, 5 min.
+  equipment: pressure cooker
+  minutes: 6
+  passive: false
+  n: 2
+- text: 'Add the sauce parts: curry powder or garam masala; coconut cream, brown sugar, canola oil, white vinegar
+    and cornflour; brown onion and fresh ginger. Pressure cook 25 min.'
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 3
+- text: Reduce until thick. Portion into 2 serves per batch as MMC does.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,359 @@
+sku: VN013
+name: Thai Yellow Curry With Tofu & Brown Rice
+family: curry
+category: MEALS
+serving_g: 400.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 53.9
+    energy_cal: 522
+    energy_kj: 2180
+    fat_g: 22.9
+    fibre_g: 7.2
+    protein_g: 21.3
+    sat_fat_g: 17.1
+    sodium_mg: 542
+    sugars_g: 13.9
+  ingredients_text: Vegetables (43%) (Cauliflower, Carrot (9%), Green Beans (9%), Sweet Potato (6%), Onion, Garlic,
+    Ginger) Brown Rice (20%) Tofu (18%) (Soybean Extract (Soybean, Water), Mineral Salt (Calcium Sulphate)) Coconut
+    Cream (Coconut Cream, Stabilisers (Xanthan Gum, Guar Gum)) Yellow Curry Paste (1.5%) Palm Sugar Herbs Turmeric
+    (0.3%) Salt
+  url: https://www.mymusclechef.com/products/thai-yellow-curry-with-tofu-and-brown-rice-vn013
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: cauliflower
+    name: Cauliflower
+    grams: 30.0
+    state: raw
+    label_pct: 8.73
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cauliflower
+    start_grams: 42.4
+  - id: carrot
+    name: Carrot
+    grams: 31.0
+    state: raw
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 43.7
+  - id: green_beans
+    name: Green beans
+    grams: 31.0
+    state: raw
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Beans
+    start_grams: 43.7
+  - id: sweet_potato
+    name: Sweet potato
+    grams: 23.0
+    state: raw
+    label_pct: 6.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sweet Potato
+    start_grams: 29.2
+  - id: onion
+    name: Onion, brown
+    grams: 18.0
+    state: raw
+    label_pct: 5.24
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 25.5
+  - id: garlic
+    name: Garlic
+    grams: 10.5
+    state: raw
+    label_pct: 3.14
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 15.3
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+    label_pct: 1.89
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 9.2
+  - id: brown_rice
+    name: Brown rice
+    grams: 49.0
+    state: dry
+    cooked_grams: 127
+    label_pct: 20.0
+    pct_stated_on_label: true
+    from_label:
+    - Brown Rice
+    start_grams: 37.4
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 102.0
+    state: as_purchased
+    label_pct: 18.0
+    pct_stated_on_label: true
+    from_label:
+    - Tofu
+    start_grams: 87.5
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 51.0
+    state: as_purchased
+    label_pct: 14.69
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Cream
+    start_grams: 71.4
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 5.0
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Yellow Curry Paste
+    start_grams: 7.3
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 7.5
+    state: as_purchased
+    label_pct: 1.22
+    pct_stated_on_label: false
+    from_label:
+    - Palm Sugar
+    start_grams: 5.9
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.5
+    state: as_purchased
+    label_pct: 1.04
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 5.1
+  - id: turmeric
+    name: Turmeric, ground
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Turmeric
+    start_grams: 1.5
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.2
+  nutrition_per_serve:
+    energy_kj: 2192.7
+    protein_g: 21.2
+    fat_g: 22.7
+    sat_fat_g: 11.2
+    carbs_g: 53.7
+    sugars_g: 15.4
+    fibre_g: 9.9
+    sodium_mg: 561.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.22
+    checks:
+      protein_g:
+        target: 21.3
+        got: 21.2
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2180.0
+        got: 2192.7
+        err: 12.7
+        limit: 174.4
+        ok: true
+      fat_g:
+        target: 22.9
+        got: 22.7
+        err: -0.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 53.9
+        got: 53.7
+        err: -0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 542
+      estimate: 561.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: cauliflower
+    name: Cauliflower
+    grams: 30.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 31.0
+    state: raw
+  - id: green_beans
+    name: Green beans
+    grams: 31.0
+    state: raw
+  - id: sweet_potato
+    name: Sweet potato
+    grams: 23.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 18.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 10.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+  - id: brown_rice
+    name: Brown rice
+    grams: 49.0
+    state: dry
+    cooked_grams: 127
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 253.0
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 26.0
+    state: as_purchased
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 5.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 7.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.5
+    state: as_purchased
+  - id: turmeric
+    name: Turmeric, ground
+    grams: 1.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2624.5
+    protein_g: 39.9
+    fat_g: 25.2
+    sat_fat_g: 5.1
+    carbs_g: 53.2
+    sugars_g: 14.9
+    fibre_g: 11.4
+    sodium_mg: 514.5
+  swaps:
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 51.0
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - tofu_firm
+    grams: 150.8
+    rule: add 151 g tofu_firm to reach 40 g protein
+    claim: protein_muscle
+  - from: coconut_milk_light
+    grams: 25.5
+    rule: reduce coconut_milk_light by 26 g for saturated fat
+    claim: sfa_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Saturated fat 5.1 g is above the 5 g target after all swaps.
+  method_changes:
+  - Use light coconut milk where the recipe says coconut cream.
+  - Press the extra tofu, cube it and brown it with the rest.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice firm tofu into 3 cm pieces. Chop carrot, green beans, cauliflower, brown onion, garlic
+    and fresh ginger.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the brown rice and sweet potato and cook it (pressure cooker, rice setting, or 12 to 15 min on the
+    stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown firm tofu in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry paste, dried oregano, ground
+    turmeric and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add carrot, green beans, cauliflower, brown onion, garlic and fresh ginger and the liquids (coconut cream
+    and brown sugar). Pressure cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the brown rice and sweet potato. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

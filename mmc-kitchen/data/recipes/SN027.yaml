@@ -1,0 +1,290 @@
+sku: SN027
+name: 'Protein Cookie: Choc Chip'
+family: cookie
+category: SNACKS
+serving_g: 92.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 35.6
+    energy_cal: 411
+    energy_kj: 1720
+    fat_g: 18.2
+    fibre_g: 5.1
+    protein_g: 22.1
+    sat_fat_g: 9.6
+    sodium_mg: 270
+    sugars_g: 19.6
+  ingredients_text: Protein Blend (27%) (Wheat Protein, Whey Protein Concentrate (Milk)) Butter (Cream (Milk)) Wheat
+    Flour Milk Chocolate Chips (8%) (Sugar, Cocoa Solids (Cocoa Butter, Cocoa Liquor), Milk Solids, Emulsifiers
+    (322 (Soy), 476), Natural Vanilla Flavour) Dietary Fibre (Inulin) Fructose Brown Sugar Tapioca Blend Sweetener
+    (Erythritol) Egg Sunflower Oil Humectant (Glycerine) Creatine Monohydrate (1%) Natural Vanilla Flavour Raising
+    Agents (500, 450) (Wheat) Salt Emulsifier (471) Preservative (202) Stabiliser (Xanthan Gum (Soy))
+  url: https://www.mymusclechef.com/products/choc-chip-protein-cookie-sn027
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 23.0
+    state: as_purchased
+    label_pct: 27.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 25.8
+  - id: butter
+    name: Butter
+    grams: 15.0
+    state: as_purchased
+    label_pct: 18.6
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 17.8
+  - id: flour_plain
+    name: Plain flour
+    grams: 19.5
+    state: dry
+    label_pct: 15.81
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 15.1
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 10.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: true
+    from_label:
+    - Milk Chocolate Chips
+    start_grams: 7.6
+  - id: sugar
+    name: White sugar
+    grams: 6.0
+    state: as_purchased
+    label_pct: 4.68
+    pct_stated_on_label: false
+    from_label:
+    - Fructose
+    start_grams: 4.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.9
+    state: as_purchased
+    label_pct: 3.98
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 3.8
+  - id: cornflour
+    name: Cornflour
+    grams: 4.2
+    state: dry
+    label_pct: 3.38
+    pct_stated_on_label: false
+    from_label:
+    - Tapioca Blend
+    start_grams: 3.2
+  - id: eggs
+    name: Eggs, whole
+    grams: 1.8
+    state: raw
+    label_pct: 2.45
+    pct_stated_on_label: false
+    from_label:
+    - Egg
+    start_grams: 2.3
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 2.6
+    state: as_purchased
+    label_pct: 2.08
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 2.0
+  - id: vanilla
+    name: Vanilla extract
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.69
+    pct_stated_on_label: false
+    from_label:
+    - Natural Vanilla Flavour
+    start_grams: 0.7
+  - id: baking_powder
+    name: Baking powder
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.59
+    pct_stated_on_label: false
+    from_label:
+    - Raising Agents
+    start_grams: 0.6
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 1678.7
+    protein_g: 22.7
+    fat_g: 18.9
+    sat_fat_g: 11.0
+    carbs_g: 34.8
+    sugars_g: 17.1
+    fibre_g: 1.1
+    sodium_mg: 316.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.04
+    checks:
+      protein_g:
+        target: 22.1
+        got: 22.7
+        err: 0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1720.0
+        got: 1678.7
+        err: -41.3
+        limit: 137.6
+        ok: true
+      fat_g:
+        target: 18.2
+        got: 18.9
+        err: 0.7
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 35.6
+        got: 34.8
+        err: -0.8
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 270
+      estimate: 316.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 23.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 12.0
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 19.5
+    state: dry
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 10.0
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 6.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.9
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 4.2
+    state: dry
+  - id: eggs
+    name: Eggs, whole
+    grams: 1.8
+    state: raw
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 2.6
+    state: as_purchased
+  - id: vanilla
+    name: Vanilla extract
+    grams: 0.9
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 0.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1661.7
+    protein_g: 22.5
+    fat_g: 18.6
+    sat_fat_g: 4.4
+    carbs_g: 34.7
+    sugars_g: 17.0
+    fibre_g: 1.1
+    sodium_mg: 161.7
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 15.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 22.1
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 14
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 180 C (160 C fan). Line two trays.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, plain flour, butter, milk
+    chocolate chips, white sugar, brown sugar, cornflour, sunflower oil, whole eggs, vanilla extract, baking powder
+    and salt.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Scoop into even balls on the scale and flatten slightly.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 3
+- text: Bake 10 to 12 min. They firm as they cool.
+  equipment: oven
+  minutes: 12
+  passive: true
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

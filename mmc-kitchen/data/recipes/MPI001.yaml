@@ -1,0 +1,285 @@
+sku: MPI001
+name: Chunky Steak Protein Pie Twin Pack
+family: pie
+category: FROZEN
+serving_g: 230.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 2
+  price_per_serve: 6.47
+  label_per_serve:
+    carbs_g: 40.5
+    energy_cal: 472
+    energy_kj: 1971
+    fat_g: 19
+    fibre_g: 2.3
+    protein_g: 35
+    sat_fat_g: 11.6
+    sodium_mg: 1110
+    sugars_g: 1.8
+  ingredients_text: Australian Beef (34%) Water Wheat Flour (Thiamine, Folic Acid) Wheat Protein Concentrate Margarine
+    (Vegetable Oil, Sustainable Palm Oil, Water, Salt, Emulsifiers (471, Soy Lecithin), Acidity Regulators (331,
+    Citric Acid), Antioxidant (307b) (Soy), Natural Flavour, Natural Colour (160a)) Natural Beef Flavour (Soy) Thickener
+    (1422) Salt Sugar Seasoning (Sulphites) Colour (150c) Baking Powder Turmeric
+  url: https://www.mymusclechef.com/products/protein-pie-chunky-steak-mpi001
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 75.0
+    state: raw
+    cooked_grams: 56
+    label_pct: 34.0
+    pct_stated_on_label: true
+    from_label:
+    - Australian Beef
+    start_grams: 66.7
+  - id: flour_plain
+    name: Plain flour
+    grams: 25.0
+    state: dry
+    label_pct: 9.81
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 19.3
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 11.5
+    state: as_purchased
+    label_pct: 8.34
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein Concentrate
+    start_grams: 16.4
+  - id: butter
+    name: Butter
+    grams: 18.0
+    state: as_purchased
+    label_pct: 7.09
+    pct_stated_on_label: false
+    from_label:
+    - Margarine
+    start_grams: 13.9
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 8.5
+    state: as_purchased
+    label_pct: 6.02
+    pct_stated_on_label: false
+    from_label:
+    - Natural Beef Flavour
+    start_grams: 11.8
+  - id: cornflour
+    name: Cornflour
+    grams: 7.0
+    state: dry
+    label_pct: 5.12
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 10.1
+  - id: salt
+    name: Salt
+    grams: 6.0
+    state: as_purchased
+    label_pct: 4.35
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 8.5
+  - id: sugar
+    name: White sugar
+    grams: 9.0
+    state: as_purchased
+    label_pct: 3.7
+    pct_stated_on_label: false
+    from_label:
+    - Sugar
+    start_grams: 7.3
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 4.3
+    state: as_purchased
+    label_pct: 3.15
+    pct_stated_on_label: false
+    from_label:
+    - Seasoning
+    start_grams: 6.2
+  - id: baking_powder
+    name: Baking powder
+    grams: 3.1
+    state: as_purchased
+    label_pct: 2.27
+    pct_stated_on_label: false
+    from_label:
+    - Baking Powder
+    start_grams: 4.5
+  - id: turmeric
+    name: Turmeric, ground
+    grams: 4.4
+    state: as_purchased
+    label_pct: 1.93
+    pct_stated_on_label: false
+    from_label:
+    - Turmeric
+    start_grams: 3.8
+  nutrition_per_serve:
+    energy_kj: 1977.9
+    protein_g: 35.1
+    fat_g: 18.6
+    sat_fat_g: 11.7
+    carbs_g: 40.5
+    sugars_g: 11.5
+    fibre_g: 2.1
+    sodium_mg: 4529.5
+  calibration:
+    pass: true
+    ingoing_scale: 0.85
+    checks:
+      protein_g:
+        target: 35.0
+        got: 35.1
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1971.0
+        got: 1977.9
+        err: 6.9
+        limit: 157.7
+        ok: true
+      fat_g:
+        target: 19.0
+        got: 18.6
+        err: -0.4
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 40.5
+        got: 40.5
+        err: 0.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1110
+      estimate: 4529.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 94.0
+    state: raw
+    cooked_grams: 70
+  - id: flour_plain
+    name: Plain flour
+    grams: 25.0
+    state: dry
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 11.5
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 14.5
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 6.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 7.0
+    state: dry
+  - id: salt
+    name: Salt
+    grams: 4.5
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 9.0
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 4.3
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 3.1
+    state: as_purchased
+  - id: turmeric
+    name: Turmeric, ground
+    grams: 4.4
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2052.3
+    protein_g: 40.0
+    fat_g: 18.6
+    sat_fat_g: 3.8
+    carbs_g: 39.9
+    sugars_g: 11.3
+    fibre_g: 2.1
+    sodium_mg: 3456.5
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 18.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: stock_beef
+    grams: 2.1
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 1.5
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - beef_diced_lean
+    grams: 19.0
+    rule: add 19 g beef_diced_lean to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 2.1 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven
+- pressure cooker
+- digital scale
+prep_min: 25
+cook_min: 60
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freeze baked pies. Reheat from frozen in the air fryer at 180 C for 25 min.
+method:
+- text: 'Make the filling: brown lean diced beef, add the vegetables, plain flour, butter, unflavoured whey protein
+    concentrate, white sugar, beef stock powder, cornflour and baking powder and salt, ground turmeric and taco
+    or fajita seasoning. Pressure cook 25 min. Cool completely.'
+  equipment: pressure cooker
+  minutes: 35
+  passive: true
+  n: 1
+- text: Line pie tins with pastry, fill, and top with pastry. Brush with egg or milk.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 2
+- text: Bake at 200 C (180 C fan) 30 to 35 min until golden.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,296 @@
+sku: SN030
+name: 'Protein Muffin: Banana & Walnut Flavour'
+family: muffin
+category: SNACKS
+serving_g: 90.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 26.3
+    energy_cal: 300
+    energy_kj: 1255
+    fat_g: 14.4
+    fibre_g: 3.4
+    protein_g: 16.1
+    sat_fat_g: 6.8
+    sodium_mg: 358
+    sugars_g: 15.2
+  ingredients_text: Whey Protein Concentrate (19%) (Whey (Milk), Sunflower Lecithin) Cake Mix (17%) (Wheat Flour,
+    Sugar, Milk Solids, Raising Agents (500, 541), Emulsifiers (471, 472b, 475, 477, 472a), Starch, Maltodextrin,
+    Vegetable Oil, Thickeners (Guar Gum, Xanthan Gum), Stabiliser (450), Colours (110, 102)) Humectant (Glycerine)
+    Brown Sugar Butter (Cream (Milk), Water) Sour Cream (Cream (Milk), Skim Milk, Milk Solids, Culture) Glucose
+    Syrup (Glucose, Preservative (223) (Sulphites)) Polydextrose Whole Egg Powder Walnut (2.2%) Vegetable Oil Emulsifier
+    (Soy Lecithin) Banana Flavours and Colours (102, 155) Salt Baking Powder Preservatives (202, 282) Food Acids
+    (Citric Acid, Ascorbic Acid) Vegetable Gum (Xanthan Gum) Cake Softener Antioxidants (304, 307, Soybean Oil)
+  url: https://www.mymusclechef.com/products/protein-muffin-banana-walnut-flavour-sn030
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 16.5
+    state: as_purchased
+    label_pct: 19.0
+    pct_stated_on_label: true
+    from_label:
+    - Whey Protein Concentrate
+    start_grams: 18.5
+  - id: flour_plain
+    name: Plain flour
+    grams: 8.5
+    state: dry
+    label_pct: 6.82
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Wheat Flour
+    start_grams: 6.6
+  - id: sugar
+    name: White sugar
+    grams: 11.5
+    state: as_purchased
+    label_pct: 10.27
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Sugar
+    - Glucose Syrup
+    start_grams: 10.0
+  - id: milk
+    name: Milk, full cream
+    grams: 2.4
+    state: as_purchased
+    label_pct: 2.46
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Milk Solids
+    start_grams: 2.4
+  - id: baking_powder
+    name: Baking powder
+    grams: 1.5
+    state: as_purchased
+    label_pct: 2.27
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Raising Agents
+    - Baking Powder
+    start_grams: 2.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.2
+    state: as_purchased
+    label_pct: 1.72
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Vegetable Oil
+    - Vegetable Oil
+    start_grams: 1.7
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 8.0
+    state: as_purchased
+    label_pct: 10.06
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 9.8
+  - id: butter
+    name: Butter
+    grams: 7.5
+    state: as_purchased
+    label_pct: 8.55
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 8.3
+  - id: sour_cream
+    name: Sour cream
+    grams: 9.0
+    state: as_purchased
+    label_pct: 7.27
+    pct_stated_on_label: false
+    from_label:
+    - Sour Cream
+    start_grams: 7.1
+  - id: eggs
+    name: Eggs, whole
+    grams: 3.0
+    state: raw
+    label_pct: 4.46
+    pct_stated_on_label: false
+    from_label:
+    - Whole Egg Powder
+    start_grams: 4.3
+  - id: walnuts
+    name: Walnuts
+    grams: 2.8
+    state: as_purchased
+    label_pct: 2.2
+    pct_stated_on_label: true
+    from_label:
+    - Walnut
+    start_grams: 2.1
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.94
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.9
+  nutrition_per_serve:
+    energy_kj: 1240.7
+    protein_g: 16.0
+    fat_g: 14.4
+    sat_fat_g: 7.0
+    carbs_g: 26.5
+    sugars_g: 20.1
+    fibre_g: 0.7
+    sodium_mg: 432.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.08
+    checks:
+      protein_g:
+        target: 16.1
+        got: 16.0
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1255.0
+        got: 1240.7
+        err: -14.3
+        limit: 100.4
+        ok: true
+      fat_g:
+        target: 14.4
+        got: 14.4
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 26.3
+        got: 26.5
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 358
+      estimate: 432.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 16.5
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 8.5
+    state: dry
+  - id: sugar
+    name: White sugar
+    grams: 11.5
+    state: as_purchased
+  - id: milk
+    name: Milk, full cream
+    grams: 2.4
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 1.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.2
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 8.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 6.0
+    state: as_purchased
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 9.0
+    state: as_purchased
+  - id: eggs
+    name: Eggs, whole
+    grams: 3.0
+    state: raw
+  - id: walnuts
+    name: Walnuts
+    grams: 2.8
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1125.4
+    protein_g: 16.6
+    fat_g: 11.0
+    sat_fat_g: 1.6
+    carbs_g: 26.5
+    sugars_g: 20.0
+    fibre_g: 0.7
+    sodium_mg: 299.2
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 7.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: sour_cream
+    to:
+    - hp_yoghurt
+    grams: 9.0
+    rule: sour cream to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 16.1
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 22
+fridge_days: 5
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 180 C (160 C fan). Line a muffin tin.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: 'Whisk the wet ingredients, fold in the dry: unflavoured whey protein concentrate, white sugar, sour cream,
+    plain flour, brown sugar, butter, whole eggs, walnuts, full cream milk, canola oil, baking powder and salt.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Divide evenly by weight and bake 20 to 22 min until a skewer comes out clean.
+  equipment: oven
+  minutes: 22
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

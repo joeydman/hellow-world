@@ -1,0 +1,257 @@
+sku: SN050
+name: 'Crisp Bar: Rocky Road'
+family: bar
+category: SNACKS
+serving_g: 50.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 8.9
+    energy_cal: 179
+    energy_kj: 750
+    fat_g: 4.5
+    fibre_g: 8.9
+    protein_g: 20.2
+    sat_fat_g: 3.2
+    sodium_mg: 258
+    sugars_g: 4.2
+  ingredients_text: Protein Blend (50%) (Soy Protein Crisp (Soy Protein Isolate, Tapioca Starch), Pea Protein) Soluble
+    Tapioca Fibre Choc (12%) (Tapioca Starch, Sustainable Palm Oil, Coconut Milk Powder, Rice Flour, Cocoa Powder,
+    Emulsifier (Sunflower Lecithin), Natural Flavours, Sweetener (Steviol Glycosides)) Marshmallow (5%) (Glucose
+    Syrup, Sugar, Invert Syrup, Water, Gelatine (Pork), Natural Flavours, Corn Starch) Brown Rice Syrup Choc Chip
+    (Maltodextrin, Emulsifiers (Sunflower Lecithin, Polyglycerol)) Butter (Milk) Humectant (Vegetable Glycerine)
+    Cocoa Powder Peanut (1%) Antioxidant (Vitamin E) Preservative (202) Almond Cashew
+  url: https://www.mymusclechef.com/products/protein-crisp-bar-rocky-road-sn050
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+    label_pct: 50.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 26.2
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 9.5
+    state: as_purchased
+    label_pct: 13.9
+    pct_stated_on_label: true
+    from_label:
+    - Choc
+    - Choc Chip
+    start_grams: 7.3
+  - id: sugar
+    name: White sugar
+    grams: 2.2
+    state: as_purchased
+    label_pct: 3.29
+    pct_stated_on_label: false
+    from_label:
+    - Marshmallow > Glucose Syrup
+    - Marshmallow > Sugar
+    start_grams: 1.7
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Marshmallow > Corn Starch
+    start_grams: 0.1
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.5
+    state: as_purchased
+    label_pct: 2.23
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 1.2
+  - id: butter
+    name: Butter
+    grams: 1.1
+    state: as_purchased
+    label_pct: 1.61
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 0.8
+  - id: cocoa
+    name: Cocoa powder
+    grams: 0.8
+    state: as_purchased
+    label_pct: 1.16
+    pct_stated_on_label: false
+    from_label:
+    - Cocoa Powder
+    start_grams: 0.6
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.7
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Peanut
+    start_grams: 0.5
+  - id: almonds
+    name: Almonds
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.32
+    pct_stated_on_label: false
+    from_label:
+    - Almond
+    start_grams: 0.2
+  - id: cashews
+    name: Cashews
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 719.2
+    protein_g: 21.2
+    fat_g: 5.0
+    sat_fat_g: 2.8
+    carbs_g: 10.3
+    sugars_g: 9.0
+    fibre_g: 0.8
+    sodium_mg: 62.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.05
+    checks:
+      protein_g:
+        target: 20.2
+        got: 21.2
+        err: 1.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 750.0
+        got: 719.2
+        err: -30.8
+        limit: 60.0
+        ok: true
+      fat_g:
+        target: 4.5
+        got: 5.0
+        err: 0.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 8.9
+        got: 10.3
+        err: 1.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 258
+      estimate: 62.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 9.5
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 2.2
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.5
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 0.9
+    state: as_purchased
+  - id: cocoa
+    name: Cocoa powder
+    grams: 0.8
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.7
+    state: as_purchased
+  - id: almonds
+    name: Almonds
+    grams: 0.2
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 0.2
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 718.7
+    protein_g: 21.2
+    fat_g: 5.0
+    sat_fat_g: 2.3
+    carbs_g: 10.3
+    sugars_g: 9.0
+    fibre_g: 0.8
+    sodium_mg: 54.2
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 1.1
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  targets:
+    protein_g_min: 20.2
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, 70% dark chocolate, white sugar, brown sugar, butter, cocoa
+    powder, roasted unsalted peanuts, almonds, cashews and cornflour. Press firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

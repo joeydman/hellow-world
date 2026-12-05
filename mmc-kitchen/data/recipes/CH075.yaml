@@ -1,0 +1,376 @@
+sku: CH075
+name: Chicken Vodka Penne
+family: pasta
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 56.4
+    energy_cal: 621
+    energy_kj: 2600
+    fat_g: 21.6
+    fibre_g: 4.5
+    protein_g: 44.4
+    sat_fat_g: 10.4
+    sodium_mg: 1500
+    sugars_g: 13.6
+  ingredients_text: Penne Pasta (32%) (Durum Wheat Semolina) Vegetables (29%) (Onion, Tomato Paste (8%) (Concentrated
+    Tomato, Salt, Acidity Regulator (Citric Acid)), Garlic (1%)) Chicken Breast (17%) Cream (9%) (Pasteurised Cream
+    (Milk), Mineral Salts (450, 500), Thickener (400)) Wheat Protein Vegetable Oil Parmesan Cheese (2%) (Milk) Vodka
+    (1.5%) Salt Parsley Natural Flavour Vinegar Brown Sugar Spices Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/chicken-vodka-penne-ch075
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 62.0
+    state: dry
+    cooked_grams: 143
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Penne Pasta
+    start_grams: 57.1
+  - id: onion
+    name: Onion, brown
+    grams: 107.0
+    state: raw
+    label_pct: 20.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 82.0
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 42.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 32.8
+  - id: garlic
+    name: Garlic
+    grams: 2.9
+    state: raw
+    label_pct: 1.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 4.1
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 65.0
+    state: raw
+    cooked_grams: 49
+    label_pct: 17.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 69.7
+  - id: cream
+    name: Cream, thickened
+    grams: 26.0
+    state: as_purchased
+    label_pct: 9.0
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 36.9
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+    label_pct: 3.65
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 15.0
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.0
+    state: as_purchased
+    label_pct: 3.1
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 12.7
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Parmesan Cheese
+    start_grams: 8.2
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 8.0
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Vodka
+    start_grams: 6.2
+  - id: salt
+    name: Salt
+    grams: 2.8
+    state: as_purchased
+    label_pct: 0.61
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 2.5
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.8
+    state: raw
+    label_pct: 0.52
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 2.1
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.37
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.32
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.3
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 1.1
+  - id: cornflour
+    name: Cornflour
+    grams: 1.0
+    state: dry
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.9
+  nutrition_per_serve:
+    energy_kj: 2604.9
+    protein_g: 44.4
+    fat_g: 22.1
+    sat_fat_g: 8.4
+    carbs_g: 56.7
+    sugars_g: 12.9
+    fibre_g: 7.3
+    sodium_mg: 1481.5
+  calibration:
+    pass: true
+    ingoing_scale: 1.17
+    checks:
+      protein_g:
+        target: 44.4
+        got: 44.4
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2600.0
+        got: 2604.9
+        err: 4.9
+        limit: 208.0
+        ok: true
+      fat_g:
+        target: 21.6
+        got: 22.1
+        err: 0.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 56.4
+        got: 56.7
+        err: 0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1500
+      estimate: 1481.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 62.0
+    state: dry
+    cooked_grams: 143
+  - id: onion
+    name: Onion, brown
+    grams: 107.0
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 42.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 2.9
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 65.0
+    state: raw
+    cooked_grams: 49
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 26.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.8
+    state: dry
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.0
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 8.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.1
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.8
+    state: raw
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.6
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.6
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.8
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2584.9
+    protein_g: 50.4
+    fat_g: 14.1
+    sat_fat_g: 2.7
+    carbs_g: 63.8
+    sugars_g: 15.6
+    fibre_g: 14.2
+    sodium_mg: 1238.6
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 62.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 26.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.7
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 44.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop brown onion, garlic and fresh parsley.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: salt and curry powder or garam masala; tomato paste, thickened cream,
+    unflavoured whey protein concentrate, canola oil, white wine, parmesan, white vinegar, brown sugar and cornflour.
+    Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add brown onion, garlic and fresh parsley, the chicken breast fillet and the pasta. Loosen with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

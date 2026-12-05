@@ -1,0 +1,408 @@
+sku: VN033
+name: Mushroom Stroganoff With Fettuccine
+family: stroganoff
+category: MEALS
+serving_g: 430.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 61.8
+    energy_cal: 484
+    energy_kj: 2020
+    fat_g: 14.8
+    fibre_g: 5.7
+    protein_g: 22.3
+    sat_fat_g: 2.6
+    sodium_mg: 2220
+    sugars_g: 5.1
+  ingredients_text: Fettuccine (31%) (Durum Wheat Semolina) Vegetables (26%) (Mushroom (17%), Onion, Garlic) Water
+    Tofu (11%) (Soybean Extract (Water, Soybean), Firming Agent (575)) Vegan Margarine Wheat Flour Wheat Protein
+    Vegetable Oil Mushroom Seasoning (Flavour Enhancer (635)) Vinegar Salt Dijon Mustard Parsley Vegetable Stock
+    Powder (Flavour Enhancers (621, 631)) Nutritional Yeast Lemon Juice Spices Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/mushroom-stroganoff-with-fettuccine-vn033
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 58.0
+    state: dry
+    cooked_grams: 133
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Fettuccine
+    start_grams: 49.3
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 43.0
+    state: raw
+    label_pct: 17.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Mushroom
+    start_grams: 62.1
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+    label_pct: 5.62
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 20.6
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+    label_pct: 3.38
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 12.3
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 28.0
+    state: as_purchased
+    label_pct: 11.0
+    pct_stated_on_label: true
+    from_label:
+    - Tofu
+    start_grams: 40.2
+  - id: butter
+    name: Butter
+    grams: 10.0
+    state: as_purchased
+    label_pct: 3.83
+    pct_stated_on_label: false
+    from_label:
+    - Vegan Margarine
+    start_grams: 14.0
+  - id: flour_plain
+    name: Plain flour
+    grams: 15.5
+    state: dry
+    label_pct: 3.26
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 11.9
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 7.0
+    state: as_purchased
+    label_pct: 2.77
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 10.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.0
+    state: as_purchased
+    label_pct: 2.35
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 8.6
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 5.0
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Seasoning
+    start_grams: 7.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.4
+    state: as_purchased
+    label_pct: 1.7
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 6.2
+  - id: salt
+    name: Salt
+    grams: 3.7
+    state: as_purchased
+    label_pct: 1.45
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 5.3
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.1
+    state: as_purchased
+    label_pct: 1.23
+    pct_stated_on_label: false
+    from_label:
+    - Dijon Mustard
+    start_grams: 4.5
+  - id: parsley
+    name: Parsley, fresh
+    grams: 2.7
+    state: raw
+    label_pct: 1.04
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 3.8
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 4.2
+    state: as_purchased
+    label_pct: 1.64
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Stock Powder
+    - Nutritional Yeast
+    start_grams: 6.0
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.64
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 2.3
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 2.0
+  - id: cornflour
+    name: Cornflour
+    grams: 2.2
+    state: dry
+    label_pct: 0.46
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.7
+  nutrition_per_serve:
+    energy_kj: 2147.3
+    protein_g: 21.9
+    fat_g: 19.4
+    sat_fat_g: 7.3
+    carbs_g: 58.8
+    sugars_g: 3.1
+    fibre_g: 6.3
+    sodium_mg: 3261.4
+  calibration:
+    pass: false
+    ingoing_scale: 0.85
+    checks:
+      protein_g:
+        target: 22.3
+        got: 21.9
+        err: -0.4
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2020.0
+        got: 2147.3
+        err: 127.3
+        limit: 161.6
+        ok: true
+      fat_g:
+        target: 14.8
+        got: 19.4
+        err: 4.6
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 61.8
+        got: 58.8
+        err: -3.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 2220
+      estimate: 3261.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 58.0
+    state: dry
+    cooked_grams: 133
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 43.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 144.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 8.0
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 15.5
+    state: dry
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 7.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.0
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.8
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.8
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.1
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 2.7
+    state: raw
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 3.2
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.6
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.4
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.2
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2999.1
+    protein_g: 40.1
+    fat_g: 30.4
+    sat_fat_g: 4.3
+    carbs_g: 61.6
+    sugars_g: 3.3
+    fibre_g: 14.8
+    sodium_mg: 2614.5
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 58.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 10.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: stock_chicken
+    grams: 1.2
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.9
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 1.1
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - tofu_firm
+    grams: 115.6
+    rule: add 116 g tofu_firm to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+  - Press the extra tofu, cube it and brown it with the rest.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: Cream sauces can split when frozen. Stir well when reheating.
+method:
+- text: Weigh everything. Slice firm tofu thinly. Slice cup mushrooms, brown onion, garlic and fresh parsley.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Cook the white pasta.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Sear firm tofu in a hot pan in batches, 2 to 3 min. Set aside.
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 3
+- text: Cook cup mushrooms, brown onion, garlic and fresh parsley until browned, then add salt and curry powder
+    or garam masala and plain flour, butter, unflavoured whey protein concentrate, canola oil, chicken stock powder,
+    white vinegar, vegetable stock powder, dijon mustard, cornflour and lemon juice. Simmer 5 min.
+  equipment: stovetop
+  minutes: 10
+  passive: false
+  n: 4
+- text: Return firm tofu, stir through the cream or yoghurt off the heat. Portion with white pasta.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

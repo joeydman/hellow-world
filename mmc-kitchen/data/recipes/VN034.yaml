@@ -1,0 +1,454 @@
+sku: VN034
+name: Indian Vegetable Curry With Basmati Rice
+family: curry
+category: MEALS
+serving_g: 400.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 60.5
+    energy_cal: 439
+    energy_kj: 1840
+    fat_g: 11.6
+    fibre_g: 4.8
+    protein_g: 20
+    sat_fat_g: 3.1
+    sodium_mg: 1290
+    sugars_g: 9.4
+  ingredients_text: Vegetables (40%) (Chickpeas (9%) (Chickpeas, Water, Salt), Eggplant, Potato, Pumpkin, Crushed
+    Tomatoes (Tomatoes, Tomato Juice, Acidity Regulator (Citric Acid)), Onion, Baby Spinach, Garlic, Ginger) Basmati
+    Rice (34%) Tofu (16%) (Soybean Extract (Soybean, Water), Mineral Salt (516)) Coconut Milk Coconut Cream Vegetable
+    Oil Brown Sugar Herbs Spices Curry Powder (0.3%) (Barley, Oats, Wheat) Vegetable Stock Powder (Flavour Enhancers
+    (621, 631)) Tamarind Paste Natural Flavour Salt Cornflour
+  url: https://www.mymusclechef.com/products/indian-vegetable-curry-with-basmati-rice-vn034
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 45.0
+    state: as_purchased
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Chickpeas
+    start_grams: 34.9
+  - id: eggplant
+    name: Eggplant
+    grams: 64.0
+    state: raw
+    label_pct: 12.61
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Eggplant
+    start_grams: 48.9
+  - id: potato
+    name: Potato, washed
+    grams: 38.0
+    state: raw
+    label_pct: 7.57
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 29.3
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 23.0
+    state: raw
+    label_pct: 4.54
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 17.6
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 13.5
+    state: as_purchased
+    label_pct: 2.72
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 10.6
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+    label_pct: 1.63
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 6.3
+  - id: spinach
+    name: Baby spinach
+    grams: 4.9
+    state: raw
+    label_pct: 0.98
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Baby Spinach
+    start_grams: 3.8
+  - id: garlic
+    name: Garlic
+    grams: 1.6
+    state: raw
+    label_pct: 0.59
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 2.3
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.0
+    state: raw
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 1.4
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 53.0
+    state: dry
+    cooked_grams: 138
+    label_pct: 34.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 50.7
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 66.0
+    state: as_purchased
+    label_pct: 16.0
+    pct_stated_on_label: true
+    from_label:
+    - Tofu
+    start_grams: 62.0
+  - id: coconut_milk
+    name: Coconut milk
+    grams: 6.0
+    state: as_purchased
+    label_pct: 2.3
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Milk
+    start_grams: 8.9
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.95
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Cream
+    start_grams: 7.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 4.5
+    state: as_purchased
+    label_pct: 1.66
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 6.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.8
+    state: as_purchased
+    label_pct: 1.41
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 5.5
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.3
+    state: as_purchased
+    label_pct: 1.2
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 4.6
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.6
+    state: as_purchased
+    label_pct: 1.32
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    - Curry Powder
+    start_grams: 5.1
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.04
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Stock Powder
+    start_grams: 0.2
+  - id: tamarind
+    name: Tamarind paste
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.04
+    pct_stated_on_label: false
+    from_label:
+    - Tamarind Paste
+    start_grams: 0.1
+  - id: salt
+    name: Salt
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.03
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.1
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 1953.1
+    protein_g: 18.3
+    fat_g: 14.6
+    sat_fat_g: 3.2
+    carbs_g: 59.2
+    sugars_g: 8.0
+    fibre_g: 10.6
+    sodium_mg: 226.6
+  calibration:
+    pass: true
+    ingoing_scale: 0.97
+    checks:
+      protein_g:
+        target: 20.0
+        got: 18.3
+        err: -1.7
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1840.0
+        got: 1953.1
+        err: 113.1
+        limit: 147.2
+        ok: true
+      fat_g:
+        target: 11.6
+        got: 14.6
+        err: 3.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 60.5
+        got: 59.2
+        err: -1.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1290
+      estimate: 226.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 45.0
+    state: as_purchased
+  - id: eggplant
+    name: Eggplant
+    grams: 64.0
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 38.0
+    state: raw
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 23.0
+    state: raw
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 13.5
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 4.9
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 1.6
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.0
+    state: raw
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 37.0
+    state: dry
+    cooked_grams: 96
+  - id: red_lentils
+    name: Red lentils
+    grams: 16.0
+    state: dry
+    cooked_grams: 38
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 217.0
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 11.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 4.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.8
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.3
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.6
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.2
+    state: as_purchased
+  - id: tamarind
+    name: Tamarind paste
+    grams: 0.1
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.1
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+  nutrition_per_serve:
+    energy_kj: 2709.7
+    protein_g: 40.1
+    fat_g: 25.9
+    sat_fat_g: 3.9
+    carbs_g: 54.6
+    sugars_g: 8.4
+    fibre_g: 14.2
+    sodium_mg: 259.3
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 53.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: coconut_milk
+    to:
+    - coconut_milk_light
+    grams: 6.0
+    rule: coconut milk to light coconut milk
+    claim: sfa_ldl
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 5.5
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: stock_veg
+    grams: 0.1
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.0
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - tofu_firm
+    grams: 150.8
+    rule: add 151 g tofu_firm to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Use light coconut milk where the recipe says coconut cream.
+  - Press the extra tofu, cube it and brown it with the rest.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice firm tofu into 3 cm pieces. Chop eggplant, canned chickpeas, kent pumpkin, brown
+    onion, baby spinach, garlic and fresh ginger.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and washed potato and cook it (pressure cooker, rice setting, or 12 to 15 min on
+    the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown firm tofu in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala, dried
+    oregano and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add eggplant, canned chickpeas, kent pumpkin, brown onion, baby spinach, garlic and fresh ginger and the
+    liquids (canned crushed tomatoes, coconut milk, coconut cream, canola oil, brown sugar, vegetable stock powder,
+    tamarind paste and cornflour). Pressure cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice and washed potato. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,394 @@
+sku: PBE002
+name: Beef Ravioli With Napolitana Sauce LARGE
+family: ravioli
+category: MEALS
+serving_g: 580.0
+mmc:
+  price_pack: 13.95
+  servings_per_pack: 1
+  price_per_serve: 13.95
+  label_per_serve:
+    carbs_g: 76.1
+    energy_cal: 791
+    energy_kj: 3310
+    fat_g: 25.8
+    fibre_g: 6
+    protein_g: 59.7
+    sat_fat_g: 8.7
+    sodium_mg: 3130
+    sugars_g: 14
+  ingredients_text: Beef Ravioli (34%) (Durum Semolina (Wheat), Wheat Flour, Water, Beef, Breadcrumbs (Wheat Flour
+    (Thiamine, Folic Acid), Water, Bread Premix (Salt, Wheat Flour, Sugar, Raising Agents (170, 341), Emulsifiers
+    (471, 472), Antioxidants (Ascorbic Acid, 304, 307, Citric Acid), Vegetable Oil, Bakery Enzyme, Instant Yeast)),
+    Parmesan Cheese (Milk, Salt, Culture, Enzyme (Non Animal Rennet), Anticaking Agent (Tapioca Starch), Preservative
+    (200)), Spinach, Onion, Yeast Extract, Modified Maize Starch, Vinegar, Vegetable Oil, Iodised Salt, Spice) Vegetables
+    (32%) (Crushed Tomatoes (19%) (Tomatoes, Tomato Juice, Acidity Regulator (Citric Acid)), Onion, Carrot, Celery,
+    Garlic, Tomato Paste) Beef Mince (24%) Red Wine (Milk, Sulphites) Vegetable Oil Herbs Water Salt Beef Jus Powder
+    (Soy) (Flavour Enhancer (635)) Vinegar Beef Stock Powder Cornflour Balsamic Vinegar White Pepper Vegetable Stock
+    Powder (Flavour Enhancers (621, 631)) Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/beef-ravioliwithnapolitanasaucelarge-pbe002
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_filled
+    name: Filled fresh pasta (ravioli or tortellini)
+    grams: 132.0
+    state: as_purchased
+    label_pct: 34.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Ravioli
+    start_grams: 177.4
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 129.0
+    state: as_purchased
+    label_pct: 19.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 99.2
+  - id: onion
+    name: Onion, brown
+    grams: 38.0
+    state: raw
+    label_pct: 5.64
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 29.4
+  - id: carrot
+    name: Carrot
+    grams: 12.5
+    state: raw
+    label_pct: 3.38
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 17.7
+  - id: celery
+    name: Celery
+    grams: 7.5
+    state: raw
+    label_pct: 2.03
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Celery
+    start_grams: 10.6
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+    label_pct: 1.22
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 6.4
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 5.0
+    state: as_purchased
+    label_pct: 0.73
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 3.8
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 163.0
+    state: raw
+    cooked_grams: 122
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 125.2
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 11.5
+    state: as_purchased
+    label_pct: 1.71
+    pct_stated_on_label: false
+    from_label:
+    - Red Wine
+    start_grams: 8.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.5
+    state: as_purchased
+    label_pct: 1.45
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 7.6
+  - id: oregano
+    name: Oregano, dried
+    grams: 8.5
+    state: as_purchased
+    label_pct: 1.23
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 6.4
+  - id: salt
+    name: Salt
+    grams: 3.3
+    state: as_purchased
+    label_pct: 0.89
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 4.6
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 9.0
+    state: as_purchased
+    label_pct: 1.3
+    pct_stated_on_label: false
+    from_label:
+    - Beef Jus Powder
+    - Beef Stock Powder
+    start_grams: 6.8
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.4
+    state: as_purchased
+    label_pct: 0.64
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.4
+  - id: cornflour
+    name: Cornflour
+    grams: 2.6
+    state: dry
+    label_pct: 0.71
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    - Thickener
+    start_grams: 3.7
+  - id: balsamic
+    name: Balsamic vinegar
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.4
+    pct_stated_on_label: false
+    from_label:
+    - Balsamic Vinegar
+    start_grams: 2.1
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - White Pepper
+    start_grams: 1.8
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.29
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Stock Powder
+    start_grams: 1.5
+  nutrition_per_serve:
+    energy_kj: 3390.1
+    protein_g: 55.1
+    fat_g: 25.5
+    sat_fat_g: 7.8
+    carbs_g: 81.7
+    sugars_g: 9.9
+    fibre_g: 12.9
+    sodium_mg: 3509.9
+  calibration:
+    pass: false
+    ingoing_scale: 0.9
+    checks:
+      protein_g:
+        target: 59.7
+        got: 55.1
+        err: -4.6
+        limit: 2.0
+        ok: false
+      energy_kj:
+        target: 3310.0
+        got: 3390.1
+        err: 80.1
+        limit: 264.8
+        ok: true
+      fat_g:
+        target: 25.8
+        got: 25.5
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 76.1
+        got: 81.7
+        err: 5.6
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 3130
+      estimate: 3509.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_filled
+    name: Filled fresh pasta (ravioli or tortellini)
+    grams: 132.0
+    state: as_purchased
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 129.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 38.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 12.5
+    state: raw
+  - id: celery
+    name: Celery
+    grams: 7.5
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 5.0
+    state: as_purchased
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 163.0
+    state: raw
+    cooked_grams: 122
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 11.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 8.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.5
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 7.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.4
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.6
+    state: dry
+  - id: balsamic
+    name: Balsamic vinegar
+    grams: 1.4
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 2.3
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 1.4
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 3364.9
+    protein_g: 60.2
+    fat_g: 17.8
+    sat_fat_g: 4.4
+    carbs_g: 90.3
+    sugars_g: 10.3
+    fibre_g: 15.6
+    sodium_mg: 2745.0
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 163.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.8
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_beef
+    grams: 2.2
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.5
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 59.7
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 2
+freeze_note: Filled pasta can go soft after freezing. Best eaten from the fridge.
+method:
+- text: Weigh everything. Brown regular beef mince if used, 6 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 1
+- text: Add brown onion, carrot, garlic and celery and canned crushed tomatoes, red wine, beef stock powder, canola
+    oil, tomato paste, cornflour, white vinegar, vegetable stock powder and balsamic vinegar. Simmer 15 min.
+  equipment: stovetop
+  minutes: 15
+  passive: true
+  n: 2
+- text: Cook the filled fresh pasta 1 min under packet time, drain and fold through the sauce.
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 3
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

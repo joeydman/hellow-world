@@ -1,0 +1,360 @@
+sku: PMB003
+name: Creamy Mushroom Chicken  Protein Meal Base
+family: meal_base
+category: PROTEIN_MEAL_BASE
+serving_g: 225.0
+mmc:
+  price_pack: 15.95
+  servings_per_pack: 2
+  price_per_serve: 7.97
+  label_per_serve:
+    carbs_g: 6.3
+    energy_cal: 365
+    energy_kj: 1530
+    fat_g: 16.9
+    fibre_g: 1.6
+    protein_g: 43
+    sat_fat_g: 8.3
+    sodium_mg: 716
+    sugars_g: 2.9
+  ingredients_text: Marinated Chicken Breast (67%) (Chicken (94%), Canola Oil, Rice Starch, Water, Seasoning (Mineral
+    Salts (451, 450), Natural Flavours, Vegetable Gum (407a), Smoke Flavour), Salt, Sugar, Citrus Fibre, Acidity
+    Regulator (Citric Acid)) Mushroom Sauce (33%) (Cream (31%) (Milk), Mushroom (24%), Milk, Onion, Spinach (5%),
+    White Wine (4.4%) (Preservative (220) (Sulphites)), Parmesan Cheese (Milk, Culture, Enzyme (Lipase), Mineral
+    Salt (509), Anticaking Agent (460), Preservative (200)), Water, Garlic, Modified Starch (1422), Salt, Canola
+    Oil, Natural Flavour, Parsley, Pepper, Thickener (Guar Gum))
+  url: https://www.mymusclechef.com/products/creamy-mushroom-chicken-pmb003
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 177.0
+    state: raw
+    cooked_grams: 133
+    label_pct: 62.98
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Chicken
+    start_grams: 176.0
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+    label_pct: 1.77
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Canola Oil
+    - Mushroom Sauce > Canola Oil
+    start_grams: 4.9
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Seasoning
+    start_grams: 1.0
+  - id: salt
+    name: Salt
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.43
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Salt
+    - Mushroom Sauce > Salt
+    start_grams: 1.2
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Sugar
+    start_grams: 0.4
+  - id: cream
+    name: Cream, thickened
+    grams: 31.0
+    state: as_purchased
+    label_pct: 10.23
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Cream
+    start_grams: 28.6
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 29.0
+    state: raw
+    label_pct: 7.92
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Mushroom
+    start_grams: 22.1
+  - id: milk
+    name: Milk, full cream
+    grams: 17.0
+    state: as_purchased
+    label_pct: 4.71
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Milk
+    start_grams: 13.2
+  - id: onion
+    name: Onion, brown
+    grams: 10.5
+    state: raw
+    label_pct: 2.83
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Onion
+    start_grams: 7.9
+  - id: spinach
+    name: Baby spinach
+    grams: 6.0
+    state: raw
+    label_pct: 1.65
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Spinach
+    start_grams: 4.6
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.45
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > White Wine
+    start_grams: 4.1
+  - id: parmesan
+    name: Parmesan
+    grams: 3.3
+    state: as_purchased
+    label_pct: 1.7
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Parmesan Cheese
+    start_grams: 4.7
+  - id: garlic
+    name: Garlic
+    grams: 2.2
+    state: raw
+    label_pct: 0.61
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Garlic
+    start_grams: 1.7
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.2
+    state: raw
+    label_pct: 0.05
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Parsley
+    start_grams: 0.1
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.03
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Pepper
+    start_grams: 0.1
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Mushroom Sauce > Thickener
+    start_grams: 0.0
+  nutrition_per_serve:
+    energy_kj: 1494.2
+    protein_g: 43.2
+    fat_g: 18.1
+    sat_fat_g: 9.1
+    carbs_g: 4.5
+    sugars_g: 3.4
+    fibre_g: 1.3
+    sodium_mg: 718.4
+  calibration:
+    pass: true
+    ingoing_scale: 1.24
+    checks:
+      protein_g:
+        target: 43.0
+        got: 43.2
+        err: 0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1530.0
+        got: 1494.2
+        err: -35.8
+        limit: 122.4
+        ok: true
+      fat_g:
+        target: 16.9
+        got: 18.1
+        err: 1.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 6.3
+        got: 4.5
+        err: -1.8
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 716
+      estimate: 718.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 177.0
+    state: raw
+    cooked_grams: 133
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.3
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 31.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.0
+    state: dry
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 29.0
+    state: raw
+  - id: milk
+    name: Milk, full cream
+    grams: 17.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 10.5
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 6.0
+    state: raw
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 5.5
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 3.3
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 2.2
+    state: raw
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.2
+    state: raw
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.1
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1468.7
+    protein_g: 48.8
+    fat_g: 8.7
+    sat_fat_g: 2.3
+    carbs_g: 15.8
+    sugars_g: 6.3
+    fibre_g: 4.7
+    sodium_mg: 777.9
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 31.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 43.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 4.7 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 1
+- text: Brown chicken breast fillet on saute, 5 min.
+  equipment: pressure cooker
+  minutes: 6
+  passive: false
+  n: 2
+- text: 'Add the sauce parts: taco or fajita seasoning, salt and ground black pepper; thickened cream, full cream
+    milk, white wine, canola oil, parmesan, white sugar and cornflour; cup mushrooms, brown onion, baby spinach,
+    garlic and fresh parsley. Pressure cook 8 min.'
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 3
+- text: Reduce until thick. Portion into 2 serves per batch as MMC does.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

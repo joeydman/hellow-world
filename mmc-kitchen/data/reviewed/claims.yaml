@@ -1,0 +1,92 @@
+# Health claims shown in the app. Every claim has an evidence tier and a source you can check.
+# Tier A: RCTs or meta-analysis. Tier B: observational plus mechanism. Tier C: mechanism or expert opinion.
+# Reviewed 2026-12-05. This app supplements, and does not replace, advice from Joseph's GP at
+# Campsie Medical Practice.
+
+footer: >-
+  This app supplements, and does not replace, advice from your GP at Campsie Medical Practice.
+  Recheck lipids and liver tests as your GP advises.
+
+claims:
+  sfa_ldl:
+    text: Replacing saturated fat with unsaturated fat (for example butter with olive oil) lowers LDL cholesterol.
+    tier: A
+    source: >-
+      Mensink RP. Effects of saturated fatty acids on serum lipids and lipoproteins: a systematic
+      review and regression analysis. Geneva: World Health Organization; 2016. ISBN 978 92 4 156534 9.
+    url: https://www.who.int/publications/i/item/9789241565349
+  sfa_cvd:
+    text: Cutting saturated fat for at least two years lowers the risk of cardiovascular events by about 17%.
+    tier: A
+    source: >-
+      Hooper L, Martin N, Jimoh OF, et al. Reduction in saturated fat intake for cardiovascular
+      disease. Cochrane Database Syst Rev. 2020;8:CD011737.
+    url: https://doi.org/10.1002/14651858.CD011737.pub3
+  butter_vs_olive:
+    text: Butter raises LDL compared with olive oil in controlled feeding trials.
+    tier: A
+    source: >-
+      Engel S, Tholstrup T. Butter increased total and LDL cholesterol compared with olive oil but
+      resulted in higher HDL cholesterol compared with a habitual diet. Am J Clin Nutr. 2015;102(2):309-315.
+    url: https://doi.org/10.3945/ajcn.115.112227
+  pulses_ldl:
+    text: About one serve of pulses a day (around 130 g cooked) lowers LDL by about 0.17 mmol/L.
+    tier: A
+    source: >-
+      Ha V, Sievenpiper JL, de Souza RJ, et al. Effect of dietary pulse intake on established
+      therapeutic lipid targets for cardiovascular risk reduction: a systematic review and
+      meta-analysis of randomized controlled trials. CMAJ. 2014;186(8):E252-E262.
+    url: https://doi.org/10.1503/cmaj.131727
+  oat_beta_glucan:
+    text: At least 3 g a day of oat beta-glucan lowers LDL cholesterol.
+    tier: A
+    source: >-
+      Whitehead A, Beck EJ, Tosh S, Wolever TM. Cholesterol-lowering effects of oat beta-glucan: a
+      meta-analysis of randomized controlled trials. Am J Clin Nutr. 2014;100(6):1413-1421.
+    url: https://doi.org/10.3945/ajcn.114.086108
+  wholegrain_ldl:
+    text: Wholegrain foods modestly lower LDL compared with refined grains.
+    tier: A
+    source: >-
+      Hollaender PLB, Ross AB, Kristensen M. Whole-grain and blood lipid changes in apparently
+      healthy adults: a systematic review and meta-analysis of randomized controlled studies.
+      Am J Clin Nutr. 2015;102(3):556-572.
+    url: https://doi.org/10.3945/ajcn.115.109165
+  sodium_bp:
+    text: Eating less salt lowers blood pressure.
+    tier: A
+    source: >-
+      He FJ, Li J, MacGregor GA. Effect of longer term modest salt reduction on blood pressure:
+      Cochrane systematic review and meta-analysis of randomised trials. BMJ. 2013;346:f1325.
+    url: https://doi.org/10.1136/bmj.f1325
+  protein_muscle:
+    text: Gains in muscle from resistance training level off at about 1.6 g of protein per kg a day (upper range 2.2).
+    tier: A
+    source: >-
+      Morton RW, Murphy KT, McKellar SR, et al. A systematic review, meta-analysis and
+      meta-regression of the effect of protein supplementation on resistance training-induced gains
+      in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.
+    url: https://doi.org/10.1136/bjsports-2017-097608
+  liver_diet:
+    text: >-
+      Weight loss and a Mediterranean-style diet are associated with lower liver enzymes and liver
+      fat. Ask your GP how this applies to your ALT result.
+    tier: B
+    source: >-
+      Romero-Gomez M, Zelber-Sagi S, Trenell M. Treatment of NAFLD with diet, physical activity and
+      exercise. J Hepatol. 2017;67(4):829-846.
+    url: https://doi.org/10.1016/j.jhep.2017.05.016
+  processed_meat:
+    text: >-
+      Processed meats (bacon, chorizo, pepperoni) are high in saturated fat and salt. Swapping them for
+      lean meat with smoked paprika and fennel keeps the flavour with less of both.
+    tier: C
+    source: Mechanism only. Composition from AFCD Release 3 (FSANZ, 2025). No outcome trial of this specific swap.
+    url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd
+
+excluded:
+  supplements: [red yeast rice, berberine, niacin]
+  diets: [ketogenic]
+  reason: >-
+    Not suggested by this app under any circumstances. Lipid-lowering supplements and medicines are a
+    discussion for your GP.

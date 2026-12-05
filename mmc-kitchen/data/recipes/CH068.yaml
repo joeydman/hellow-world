@@ -1,0 +1,399 @@
+sku: CH068
+name: Indian Green Chicken Curry With Basmati Rice & Kale
+family: curry
+category: MEALS
+serving_g: 340.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 41.7
+    energy_cal: 327
+    energy_kj: 1370
+    fat_g: 4.9
+    fibre_g: 4
+    protein_g: 26.4
+    sat_fat_g: 0.8
+    sodium_mg: 1230
+    sugars_g: 5.7
+  ingredients_text: Vegetables (41%) (Onion, Potato (9%), Crushed Tomatoes (8%) (Tomatoes, Tomato Juice, Acidity
+    Regulator (Citric Acid)), Spinach (7%), Kale (2.5%), Green Chilli (1%), Garlic, Ginger) Chicken Breast (23%)
+    Water Basmati Rice (12%) Herbs Vegetable Oil Spices (Barley, Oats, Wheat) Vinegar Salt Lime Juice Cornflour
+    Tandoori Masala (Soy)
+  url: https://www.mymusclechef.com/products/indian-green-chilli-chicken-curry-with-basmati-rice-kale-ch068
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+    label_pct: 6.89
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 19.9
+  - id: potato
+    name: Potato, washed
+    grams: 18.0
+    state: raw
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 26.0
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 16.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 23.1
+  - id: spinach
+    name: Baby spinach
+    grams: 14.0
+    state: raw
+    label_pct: 7.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 20.2
+  - id: kale
+    name: Kale
+    grams: 5.0
+    state: raw
+    label_pct: 2.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Kale
+    start_grams: 7.2
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 2.0
+    state: raw
+    label_pct: 1.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Chilli
+    start_grams: 2.9
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+    label_pct: 4.13
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 11.9
+  - id: ginger
+    name: Ginger, fresh
+    grams: 5.0
+    state: raw
+    label_pct: 2.48
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 7.2
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 86.0
+    state: raw
+    cooked_grams: 64
+    label_pct: 23.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 66.5
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 35.0
+    state: dry
+    cooked_grams: 91
+    label_pct: 12.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 34.7
+  - id: oregano
+    name: Oregano, dried
+    grams: 7.0
+    state: as_purchased
+    label_pct: 3.55
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 10.3
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.0
+    state: as_purchased
+    label_pct: 3.01
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 8.7
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 7.5
+    state: as_purchased
+    label_pct: 3.7
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    - Tandoori Masala
+    start_grams: 10.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.4
+    state: as_purchased
+    label_pct: 2.18
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 6.3
+  - id: salt
+    name: Salt
+    grams: 3.7
+    state: as_purchased
+    label_pct: 1.85
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 5.4
+  - id: lime_juice
+    name: Lime juice
+    grams: 3.2
+    state: as_purchased
+    label_pct: 1.57
+    pct_stated_on_label: false
+    from_label:
+    - Lime Juice
+    start_grams: 4.5
+  - id: cornflour
+    name: Cornflour
+    grams: 5.0
+    state: dry
+    label_pct: 1.34
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 3.9
+  nutrition_per_serve:
+    energy_kj: 1478.5
+    protein_g: 25.5
+    fat_g: 8.7
+    sat_fat_g: 1.0
+    carbs_g: 37.2
+    sugars_g: 2.2
+    fibre_g: 10.6
+    sodium_mg: 1488.4
+  calibration:
+    pass: false
+    ingoing_scale: 0.85
+    checks:
+      protein_g:
+        target: 26.4
+        got: 25.5
+        err: -0.9
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1370.0
+        got: 1478.5
+        err: 108.5
+        limit: 109.6
+        ok: true
+      fat_g:
+        target: 4.9
+        got: 8.7
+        err: 3.8
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 41.7
+        got: 37.2
+        err: -4.5
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1230
+      estimate: 1488.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: onion
+    name: Onion, brown
+    grams: 14.0
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 18.0
+    state: raw
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 16.0
+    state: as_purchased
+  - id: spinach
+    name: Baby spinach
+    grams: 14.0
+    state: raw
+  - id: kale
+    name: Kale
+    grams: 5.0
+    state: raw
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 2.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 5.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 123.0
+    state: raw
+    cooked_grams: 92
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 24.0
+    state: dry
+    cooked_grams: 62
+  - id: red_lentils
+    name: Red lentils
+    grams: 10.5
+    state: dry
+    cooked_grams: 25
+  - id: oregano
+    name: Oregano, dried
+    grams: 7.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 6.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 7.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.8
+    state: as_purchased
+  - id: lime_juice
+    name: Lime juice
+    grams: 3.2
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 5.0
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1949.5
+    protein_g: 39.8
+    fat_g: 10.6
+    sat_fat_g: 1.3
+    carbs_g: 43.2
+    sugars_g: 2.9
+    fibre_g: 15.9
+    sodium_mg: 1337.7
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 35.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: salt
+    grams: 0.9
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 37.3
+    rule: add 37 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop brown onion, baby spinach, garlic, kale,
+    fresh ginger and fresh red chilli.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and washed potato and cook it (pressure cooker, rice setting, or 12 to 15 min on
+    the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown chicken breast fillet in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala, dried
+    oregano and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add brown onion, baby spinach, garlic, kale, fresh ginger and fresh red chilli and the liquids (canned crushed
+    tomatoes, canola oil, cornflour, white vinegar and lime juice). Pressure cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice and washed potato. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,458 @@
+sku: CH069
+name: Thai Peanut Chicken Noodle Stir Fry
+family: noodles
+category: MEALS
+serving_g: 310.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 35.1
+    energy_cal: 373
+    energy_kj: 1560
+    fat_g: 12.2
+    fibre_g: 3.8
+    protein_g: 28.4
+    sat_fat_g: 3.4
+    sodium_mg: 1510
+    sugars_g: 6.7
+  ingredients_text: Vegetables (39%) (Capsicum (11%), Cabbage (10%), Onion, Mushroom, Garlic, Ginger, Chilli (0.5%))
+    Ramen Noodles (24%) (Wheat Flour, Wheat Protein, Egg White Powder, Lye Water, Salt, Riboflavin) Chicken Breast
+    (22%) Peanut (2.5%) Wheat Protein Herbs Vegetable Oil Coconut Milk Powder (Milk) Spices Water Tamarind Paste
+    Salt Brown Sugar Vinegar Soy Sauce (Wheat) Cornflour Desiccated Coconut Lime Juice
+  url: https://www.mymusclechef.com/products/thai-peanut-noodle-chicken-stir-fry-ch069
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: capsicum
+    name: Capsicum, red
+    grams: 23.0
+    state: raw
+    label_pct: 11.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 32.4
+  - id: cabbage
+    name: Cabbage, white
+    grams: 21.0
+    state: raw
+    label_pct: 10.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cabbage
+    start_grams: 29.5
+  - id: onion
+    name: Onion, brown
+    grams: 16.5
+    state: raw
+    label_pct: 8.04
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 23.7
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 10.0
+    state: raw
+    label_pct: 4.83
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Mushroom
+    start_grams: 14.2
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+    label_pct: 2.9
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 8.5
+  - id: ginger
+    name: Ginger, fresh
+    grams: 3.7
+    state: raw
+    label_pct: 1.74
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 5.1
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.1
+    state: raw
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Chilli
+    start_grams: 1.5
+  - id: noodles_hokkien
+    name: Hokkien noodles
+    grams: 92.0
+    state: as_purchased
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - Ramen Noodles
+    start_grams: 70.7
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 66.0
+    state: raw
+    cooked_grams: 50
+    label_pct: 22.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 64.8
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 5.0
+    state: as_purchased
+    label_pct: 2.5
+    pct_stated_on_label: true
+    from_label:
+    - Peanut
+    start_grams: 7.4
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.8
+    state: as_purchased
+    label_pct: 2.09
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 6.2
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.7
+    state: as_purchased
+    label_pct: 1.78
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 5.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.51
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 4.4
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 4.1
+    state: as_purchased
+    label_pct: 1.28
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Milk Powder
+    start_grams: 3.8
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.2
+    state: as_purchased
+    label_pct: 1.09
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 3.2
+  - id: tamarind
+    name: Tamarind paste
+    grams: 2.7
+    state: as_purchased
+    label_pct: 0.79
+    pct_stated_on_label: false
+    from_label:
+    - Tamarind Paste
+    start_grams: 2.3
+  - id: salt
+    name: Salt
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 2.0
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.2
+    state: as_purchased
+    label_pct: 0.57
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.48
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.4
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.41
+    pct_stated_on_label: false
+    from_label:
+    - Soy Sauce
+    start_grams: 1.2
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.0
+  - id: coconut_desiccated
+    name: Desiccated coconut
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: false
+    from_label:
+    - Desiccated Coconut
+    start_grams: 0.9
+  - id: lime_juice
+    name: Lime juice
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.25
+    pct_stated_on_label: false
+    from_label:
+    - Lime Juice
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 1569.4
+    protein_g: 28.3
+    fat_g: 11.9
+    sat_fat_g: 2.8
+    carbs_g: 34.9
+    sugars_g: 6.9
+    fibre_g: 7.4
+    sodium_mg: 1226.6
+  calibration:
+    pass: true
+    ingoing_scale: 0.95
+    checks:
+      protein_g:
+        target: 28.4
+        got: 28.3
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1560.0
+        got: 1569.4
+        err: 9.4
+        limit: 124.8
+        ok: true
+      fat_g:
+        target: 12.2
+        got: 11.9
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 35.1
+        got: 34.9
+        err: -0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1510
+      estimate: 1226.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: capsicum
+    name: Capsicum, red
+    grams: 23.0
+    state: raw
+  - id: cabbage
+    name: Cabbage, white
+    grams: 21.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 16.5
+    state: raw
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 10.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 3.7
+    state: raw
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.1
+    state: raw
+  - id: noodles_hokkien
+    name: Hokkien noodles
+    grams: 92.0
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 94.0
+    state: raw
+    cooked_grams: 70
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 5.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.8
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.7
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 4.1
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.2
+    state: as_purchased
+  - id: tamarind
+    name: Tamarind paste
+    grams: 2.7
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.2
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 1.6
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+  - id: coconut_desiccated
+    name: Desiccated coconut
+    grams: 0.6
+    state: as_purchased
+  - id: lime_juice
+    name: Lime juice
+    grams: 0.6
+    state: as_purchased
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 40.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1904.9
+    protein_g: 39.9
+    fat_g: 14.5
+    sat_fat_g: 2.8
+    carbs_g: 35.4
+    sugars_g: 7.4
+    fibre_g: 10.3
+    sodium_mg: 987.9
+  swaps:
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 4.1
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 1.6
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: salt
+    grams: 0.7
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 40
+    rule: add edamame (40 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 28.4
+    rule: add 28 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Use light coconut milk where the recipe says coconut cream.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- wok
+- digital scale
+prep_min: 15
+cook_min: 15
+fridge_days: 3
+freezer_months: 2
+freeze_note: Noodles soften after freezing. Best from the fridge.
+method:
+- text: 'Weigh everything. Slice chicken breast fillet. Cut red capsicum, white cabbage, brown onion, cup mushrooms,
+    garlic, fresh ginger and fresh red chilli. Mix the sauce: canola oil, roasted unsalted peanuts, unflavoured
+    whey protein concentrate, coconut cream, tamarind paste, brown sugar, soy sauce, cornflour, white vinegar, desiccated
+    coconut and lime juice.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Loosen the hokkien noodles in hot water 1 to 2 min and drain.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 2
+- text: Stir-fry chicken breast fillet over high heat, 4 min. Add red capsicum, white cabbage, brown onion, cup
+    mushrooms, garlic, fresh ginger and fresh red chilli, 2 min.
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 3
+- text: Add the noodles and sauce, toss 2 min. Portion.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

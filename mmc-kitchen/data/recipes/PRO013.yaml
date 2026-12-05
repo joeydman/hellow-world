@@ -1,0 +1,317 @@
+sku: PRO013
+name: Peppercorn Steak With Chimichurri Roast Vegetables
+family: tray_roast
+category: MEALS
+serving_g: 390.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 32.4
+    energy_cal: 439
+    energy_kj: 1840
+    fat_g: 9.6
+    fibre_g: 6.1
+    protein_g: 51.9
+    sat_fat_g: 3.1
+    sodium_mg: 1410
+    sugars_g: 12.1
+  ingredients_text: Vegetables (47%) (Carrot (22%), Potato (22%), Onion, Garlic) Beef (33%) Water Gravy Powder (2.5%)
+    (Soy, Wheat) (Flavour Enhancers (621, 635)) Green Peppercorns (0.5%) Vegetable Oil Vinegar Herbs (0.5%) Salt
+    Lemon Juice Spices
+  url: https://www.mymusclechef.com/products/pro-peppercorn-steak-with-chimichurri-roast-vegetables-pro013
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 112.0
+    state: raw
+    label_pct: 22.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 112.2
+  - id: potato
+    name: Potato, washed
+    grams: 146.0
+    state: raw
+    label_pct: 22.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 112.2
+  - id: onion
+    name: Onion, brown
+    grams: 6.5
+    state: raw
+    label_pct: 1.87
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 9.6
+  - id: garlic
+    name: Garlic
+    grams: 7.5
+    state: raw
+    label_pct: 1.13
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 5.7
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 163.0
+    state: raw
+    cooked_grams: 122
+    label_pct: 33.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 168.3
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 9.0
+    state: as_purchased
+    label_pct: 2.5
+    pct_stated_on_label: true
+    from_label:
+    - Gravy Powder
+    start_grams: 12.7
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 3.3
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Green Peppercorns
+    start_grams: 2.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.2
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.0
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.3
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Herbs
+    start_grams: 2.5
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.2
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 1.0
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 0.9
+  nutrition_per_serve:
+    energy_kj: 1818.7
+    protein_g: 52.2
+    fat_g: 7.7
+    sat_fat_g: 2.2
+    carbs_g: 32.9
+    sugars_g: 8.6
+    fibre_g: 11.1
+    sodium_mg: 2089.5
+  calibration:
+    pass: true
+    ingoing_scale: 1.31
+    checks:
+      protein_g:
+        target: 51.9
+        got: 52.2
+        err: 0.3
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1840.0
+        got: 1818.7
+        err: -21.3
+        limit: 147.2
+        ok: true
+      fat_g:
+        target: 9.6
+        got: 7.7
+        err: -1.9
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 32.4
+        got: 32.9
+        err: 0.5
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1410
+      estimate: 2089.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 112.0
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 146.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 6.5
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 7.5
+    state: raw
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 163.0
+    state: raw
+    cooked_grams: 122
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 7.0
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 3.3
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.6
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.3
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.3
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.1
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2085.1
+    protein_g: 55.7
+    fat_g: 8.8
+    sat_fat_g: 2.3
+    carbs_g: 40.4
+    sugars_g: 8.9
+    fibre_g: 14.5
+    sodium_mg: 1795.2
+  swaps:
+  - from: stock_beef
+    grams: 2.2
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 51.9
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot, garlic and brown onion
+    into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and carrot, garlic and brown onion with the oil and seasoning. Roast 30 to 35 min, turning
+    once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season lean diced beef with ground black pepper, dried oregano, curry powder or garam masala and salt. Pan-sear
+    3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: beef stock powder, canola oil, white vinegar and lemon juice.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

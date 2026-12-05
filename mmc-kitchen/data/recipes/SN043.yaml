@@ -1,0 +1,249 @@
+sku: SN043
+name: 'Protein Ball: Choc Hazelnut Truffle'
+family: ball
+category: SNACKS
+serving_g: 40.0
+mmc:
+  price_pack: 3.5
+  servings_per_pack: 1
+  price_per_serve: 3.5
+  label_per_serve:
+    carbs_g: 7.3
+    energy_cal: 151
+    energy_kj: 632
+    fat_g: 5.1
+    fibre_g: 4.6
+    protein_g: 10.5
+    sat_fat_g: 1.2
+    sodium_mg: 52
+    sugars_g: 4.2
+  ingredients_text: Protein Blend (28%) (Whey Protein Concentrate (Milk), Soy Protein Crisp (Soy Protein Isolate,
+    Alkalised Cocoa Powder, Tapioca Starch), Fava Bean Protein, Milk Protein Concentrate) Soluble Tapioca Fibre
+    Choc Hazelnut Centre (27%) (Hazelnut Butter (27%), Brown Rice Syrup, Soluble Tapioca Fibre, Sweetener (Glycerine),
+    Coconut Milk Powder (Coconut Milk, Maltodextrin, Vegetable Gum (414)), Chocolate Flavour, Natural Vanilla Flavour)
+    Sweeteners (Sorbitol, Glycerine) Cashew Dates Hazelnut (3%) Alkalised Cocoa Powder (3%) Chocolate Biscuit Crumb
+    Sunflower Oil Natural Flavours
+  url: https://www.mymusclechef.com/products/protein-ball-choc-hazelnut-truffle-sn043
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 12.5
+    state: as_purchased
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 15.7
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Choc Hazelnut Centre > Brown Rice Syrup
+    start_grams: 0.0
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Choc Hazelnut Centre > Coconut Milk Powder
+    start_grams: 0.0
+  - id: vanilla
+    name: Vanilla extract
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Choc Hazelnut Centre > Natural Vanilla Flavour
+    start_grams: 0.0
+  - id: cashews
+    name: Cashews
+    grams: 6.0
+    state: as_purchased
+    label_pct: 8.51
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 4.8
+  - id: dates
+    name: Dates, dried
+    grams: 5.5
+    state: as_purchased
+    label_pct: 7.23
+    pct_stated_on_label: false
+    from_label:
+    - Dates
+    start_grams: 4.1
+  - id: walnuts
+    name: Walnuts
+    grams: 2.2
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Hazelnut
+    start_grams: 1.7
+  - id: cocoa
+    name: Cocoa powder
+    grams: 2.2
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Alkalised Cocoa Powder
+    start_grams: 1.7
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 0.8
+    state: as_purchased
+    label_pct: 1.11
+    pct_stated_on_label: false
+    from_label:
+    - Chocolate Biscuit Crumb
+    start_grams: 0.6
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.95
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 555.6
+    protein_g: 12.6
+    fat_g: 6.1
+    sat_fat_g: 1.2
+    carbs_g: 6.2
+    sugars_g: 4.7
+    fibre_g: 1.9
+    sodium_mg: 28.8
+  calibration:
+    pass: false
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 10.5
+        got: 12.6
+        err: 2.1
+        limit: 2.0
+        ok: false
+      energy_kj:
+        target: 632.0
+        got: 555.6
+        err: -76.4
+        limit: 50.6
+        ok: false
+      fat_g:
+        target: 5.1
+        got: 6.1
+        err: 1.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 7.3
+        got: 6.2
+        err: -1.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 52
+      estimate: 28.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 12.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.1
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 0.1
+    state: as_purchased
+  - id: vanilla
+    name: Vanilla extract
+    grams: 0.1
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 6.0
+    state: as_purchased
+  - id: dates
+    name: Dates, dried
+    grams: 5.5
+    state: as_purchased
+  - id: walnuts
+    name: Walnuts
+    grams: 2.2
+    state: as_purchased
+  - id: cocoa
+    name: Cocoa powder
+    grams: 2.2
+    state: as_purchased
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 0.8
+    state: as_purchased
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 0.7
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 554.9
+    protein_g: 12.6
+    fat_g: 6.0
+    sat_fat_g: 1.2
+    carbs_g: 6.2
+    sugars_g: 4.7
+    fibre_g: 1.9
+    sodium_mg: 28.8
+  swaps:
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 0.1
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  targets:
+    protein_g_min: 10.5
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use light coconut milk where the recipe says coconut cream.
+ldl_overrides: {}
+equipment:
+- Nutribullet or food processor
+- digital scale
+prep_min: 15
+cook_min: 0
+fridge_days: 14
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Blend: unflavoured whey protein concentrate, cashews, dried dates, walnuts, cocoa powder, 70% dark chocolate,
+    sunflower oil, brown sugar, coconut cream and vanilla extract.'
+  equipment: Nutribullet
+  minutes: 5
+  passive: false
+  n: 1
+- text: Roll into balls by weight. Chill 30 min to firm.
+  equipment: fridge
+  minutes: 30
+  passive: true
+  n: 2
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,382 @@
+sku: PMB006
+name: Butter Chicken Protein Meal Base
+family: meal_base
+category: PROTEIN_MEAL_BASE
+serving_g: 225.0
+mmc:
+  price_pack: 15.95
+  servings_per_pack: 2
+  price_per_serve: 7.97
+  label_per_serve:
+    carbs_g: 8.1
+    energy_cal: 322
+    energy_kj: 1350
+    fat_g: 12.4
+    fibre_g: 2.3
+    protein_g: 41.4
+    sat_fat_g: 5.9
+    sodium_mg: 587
+    sugars_g: 4.3
+  ingredients_text: Marinated Chicken Breast (67%) (Chicken (94%), Canola Oil, Rice Starch, Water, Seasoning (Mineral
+    Salts (451, 450), Natural Flavours, Vegetable Gum (407a), Smoke Flavour), Salt, Sugar, Citrus Fibre, Acidity
+    Regulator (Citric Acid)) Butter Chicken Sauce (33%) (Tomato (24%) (Tomato, Acidity Regulator (Citric Acid)),
+    Onion, Water, Cream (16%) (Milk), Butter (3.5%) (Milk), Garlic, Ginger, Tomato Paste, Spices, Modified Starch
+    (1422), Lemon Juice, Salt, Vinegar, Brown Sugar, Fenugreek Leaves, Chilli Powder, Canola Oil, Thickener (Guar
+    Gum))
+  url: https://www.mymusclechef.com/products/butter-chicken-pmb006
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 176.0
+    state: raw
+    cooked_grams: 132
+    label_pct: 62.98
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Chicken
+    start_grams: 175.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.2
+    state: as_purchased
+    label_pct: 1.65
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Canola Oil
+    - Butter Chicken Sauce > Canola Oil
+    start_grams: 4.6
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Seasoning
+    start_grams: 1.0
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Salt
+    - Butter Chicken Sauce > Salt
+    start_grams: 0.9
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Sugar
+    start_grams: 0.4
+  - id: tomato
+    name: Tomato
+    grams: 29.0
+    state: raw
+    label_pct: 7.92
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Tomato
+    start_grams: 22.1
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+    label_pct: 7.46
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Onion
+    start_grams: 20.8
+  - id: cream
+    name: Cream, thickened
+    grams: 16.5
+    state: as_purchased
+    label_pct: 5.28
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Cream
+    start_grams: 14.7
+  - id: butter
+    name: Butter
+    grams: 2.3
+    state: as_purchased
+    label_pct: 1.16
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Butter
+    start_grams: 3.2
+  - id: garlic
+    name: Garlic
+    grams: 10.0
+    state: raw
+    label_pct: 2.69
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Garlic
+    start_grams: 7.5
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.0
+    state: raw
+    label_pct: 1.61
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Ginger
+    start_grams: 4.5
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 3.5
+    state: as_purchased
+    label_pct: 0.97
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Tomato Paste
+    start_grams: 2.7
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.2
+    state: as_purchased
+    label_pct: 0.61
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Spices
+    - Butter Chicken Sauce > Fenugreek Leaves
+    start_grams: 1.7
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.21
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Lemon Juice
+    start_grams: 0.6
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.08
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Vinegar
+    start_grams: 0.2
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.05
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Brown Sugar
+    start_grams: 0.1
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.01
+    pct_stated_on_label: false
+    from_label:
+    - Butter Chicken Sauce > Thickener
+    start_grams: 0.0
+  nutrition_per_serve:
+    energy_kj: 1334.5
+    protein_g: 41.6
+    fat_g: 13.2
+    sat_fat_g: 6.0
+    carbs_g: 6.1
+    sugars_g: 4.4
+    fibre_g: 4.2
+    sodium_mg: 597.6
+  calibration:
+    pass: true
+    ingoing_scale: 1.24
+    checks:
+      protein_g:
+        target: 41.4
+        got: 41.6
+        err: 0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1350.0
+        got: 1334.5
+        err: -15.5
+        limit: 108.0
+        ok: true
+      fat_g:
+        target: 12.4
+        got: 13.2
+        err: 0.8
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 8.1
+        got: 6.1
+        err: -2.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 587
+      estimate: 597.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 176.0
+    state: raw
+    cooked_grams: 132
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.2
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.3
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+  - id: tomato
+    name: Tomato
+    grams: 29.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 16.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.6
+    state: dry
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 1.8
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 10.0
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.0
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 3.5
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.2
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.8
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.2
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.2
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1450.1
+    protein_g: 46.4
+    fat_g: 8.7
+    sat_fat_g: 1.4
+    carbs_g: 15.9
+    sugars_g: 6.1
+    fibre_g: 7.6
+    sodium_mg: 666.2
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 16.5
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 2.3
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 41.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 7.6 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 1
+- text: Brown chicken breast fillet on saute, 5 min.
+  equipment: pressure cooker
+  minutes: 6
+  passive: false
+  n: 2
+- text: 'Add the sauce parts: curry powder or garam masala, taco or fajita seasoning and salt; thickened cream,
+    tomato paste, canola oil, butter, lemon juice, white sugar, white vinegar, brown sugar and cornflour; tomato,
+    brown onion, garlic and fresh ginger. Pressure cook 8 min.'
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 3
+- text: Reduce until thick. Portion into 2 serves per batch as MMC does.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

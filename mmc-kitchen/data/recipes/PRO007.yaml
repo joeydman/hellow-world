@@ -1,0 +1,357 @@
+sku: PRO007
+name: Mexican Pulled Beef With Broccoli, Beans & Basmati Rice
+family: braise
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 37.9
+    energy_cal: 481
+    energy_kj: 2010
+    fat_g: 11.8
+    fibre_g: 10.2
+    protein_g: 50
+    sat_fat_g: 4.9
+    sodium_mg: 1470
+    sugars_g: 2.7
+  ingredients_text: Vegetables (47%) (Broccoli (31%), Onion, Black Beans (6%), Crushed Tomatoes, Garlic) Beef (29%)
+    Basmati Rice (17%) Lemon Juice Spices (0.5%) Salt Vegetable Oil Vinegar White Vinegar Beef Stock Powder Vegetable
+    Stock Powder (Flavour Enhancers (621, 631)) Water Oregano
+  url: https://www.mymusclechef.com/products/mexican-pulled-beef-with-broccoli-beans-basmati-rice-pro007
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 199.0
+    state: raw
+    label_pct: 31.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 152.9
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+    label_pct: 5.1
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 25.2
+  - id: black_beans
+    name: Black beans, canned
+    grams: 38.0
+    state: as_purchased
+    label_pct: 6.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Black Beans
+    start_grams: 29.6
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 10.5
+    state: as_purchased
+    label_pct: 3.06
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 15.1
+  - id: garlic
+    name: Garlic
+    grams: 12.0
+    state: raw
+    label_pct: 1.84
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 9.1
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 143.0
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 38.0
+    state: dry
+    cooked_grams: 99
+    label_pct: 17.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 32.2
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 36.0
+    state: as_purchased
+    label_pct: 5.69
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 28.1
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.2
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    start_grams: 2.5
+  - id: salt
+    name: Salt
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    - White Vinegar
+    start_grams: 1.1
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.09
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 0.4
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.07
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Stock Powder
+    start_grams: 0.4
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.05
+    pct_stated_on_label: false
+    from_label:
+    - Oregano
+    start_grams: 0.3
+  nutrition_per_serve:
+    energy_kj: 1925.1
+    protein_g: 50.4
+    fat_g: 6.6
+    sat_fat_g: 1.6
+    carbs_g: 39.4
+    sugars_g: 5.6
+    fibre_g: 14.8
+    sodium_mg: 843.0
+  calibration:
+    pass: false
+    ingoing_scale: 1.33
+    checks:
+      protein_g:
+        target: 50.0
+        got: 50.4
+        err: 0.4
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2010.0
+        got: 1925.1
+        err: -84.9
+        limit: 160.8
+        ok: true
+      fat_g:
+        target: 11.8
+        got: 6.6
+        err: -5.2
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 37.9
+        got: 39.4
+        err: 1.5
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1470
+      estimate: 843.0
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 199.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+  - id: black_beans
+    name: Black beans, canned
+    grams: 38.0
+    state: as_purchased
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 10.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 12.0
+    state: raw
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 27.0
+    state: dry
+    cooked_grams: 70
+  - id: red_lentils
+    name: Red lentils
+    grams: 11.5
+    state: dry
+    cooked_grams: 28
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 36.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.2
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.4
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.4
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.3
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1922.8
+    protein_g: 52.3
+    fat_g: 6.7
+    sat_fat_g: 1.6
+    carbs_g: 36.5
+    sugars_g: 5.9
+    fibre_g: 16.3
+    sodium_mg: 673.4
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 38.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_beef
+    grams: 0.1
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.1
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 50.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- slow cooker (alternative)
+- digital scale
+prep_min: 20
+cook_min: 60
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Trim lean diced beef and cut into large chunks. Chop broccoli, canned black beans, brown
+    onion and garlic.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Sear lean diced beef hard on saute in batches, 6 to 8 min.
+  equipment: pressure cooker
+  minutes: 8
+  passive: false
+  n: 2
+- text: 'Add aromatics, spices and liquids: curry powder or garam masala, salt and dried oregano; lemon juice, canned
+    crushed tomatoes, white vinegar, canola oil, beef stock powder and vegetable stock powder.'
+  equipment: pressure cooker
+  minutes: 4
+  passive: false
+  n: 3
+- text: Pressure cook 40 min, natural release 15 min (or slow cooker 7 to 8 h on low). Shred or slice.
+  equipment: pressure cooker
+  minutes: 55
+  passive: true
+  n: 4
+- text: Meanwhile cook the basmati rice.
+  equipment: stovetop
+  minutes: 20
+  passive: true
+  n: 5
+- text: Reduce the sauce on saute if thin. Portion with basmati rice and broccoli, canned black beans, brown onion
+    and garlic. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

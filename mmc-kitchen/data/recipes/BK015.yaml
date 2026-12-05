@@ -1,0 +1,311 @@
+sku: BK015
+name: 'Protein Oat Slice: Apple & Cinnamon'
+family: oat_slice
+category: BREKKIE
+serving_g: 90.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 37.1
+    energy_cal: 364
+    energy_kj: 1526
+    fat_g: 14.8
+    fibre_g: 7.5
+    protein_g: 20.4
+    sat_fat_g: 8.6
+    sodium_mg: 316
+    sugars_g: 13.9
+  ingredients_text: Australian Oats (20.1%) Whey Protein Concentrate (19%) (Whey (Milk), Sunflower Lecithin) Butter
+    (Cream (Milk), Water) Self Raising Flour (Wheat Flour, Acidity Regulators (339, 341, 450, 500), Thiamine) Brown
+    Sugar Glucose Syrup (Glucose, Preservative (223) (Sulphites)) Polydextrose (4.8%) Humectant (Glycerine) Soy
+    Crisp Water Dried Apple (3%) (Sulphites) Whole Egg Powder Golden Syrup Chia Seeds Pecan Emulsifier (Soy Lecithin)
+    Butter Flavours and Colours (102, 110) Vegetable Oil Cinnamon Powder (0.6%) Salt Preservative (202) Vegetable
+    Gum (Xanthan Gum) Antioxidants (304, 307b, Soybean Oil)
+  url: https://www.mymusclechef.com/products/oat-slice-apple-cinnamon-bk015
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: oats
+    name: Rolled oats
+    grams: 16.5
+    state: dry
+    label_pct: 20.1
+    pct_stated_on_label: true
+    from_label:
+    - Australian Oats
+    start_grams: 19.8
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+    label_pct: 21.42
+    pct_stated_on_label: true
+    from_label:
+    - Whey Protein Concentrate
+    - Soy Crisp
+    start_grams: 21.1
+  - id: butter
+    name: Butter
+    grams: 13.0
+    state: as_purchased
+    label_pct: 11.28
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 11.1
+  - id: flour_sr
+    name: Self-raising flour
+    grams: 9.0
+    state: dry
+    label_pct: 9.59
+    pct_stated_on_label: false
+    from_label:
+    - Self Raising Flour
+    start_grams: 9.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 12.5
+    state: as_purchased
+    label_pct: 9.67
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    - Golden Syrup
+    start_grams: 9.5
+  - id: sugar
+    name: White sugar
+    grams: 8.5
+    state: as_purchased
+    label_pct: 6.93
+    pct_stated_on_label: false
+    from_label:
+    - Glucose Syrup
+    start_grams: 6.8
+  - id: apple
+    name: Apple
+    grams: 2.9
+    state: raw
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Dried Apple
+    start_grams: 3.0
+  - id: eggs
+    name: Eggs, whole
+    grams: 1.8
+    state: raw
+    label_pct: 1.78
+    pct_stated_on_label: false
+    from_label:
+    - Whole Egg Powder
+    start_grams: 1.8
+  - id: chia
+    name: Chia seeds
+    grams: 1.2
+    state: as_purchased
+    label_pct: 1.29
+    pct_stated_on_label: false
+    from_label:
+    - Chia Seeds
+    start_grams: 1.3
+  - id: walnuts
+    name: Walnuts
+    grams: 1.1
+    state: as_purchased
+    label_pct: 1.09
+    pct_stated_on_label: false
+    from_label:
+    - Pecan
+    start_grams: 1.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.7
+  - id: cinnamon
+    name: Cinnamon, ground
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.6
+    pct_stated_on_label: true
+    from_label:
+    - Cinnamon Powder
+    start_grams: 0.6
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.36
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 1528.3
+    protein_g: 20.4
+    fat_g: 14.8
+    sat_fat_g: 8.1
+    carbs_g: 37.2
+    sugars_g: 21.7
+    fibre_g: 3.0
+    sodium_mg: 326.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.09
+    checks:
+      protein_g:
+        target: 20.4
+        got: 20.4
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1526.0
+        got: 1528.3
+        err: 2.3
+        limit: 122.1
+        ok: true
+      fat_g:
+        target: 14.8
+        got: 14.8
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 37.1
+        got: 37.2
+        err: 0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 316
+      estimate: 326.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: oats
+    name: Rolled oats
+    grams: 16.5
+    state: dry
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 10.5
+    state: as_purchased
+  - id: flour_sr
+    name: Self-raising flour
+    grams: 9.0
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 12.5
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 8.5
+    state: as_purchased
+  - id: apple
+    name: Apple
+    grams: 2.9
+    state: raw
+  - id: eggs
+    name: Eggs, whole
+    grams: 1.8
+    state: raw
+  - id: chia
+    name: Chia seeds
+    grams: 1.2
+    state: as_purchased
+  - id: walnuts
+    name: Walnuts
+    grams: 1.1
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.7
+    state: as_purchased
+  - id: cinnamon
+    name: Cinnamon, ground
+    grams: 0.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 0.9
+    state: raw
+    cooked_grams: 1
+  nutrition_per_serve:
+    energy_kj: 1521.0
+    protein_g: 20.4
+    fat_g: 14.6
+    sat_fat_g: 2.3
+    carbs_g: 37.1
+    sugars_g: 21.6
+    fibre_g: 3.0
+    sodium_mg: 188.1
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 13.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chicken_breast
+    grams: 0.9
+    rule: add 1 g chicken_breast to reach 20 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 20.4
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 25
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 170 C (150 C fan). Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, rolled oats, butter, brown sugar, self-raising flour, white
+    sugar, apple, whole eggs, chia seeds, walnuts, canola oil, ground cinnamon and salt. Press into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 22 to 25 min until golden. Cool before cutting by weight.
+  equipment: oven
+  minutes: 25
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

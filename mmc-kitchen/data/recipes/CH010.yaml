@@ -1,0 +1,440 @@
+sku: CH010
+name: Butter Chicken With Saffron Pilaf
+family: curry
+category: MEALS
+serving_g: 360.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 43.3
+    energy_cal: 486
+    energy_kj: 2030
+    fat_g: 15.2
+    fibre_g: 2.5
+    protein_g: 42
+    sat_fat_g: 7.2
+    sodium_mg: 1170
+    sugars_g: 7
+  ingredients_text: Chicken Breast (43%) Basmati Rice (32%) Vegetables (14%) (Green Peas (7%), Tomato Puree, Tomato
+    Paste (1.5%), Onion, Garlic, Ginger) Cream (7%) (Pasteurised Cream (Milk), Mineral Salts (450, 500), Thickener
+    (400)) Cashew Brown Sugar Chicken Stock Powder Vinegar Cornflour Water Vegetable Oil Spices Almond Salt Clarified
+    Butter (Milk) Imitation Saffron (0.3%) Fenugreek Leaves Colours (110, 122)
+  url: https://www.mymusclechef.com/products/butter-chicken-veg-pilaf-ch010
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 159.0
+    state: raw
+    cooked_grams: 119
+    label_pct: 43.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 159.2
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 47.0
+    state: dry
+    cooked_grams: 122
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 45.6
+  - id: peas
+    name: Green peas, frozen
+    grams: 18.0
+    state: as_purchased
+    label_pct: 7.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Peas
+    start_grams: 25.9
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 11.0
+    state: as_purchased
+    label_pct: 2.53
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Puree
+    start_grams: 9.4
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 7.0
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 5.6
+  - id: onion
+    name: Onion, brown
+    grams: 5.5
+    state: raw
+    label_pct: 1.52
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 5.6
+  - id: garlic
+    name: Garlic
+    grams: 2.4
+    state: raw
+    label_pct: 0.91
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 3.4
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.0
+    state: raw
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 2.0
+  - id: cream
+    name: Cream, thickened
+    grams: 28.0
+    state: as_purchased
+    label_pct: 7.0
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 25.9
+  - id: cashews
+    name: Cashews
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.66
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 2.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.56
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 2.1
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.47
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 1.8
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.4
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.5
+  - id: cornflour
+    name: Cornflour
+    grams: 1.3
+    state: dry
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.3
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.9
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.54
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    - Imitation Saffron
+    - Fenugreek Leaves
+    start_grams: 2.0
+  - id: almonds
+    name: Almonds
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.18
+    pct_stated_on_label: false
+    from_label:
+    - Almond
+    start_grams: 0.7
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.6
+  - id: butter
+    name: Butter
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Clarified Butter
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 2036.8
+    protein_g: 42.1
+    fat_g: 15.2
+    sat_fat_g: 7.8
+    carbs_g: 43.0
+    sugars_g: 5.3
+    fibre_g: 3.4
+    sodium_mg: 832.4
+  calibration:
+    pass: true
+    ingoing_scale: 1.03
+    checks:
+      protein_g:
+        target: 42.0
+        got: 42.1
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2030.0
+        got: 2036.8
+        err: 6.8
+        limit: 162.4
+        ok: true
+      fat_g:
+        target: 15.2
+        got: 15.2
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 43.3
+        got: 43.0
+        err: -0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1170
+      estimate: 832.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 159.0
+    state: raw
+    cooked_grams: 119
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 33.0
+    state: dry
+    cooked_grams: 86
+  - id: red_lentils
+    name: Red lentils
+    grams: 14.0
+    state: dry
+    cooked_grams: 34
+  - id: peas
+    name: Green peas, frozen
+    grams: 18.0
+    state: as_purchased
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 11.0
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 7.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 5.5
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 2.4
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.0
+    state: raw
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 28.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.1
+    state: dry
+  - id: cashews
+    name: Cashews
+    grams: 2.1
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.6
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.7
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.4
+    state: as_purchased
+  - id: almonds
+    name: Almonds
+    grams: 0.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.5
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 0.5
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2075.1
+    protein_g: 50.3
+    fat_g: 7.1
+    sat_fat_g: 1.5
+    carbs_g: 51.2
+    sugars_g: 8.4
+    fibre_g: 9.1
+    sodium_mg: 837.8
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 47.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 28.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 0.6
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: stock_chicken
+    grams: 0.6
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 42.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop frozen green peas, brown onion, garlic
+    and fresh ginger.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and cook it (pressure cooker, rice setting, or 12 to 15 min on the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown chicken breast fillet in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add frozen green peas, brown onion, garlic and fresh ginger and the liquids (thickened cream, canned crushed
+    tomatoes, tomato paste, brown sugar, chicken stock powder, cashews, white vinegar, cornflour, canola oil, almonds
+    and butter). Pressure cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,467 @@
+sku: CH086
+name: Chicken Sundried Tomato Pasta Bake With Fetta
+family: pasta_bake
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 51.2
+    energy_cal: 605
+    energy_kj: 2530
+    fat_g: 25.9
+    fibre_g: 2.8
+    protein_g: 40.1
+    sat_fat_g: 13.2
+    sodium_mg: 1650
+    sugars_g: 8.7
+  ingredients_text: Vegetables (32%) (Tomato Puree (18%) (Reconstituted Tomato Puree, Food Acid (Citric Acid)),
+    Onion, Spinach (4.5%), Sundried Tomatoes (2%) (Sulphites), Garlic) Chicken Breast (21%) Penne Pasta (21%) (Durum
+    Wheat Semolina) Water Cream (Pasteurised Cream (Milk), Mineral Salts (450, 500), Thickener (400)) Fetta Cheese
+    (3%) (Milk) Mozzarella Cheese (Milk) Butter (Milk) Wheat Flour Vinegar Vegetable Oil Chicken Stock Powder Wheat
+    Protein Brown Sugar Salt Spices Oregano Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/chicken-sundried-tomato-pasta-bake-with-fetta-ch086
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 62.0
+    state: as_purchased
+    label_pct: 18.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Puree
+    start_grams: 88.1
+  - id: onion
+    name: Onion, brown
+    grams: 16.0
+    state: raw
+    label_pct: 4.69
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 22.9
+  - id: spinach
+    name: Baby spinach
+    grams: 15.5
+    state: raw
+    label_pct: 4.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 22.0
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 7.0
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sundried Tomatoes
+    start_grams: 9.8
+  - id: garlic
+    name: Garlic
+    grams: 9.5
+    state: raw
+    label_pct: 2.81
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 13.8
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 109.0
+    state: raw
+    cooked_grams: 82
+    label_pct: 21.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 102.8
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 52.0
+    state: dry
+    cooked_grams: 120
+    label_pct: 21.0
+    pct_stated_on_label: true
+    from_label:
+    - Penne Pasta
+    start_grams: 44.7
+  - id: cream
+    name: Cream, thickened
+    grams: 36.0
+    state: as_purchased
+    label_pct: 7.33
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 35.9
+  - id: fetta
+    name: Fetta
+    grams: 10.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Fetta Cheese
+    start_grams: 14.7
+  - id: mozzarella
+    name: Mozzarella
+    grams: 4.3
+    state: as_purchased
+    label_pct: 1.23
+    pct_stated_on_label: false
+    from_label:
+    - Mozzarella Cheese
+    start_grams: 6.0
+  - id: butter
+    name: Butter
+    grams: 4.7
+    state: as_purchased
+    label_pct: 1.05
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 5.1
+  - id: flour_plain
+    name: Plain flour
+    grams: 5.0
+    state: dry
+    label_pct: 0.89
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 4.4
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.76
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.7
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.9
+    state: as_purchased
+    label_pct: 0.64
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.1
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.3
+    state: as_purchased
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 2.7
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.46
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 2.3
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.5
+    state: as_purchased
+    label_pct: 0.39
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.9
+  - id: salt
+    name: Salt
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.6
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.29
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 1.4
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Oregano
+    start_grams: 1.2
+  - id: cornflour
+    name: Cornflour
+    grams: 1.1
+    state: dry
+    label_pct: 0.21
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.0
+  nutrition_per_serve:
+    energy_kj: 2557.6
+    protein_g: 40.0
+    fat_g: 25.8
+    sat_fat_g: 14.1
+    carbs_g: 50.8
+    sugars_g: 9.0
+    fibre_g: 6.7
+    sodium_mg: 1668.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.32
+    checks:
+      protein_g:
+        target: 40.1
+        got: 40.0
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2530.0
+        got: 2557.6
+        err: 27.6
+        limit: 202.4
+        ok: true
+      fat_g:
+        target: 25.9
+        got: 25.8
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 51.2
+        got: 50.8
+        err: -0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1650
+      estimate: 1668.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 62.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 16.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 15.5
+    state: raw
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 7.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 9.5
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 109.0
+    state: raw
+    cooked_grams: 82
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 52.0
+    state: dry
+    cooked_grams: 120
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 36.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.2
+    state: dry
+  - id: fetta
+    name: Fetta
+    grams: 5.0
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 1.7
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 3.8
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 5.0
+    state: dry
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.6
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.9
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.5
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 2.1
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.5
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.8
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2347.7
+    protein_g: 45.2
+    fat_g: 12.4
+    sat_fat_g: 3.0
+    carbs_g: 59.5
+    sugars_g: 12.4
+    fibre_g: 12.9
+    sodium_mg: 1259.2
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 52.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 36.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: fetta
+    to:
+    - fetta
+    grams: 10.5
+    rule: fetta halved
+    claim: sfa_ldl
+  - from: mozzarella
+    to:
+    - parmesan
+    grams: 4.3
+    rule: mozzarella halved and swapped to parmesan
+    claim: sfa_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 4.7
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: stock_chicken
+    grams: 0.8
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.5
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.1
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- oven
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 40
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 200 C (180 C fan).
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: Boil the white pasta 2 min under the packet time and drain.
+  equipment: stovetop
+  minutes: 10
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet and brown onion, baby spinach, garlic and sundried tomatoes in a pan, 8 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Make the sauce: salt, curry powder or garam masala and dried oregano; canned crushed tomatoes, thickened
+    cream, fetta, plain flour, butter, mozzarella, chicken stock powder, canola oil, white vinegar, brown sugar,
+    unflavoured whey protein concentrate and cornflour. Combine with pasta and protein.'
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 4
+- text: Spread in a baking dish, top with the cheese and bake 20 min until golden.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 5
+- text: Cut into portions. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

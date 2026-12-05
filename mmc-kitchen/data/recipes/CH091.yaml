@@ -1,0 +1,433 @@
+sku: CH091
+name: Chicken & Haloumi Potato Bake
+family: tray_roast
+category: MEALS
+serving_g: 355.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 30.2
+    energy_cal: 472
+    energy_kj: 1980
+    fat_g: 20.2
+    fibre_g: 4.1
+    protein_g: 40.1
+    sat_fat_g: 11.2
+    sodium_mg: 1190
+    sugars_g: 7.5
+  ingredients_text: Vegetables (41%) (Potato (26%), Onion, Spinach, Tomato Paste, Garlic) Chicken Breast (26%) Milk
+    Water Haloumi (3.5%) (Milk) Butter (Milk) Wheat Flour Cheddar Cheese (Milk) Wheat Protein Vinegar Vegetable
+    Oil Spices Chicken Stock Powder Nutritional Yeast Oregano Salt Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/chicken-haloumi-potato-bake-ch091
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 119.0
+    state: raw
+    label_pct: 26.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 114.3
+  - id: onion
+    name: Onion, brown
+    grams: 22.0
+    state: raw
+    label_pct: 6.89
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 30.3
+  - id: spinach
+    name: Baby spinach
+    grams: 12.5
+    state: raw
+    label_pct: 4.14
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 18.2
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 7.5
+    state: as_purchased
+    label_pct: 2.48
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 10.9
+  - id: garlic
+    name: Garlic
+    grams: 4.6
+    state: raw
+    label_pct: 1.49
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 6.5
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 112.0
+    state: raw
+    cooked_grams: 84
+    label_pct: 26.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 114.3
+  - id: milk
+    name: Milk, full cream
+    grams: 64.0
+    state: as_purchased
+    label_pct: 11.26
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 49.5
+  - id: haloumi
+    name: Haloumi
+    grams: 12.5
+    state: as_purchased
+    label_pct: 3.5
+    pct_stated_on_label: true
+    from_label:
+    - Haloumi
+    start_grams: 15.4
+  - id: butter
+    name: Butter
+    grams: 8.5
+    state: as_purchased
+    label_pct: 1.52
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 6.7
+  - id: flour_plain
+    name: Plain flour
+    grams: 7.5
+    state: dry
+    label_pct: 1.29
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 5.7
+  - id: cheddar
+    name: Cheddar
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.1
+    pct_stated_on_label: false
+    from_label:
+    - Cheddar Cheese
+    start_grams: 4.8
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.8
+    state: as_purchased
+    label_pct: 0.93
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 4.1
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.79
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.8
+    state: as_purchased
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.0
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.8
+    state: as_purchased
+    label_pct: 0.57
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 2.5
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.49
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 2.1
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.41
+    pct_stated_on_label: false
+    from_label:
+    - Nutritional Yeast
+    start_grams: 1.8
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Oregano
+    start_grams: 1.5
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.3
+  - id: cornflour
+    name: Cornflour
+    grams: 1.3
+    state: dry
+    label_pct: 0.25
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.1
+  nutrition_per_serve:
+    energy_kj: 1982.4
+    protein_g: 40.1
+    fat_g: 19.9
+    sat_fat_g: 10.5
+    carbs_g: 30.2
+    sugars_g: 6.6
+    fibre_g: 6.1
+    sodium_mg: 1250.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.24
+    checks:
+      protein_g:
+        target: 40.1
+        got: 40.1
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1980.0
+        got: 1982.4
+        err: 2.4
+        limit: 158.4
+        ok: true
+      fat_g:
+        target: 20.2
+        got: 19.9
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 30.2
+        got: 30.2
+        err: 0.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1190
+      estimate: 1250.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 119.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 22.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 12.5
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 7.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 4.6
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 112.0
+    state: raw
+    cooked_grams: 84
+  - id: milk
+    name: Milk, full cream
+    grams: 64.0
+    state: as_purchased
+  - id: haloumi
+    name: Haloumi
+    grams: 6.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 7.0
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 7.5
+    state: dry
+  - id: parmesan
+    name: Parmesan
+    grams: 2.2
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.8
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.6
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.8
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.8
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.1
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 1.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.1
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.3
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2117.0
+    protein_g: 41.7
+    fat_g: 18.3
+    sat_fat_g: 4.9
+    carbs_g: 37.9
+    sugars_g: 6.8
+    fibre_g: 9.6
+    sodium_mg: 1042.0
+  swaps:
+  - from: haloumi
+    to:
+    - haloumi
+    grams: 12.5
+    rule: haloumi halved
+    claim: sfa_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 8.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: cheddar
+    to:
+    - parmesan
+    grams: 5.5
+    rule: cheddar halved and swapped to parmesan
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 0.4
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.3
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.1
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and brown onion, baby spinach and
+    garlic into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and brown onion, baby spinach and garlic with the oil and seasoning. Roast 30 to 35 min,
+    turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry powder or garam masala, dried oregano and salt. Pan-sear 3 min a
+    side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: full cream milk, haloumi, butter, tomato paste, plain flour, cheddar, unflavoured
+    whey protein concentrate, canola oil, white vinegar, chicken stock powder, vegetable stock powder and cornflour.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

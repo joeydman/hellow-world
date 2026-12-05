@@ -132,7 +132,8 @@ R = [
 ("bbq_sauce","Barbecue sauce","pantry",SC,"F007987","exact","as_purchased",N,"bbq sauce","smokey bbq marinade|bbq spice glaze|bbq powder","",""),
 ("tomato_sauce","Tomato sauce","pantry",SC,"F008085","exact","as_purchased",N,"tomato sauce reduced salt","burger sauce","",""),
 ("dijon","Dijon mustard","pantry",SC,"F005973","proxy","as_purchased",N,"dijon mustard","dijon mustard|seeded mustard","","Proxy: AFCD cream-style mustard"),
-("mayo_light","Mayonnaise, light","pantry",SC,"F005437","exact","as_purchased",N,"light mayonnaise","mayonnaise|chimichurri mayo|garlic sauce","",""),
+("mayo","Mayonnaise, whole egg","pantry",SC,"F005441","exact","as_purchased",N,"whole egg mayonnaise","mayonnaise|chimichurri mayo|garlic sauce","swap_from","LDL-smart: light mayonnaise or high-protein yoghurt"),
+("mayo_light","Mayonnaise, light","pantry",SC,"F005437","exact","as_purchased",N,"light mayonnaise","","swap_to",""),
 ("pesto","Basil pesto","perishable",SC,"F008029","exact","as_purchased",N,"basil pesto","basil pesto","",""),
 ("curry_paste","Curry paste (green, red, yellow, massaman)","pantry",SC,"F005702","proxy","as_purchased",N,"green curry paste","green curry paste|yellow curry paste|massaman curry paste|tandoori paste","","AFCD has no curry pastes; proxy is soybean paste. Override with store NIP per paste."),
 ("gochujang","Gochujang","pantry",SC,"F005702","proxy","as_purchased",N,"gochujang","gochujang paste","","Proxy: soybean paste"),
@@ -195,14 +196,15 @@ IGNORE = {
     "bamboo fibre", "barley malt extract", "chocolate flavours and colours", "butter flavours and colours",
     "banana flavours and colours", "raspberry flavours and colours", "natural chocolate flavour",
     "natural caramel flavours", "natural caramel flavour", "natural beetroot flavour", "natural raspberry flavour",
-    "butter flavour", "sugar free caramel chips", "coffee powder", "soybean solids",
+    "butter flavour", "sugar free caramel chips", "coffee powder", "soybean solids", "\"",
 }
 # Composite MMC components: expanded into their parts by the recipe (Phase 2), not bought as one item.
 COMPOSITE = {
     "vegetables", "protein blend", "cake mix", "soy crisp", "marshmallow", "cookie pieces", "caramel fudge",
     "caramel fudge pieces", "choc hazelnut centre", "caramel centre", "strawberry centre", "vanilla biscuit crumb",
     "hot & spicy crumbed chicken", "crumbed chicken", "miso sesame dressing", "nam jim sauce",
-    "lemongrass", "tabasco",
+    "lemongrass", "tabasco", "butter chicken sauce", "green curry sauce", "massaman sauce", "mushroom sauce",
+    "peri peri sauce",
 }
 
 FIELDS = ["id", "name", "kind", "aisle", "afcd_id", "match", "state", "cooked_yield", "yield_source",
@@ -215,10 +217,13 @@ def main(out=Path(__file__).resolve().parents[2] / "data" / "reviewed" / "ingred
         w.writerow(FIELDS)
         for (i, n, k, a, af, m, st, (y, ys), s, al, role, note) in R:
             w.writerow([i, n, k, a, af, m, st, "" if y is None else y, ys, s, al, role, note])
-    (out.parent / "mmc_ignore.csv").write_text(
-        "mmc_name,treatment,reason\n"
-        + "".join(f"{n},ignore,industrial additive with no home equivalent; nutrition absorbed by calibration\n" for n in sorted(IGNORE))
-        + "".join(f"{n},composite,expanded into parts in the recipe YAML (Phase 2)\n" for n in sorted(COMPOSITE)))
+    with open(out.parent / "mmc_ignore.csv", "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["mmc_name", "treatment", "reason"])
+        for n in sorted(IGNORE):
+            w.writerow([n, "ignore", "industrial additive with no home equivalent; nutrition absorbed by calibration"])
+        for n in sorted(COMPOSITE):
+            w.writerow([n, "composite", "expanded into parts in the recipe (Phase 2)"])
     print(len(R), "ingredients written")
 
 

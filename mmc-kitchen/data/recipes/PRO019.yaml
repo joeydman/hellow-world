@@ -1,0 +1,409 @@
+sku: PRO019
+name: Birria Beef With Pineapple Salsa & Corn Rice
+family: braise
+category: MEALS
+serving_g: 410.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 53.8
+    energy_cal: 534
+    energy_kj: 2230
+    fat_g: 15
+    fibre_g: 4
+    protein_g: 40
+    sat_fat_g: 5.7
+    sodium_mg: 1630
+    sugars_g: 15.7
+  ingredients_text: Vegetables (31%) (Onion, Crushed Tomatoes (Tomatoes, Tomato Juice, Acidity Regulator (Citric
+    Acid)), Corn (9%), Garlic) Beef (26%) Water Basmati Rice (10%) Pineapple (9%) (Pineapple, Water, Sugar, Antioxidant
+    (Ascorbic Acid), Preservative (Citric Acid)) Apple Cider Vinegar Herbs (1%) Vegetable Oil Spices (1%) Brown
+    Sugar Vinegar Lime Juice Chicken Stock Powder Salt White Vinegar Cornflour Smokey BBQ Marinade (Soy) Beef Stock
+    Powder Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/birria-beef-with-pineapple-salsa-corn-rice-pro019
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: onion
+    name: Onion, brown
+    grams: 36.0
+    state: raw
+    label_pct: 11.22
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 51.3
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 22.0
+    state: as_purchased
+    label_pct: 6.73
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 30.8
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 53.0
+    state: as_purchased
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Corn
+    start_grams: 41.1
+  - id: garlic
+    name: Garlic
+    grams: 24.0
+    state: raw
+    label_pct: 4.04
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 18.5
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 115.0
+    state: raw
+    cooked_grams: 86
+    label_pct: 26.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 118.8
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 44.0
+    state: dry
+    cooked_grams: 114
+    label_pct: 10.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 45.7
+  - id: pineapple
+    name: Pineapple, canned in juice
+    grams: 29.0
+    state: as_purchased
+    label_pct: 9.0
+    pct_stated_on_label: true
+    from_label:
+    - Pineapple
+    start_grams: 41.1
+  - id: vinegar_white
+    name: White vinegar
+    grams: 33.0
+    state: as_purchased
+    label_pct: 5.48
+    pct_stated_on_label: false
+    from_label:
+    - Apple Cider Vinegar
+    - Vinegar
+    - White Vinegar
+    start_grams: 25.0
+  - id: oregano
+    name: Oregano, dried
+    grams: 6.0
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Herbs
+    start_grams: 4.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.2
+    state: as_purchased
+    label_pct: 0.53
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 2.4
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 6.0
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    start_grams: 4.6
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.53
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 2.4
+  - id: lime_juice
+    name: Lime juice
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.38
+    pct_stated_on_label: false
+    from_label:
+    - Lime Juice
+    start_grams: 1.8
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 1.5
+  - id: salt
+    name: Salt
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.28
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.3
+  - id: cornflour
+    name: Cornflour
+    grams: 1.9
+    state: dry
+    label_pct: 0.32
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    - Thickener
+    start_grams: 1.5
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Smokey BBQ Marinade
+    start_grams: 0.8
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 2105.0
+    protein_g: 40.6
+    fat_g: 9.2
+    sat_fat_g: 2.0
+    carbs_g: 55.7
+    sugars_g: 10.3
+    fibre_g: 12.9
+    sodium_mg: 1238.6
+  calibration:
+    pass: false
+    ingoing_scale: 1.11
+    checks:
+      protein_g:
+        target: 40.0
+        got: 40.6
+        err: 0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2230.0
+        got: 2105.0
+        err: -125.0
+        limit: 178.4
+        ok: true
+      fat_g:
+        target: 15.0
+        got: 9.2
+        err: -5.8
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 53.8
+        got: 55.7
+        err: 1.9
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1630
+      estimate: 1238.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: onion
+    name: Onion, brown
+    grams: 36.0
+    state: raw
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 22.0
+    state: as_purchased
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 53.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 24.0
+    state: raw
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 115.0
+    state: raw
+    cooked_grams: 86
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 31.0
+    state: dry
+    cooked_grams: 81
+  - id: red_lentils
+    name: Red lentils
+    grams: 33.0
+    state: dry
+    cooked_grams: 79
+  - id: pineapple
+    name: Pineapple, canned in juice
+    grams: 29.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 33.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 6.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.2
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 6.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.7
+    state: as_purchased
+  - id: lime_juice
+    name: Lime juice
+    grams: 2.3
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.9
+    state: dry
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 0.6
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.7
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2364.0
+    protein_g: 47.2
+    fat_g: 9.7
+    sat_fat_g: 2.1
+    carbs_g: 61.0
+    sugars_g: 11.2
+    fibre_g: 17.3
+    sodium_mg: 957.7
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 44.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: stock_chicken
+    grams: 0.5
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.4
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_beef
+    grams: 0.2
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- slow cooker (alternative)
+- digital scale
+prep_min: 20
+cook_min: 60
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Trim lean diced beef and cut into large chunks. Chop frozen corn kernels, brown onion,
+    canned in juice pineapple and garlic.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Sear lean diced beef hard on saute in batches, 6 to 8 min.
+  equipment: pressure cooker
+  minutes: 8
+  passive: false
+  n: 2
+- text: 'Add aromatics, spices and liquids: dried oregano, curry powder or garam masala and salt; white vinegar,
+    canned crushed tomatoes, canola oil, lime juice, chicken stock powder, cornflour, brown sugar, beef stock powder
+    and barbecue sauce.'
+  equipment: pressure cooker
+  minutes: 4
+  passive: false
+  n: 3
+- text: Pressure cook 40 min, natural release 15 min (or slow cooker 7 to 8 h on low). Shred or slice.
+  equipment: pressure cooker
+  minutes: 55
+  passive: true
+  n: 4
+- text: Meanwhile cook the basmati rice.
+  equipment: stovetop
+  minutes: 20
+  passive: true
+  n: 5
+- text: Reduce the sauce on saute if thin. Portion with basmati rice and frozen corn kernels, brown onion, canned
+    in juice pineapple and garlic. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,405 @@
+sku: BE062
+name: Mongolian Beef With Basmati Rice & Broccoli
+family: stir_fry
+category: MEALS
+serving_g: 360.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 40.5
+    energy_cal: 380
+    energy_kj: 1590
+    fat_g: 6.7
+    fibre_g: 7.4
+    protein_g: 32
+    sat_fat_g: 1.8
+    sodium_mg: 964
+    sugars_g: 5.6
+  ingredients_text: Vegetables (40%) (Broccoli (27%), Capsicum, Onion, Garlic, Ginger) Basmati Rice (31%) Beef Strips
+    (23%) Cooking Wine (Wheat) Light Soy Sauce (1.5%) (Wheat) Hoisin Sauce (1%) (Sesame, Soy, Wheat) Brown Sugar
+    Vegetable Oil Vinegar Gravy Powder Sesame Oil (Soy) Spices (0.3%) Cornflour Nutritional Yeast Thickener (Guar
+    Gum)
+  url: https://www.mymusclechef.com/products/mongolian-beef-with-basmati-rice-broccoli-be062
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 137.0
+    state: raw
+    label_pct: 27.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 105.0
+  - id: capsicum
+    name: Capsicum, red
+    grams: 30.0
+    state: raw
+    label_pct: 5.97
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 23.2
+  - id: onion
+    name: Onion, brown
+    grams: 18.0
+    state: raw
+    label_pct: 3.58
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 13.9
+  - id: garlic
+    name: Garlic
+    grams: 11.0
+    state: raw
+    label_pct: 2.15
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 8.4
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+    label_pct: 1.29
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 5.0
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 47.0
+    state: dry
+    cooked_grams: 122
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 46.4
+  - id: beef_strips
+    name: Beef stir-fry strips, lean
+    grams: 79.0
+    state: raw
+    cooked_grams: 59
+    label_pct: 23.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Strips
+    start_grams: 89.4
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 13.5
+    state: as_purchased
+    label_pct: 2.68
+    pct_stated_on_label: false
+    from_label:
+    - Cooking Wine
+    start_grams: 10.4
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 7.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Light Soy Sauce
+    start_grams: 5.8
+  - id: hoisin
+    name: Hoisin sauce
+    grams: 5.0
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Hoisin Sauce
+    start_grams: 3.9
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 0.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.4
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.08
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 0.3
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.07
+    pct_stated_on_label: false
+    from_label:
+    - Gravy Powder
+    start_grams: 0.3
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.06
+    pct_stated_on_label: false
+    from_label:
+    - Sesame Oil
+    start_grams: 0.2
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    start_grams: 1.2
+  - id: cornflour
+    name: Cornflour
+    grams: 0.2
+    state: dry
+    label_pct: 0.06
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    - Thickener
+    start_grams: 0.2
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.03
+    pct_stated_on_label: false
+    from_label:
+    - Nutritional Yeast
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 1517.1
+    protein_g: 32.5
+    fat_g: 4.1
+    sat_fat_g: 0.9
+    carbs_g: 42.2
+    sugars_g: 5.6
+    fibre_g: 8.8
+    sodium_mg: 783.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.08
+    checks:
+      protein_g:
+        target: 32.0
+        got: 32.5
+        err: 0.5
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1590.0
+        got: 1517.1
+        err: -72.9
+        limit: 127.2
+        ok: true
+      fat_g:
+        target: 6.7
+        got: 4.1
+        err: -2.6
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 40.5
+        got: 42.2
+        err: 1.7
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 964
+      estimate: 783.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 137.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 30.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 18.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 11.0
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 33.0
+    state: dry
+    cooked_grams: 86
+  - id: red_lentils
+    name: Red lentils
+    grams: 14.0
+    state: dry
+    cooked_grams: 34
+  - id: beef_strips
+    name: Beef stir-fry strips, lean
+    grams: 79.0
+    state: raw
+    cooked_grams: 59
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 13.5
+    state: as_purchased
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 7.5
+    state: as_purchased
+  - id: hoisin
+    name: Hoisin sauce
+    grams: 5.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.3
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.3
+    state: as_purchased
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 0.3
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.2
+    state: dry
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.2
+    state: as_purchased
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1815.0
+    protein_g: 41.5
+    fat_g: 8.1
+    sat_fat_g: 1.4
+    carbs_g: 38.9
+    sugars_g: 6.7
+    fibre_g: 14.2
+    sodium_mg: 644.6
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 47.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 7.5
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: stock_beef
+    grams: 0.1
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.1
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice lean beef stir-fry strips thinly. Cut broccoli, red capsicum, brown onion, garlic
+    and fresh ginger. Mix the sauce: red wine, soy sauce, hoisin sauce, canola oil, white vinegar, beef stock powder,
+    brown sugar, sesame oil, cornflour and vegetable stock powder.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry lean beef stir-fry strips over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry broccoli, red capsicum, brown onion, garlic and fresh ginger 2 to 3 min, add the sauce and lean
+    beef stir-fry strips, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

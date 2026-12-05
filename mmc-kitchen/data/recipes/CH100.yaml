@@ -1,0 +1,427 @@
+sku: CH100
+name: Chicken Enchilada Stack
+family: mexican
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 35.9
+    energy_cal: 426
+    energy_kj: 1780
+    fat_g: 11.5
+    fibre_g: 6.4
+    protein_g: 40.8
+    sat_fat_g: 3.4
+    sodium_mg: 1310
+    sugars_g: 18.3
+  ingredients_text: Vegetables (65%) (Crushed Tomatoes (35%) (Tomatoes, Tomato Juice, Acidity Regulator (Citric
+    Acid)), Onion, Corn (5%), Chipotle Pepper, Jalapeño, Garlic, Capsicum) Chicken Breast (20%) Flat Bread (7%)
+    (Wheat Flour (Thiamine, Folic Acid), Water, Vegetable Shortening, Sugar, Yeast, Baking Powder (Mineral Salts
+    (450, 500, 341), Corn Starch), Iodised Salt, Acidity Regulator (297), Mineral Salt (500), Preservative (282))
+    Cheddar Cheese (1.5%) (Milk) Gluten (Wheat) Lime Juice Spices (1%) Herbs Wheat Protein Vegetable Oil Vinegar
+    Brown Sugar Thickener (Guar Gum) Salt
+  url: https://www.mymusclechef.com/products/chicken-enchilada-stack-ch100
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 120.0
+    state: as_purchased
+    label_pct: 35.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 171.5
+  - id: onion
+    name: Onion, brown
+    grams: 37.0
+    state: raw
+    label_pct: 10.84
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 53.1
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 32.0
+    state: as_purchased
+    label_pct: 5.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Corn
+    start_grams: 24.5
+  - id: chipotle_adobo
+    name: Chipotle in adobo
+    grams: 22.0
+    state: as_purchased
+    label_pct: 6.51
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Chipotle Pepper
+    start_grams: 31.9
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 25.0
+    state: raw
+    label_pct: 3.9
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Jalapeño
+    start_grams: 19.1
+  - id: garlic
+    name: Garlic
+    grams: 15.0
+    state: raw
+    label_pct: 2.34
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 11.5
+  - id: capsicum
+    name: Capsicum, red
+    grams: 9.0
+    state: raw
+    label_pct: 1.41
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 6.9
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+    label_pct: 20.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 98.0
+  - id: flour_plain
+    name: Plain flour
+    grams: 13.5
+    state: dry
+    label_pct: 2.82
+    pct_stated_on_label: false
+    from_label:
+    - Flat Bread > Wheat Flour
+    start_grams: 13.8
+  - id: sugar
+    name: White sugar
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.61
+    pct_stated_on_label: false
+    from_label:
+    - Flat Bread > Sugar
+    start_grams: 3.0
+  - id: baking_powder
+    name: Baking powder
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Flat Bread > Baking Powder
+    start_grams: 1.1
+  - id: cheddar
+    name: Cheddar
+    grams: 9.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Cheddar Cheese
+    start_grams: 7.3
+  - id: lime_juice
+    name: Lime juice
+    grams: 3.7
+    state: as_purchased
+    label_pct: 0.96
+    pct_stated_on_label: false
+    from_label:
+    - Lime Juice
+    start_grams: 4.7
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 6.5
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    start_grams: 4.9
+  - id: oregano
+    name: Oregano, dried
+    grams: 4.8
+    state: as_purchased
+    label_pct: 0.75
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 3.7
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.4
+    state: as_purchased
+    label_pct: 0.64
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 3.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+    label_pct: 0.54
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 2.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.46
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.3
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.39
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.9
+  - id: cornflour
+    name: Cornflour
+    grams: 1.1
+    state: dry
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.6
+  - id: salt
+    name: Salt
+    grams: 1.8
+    state: as_purchased
+    label_pct: 0.28
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.4
+  nutrition_per_serve:
+    energy_kj: 1781.9
+    protein_g: 40.7
+    fat_g: 10.0
+    sat_fat_g: 3.2
+    carbs_g: 35.6
+    sugars_g: 17.9
+    fibre_g: 13.6
+    sodium_mg: 1182.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 40.8
+        got: 40.7
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1780.0
+        got: 1781.9
+        err: 1.9
+        limit: 142.4
+        ok: true
+      fat_g:
+        target: 11.5
+        got: 10.0
+        err: -1.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 35.9
+        got: 35.6
+        err: -0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1310
+      estimate: 1182.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 120.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 37.0
+    state: raw
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 32.0
+    state: as_purchased
+  - id: chipotle_adobo
+    name: Chipotle in adobo
+    grams: 22.0
+    state: as_purchased
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 25.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 15.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 9.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+  - id: flour_plain
+    name: Plain flour
+    grams: 13.5
+    state: dry
+  - id: sugar
+    name: White sugar
+    grams: 2.1
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 1.4
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 3.8
+    state: as_purchased
+  - id: lime_juice
+    name: Lime juice
+    grams: 3.7
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 6.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 4.8
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.4
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.9
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.1
+    state: dry
+  - id: salt
+    name: Salt
+    grams: 1.4
+    state: as_purchased
+  - id: black_beans
+    name: Black beans, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1945.8
+    protein_g: 43.6
+    fat_g: 8.2
+    sat_fat_g: 1.9
+    carbs_g: 43.9
+    sugars_g: 19.3
+    fibre_g: 17.5
+    sodium_mg: 1194.4
+  swaps:
+  - from: cheddar
+    to:
+    - parmesan
+    grams: 9.5
+    rule: cheddar halved and swapped to parmesan
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.5
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - black_beans
+    grams: 60
+    rule: add black_beans (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.8
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the black beans and warm them with the other beans or vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Chop brown onion, frozen corn kernels, fresh red chilli, garlic and red capsicum. Rinse
+    canned beans.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Cook the the base with a pinch of the spice mix.
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry powder or garam masala, dried oregano and salt. Cook in a hot pan
+    6 to 8 min (or pressure cook 10 min and shred).
+  equipment: stovetop
+  minutes: 10
+  passive: false
+  n: 3
+- text: Warm the beans and brown onion, frozen corn kernels, fresh red chilli, garlic and red capsicum with canned
+    crushed tomatoes, chipotle in adobo, plain flour, cheddar, lime juice, canola oil, unflavoured whey protein
+    concentrate, white sugar, white vinegar, baking powder, brown sugar and cornflour, 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 4
+- text: Portion the base, beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

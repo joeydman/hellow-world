@@ -1,0 +1,343 @@
+sku: PRO012
+name: Roast Chicken Dinner With Herb Vegetables & Gravy
+family: tray_roast
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 33.4
+    energy_cal: 404
+    energy_kj: 1690
+    fat_g: 10.5
+    fibre_g: 5.5
+    protein_g: 40.5
+    sat_fat_g: 2.8
+    sodium_mg: 1460
+    sugars_g: 11.4
+  ingredients_text: Vegetables (46%) (Carrot (23%), Potato (23%)) Chicken Breast (32%) Water Gravy Powder (2%) (Soy,
+    Wheat) (Flavour Enhancers (621, 635)) Cream (Milk) Vegetable Oil Vinegar Caramel Sauce (Soy, Wheat) Worcestershire
+    Sauce (Fish, Anchovy) Cornflour Mixed Herbs (0.3%) Salt Chicken Stock Powder Pepper Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/roast-chicken-dinner-with-herb-vegetables-gravy-pro012
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 88.0
+    state: raw
+    label_pct: 23.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 116.0
+  - id: potato
+    name: Potato, washed
+    grams: 151.0
+    state: raw
+    label_pct: 23.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 116.0
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 155.0
+    state: raw
+    cooked_grams: 116
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 161.4
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 7.0
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Gravy Powder
+    start_grams: 10.1
+  - id: cream
+    name: Cream, thickened
+    grams: 6.5
+    state: as_purchased
+    label_pct: 0.95
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 4.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+    label_pct: 0.81
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 4.1
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.5
+    state: as_purchased
+    label_pct: 0.69
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.59
+    pct_stated_on_label: false
+    from_label:
+    - Caramel Sauce
+    start_grams: 3.0
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 1.8
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Worcestershire Sauce
+    start_grams: 2.5
+  - id: cornflour
+    name: Cornflour
+    grams: 2.4
+    state: dry
+    label_pct: 0.51
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    - Thickener
+    start_grams: 2.6
+  - id: oregano
+    name: Oregano, dried
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Mixed Herbs
+    start_grams: 1.5
+  - id: salt
+    name: Salt
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.7
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 0.6
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 1692.4
+    protein_g: 40.4
+    fat_g: 10.2
+    sat_fat_g: 2.7
+    carbs_g: 33.6
+    sugars_g: 9.0
+    fibre_g: 7.2
+    sodium_mg: 1700.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.36
+    checks:
+      protein_g:
+        target: 40.5
+        got: 40.4
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1690.0
+        got: 1692.4
+        err: 2.4
+        limit: 135.2
+        ok: true
+      fat_g:
+        target: 10.5
+        got: 10.2
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 33.4
+        got: 33.6
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1460
+      estimate: 1700.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 88.0
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 151.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 155.0
+    state: raw
+    cooked_grams: 116
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 5.0
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 6.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.6
+    state: dry
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 4.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.1
+    state: as_purchased
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 1.8
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 2.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 0.3
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1893.1
+    protein_g: 44.4
+    fat_g: 9.0
+    sat_fat_g: 1.3
+    carbs_g: 41.8
+    sugars_g: 9.8
+    fibre_g: 10.6
+    sodium_mg: 1430.8
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 6.5
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_beef
+    grams: 1.8
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_chicken
+    grams: 0.1
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.5
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and carrot with the oil and seasoning. Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with dried oregano, ground black pepper and salt. Pan-sear 3 min a side, then
+    finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: beef stock powder, thickened cream, canola oil, white vinegar, cornflour, brown
+    sugar, worcestershire sauce and chicken stock powder.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,321 @@
+sku: PRO006
+name: Tandoori Chicken With Broccoli & Spiced Potatoes
+family: tray_roast
+category: MEALS
+serving_g: 390.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 27.3
+    energy_cal: 401
+    energy_kj: 1680
+    fat_g: 8
+    fibre_g: 6.4
+    protein_g: 51
+    sat_fat_g: 1.3
+    sodium_mg: 1190
+    sugars_g: 2.6
+  ingredients_text: Vegetables (60%) (Potato (34%), Broccoli (26%), Garlic, Ginger) Chicken Breast (34%) High Protein
+    Yoghurt (3%) (Milk) Vegetable Oil Spices (0.5%) Vinegar Herbs Salt Seasonings (Soy, Wheat) (Flavour Enhancers
+    (621, 635)) Lemon Juice Tandoori Masala (0.3%) (Sulphites, Soy) Colours (110, 122) Smokey BBQ Marinade (Soy)
+  url: https://www.mymusclechef.com/products/tandoori-chicken-with-broccoli-spiced-potatoes-pro006
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 178.0
+    state: raw
+    label_pct: 34.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 172.1
+  - id: broccoli
+    name: Broccoli
+    grams: 92.0
+    state: raw
+    label_pct: 26.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 131.6
+  - id: garlic
+    name: Garlic
+    grams: 0.0
+    state: raw
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 0.0
+  - id: ginger
+    name: Ginger, fresh
+    grams: 0.0
+    state: raw
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 0.0
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 183.0
+    state: raw
+    cooked_grams: 137
+    label_pct: 34.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 172.1
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 12.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - High Protein Yoghurt
+    start_grams: 15.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.0
+    state: as_purchased
+    label_pct: 1.22
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 6.2
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.8
+    state: as_purchased
+    label_pct: 0.8
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    - Tandoori Masala
+    start_grams: 4.0
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.0
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 0.9
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.7
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Seasonings
+    start_grams: 0.6
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.11
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 0.5
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Smokey BBQ Marinade
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 1687.9
+    protein_g: 51.0
+    fat_g: 7.7
+    sat_fat_g: 0.9
+    carbs_g: 27.0
+    sugars_g: 2.6
+    fibre_g: 9.0
+    sodium_mg: 556.0
+  calibration:
+    pass: true
+    ingoing_scale: 1.3
+    checks:
+      protein_g:
+        target: 51.0
+        got: 51.0
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1680.0
+        got: 1687.9
+        err: 7.9
+        limit: 134.4
+        ok: true
+      fat_g:
+        target: 8.0
+        got: 7.7
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 27.3
+        got: 27.0
+        err: -0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1190
+      estimate: 556.0
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 178.0
+    state: raw
+  - id: broccoli
+    name: Broccoli
+    grams: 92.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 183.0
+    state: raw
+    cooked_grams: 137
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 12.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.8
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.9
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 0.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 0.8
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.5
+    state: as_purchased
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 0.7
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1972.3
+    protein_g: 54.8
+    fat_g: 8.9
+    sat_fat_g: 1.0
+    carbs_g: 34.9
+    sugars_g: 3.0
+    fibre_g: 12.4
+    sodium_mg: 629.6
+  swaps:
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 51.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and broccoli, garlic and fresh ginger
+    into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and broccoli, garlic and fresh ginger with the oil and seasoning. Roast 30 to 35 min,
+    turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry powder or garam masala, salt, taco or fajita seasoning and dried
+    oregano. Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef).
+    Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: plain high-protein yoghurt, canola oil, white vinegar, barbecue sauce and lemon
+    juice.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,224 @@
+sku: SN049
+name: 'Crisp Bar: Caramel Fudge'
+family: bar
+category: SNACKS
+serving_g: 50.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 9.9
+    energy_cal: 176
+    energy_kj: 737
+    fat_g: 3.7
+    fibre_g: 8.4
+    protein_g: 20.3
+    sat_fat_g: 2.9
+    sodium_mg: 271
+    sugars_g: 3.4
+  ingredients_text: Protein Blend (53%) (Soy Protein Crisp (Soy Protein Isolate, Tapioca Starch), Pea Protein) Soluble
+    Tapioca Fibre White Choc (Tapioca Starch, Sustainable Palm Oil, Coconut Milk Powder, Rice Flour, Emulsifier
+    (Sunflower Lecithin), Natural Vanilla Flavour, Sweetener (Steviol Glycosides)) Brown Rice Syrup Butter (Milk)
+    Marshmallow (Gelatine (Pork)) Humectant (Vegetable Glycerine) Caramel Fudge (1%) (Cashew, Maltodextrin) Natural
+    Caramel Flavours Antioxidant (Vitamin E) Preservative (202) Peanut Almond
+  url: https://www.mymusclechef.com/products/protein-crisp-bar-caramel-fudge-sn049
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+    label_pct: 53.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 25.0
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 4.9
+    state: as_purchased
+    label_pct: 9.26
+    pct_stated_on_label: false
+    from_label:
+    - White Choc
+    start_grams: 4.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.8
+    state: as_purchased
+    label_pct: 7.87
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 3.7
+  - id: butter
+    name: Butter
+    grams: 3.4
+    state: as_purchased
+    label_pct: 6.69
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 3.2
+  - id: sugar
+    name: White sugar
+    grams: 3.5
+    state: as_purchased
+    label_pct: 5.69
+    pct_stated_on_label: false
+    from_label:
+    - Marshmallow
+    start_grams: 2.7
+  - id: cashews
+    name: Cashews
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.62
+    pct_stated_on_label: false
+    from_label:
+    - Caramel Fudge > Cashew
+    start_grams: 0.3
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Peanut
+    start_grams: 0.1
+  - id: almonds
+    name: Almonds
+    grams: 0.0
+    state: as_purchased
+    label_pct: 0.11
+    pct_stated_on_label: false
+    from_label:
+    - Almond
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 730.3
+    protein_g: 20.9
+    fat_g: 5.2
+    sat_fat_g: 3.3
+    carbs_g: 11.3
+    sugars_g: 11.2
+    fibre_g: 0.5
+    sodium_mg: 79.2
+  calibration:
+    pass: true
+    ingoing_scale: 0.94
+    checks:
+      protein_g:
+        target: 20.3
+        got: 20.9
+        err: 0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 737.0
+        got: 730.3
+        err: -6.7
+        limit: 59.0
+        ok: true
+      fat_g:
+        target: 3.7
+        got: 5.2
+        err: 1.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 9.9
+        got: 11.3
+        err: 1.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 271
+      estimate: 79.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 24.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 4.9
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.8
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 2.7
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 3.5
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 0.2
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 0.1
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 725.7
+    protein_g: 20.8
+    fat_g: 5.1
+    sat_fat_g: 1.8
+    carbs_g: 11.3
+    sugars_g: 11.1
+    fibre_g: 0.5
+    sodium_mg: 52.9
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 3.4
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  targets:
+    protein_g_min: 20.3
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, white sugar, butter, cashews,
+    roasted unsalted peanuts and almonds. Press firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

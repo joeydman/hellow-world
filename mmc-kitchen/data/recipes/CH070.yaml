@@ -1,0 +1,442 @@
+sku: CH070
+name: Chicken Fettuccine Carbonara With Beef Rashers
+family: pasta
+category: MEALS
+serving_g: 330.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 52.2
+    energy_cal: 510
+    energy_kj: 2140
+    fat_g: 17.7
+    fibre_g: 2.9
+    protein_g: 33.6
+    sat_fat_g: 9.3
+    sodium_mg: 894
+    sugars_g: 7.4
+  ingredients_text: Fettuccine (35%) (Durum Wheat Semolina) Milk Chicken Breast (17%) Vegetables (12%) (Onion, Mushroom
+    (6%), Garlic) Cream (Milk) Beef Rashers (3.5%) (Milk, Soy) Butter (Milk) Wheat Flour Parmesan Cheese (1.5%)
+    (Milk) Vegetable Oil Dijon Mustard Vinegar Natural Flavour Cornflour Salt Nutritional Yeast Pepper Parsley
+  url: https://www.mymusclechef.com/products/chicken-fettuccine-carbonara-with-beef-rashers-ch070
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 63.0
+    state: dry
+    cooked_grams: 145
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Fettuccine
+    start_grams: 55.3
+  - id: milk
+    name: Milk, full cream
+    grams: 45.0
+    state: as_purchased
+    label_pct: 17.74
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 64.4
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 80.0
+    state: raw
+    cooked_grams: 60
+    label_pct: 17.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 61.7
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+    label_pct: 3.75
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 13.6
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 28.0
+    state: raw
+    label_pct: 6.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Mushroom
+    start_grams: 21.8
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+    label_pct: 2.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 8.2
+  - id: cream
+    name: Cream, thickened
+    grams: 15.5
+    state: as_purchased
+    label_pct: 6.08
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 22.1
+  - id: bacon
+    name: Bacon, middle rasher
+    grams: 9.0
+    state: raw
+    label_pct: 3.5
+    pct_stated_on_label: true
+    from_label:
+    - Beef Rashers
+    start_grams: 12.7
+  - id: butter
+    name: Butter
+    grams: 4.5
+    state: as_purchased
+    label_pct: 1.77
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 6.4
+  - id: flour_plain
+    name: Plain flour
+    grams: 3.8
+    state: dry
+    label_pct: 1.51
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 5.5
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Parmesan Cheese
+    start_grams: 5.4
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.76
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 2.8
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.65
+    pct_stated_on_label: false
+    from_label:
+    - Dijon Mustard
+    start_grams: 2.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.0
+  - id: cornflour
+    name: Cornflour
+    grams: 1.0
+    state: dry
+    label_pct: 0.4
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.4
+  - id: salt
+    name: Salt
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.2
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.29
+    pct_stated_on_label: false
+    from_label:
+    - Nutritional Yeast
+    start_grams: 1.0
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.9
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.0
+    state: raw
+    label_pct: 0.21
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 0.8
+  nutrition_per_serve:
+    energy_kj: 2186.7
+    protein_g: 32.9
+    fat_g: 19.0
+    sat_fat_g: 9.9
+    carbs_g: 52.4
+    sugars_g: 4.4
+    fibre_g: 4.2
+    sodium_mg: 902.7
+  calibration:
+    pass: true
+    ingoing_scale: 1.1
+    checks:
+      protein_g:
+        target: 33.6
+        got: 32.9
+        err: -0.7
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2140.0
+        got: 2186.7
+        err: 46.7
+        limit: 171.2
+        ok: true
+      fat_g:
+        target: 17.7
+        got: 19.0
+        err: 1.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 52.2
+        got: 52.4
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 894
+      estimate: 902.7
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 63.0
+    state: dry
+    cooked_grams: 145
+  - id: milk
+    name: Milk, full cream
+    grams: 45.0
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 94.0
+    state: raw
+    cooked_grams: 70
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 28.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 15.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.5
+    state: dry
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.2
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 3.6
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 3.8
+    state: dry
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.9
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.1
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.5
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.0
+    state: raw
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2206.8
+    protein_g: 40.0
+    fat_g: 12.0
+    sat_fat_g: 3.6
+    carbs_g: 58.2
+    sugars_g: 6.2
+    fibre_g: 11.3
+    sodium_mg: 624.9
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 63.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 15.5
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: bacon
+    to:
+    - chicken_breast
+    - paprika
+    - fennel_seed
+    grams: 9.0
+    rule: bacon to lean meat with smoked paprika
+    claim: processed_meat
+  - from: butter
+    to:
+    - evoo
+    grams: 4.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.2
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 4.9
+    rule: add 5 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Season the lean meat with smoked paprika and crushed fennel seeds before browning.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop cup mushrooms, brown onion, garlic and fresh parsley.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: salt and ground black pepper; full cream milk, thickened cream, middle
+    rasher bacon, parmesan, butter, plain flour, dijon mustard, canola oil, white vinegar, cornflour and vegetable
+    stock powder. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add cup mushrooms, brown onion, garlic and fresh parsley, the chicken breast fillet and the pasta. Loosen
+    with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

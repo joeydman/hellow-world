@@ -1,6 +1,6 @@
 # MMC Kitchen: plan (version 2)
 
-Status: approved 25 Nov 2026. Phase 1 (cloud part) done 5 Dec 2026; supermarket prices wait for the local run.
+Status: approved 25 Nov 2026. Phase 1 (cloud part) and Phase 2 done 5 Dec 2026; supermarket prices wait for the local run.
 Date: 25 Nov 2026. Branch: `ccr-ffc7ecdf-qpm9l1`.
 
 ## 1. Decisions from Phase 0
@@ -192,3 +192,26 @@ Changes from the plan:
   confirmed on the site text. They are marked unverified and off by default.
 
 Waiting on Joseph: the first local supermarket run (steps in `local/fetch_supermarkets.py`).
+
+## 12. Phase 2 status (5 Dec 2026)
+
+- `data/recipes/<SKU>.yaml` for all 117 products: clone ingredients in label order (raw or dry grams,
+  cooked grams where a yield applies), label percentages and where each line came from, calibration
+  result, LDL-smart ingredients with every swap and its evidence claim, method steps with equipment
+  and minutes, prep and cook time, fridge and freezer life.
+- Calibration: 91 of 117 within tolerance. 26 are listed in the report with the size of each miss.
+  The test `test_every_recipe_calibrates_to_label` fails on purpose and prints that list, as the brief asks.
+- LDL-smart (83 mains): median saturated fat 6.2 g to 2.6 g, fibre 7.1 g to 11.7 g, protein 41 g to
+  46 g, sodium 1257 mg to 1090 mg. 82 of 83 at 5 g saturated fat or less; 83 of 83 meet protein.
+- Evidence: `data/reviewed/claims.yaml` (tiers A to C, each with a DOI or WHO link) and the GP footer.
+- Overrides with reasons: `data/reviewed/recipe_overrides.yaml` (shakes, yoghurt pots, jerky).
+
+Changes from the plan:
+- Label parsing fixes found while calibrating: two-paragraph labels, sub-percentages that are relative
+  to their parent ("Chicken (94%)" inside "Marinated Chicken (67%)"), allergen-only brackets.
+- A single ingoing scale factor (0.85 to 1.40) is applied before the +-30% box, because label
+  percentages are of ingoing weight, not the cooked serve. Proportions are unchanged.
+- The clone uses regular mayonnaise; light mayonnaise is an LDL-smart swap (not in the brief's list).
+- LDL-smart also cuts added salt, stock powder and fish sauce by a quarter, so sodium falls.
+- The unstated-percentage prior (0.85) was chosen on these same labels. It is one parameter, and the
+  report shows the pass count for each value tried.

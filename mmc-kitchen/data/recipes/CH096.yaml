@@ -1,0 +1,362 @@
+sku: CH096
+name: Chicken & Chorizo With Spiral Pasta
+family: pasta
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 57.3
+    energy_cal: 625
+    energy_kj: 2620
+    fat_g: 23.3
+    fibre_g: 4.6
+    protein_g: 43.8
+    sat_fat_g: 9.7
+    sodium_mg: 1480
+    sugars_g: 9.5
+  ingredients_text: Spiral Pasta (31%) (Durum Wheat Semolina) Vegetables (24%) (Onion, Crushed Tomatoes (4.5%),
+    Tomato Paste, Garlic) Chicken Breast (22%) Chorizo (13%) (Pork, Salt, Spices, Acidity Regulators (326, 261),
+    Sugar, Antioxidant (316), Preservative (250), Natural Casing) Cream (Milk) Vegetable Oil Water Spices Herb Vinegar
+    Cornflour Salt
+  url: https://www.mymusclechef.com/products/chicken-chorizo-with-spiral-pasta-ch096
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 68.0
+    state: dry
+    cooked_grams: 156
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Spiral Pasta
+    start_grams: 57.9
+  - id: onion
+    name: Onion, brown
+    grams: 30.0
+    state: raw
+    label_pct: 9.95
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 42.7
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 13.5
+    state: as_purchased
+    label_pct: 4.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 19.3
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 18.0
+    state: as_purchased
+    label_pct: 5.97
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 25.6
+  - id: garlic
+    name: Garlic
+    grams: 11.0
+    state: raw
+    label_pct: 3.58
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 15.4
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 108.0
+    state: raw
+    cooked_grams: 81
+    label_pct: 22.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 94.5
+  - id: chorizo
+    name: Chorizo
+    grams: 39.0
+    state: raw
+    label_pct: 13.0
+    pct_stated_on_label: true
+    from_label:
+    - Chorizo
+    start_grams: 55.8
+  - id: cream
+    name: Cream, thickened
+    grams: 10.0
+    state: as_purchased
+    label_pct: 2.06
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 8.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+    label_pct: 1.75
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 7.5
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.8
+    state: as_purchased
+    label_pct: 1.27
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 5.4
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.2
+    state: as_purchased
+    label_pct: 1.08
+    pct_stated_on_label: false
+    from_label:
+    - Herb
+    start_grams: 4.6
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.8
+    state: as_purchased
+    label_pct: 0.91
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.9
+  - id: cornflour
+    name: Cornflour
+    grams: 4.2
+    state: dry
+    label_pct: 0.78
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 3.3
+  - id: salt
+    name: Salt
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.66
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 2.8
+  nutrition_per_serve:
+    energy_kj: 2639.6
+    protein_g: 43.6
+    fat_g: 23.1
+    sat_fat_g: 6.7
+    carbs_g: 56.9
+    sugars_g: 4.9
+    fibre_g: 9.1
+    sodium_mg: 1492.1
+  calibration:
+    pass: true
+    ingoing_scale: 1.16
+    checks:
+      protein_g:
+        target: 43.8
+        got: 43.6
+        err: -0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2620.0
+        got: 2639.6
+        err: 19.6
+        limit: 209.6
+        ok: true
+      fat_g:
+        target: 23.3
+        got: 23.1
+        err: -0.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 57.3
+        got: 56.9
+        err: -0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1480
+      estimate: 1492.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 68.0
+    state: dry
+    cooked_grams: 156
+  - id: onion
+    name: Onion, brown
+    grams: 30.0
+    state: raw
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 13.5
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 18.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 11.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 147.0
+    state: raw
+    cooked_grams: 110
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.8
+    state: as_purchased
+  - id: fennel_seed
+    name: Fennel seeds
+    grams: 0.4
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 10.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 4.5
+    state: dry
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.8
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.2
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.8
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.7
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2486.0
+    protein_g: 49.7
+    fat_g: 12.4
+    sat_fat_g: 1.6
+    carbs_g: 61.4
+    sugars_g: 6.0
+    fibre_g: 16.5
+    sodium_mg: 865.7
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 68.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: chorizo
+    to:
+    - chicken_breast
+    - paprika
+    - fennel_seed
+    grams: 39.0
+    rule: chorizo to lean meat with smoked paprika and fennel
+    claim: processed_meat
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 10.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.6
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 43.8
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Season the lean meat with smoked paprika and crushed fennel seeds before browning.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop brown onion and garlic.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: curry powder or garam masala, dried oregano and salt; chorizo, tomato
+    paste, canned crushed tomatoes, thickened cream, canola oil, cornflour and white vinegar. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add brown onion and garlic, the chicken breast fillet and the pasta. Loosen with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

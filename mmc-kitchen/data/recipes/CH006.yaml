@@ -1,0 +1,403 @@
+sku: CH006
+name: Garlic & Herb Chicken With Vegetable Risotto
+family: risotto
+category: MEALS
+serving_g: 300.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 33.2
+    energy_cal: 398
+    energy_kj: 1660
+    fat_g: 13.6
+    fibre_g: 2.1
+    protein_g: 34.1
+    sat_fat_g: 6.2
+    sodium_mg: 1280
+    sugars_g: 4.1
+  ingredients_text: Chicken Breast (28%) Water Vegetables (22%) (Onion, Spinach, Carrot, Celery, Green Peas, Leek,
+    Garlic (0.5%)) Arborio Rice (11%) Cream (4.8%) (Milk) Parmesan Cheese (2.5%) (Milk) Vegetable Oil White Wine
+    (1.5%) (Milk, Sulphites) Chicken Stock Powder Vinegar Parsley (0.3%) Salt Pepper
+  url: https://www.mymusclechef.com/products/grilled-garlic-herb-chicken-risotto-ch006
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 122.0
+    state: raw
+    cooked_grams: 92
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 100.1
+  - id: onion
+    name: Onion, brown
+    grams: 23.0
+    state: raw
+    label_pct: 9.02
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 32.3
+  - id: spinach
+    name: Baby spinach
+    grams: 13.5
+    state: raw
+    label_pct: 5.41
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 19.4
+  - id: carrot
+    name: Carrot
+    grams: 8.0
+    state: raw
+    label_pct: 3.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 11.6
+  - id: celery
+    name: Celery
+    grams: 6.0
+    state: raw
+    label_pct: 1.95
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Celery
+    start_grams: 7.0
+  - id: peas
+    name: Green peas, frozen
+    grams: 3.0
+    state: as_purchased
+    label_pct: 1.17
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Peas
+    start_grams: 4.2
+  - id: leek
+    name: Leek
+    grams: 2.3
+    state: raw
+    label_pct: 0.7
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Leek
+    start_grams: 2.5
+  - id: garlic
+    name: Garlic
+    grams: 1.3
+    state: raw
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 1.8
+  - id: arborio_rice
+    name: Arborio rice
+    grams: 39.0
+    state: dry
+    cooked_grams: 109
+    label_pct: 11.0
+    pct_stated_on_label: true
+    from_label:
+    - Arborio Rice
+    start_grams: 39.3
+  - id: cream
+    name: Cream, thickened
+    grams: 12.5
+    state: as_purchased
+    label_pct: 4.8
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 17.2
+  - id: parmesan
+    name: Parmesan
+    grams: 6.5
+    state: as_purchased
+    label_pct: 2.5
+    pct_stated_on_label: true
+    from_label:
+    - Parmesan Cheese
+    start_grams: 8.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+    label_pct: 2.21
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 7.9
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 3.8
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - White Wine
+    start_grams: 5.4
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 4.3
+    state: as_purchased
+    label_pct: 1.33
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 4.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.8
+    state: as_purchased
+    label_pct: 1.13
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 4.0
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.0
+    state: raw
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Parsley
+    start_grams: 1.1
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.9
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.8
+  nutrition_per_serve:
+    energy_kj: 1667.3
+    protein_g: 34.1
+    fat_g: 13.6
+    sat_fat_g: 5.1
+    carbs_g: 32.8
+    sugars_g: 2.6
+    fibre_g: 2.2
+    sodium_mg: 1287.4
+  calibration:
+    pass: true
+    ingoing_scale: 1.19
+    checks:
+      protein_g:
+        target: 34.1
+        got: 34.1
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1660.0
+        got: 1667.3
+        err: 7.3
+        limit: 132.8
+        ok: true
+      fat_g:
+        target: 13.6
+        got: 13.6
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 33.2
+        got: 32.8
+        err: -0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1280
+      estimate: 1287.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 129.0
+    state: raw
+    cooked_grams: 97
+  - id: onion
+    name: Onion, brown
+    grams: 23.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 13.5
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 8.0
+    state: raw
+  - id: celery
+    name: Celery
+    grams: 6.0
+    state: raw
+  - id: peas
+    name: Green peas, frozen
+    grams: 3.0
+    state: as_purchased
+  - id: leek
+    name: Leek
+    grams: 2.3
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 1.3
+    state: raw
+  - id: arborio_rice
+    name: Arborio rice
+    grams: 39.0
+    state: dry
+    cooked_grams: 109
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 12.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.4
+    state: dry
+  - id: parmesan
+    name: Parmesan
+    grams: 6.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 3.8
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.2
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.8
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 1.0
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1846.2
+    protein_g: 40.1
+    fat_g: 10.5
+    sat_fat_g: 2.5
+    carbs_g: 41.9
+    sugars_g: 4.0
+    fibre_g: 5.6
+    sodium_mg: 1171.7
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 12.5
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 1.1
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 6.7
+    rule: add 7 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 5.6 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet and brown onion, baby spinach, carrot, celery, frozen green
+    peas, leek, garlic and fresh parsley.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Cook chicken breast fillet in a pan 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 2
+- text: 'Toast the arborio rice 1 min, then add hot stock a ladle at a time for 18 min (quinoa: simmer 12 min covered).'
+  equipment: stovetop
+  minutes: 18
+  passive: false
+  n: 3
+- text: Stir in brown onion, baby spinach, carrot, celery, frozen green peas, leek, garlic and fresh parsley, salt
+    and ground black pepper, thickened cream, parmesan, canola oil, chicken stock powder, white wine and white vinegar
+    and the protein.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,325 @@
+sku: PMB002
+name: Peri Peri Chicken Protein Meal Base
+family: meal_base
+category: PROTEIN_MEAL_BASE
+serving_g: 225.0
+mmc:
+  price_pack: 15.95
+  servings_per_pack: 2
+  price_per_serve: 7.97
+  label_per_serve:
+    carbs_g: 11
+    energy_cal: 340
+    energy_kj: 1420
+    fat_g: 13.1
+    fibre_g: 2.3
+    protein_g: 41
+    sat_fat_g: 1.6
+    sodium_mg: 531
+    sugars_g: 6.1
+  ingredients_text: Marinated Chicken Breast (67%) (Chicken (94%), Canola Oil, Rice Starch, Water, Seasoning (Mineral
+    Salts (451, 450), Natural Flavours, Vegetable Gum (407a), Smoke Flavour), Salt, Sugar, Citrus Fibre, Acidity
+    Regulator (Citric Acid)) Peri Peri Sauce (33%) (Roasted Capsicum (23.6%) (Roasted Capsicum, Water, Sugar, Salt,
+    Vinegar), Onion, Water, Canola Oil, Vinegar, Tomato (Acidity Regulator (Citric Acid)), Garlic, Brown Sugar,
+    Red Cayenne Chilli Puree (2.5%) (Acidity Regulator (260)), Ginger, Modified Starch (1422), Peri Peri Seasoning
+    (2%), Salt, Spices (Paprika (0.4%), Pepper), Thickener (Guar Gum))
+  url: https://www.mymusclechef.com/products/peri-peri-chicken-pmb002
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 181.0
+    state: raw
+    cooked_grams: 136
+    label_pct: 62.98
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Chicken
+    start_grams: 189.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.0
+    state: as_purchased
+    label_pct: 2.34
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Canola Oil
+    - Peri Peri Sauce > Canola Oil
+    start_grams: 7.1
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Seasoning
+    start_grams: 1.1
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Salt
+    - Peri Peri Sauce > Salt
+    start_grams: 0.7
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Marinated Chicken Breast > Sugar
+    start_grams: 0.4
+  - id: capsicum
+    name: Capsicum, red
+    grams: 92.0
+    state: raw
+    label_pct: 23.6
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Roasted Capsicum
+    start_grams: 71.1
+  - id: onion
+    name: Onion, brown
+    grams: 7.5
+    state: raw
+    label_pct: 1.96
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Onion
+    start_grams: 5.9
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.42
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Vinegar
+    start_grams: 1.3
+  - id: tomato
+    name: Tomato
+    grams: 1.0
+    state: raw
+    label_pct: 0.25
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Tomato
+    start_grams: 0.8
+  - id: garlic
+    name: Garlic
+    grams: 0.6
+    state: raw
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Garlic
+    start_grams: 0.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.09
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Brown Sugar
+    start_grams: 0.3
+  - id: ginger
+    name: Ginger, fresh
+    grams: 0.2
+    state: raw
+    label_pct: 0.05
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Ginger
+    start_grams: 0.2
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.01
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Spices
+    start_grams: 0.0
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.01
+    pct_stated_on_label: false
+    from_label:
+    - Peri Peri Sauce > Thickener
+    start_grams: 0.0
+  nutrition_per_serve:
+    energy_kj: 1235.5
+    protein_g: 42.0
+    fat_g: 10.9
+    sat_fat_g: 1.1
+    carbs_g: 6.4
+    sugars_g: 5.8
+    fibre_g: 1.5
+    sodium_mg: 521.4
+  calibration:
+    pass: false
+    ingoing_scale: 1.34
+    checks:
+      protein_g:
+        target: 41.0
+        got: 42.0
+        err: 1.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1420.0
+        got: 1235.5
+        err: -184.5
+        limit: 113.6
+        ok: false
+      fat_g:
+        target: 13.1
+        got: 10.9
+        err: -2.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 11.0
+        got: 6.4
+        err: -4.6
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 531
+      estimate: 521.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 181.0
+    state: raw
+    cooked_grams: 136
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.0
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 1.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 0.5
+    state: as_purchased
+  - id: capsicum
+    name: Capsicum, red
+    grams: 92.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 7.5
+    state: raw
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.7
+    state: as_purchased
+  - id: tomato
+    name: Tomato
+    grams: 1.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 0.6
+    state: raw
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.4
+    state: as_purchased
+  - id: ginger
+    name: Ginger, fresh
+    grams: 0.2
+    state: raw
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.1
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1519.9
+    protein_g: 45.8
+    fat_g: 12.2
+    sat_fat_g: 1.3
+    carbs_g: 14.4
+    sugars_g: 6.2
+    fibre_g: 4.9
+    sodium_mg: 595.1
+  swaps:
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 41.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 4.9 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 1
+- text: Brown chicken breast fillet on saute, 5 min.
+  equipment: pressure cooker
+  minutes: 6
+  passive: false
+  n: 2
+- text: 'Add the sauce parts: taco or fajita seasoning, salt and curry powder or garam masala; canola oil, white
+    vinegar, white sugar, brown sugar and cornflour; red capsicum, brown onion, tomato, garlic and fresh ginger.
+    Pressure cook 8 min.'
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 3
+- text: Reduce until thick. Portion into 2 serves per batch as MMC does.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,322 @@
+sku: CH043
+name: Chicken & Chimichurri Mayo With Pumpkin Mash & Green Beans
+family: mash
+category: MEALS
+serving_g: 330.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 14
+    energy_cal: 391
+    energy_kj: 1640
+    fat_g: 14.4
+    fibre_g: 4.8
+    protein_g: 48.3
+    sat_fat_g: 2.1
+    sodium_mg: 411
+    sugars_g: 6.7
+  ingredients_text: Vegetables (48%) (Pumpkin (21%), Green Beans (15%), Potato) Chicken Breast (42%) Chimichurri
+    Mayo (9%) (Herbs (4%) (Parsley, Coriander, Basil, Oregano), Mayonnaise (3%) (Egg), Jalapeño, Garlic, Sherry
+    Vinegar, Spices, Salt) Milk Vegetable Oil Salt Spices Herbs
+  url: https://www.mymusclechef.com/products/chicken-chimichurri-mayo-pumpkin-mash-greens-ch043
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 65.0
+    state: raw
+    label_pct: 21.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 92.6
+  - id: green_beans
+    name: Green beans
+    grams: 46.0
+    state: raw
+    label_pct: 15.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Beans
+    start_grams: 66.2
+  - id: potato
+    name: Potato, washed
+    grams: 37.0
+    state: raw
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 52.9
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 197.0
+    state: raw
+    cooked_grams: 148
+    label_pct: 42.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 185.2
+  - id: oregano
+    name: Oregano, dried
+    grams: 13.0
+    state: as_purchased
+    label_pct: 4.14
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Herbs
+    - Herbs
+    start_grams: 18.3
+  - id: mayo
+    name: Mayonnaise, whole egg
+    grams: 15.0
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Mayonnaise
+    start_grams: 13.2
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 2.7
+    state: raw
+    label_pct: 0.87
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Jalapeño
+    start_grams: 3.8
+  - id: garlic
+    name: Garlic
+    grams: 1.6
+    state: raw
+    label_pct: 0.52
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Garlic
+    start_grams: 2.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Sherry Vinegar
+    start_grams: 1.4
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Spices
+    - Spices
+    start_grams: 1.6
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Chimichurri Mayo > Salt
+    - Salt
+    start_grams: 1.4
+  - id: milk
+    name: Milk, full cream
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 1.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.0
+  nutrition_per_serve:
+    energy_kj: 1664.8
+    protein_g: 48.3
+    fat_g: 14.0
+    sat_fat_g: 2.1
+    carbs_g: 14.5
+    sugars_g: 5.8
+    fibre_g: 9.9
+    sodium_mg: 515.9
+  calibration:
+    pass: true
+    ingoing_scale: 1.34
+    checks:
+      protein_g:
+        target: 48.3
+        got: 48.3
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1640.0
+        got: 1664.8
+        err: 24.8
+        limit: 131.2
+        ok: true
+      fat_g:
+        target: 14.4
+        got: 14.0
+        err: -0.4
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 14.0
+        got: 14.5
+        err: 0.5
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 411
+      estimate: 515.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 65.0
+    state: raw
+  - id: green_beans
+    name: Green beans
+    grams: 46.0
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 37.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 197.0
+    state: raw
+    cooked_grams: 148
+  - id: oregano
+    name: Oregano, dried
+    grams: 13.0
+    state: as_purchased
+  - id: mayo_light
+    name: Mayonnaise, light
+    grams: 15.0
+    state: as_purchased
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 2.7
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 1.6
+    state: raw
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.1
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+  - id: milk
+    name: Milk, full cream
+    grams: 0.8
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.3
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1581.2
+    protein_g: 51.4
+    fat_g: 5.3
+    sat_fat_g: 1.0
+    carbs_g: 23.9
+    sugars_g: 7.9
+    fibre_g: 12.7
+    sodium_mg: 594.3
+  swaps:
+  - from: mayo
+    to:
+    - mayo_light
+    grams: 15.0
+    rule: whole-egg mayonnaise to light mayonnaise
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 50
+    rule: add chickpeas (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 48.3
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- pressure cooker (mash)
+- digital scale
+prep_min: 15
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Peel and cube washed potato or kent pumpkin, green beans, fresh red chilli and garlic
+    for the mash.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Pressure cook the mash vegetables 8 min with 1 cup water (or boil 15 min). Drain and mash with the dairy.
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with dried oregano, curry powder or garam masala and salt. Pan-sear or grill,
+    5 to 6 min a side to 74 C for chicken.
+  equipment: stovetop
+  minutes: 12
+  passive: false
+  n: 3
+- text: 'Steam the green vegetables 4 min. Make the sauce: whole egg mayonnaise, canola oil, white vinegar and full
+    cream milk.'
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 4
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

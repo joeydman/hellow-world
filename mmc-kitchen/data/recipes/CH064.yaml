@@ -1,0 +1,354 @@
+sku: CH064
+name: Tandoori Chicken With Spiced Vegetables & Mint Yoghurt
+family: tray_roast
+category: MEALS
+serving_g: 300.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 12.7
+    energy_cal: 381
+    energy_kj: 1600
+    fat_g: 18.1
+    fibre_g: 5.5
+    protein_g: 39.1
+    sat_fat_g: 8.2
+    sodium_mg: 1040
+    sugars_g: 7
+  ingredients_text: Vegetables (53%) (Broccoli (26%), Cauliflower (26%), Garlic, Ginger, Tomato Paste) Chicken Breast
+    (29%) Yoghurt (8%) (Pasteurised Milk, Skim Milk Powder, Probiotic Culture, Yoghurt Culture) Sour Cream (Pasteurised
+    Cream (Milk), Culture) Vegetable Oil Tandoori Paste (0.6%) (Water, Vegetable Oil, Durum Wheat Semolina, Salt,
+    Sugar, Acidity Regulators (Acetic Acid, Citric Acid), Natural Colour (Paprika Extract), Ginger Puree, Cumin,
+    Chilli Powder, Mustard Powder, Ginger Powder, Coriander, Cinnamon, Paprika, Garlic Powder, Spices, Onion Powder,
+    Celery Powder, Stabilisers (Guar Gum, Xanthan Gum)) Spices (0.6%) Tikka Powder (Soy) Salt Cornflour Brown Sugar
+    Mint (0.1%)
+  url: https://www.mymusclechef.com/products/tandoori-chicken-spiced-vegetables-mint-yoghurt-ch064
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 138.0
+    state: raw
+    label_pct: 26.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 106.5
+  - id: cauliflower
+    name: Cauliflower
+    grams: 138.0
+    state: raw
+    label_pct: 26.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cauliflower
+    start_grams: 106.5
+  - id: garlic
+    name: Garlic
+    grams: 2.7
+    state: raw
+    label_pct: 0.51
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 2.1
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.6
+    state: raw
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 1.3
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.18
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 0.8
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 122.0
+    state: raw
+    cooked_grams: 92
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 118.8
+  - id: greek_yoghurt
+    name: Greek yoghurt, full fat
+    grams: 41.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: true
+    from_label:
+    - Yoghurt
+    start_grams: 32.8
+  - id: sour_cream
+    name: Sour cream
+    grams: 12.0
+    state: as_purchased
+    label_pct: 4.16
+    pct_stated_on_label: false
+    from_label:
+    - Sour Cream
+    start_grams: 17.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 10.0
+    state: as_purchased
+    label_pct: 3.54
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 14.5
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 3.2
+    state: as_purchased
+    label_pct: 0.6
+    pct_stated_on_label: true
+    from_label:
+    - Tandoori Paste
+    start_grams: 2.5
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.91
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    - Tikka Powder
+    start_grams: 3.7
+  - id: salt
+    name: Salt
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.1
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 0.9
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 0.8
+  - id: mint
+    name: Mint, fresh
+    grams: 0.4
+    state: raw
+    label_pct: 0.1
+    pct_stated_on_label: true
+    from_label:
+    - Mint
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 1602.9
+    protein_g: 38.9
+    fat_g: 18.1
+    sat_fat_g: 4.8
+    carbs_g: 11.7
+    sugars_g: 9.3
+    fibre_g: 8.6
+    sodium_mg: 831.9
+  calibration:
+    pass: true
+    ingoing_scale: 1.36
+    checks:
+      protein_g:
+        target: 39.1
+        got: 38.9
+        err: -0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1600.0
+        got: 1602.9
+        err: 2.9
+        limit: 128.0
+        ok: true
+      fat_g:
+        target: 18.1
+        got: 18.1
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 12.7
+        got: 11.7
+        err: -1.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1040
+      estimate: 831.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 138.0
+    state: raw
+  - id: cauliflower
+    name: Cauliflower
+    grams: 138.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 2.7
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.6
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.0
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 122.0
+    state: raw
+    cooked_grams: 92
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 53.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 10.0
+    state: as_purchased
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 3.2
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.0
+    state: as_purchased
+  - id: mint
+    name: Mint, fresh
+    grams: 0.4
+    state: raw
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1712.4
+    protein_g: 45.5
+    fat_g: 13.8
+    sat_fat_g: 1.4
+    carbs_g: 18.6
+    sugars_g: 8.3
+    fibre_g: 12.2
+    sodium_mg: 821.7
+  swaps:
+  - from: greek_yoghurt
+    to:
+    - hp_yoghurt
+    grams: 41.0
+    rule: full-fat Greek yoghurt to high-protein yoghurt
+    claim: sfa_ldl
+  - from: sour_cream
+    to:
+    - hp_yoghurt
+    grams: 12.0
+    rule: sour cream to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut the base and broccoli, cauliflower, garlic, fresh
+    ginger and fresh mint into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss the base and broccoli, cauliflower, garlic, fresh ginger and fresh mint with the oil and seasoning.
+    Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry paste, curry powder or garam masala and salt. Pan-sear 3 min a side,
+    then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: full fat greek yoghurt, sour cream, canola oil, cornflour, tomato paste and brown
+    sugar.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

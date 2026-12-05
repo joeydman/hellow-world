@@ -1,0 +1,169 @@
+sku: WL050
+name: Butter Flavoured Popcorn
+family: snack
+category: SNACKS
+serving_g: 10.0
+mmc:
+  price_pack: 2
+  servings_per_pack: 1
+  price_per_serve: 2.0
+  label_per_serve:
+    carbs_g: 7.4
+    energy_cal: 42.4
+    energy_kj: 173
+    fat_g: 0.8
+    fibre_g: 1.4
+    protein_g: 1
+    sat_fat_g: 0.4
+    sodium_mg: 32
+    sugars_g: 0
+  ingredients_text: Popcorn (80%) Coconut Oil Salt Butter Flavour (6%) Colours (102, 110)
+  url: https://www.mymusclechef.com/products/butter-flavoured-popcorn-wl050
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: popcorn_kernels
+    name: Popcorn kernels
+    grams: 7.5
+    state: as_purchased
+    label_pct: 80.0
+    pct_stated_on_label: true
+    from_label:
+    - Popcorn
+    start_grams: 7.2
+  - id: coconut_oil
+    name: Coconut oil
+    grams: 0.5
+    state: as_purchased
+    label_pct: 7.27
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Oil
+    start_grams: 0.7
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+    label_pct: 6.18
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.6
+  nutrition_per_serve:
+    energy_kj: 172.5
+    protein_g: 0.7
+    fat_g: 2.5
+    sat_fat_g: 1.2
+    carbs_g: 3.7
+    sugars_g: 0.0
+    fibre_g: 0.7
+    sodium_mg: 199.6
+  calibration:
+    pass: true
+    ingoing_scale: 0.91
+    checks:
+      protein_g:
+        target: 1.0
+        got: 0.7
+        err: -0.3
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 173.0
+        got: 172.5
+        err: -0.5
+        limit: 13.8
+        ok: true
+      fat_g:
+        target: 0.8
+        got: 2.5
+        err: 1.7
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 7.4
+        got: 3.7
+        err: -3.7
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 32
+      estimate: 199.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: popcorn_kernels
+    name: Popcorn kernels
+    grams: 7.5
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 0.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+  - id: tofu_firm
+    name: Tofu, firm
+    grams: 2.3
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 184.9
+    protein_g: 1.0
+    fat_g: 2.7
+    sat_fat_g: 1.2
+    carbs_g: 3.7
+    sugars_g: 0.0
+    fibre_g: 0.7
+    sodium_mg: 162.0
+  swaps:
+  - from: coconut_oil
+    to:
+    - evoo
+    grams: 0.5
+    rule: coconut oil to extra virgin olive oil
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - tofu_firm
+    grams: 2.3
+    rule: add 2 g tofu_firm to reach 1 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 1.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Press the extra tofu, cube it and brown it with the rest.
+ldl_overrides: {}
+equipment:
+- air fryer or oven
+- digital scale
+prep_min: 5
+cook_min: 15
+fridge_days: 7
+freezer_months: 0
+freeze_note: Store airtight at room temperature.
+method:
+- text: 'Prepare: popcorn kernels, coconut oil and salt. Air fry or roast until crisp (popcorn: stovetop in a lidded
+    pot).'
+  equipment: air fryer
+  minutes: 15
+  passive: true
+  n: 1
+- text: Cool completely and store airtight in portions.
+  equipment: bench
+  minutes: 3
+  passive: false
+  n: 2
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

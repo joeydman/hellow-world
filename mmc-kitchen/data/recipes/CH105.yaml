@@ -1,0 +1,405 @@
+sku: CH105
+name: Creamy Basil & Parmesan Chicken With Vegetable Quinoa
+family: risotto
+category: MEALS
+serving_g: 415.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 41.4
+    energy_cal: 508
+    energy_kj: 2120
+    fat_g: 17.8
+    fibre_g: 8.3
+    protein_g: 40.7
+    sat_fat_g: 5.6
+    sodium_mg: 1330
+    sugars_g: 8.8
+  ingredients_text: Vegetables (38%) (Green Beans (19%), Onion, Pumpkin, Sundried Tomatoes (Sulphites), Garlic)
+    Chicken Breast (29%) Water Quinoa (10%) Milk Cream (2.5%) (Milk) Basil (2%) Vegetable Oil Parmesan Cheese (1%)
+    (Milk) Chicken Stock Powder Vinegar Cashew Lemon Juice Salt Pepper Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/creamy-basil-parmesan-chicken-with-vegetable-quinoa-ch105
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: green_beans
+    name: Green beans
+    grams: 59.0
+    state: raw
+    label_pct: 19.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Beans
+    start_grams: 84.0
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+    label_pct: 8.73
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 38.6
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 16.5
+    state: raw
+    label_pct: 5.24
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 23.2
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 9.5
+    state: as_purchased
+    label_pct: 3.14
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sundried Tomatoes
+    start_grams: 13.9
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+    label_pct: 1.89
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 8.3
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 122.0
+    state: raw
+    cooked_grams: 92
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 128.3
+  - id: quinoa
+    name: Quinoa
+    grams: 51.0
+    state: dry
+    cooked_grams: 138
+    label_pct: 10.0
+    pct_stated_on_label: true
+    from_label:
+    - Quinoa
+    start_grams: 44.2
+  - id: milk
+    name: Milk, full cream
+    grams: 22.0
+    state: as_purchased
+    label_pct: 3.84
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 17.0
+  - id: cream
+    name: Cream, thickened
+    grams: 14.5
+    state: as_purchased
+    label_pct: 2.5
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 11.1
+  - id: basil
+    name: Basil, fresh
+    grams: 6.0
+    state: raw
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Basil
+    start_grams: 8.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 4.3
+    state: as_purchased
+    label_pct: 0.77
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.4
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Parmesan Cheese
+    start_grams: 4.4
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.2
+    state: as_purchased
+    label_pct: 0.38
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 1.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.4
+  - id: cashews
+    name: Cashews
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.28
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 1.2
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 1.0
+  - id: salt
+    name: Salt
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.9
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.8
+  - id: cornflour
+    name: Cornflour
+    grams: 0.8
+    state: dry
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.6
+  nutrition_per_serve:
+    energy_kj: 2136.7
+    protein_g: 40.5
+    fat_g: 17.7
+    sat_fat_g: 6.3
+    carbs_g: 41.3
+    sugars_g: 11.2
+    fibre_g: 11.5
+    sodium_mg: 1002.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.07
+    checks:
+      protein_g:
+        target: 40.7
+        got: 40.5
+        err: -0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2120.0
+        got: 2136.7
+        err: 16.7
+        limit: 169.6
+        ok: true
+      fat_g:
+        target: 17.8
+        got: 17.7
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 41.4
+        got: 41.3
+        err: -0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1330
+      estimate: 1002.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: green_beans
+    name: Green beans
+    grams: 59.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 27.0
+    state: raw
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 16.5
+    state: raw
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 9.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 6.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 122.0
+    state: raw
+    cooked_grams: 92
+  - id: quinoa
+    name: Quinoa
+    grams: 51.0
+    state: dry
+    cooked_grams: 138
+  - id: milk
+    name: Milk, full cream
+    grams: 22.0
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 14.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+  - id: basil
+    name: Basil, fresh
+    grams: 6.0
+    state: raw
+  - id: canola_oil
+    name: Canola oil
+    grams: 4.3
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 5.5
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.6
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.2
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 1.3
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.9
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.6
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2270.5
+    protein_g: 45.1
+    fat_g: 13.9
+    sat_fat_g: 3.1
+    carbs_g: 50.7
+    sugars_g: 12.7
+    fibre_g: 15.0
+    sodium_mg: 938.5
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 14.5
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 0.6
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.7
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet and green beans, brown onion, kent pumpkin, sundried tomatoes,
+    garlic and fresh basil.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Cook chicken breast fillet in a pan 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 2
+- text: 'Toast the quinoa 1 min, then add hot stock a ladle at a time for 18 min (quinoa: simmer 12 min covered).'
+  equipment: stovetop
+  minutes: 18
+  passive: false
+  n: 3
+- text: Stir in green beans, brown onion, kent pumpkin, sundried tomatoes, garlic and fresh basil, salt and ground
+    black pepper, full cream milk, thickened cream, parmesan, canola oil, chicken stock powder, cashews, white vinegar,
+    lemon juice and cornflour and the protein.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

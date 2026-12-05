@@ -1,0 +1,361 @@
+sku: PRO003
+name: Salsa Verde Chicken with Vegetables & Cauliflower Potato Mash
+family: mash
+category: MEALS
+serving_g: 365.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 19.4
+    energy_cal: 412
+    energy_kj: 1720
+    fat_g: 13.3
+    fibre_g: 5.8
+    protein_g: 50.2
+    sat_fat_g: 3.8
+    sodium_mg: 1460
+    sugars_g: 10.5
+  ingredients_text: Vegetables (49%) (Potato (13%), Carrot (12%), Pumpkin (12%), Cauliflower (11%), Garlic) Chicken
+    Breast (40%) Milk Herbs (2%) Cream (Milk) Vegetable Oil Vinegar Water Lemon Juice Sherry Vinegar (Sulphites)
+    Salt Dijon Mustard Spices Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/salsa-verde-chicken-with-vegetables-cauliflower-potato-mash-pro003
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 46.0
+    state: raw
+    label_pct: 13.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 65.3
+  - id: carrot
+    name: Carrot
+    grams: 52.0
+    state: raw
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 60.2
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 78.0
+    state: raw
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 60.2
+  - id: cauliflower
+    name: Cauliflower
+    grams: 72.0
+    state: raw
+    label_pct: 11.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cauliflower
+    start_grams: 55.2
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+    label_pct: 1.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 5.0
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 195.0
+    state: raw
+    cooked_grams: 146
+    label_pct: 40.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 200.8
+  - id: milk
+    name: Milk, full cream
+    grams: 46.0
+    state: as_purchased
+    label_pct: 7.1
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 35.6
+  - id: oregano
+    name: Oregano, dried
+    grams: 13.0
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Herbs
+    start_grams: 10.0
+  - id: cream
+    name: Cream, thickened
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.35
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 1.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.5
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.7
+    state: as_purchased
+    label_pct: 0.41
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    - Sherry Vinegar
+    start_grams: 2.1
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 0.9
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.7
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.11
+    pct_stated_on_label: false
+    from_label:
+    - Dijon Mustard
+    start_grams: 0.6
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 0.5
+  - id: cornflour
+    name: Cornflour
+    grams: 0.3
+    state: dry
+    label_pct: 0.08
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 1605.1
+    protein_g: 50.8
+    fat_g: 7.3
+    sat_fat_g: 2.5
+    carbs_g: 22.5
+    sugars_g: 11.6
+    fibre_g: 11.9
+    sodium_mg: 525.2
+  calibration:
+    pass: false
+    ingoing_scale: 1.38
+    checks:
+      protein_g:
+        target: 50.2
+        got: 50.8
+        err: 0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1720.0
+        got: 1605.1
+        err: -114.9
+        limit: 137.6
+        ok: true
+      fat_g:
+        target: 13.3
+        got: 7.3
+        err: -6.0
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 19.4
+        got: 22.5
+        err: 3.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1460
+      estimate: 525.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 46.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 52.0
+    state: raw
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 78.0
+    state: raw
+  - id: cauliflower
+    name: Cauliflower
+    grams: 72.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 195.0
+    state: raw
+    cooked_grams: 146
+  - id: milk
+    name: Milk, full cream
+    grams: 46.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 13.0
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 2.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.4
+    state: dry
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.7
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.2
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.7
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.6
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1819.6
+    protein_g: 54.0
+    fat_g: 7.5
+    sat_fat_g: 2.1
+    carbs_g: 29.4
+    sugars_g: 12.1
+    fibre_g: 14.8
+    sodium_mg: 575.7
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 2.3
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 50
+    rule: add chickpeas (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 50.2
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- pressure cooker (mash)
+- digital scale
+prep_min: 15
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Peel and cube washed potato or kent pumpkin, cauliflower, carrot and garlic for the mash.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Pressure cook the mash vegetables 8 min with 1 cup water (or boil 15 min). Drain and mash with the dairy.
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with dried oregano, salt and curry powder or garam masala. Pan-sear or grill,
+    5 to 6 min a side to 74 C for chicken.
+  equipment: stovetop
+  minutes: 12
+  passive: false
+  n: 3
+- text: 'Steam the green vegetables 4 min. Make the sauce: full cream milk, white vinegar, thickened cream, canola
+    oil, lemon juice, dijon mustard and cornflour.'
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 4
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -1,0 +1,433 @@
+sku: PCH005
+name: Thai Green Chicken Curry With Basmati Rice LARGE
+family: curry
+category: MEALS
+serving_g: 490.0
+mmc:
+  price_pack: 13.95
+  servings_per_pack: 1
+  price_per_serve: 13.95
+  label_per_serve:
+    carbs_g: 71.9
+    energy_cal: 677
+    energy_kj: 2830
+    fat_g: 18.1
+    fibre_g: 3.2
+    protein_g: 53.8
+    sat_fat_g: 13.7
+    sodium_mg: 2100
+    sugars_g: 14.8
+  ingredients_text: Basmati Rice (35%) Chicken Breast (28%) Vegetables (17%) (Green Beans (6%), Capsicum (5%), Onion,
+    Bamboo Shoots (2.5%), Garlic, Ginger) Coconut Cream (11%) (Coconut Cream, Stabilisers (Xanthan Gum, Guar Gum))
+    Palm Sugar Green Curry Paste (1%) (Crustacean, Shrimp) Herbs Chicken Stock Powder Cornflour Fish Sauce (Anchovy)
+    Vinegar Vegetable Oil Salt Pepper
+  url: https://www.mymusclechef.com/products/thai-greenchickencurrywithbasmatirice-large-pch005
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 54.0
+    state: dry
+    cooked_grams: 140
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 75.3
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 203.0
+    state: raw
+    cooked_grams: 152
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 156.7
+  - id: green_beans
+    name: Green beans
+    grams: 35.0
+    state: raw
+    label_pct: 6.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Beans
+    start_grams: 33.6
+  - id: capsicum
+    name: Capsicum, red
+    grams: 29.0
+    state: raw
+    label_pct: 5.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 28.0
+  - id: onion
+    name: Onion, brown
+    grams: 10.0
+    state: raw
+    label_pct: 1.79
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 10.0
+  - id: bamboo_shoots
+    name: Bamboo shoots, canned
+    grams: 15.0
+    state: as_purchased
+    label_pct: 2.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Bamboo Shoots
+    start_grams: 14.0
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+    label_pct: 1.07
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 6.0
+  - id: ginger
+    name: Ginger, fresh
+    grams: 3.6
+    state: raw
+    label_pct: 0.64
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 3.6
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 59.0
+    state: as_purchased
+    label_pct: 11.0
+    pct_stated_on_label: true
+    from_label:
+    - Coconut Cream
+    start_grams: 61.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 23.0
+    state: as_purchased
+    label_pct: 5.55
+    pct_stated_on_label: false
+    from_label:
+    - Palm Sugar
+    start_grams: 31.1
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 7.5
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Green Curry Paste
+    start_grams: 5.6
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 2.8
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.43
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 2.4
+  - id: cornflour
+    name: Cornflour
+    grams: 2.0
+    state: dry
+    label_pct: 0.36
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 2.0
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Fish Sauce
+    start_grams: 1.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.26
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.3
+  - id: salt
+    name: Salt
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.1
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.16
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.9
+  nutrition_per_serve:
+    energy_kj: 2837.4
+    protein_g: 53.9
+    fat_g: 18.2
+    sat_fat_g: 12.1
+    carbs_g: 72.2
+    sugars_g: 27.3
+    fibre_g: 5.5
+    sodium_mg: 1697.3
+  calibration:
+    pass: true
+    ingoing_scale: 1.14
+    checks:
+      protein_g:
+        target: 53.8
+        got: 53.9
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2830.0
+        got: 2837.4
+        err: 7.4
+        limit: 226.4
+        ok: true
+      fat_g:
+        target: 18.1
+        got: 18.2
+        err: 0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 71.9
+        got: 72.2
+        err: 0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 2100
+      estimate: 1697.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 38.0
+    state: dry
+    cooked_grams: 99
+  - id: red_lentils
+    name: Red lentils
+    grams: 16.0
+    state: dry
+    cooked_grams: 38
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 203.0
+    state: raw
+    cooked_grams: 152
+  - id: green_beans
+    name: Green beans
+    grams: 35.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 29.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 10.0
+    state: raw
+  - id: bamboo_shoots
+    name: Bamboo shoots, canned
+    grams: 15.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 6.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 3.6
+    state: raw
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 59.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 23.0
+    state: as_purchased
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 7.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.1
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.0
+    state: dry
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 1.7
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.2
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.9
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2785.6
+    protein_g: 60.2
+    fat_g: 10.2
+    sat_fat_g: 4.9
+    carbs_g: 76.5
+    sugars_g: 27.8
+    fibre_g: 11.5
+    sodium_mg: 1522.5
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 54.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 59.0
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 0.8
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: fish_sauce
+    grams: 0.6
+    rule: fish sauce cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 53.8
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Use light coconut milk where the recipe says coconut cream.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop green beans, red capsicum, canned bamboo
+    shoots, brown onion, garlic and fresh ginger.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and cook it (pressure cooker, rice setting, or 12 to 15 min on the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown chicken breast fillet in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry paste, dried oregano, salt and
+    ground black pepper.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add green beans, red capsicum, canned bamboo shoots, brown onion, garlic and fresh ginger and the liquids
+    (coconut cream, brown sugar, chicken stock powder, fish sauce, cornflour, white vinegar and canola oil). Pressure
+    cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

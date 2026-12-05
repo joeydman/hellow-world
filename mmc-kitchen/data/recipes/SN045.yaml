@@ -1,0 +1,182 @@
+sku: SN045
+name: Double Choc Fudge Recovery Bar
+family: bar
+category: SNACKS
+serving_g: 55.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 5.4
+    energy_cal: 208
+    energy_kj: 871
+    fat_g: 7.2
+    fibre_g: 7.6
+    protein_g: 16.5
+    sat_fat_g: 3.4
+    sodium_mg: 81
+    sugars_g: 1.6
+  ingredients_text: Protein Blend (32%) (Soy Protein Crisps (Isolated Soy Protein, Tapioca Starch, Cocoa Powder,
+    Salt), Soy Protein Isolate, Milk Protein Concentrate, Hydrolysed Collagen, Whey Protein Isolate (Milk), Calcium
+    Caseinate (Milk)) No Added Sugar Dark Chocolate (24%) (Cocoa Solids (55%), Sweetener (Maltitol), Emulsifiers
+    (Soy Lecithin, 476), Natural Vanilla Flavour) Isomalto-Oligosaccharide Humectant (Glycerol) Brown Rice Syrup
+    Sunflower Oil Cocoa Powder (3%) Natural Flavour Emulsifier (Soy Lecithin) Antioxidant (Mixed Tocopherols) Sweetener
+    (Steviol Glycosides)
+  url: https://www.mymusclechef.com/products/double-choc-fudge-recovery-bar-sn045
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.0
+    state: as_purchased
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 18.3
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 11.5
+    state: as_purchased
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - No Added Sugar Dark Chocolate
+    start_grams: 13.7
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.3
+    state: as_purchased
+    label_pct: 8.26
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 4.7
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 5.0
+    state: as_purchased
+    label_pct: 7.02
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 4.0
+  - id: cocoa
+    name: Cocoa powder
+    grams: 2.2
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Cocoa Powder
+    start_grams: 1.7
+  nutrition_per_serve:
+    energy_kj: 817.7
+    protein_g: 17.1
+    fat_g: 9.2
+    sat_fat_g: 3.1
+    carbs_g: 10.9
+    sugars_g: 9.5
+    fibre_g: 1.1
+    sodium_mg: 46.8
+  calibration:
+    pass: false
+    ingoing_scale: 1.04
+    checks:
+      protein_g:
+        target: 16.5
+        got: 17.1
+        err: 0.6
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 871.0
+        got: 817.7
+        err: -53.3
+        limit: 69.7
+        ok: true
+      fat_g:
+        target: 7.2
+        got: 9.2
+        err: 2.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 5.4
+        got: 10.9
+        err: 5.5
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 81
+      estimate: 46.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.0
+    state: as_purchased
+  - id: dark_choc
+    name: Dark chocolate, 70%
+    grams: 11.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.3
+    state: as_purchased
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 5.0
+    state: as_purchased
+  - id: cocoa
+    name: Cocoa powder
+    grams: 2.2
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 817.7
+    protein_g: 17.1
+    fat_g: 9.2
+    sat_fat_g: 3.1
+    carbs_g: 10.9
+    sugars_g: 9.5
+    fibre_g: 1.1
+    sodium_mg: 46.8
+  swaps: []
+  targets:
+    protein_g_min: 16.5
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, 70% dark chocolate, sunflower oil, brown sugar and cocoa powder.
+    Press firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: ''

@@ -1,0 +1,255 @@
+sku: PRO015
+name: Chipotle Butter Steak With Roast Potato & Broccoli
+family: tray_roast
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 24.7
+    energy_cal: 468
+    energy_kj: 1960
+    fat_g: 19.2
+    fibre_g: 6.4
+    protein_g: 45.4
+    sat_fat_g: 8
+    sodium_mg: 768
+    sugars_g: 4.7
+  ingredients_text: Vegetables (62%) (Potato (45%), Broccoli (16%), Garlic) Beef (34%) Chipotle Butter (3%) (Milk)
+    (Acidity Regulator (Citric Acid), Thickeners (1422, 415), Natural Colour (160c)) Vegetable Oil Vinegar Salt
+    Flavour
+  url: https://www.mymusclechef.com/products/chipotle-butter-steak-with-roast-potato-broccoli-pro015
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 168.0
+    state: raw
+    label_pct: 45.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 183.5
+  - id: broccoli
+    name: Broccoli
+    grams: 76.0
+    state: raw
+    label_pct: 16.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 65.2
+  - id: garlic
+    name: Garlic
+    grams: 4.5
+    state: raw
+    label_pct: 1.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 4.1
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 135.0
+    state: raw
+    cooked_grams: 101
+    label_pct: 34.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 138.6
+  - id: butter
+    name: Butter
+    grams: 16.0
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Chipotle Butter
+    start_grams: 12.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.1
+  - id: salt
+    name: Salt
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.9
+  nutrition_per_serve:
+    energy_kj: 1963.9
+    protein_g: 45.4
+    fat_g: 19.3
+    sat_fat_g: 10.6
+    carbs_g: 24.7
+    sugars_g: 1.7
+    fibre_g: 7.1
+    sodium_mg: 655.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.17
+    checks:
+      protein_g:
+        target: 45.4
+        got: 45.4
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1960.0
+        got: 1963.9
+        err: 3.9
+        limit: 156.8
+        ok: true
+      fat_g:
+        target: 19.2
+        got: 19.3
+        err: 0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 24.7
+        got: 24.7
+        err: 0.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 768
+      estimate: 655.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 168.0
+    state: raw
+  - id: broccoli
+    name: Broccoli
+    grams: 76.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 4.5
+    state: raw
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 135.0
+    state: raw
+    cooked_grams: 101
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 13.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.7
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.1
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.9
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2237.6
+    protein_g: 49.0
+    fat_g: 20.4
+    sat_fat_g: 3.6
+    carbs_g: 32.5
+    sugars_g: 2.0
+    fibre_g: 10.5
+    sodium_mg: 567.1
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 16.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 45.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and broccoli and garlic into even
+    pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and broccoli and garlic with the oil and seasoning. Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season lean diced beef with salt. Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken)
+    or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: butter, canola oil and white vinegar.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

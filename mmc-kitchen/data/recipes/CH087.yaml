@@ -1,0 +1,409 @@
+sku: CH087
+name: Chicken Tikka Masala With Basmati Rice & Kale
+family: curry
+category: MEALS
+serving_g: 400.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 56.5
+    energy_cal: 578
+    energy_kj: 2420
+    fat_g: 20.4
+    fibre_g: 3
+    protein_g: 40
+    sat_fat_g: 10.7
+    sodium_mg: 816
+    sugars_g: 11.7
+  ingredients_text: Basmati Rice (37%) Chicken Breast (28%) Vegetables (23%) (Crushed Tomatoes (12%) (Tomatoes,
+    Tomato Juice, Acidity Regulator (Citric Acid)), Onion, Kale (2%), Tomato Paste, Garlic, Ginger) Cream (Pasteurised
+    Cream (Milk), Mineral Salts (450, 500), Thickener (400)) Yoghurt (Milk) Spices Wheat Protein Brown Sugar Lemon
+    Juice Salt Vegetable Oil Cornflour Tandoori Masala (Sulphites,Soy) Fenugreek Leaves Colours (110, 122)
+  url: https://www.mymusclechef.com/products/chicken-tikka-masala-with-basmati-rice-kale-ch087
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 65.0
+    state: dry
+    cooked_grams: 169
+    label_pct: 37.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 63.8
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 123.0
+    state: raw
+    cooked_grams: 92
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 125.6
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 38.0
+    state: as_purchased
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 53.8
+  - id: onion
+    name: Onion, brown
+    grams: 13.0
+    state: raw
+    label_pct: 4.14
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 18.6
+  - id: kale
+    name: Kale
+    grams: 11.5
+    state: raw
+    label_pct: 2.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Kale
+    start_grams: 9.0
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 14.5
+    state: as_purchased
+    label_pct: 2.48
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 11.1
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+    label_pct: 1.49
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 6.7
+  - id: ginger
+    name: Ginger, fresh
+    grams: 5.0
+    state: raw
+    label_pct: 0.89
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 4.0
+  - id: cream
+    name: Cream, thickened
+    grams: 12.0
+    state: as_purchased
+    label_pct: 2.1
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 9.4
+  - id: greek_yoghurt
+    name: Greek yoghurt, full fat
+    grams: 10.5
+    state: as_purchased
+    label_pct: 1.78
+    pct_stated_on_label: false
+    from_label:
+    - Yoghurt
+    start_grams: 8.0
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 14.0
+    state: as_purchased
+    label_pct: 2.42
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    - Tandoori Masala
+    - Fenugreek Leaves
+    start_grams: 10.8
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.0
+    state: as_purchased
+    label_pct: 1.29
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 5.8
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.4
+    state: as_purchased
+    label_pct: 1.1
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 4.9
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 5.5
+    state: as_purchased
+    label_pct: 0.93
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 4.2
+  - id: salt
+    name: Salt
+    grams: 2.5
+    state: as_purchased
+    label_pct: 0.79
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 3.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.9
+    state: as_purchased
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.0
+  - id: cornflour
+    name: Cornflour
+    grams: 1.8
+    state: dry
+    label_pct: 0.57
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 2.6
+  nutrition_per_serve:
+    energy_kj: 2249.4
+    protein_g: 40.3
+    fat_g: 12.6
+    sat_fat_g: 4.1
+    carbs_g: 58.8
+    sugars_g: 8.2
+    fibre_g: 11.5
+    sodium_mg: 1162.9
+  calibration:
+    pass: false
+    ingoing_scale: 1.12
+    checks:
+      protein_g:
+        target: 40.0
+        got: 40.3
+        err: 0.3
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2420.0
+        got: 2249.4
+        err: -170.6
+        limit: 193.6
+        ok: true
+      fat_g:
+        target: 20.4
+        got: 12.6
+        err: -7.8
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 56.5
+        got: 58.8
+        err: 2.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 816
+      estimate: 1162.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 46.0
+    state: dry
+    cooked_grams: 120
+  - id: red_lentils
+    name: Red lentils
+    grams: 19.5
+    state: dry
+    cooked_grams: 47
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 123.0
+    state: raw
+    cooked_grams: 92
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 38.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 13.0
+    state: raw
+  - id: kale
+    name: Kale
+    grams: 11.5
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 14.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 8.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 5.0
+    state: raw
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 12.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.2
+    state: dry
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 10.5
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 14.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.4
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 5.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.9
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.9
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2449.5
+    protein_g: 49.1
+    fat_g: 9.8
+    sat_fat_g: 1.4
+    carbs_g: 64.0
+    sugars_g: 9.8
+    fibre_g: 18.1
+    sodium_mg: 1116.0
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 65.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 12.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: greek_yoghurt
+    to:
+    - hp_yoghurt
+    grams: 10.5
+    rule: full-fat Greek yoghurt to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.6
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop brown onion, kale, garlic and fresh
+    ginger.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and cook it (pressure cooker, rice setting, or 12 to 15 min on the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown chicken breast fillet in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add brown onion, kale, garlic and fresh ginger and the liquids (canned crushed tomatoes, tomato paste, thickened
+    cream, full fat greek yoghurt, lemon juice, unflavoured whey protein concentrate, canola oil, brown sugar and
+    cornflour). Pressure cook 8 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

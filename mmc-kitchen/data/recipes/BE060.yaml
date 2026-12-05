@@ -1,0 +1,415 @@
+sku: BE060
+name: Classic Beef Stroganoff
+family: stroganoff
+category: MEALS
+serving_g: 340.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 56.1
+    energy_cal: 565
+    energy_kj: 2360
+    fat_g: 17.6
+    fibre_g: 3.2
+    protein_g: 43.2
+    sat_fat_g: 7.5
+    sodium_mg: 986
+    sugars_g: 6
+  ingredients_text: Penne Pasta (41%) (Durum Wheat Semolina) Beef Strips (37%) Vegetables (11%) (Onion, Mushroom
+    (3.5%), Gherkins (Sulphites), Garlic, Tomato Paste) Sour Cream (Milk) Vegetable Oil High Protein Yoghurt (Milk)
+    Wheat Protein Dijon Mustard (0.5%) Vinegar Beef Stock Powder Cornflour Spices Parsley Salt Cream (Milk)
+  url: https://www.mymusclechef.com/products/classic-beef-stroganoff-be060
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 74.0
+    state: dry
+    cooked_grams: 170
+    label_pct: 41.0
+    pct_stated_on_label: true
+    from_label:
+    - Penne Pasta
+    start_grams: 57.2
+  - id: beef_strips
+    name: Beef stir-fry strips, lean
+    grams: 91.0
+    state: raw
+    cooked_grams: 68
+    label_pct: 37.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Strips
+    start_grams: 118.7
+  - id: onion
+    name: Onion, brown
+    grams: 14.5
+    state: raw
+    label_pct: 3.45
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 11.1
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 12.5
+    state: raw
+    label_pct: 3.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Mushroom
+    start_grams: 11.2
+  - id: gherkin
+    name: Gherkins
+    grams: 8.5
+    state: as_purchased
+    label_pct: 2.07
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Gherkins
+    start_grams: 6.6
+  - id: garlic
+    name: Garlic
+    grams: 3.2
+    state: raw
+    label_pct: 1.24
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 4.0
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.74
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 2.4
+  - id: sour_cream
+    name: Sour cream
+    grams: 13.0
+    state: as_purchased
+    label_pct: 3.1
+    pct_stated_on_label: false
+    from_label:
+    - Sour Cream
+    start_grams: 9.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.5
+    state: as_purchased
+    label_pct: 2.63
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 8.4
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 9.0
+    state: as_purchased
+    label_pct: 2.24
+    pct_stated_on_label: false
+    from_label:
+    - High Protein Yoghurt
+    start_grams: 7.2
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 8.0
+    state: as_purchased
+    label_pct: 1.9
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 6.1
+  - id: dijon
+    name: Dijon mustard
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Dijon Mustard
+    start_grams: 1.6
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 0.5
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 0.4
+  - id: cornflour
+    name: Cornflour
+    grams: 0.4
+    state: dry
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 0.3
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.09
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 0.3
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.2
+    state: raw
+    label_pct: 0.07
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 0.2
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.06
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.2
+  - id: cream
+    name: Cream, thickened
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.05
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 0.2
+  nutrition_per_serve:
+    energy_kj: 2369.4
+    protein_g: 43.1
+    fat_g: 17.7
+    sat_fat_g: 4.8
+    carbs_g: 55.7
+    sugars_g: 3.9
+    fibre_g: 4.0
+    sodium_mg: 362.8
+  calibration:
+    pass: true
+    ingoing_scale: 0.94
+    checks:
+      protein_g:
+        target: 43.2
+        got: 43.1
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2360.0
+        got: 2369.4
+        err: 9.4
+        limit: 188.8
+        ok: true
+      fat_g:
+        target: 17.6
+        got: 17.7
+        err: 0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 56.1
+        got: 55.7
+        err: -0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 986
+      estimate: 362.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 74.0
+    state: dry
+    cooked_grams: 170
+  - id: beef_strips
+    name: Beef stir-fry strips, lean
+    grams: 91.0
+    state: raw
+    cooked_grams: 68
+  - id: onion
+    name: Onion, brown
+    grams: 14.5
+    state: raw
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 12.5
+    state: raw
+  - id: gherkin
+    name: Gherkins
+    grams: 8.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 3.2
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 3.1
+    state: as_purchased
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 22.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 9.5
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 8.0
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 2.1
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 0.4
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 0.4
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.4
+    state: dry
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.3
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.2
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 0.2
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2456.5
+    protein_g: 47.7
+    fat_g: 14.8
+    sat_fat_g: 1.9
+    carbs_g: 57.9
+    sugars_g: 4.2
+    fibre_g: 12.5
+    sodium_mg: 462.9
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 74.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: sour_cream
+    to:
+    - hp_yoghurt
+    grams: 13.0
+    rule: sour cream to high-protein yoghurt
+    claim: sfa_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 0.2
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_beef
+    grams: 0.1
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 43.2
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: Cream sauces can split when frozen. Stir well when reheating.
+method:
+- text: Weigh everything. Slice lean beef stir-fry strips thinly. Slice brown onion, cup mushrooms, garlic and fresh
+    parsley.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Cook the white pasta.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Sear lean beef stir-fry strips in a hot pan in batches, 2 to 3 min. Set aside.
+  equipment: stovetop
+  minutes: 6
+  passive: false
+  n: 3
+- text: Cook brown onion, cup mushrooms, garlic and fresh parsley until browned, then add curry powder or garam
+    masala and salt and sour cream, canola oil, plain high-protein yoghurt, gherkins, unflavoured whey protein concentrate,
+    tomato paste, dijon mustard, beef stock powder, white vinegar, cornflour and thickened cream. Simmer 5 min.
+  equipment: stovetop
+  minutes: 10
+  passive: false
+  n: 4
+- text: Return lean beef stir-fry strips, stir through the cream or yoghurt off the heat. Portion with white pasta.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

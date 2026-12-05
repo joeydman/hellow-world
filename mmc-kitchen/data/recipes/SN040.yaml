@@ -1,0 +1,254 @@
+sku: SN040
+name: 'Protein Ball: White Choc Strawberry'
+family: ball
+category: SNACKS
+serving_g: 40.0
+mmc:
+  price_pack: 3.5
+  servings_per_pack: 1
+  price_per_serve: 3.5
+  label_per_serve:
+    carbs_g: 7.6
+    energy_cal: 153
+    energy_kj: 640
+    fat_g: 5.3
+    fibre_g: 4.6
+    protein_g: 10
+    sat_fat_g: 1.4
+    sodium_mg: 50
+    sugars_g: 4.5
+  ingredients_text: Protein Blend (27%) (Whey Protein Concentrate (Milk), Soy Protein Crisp (Soy Protein Isolate,
+    Tapioca Starch), Fava Bean Protein, Milk Protein Concentrate) Soluble Tapioca Fibre Strawberry Centre (12%)
+    (Brown Rice Syrup, Soluble Tapioca Fibre, Cashew Butter, Sweetener (Glycerine), Coconut Milk Powder (Coconut
+    Milk, Maltodextrin, Vegetable Gum (414)), Natural Flavours) Sweeteners (Sorbitol, Glycerine) Dates Almond Cashew
+    No Added Sugar White Chocolate (3%) (Cocoa Butter, Polydextrose, Coconut Milk Powder, Natural Sweeteners (Erythritol,
+    Steviol), Emulsifiers (Polyglycerol, Sunflower Lecithin), Natural Vanilla Flavour) Vanilla Biscuit Crumb Sunflower
+    Oil Natural Flavours Sea Salt
+  url: https://www.mymusclechef.com/products/protein-ball-white-choc-strawberry-sn040
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 10.0
+    state: as_purchased
+    label_pct: 27.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 14.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.5
+    state: as_purchased
+    label_pct: 5.03
+    pct_stated_on_label: false
+    from_label:
+    - Strawberry Centre > Brown Rice Syrup
+    start_grams: 2.7
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.65
+    pct_stated_on_label: false
+    from_label:
+    - Strawberry Centre > Coconut Milk Powder
+    start_grams: 0.3
+  - id: dates
+    name: Dates, dried
+    grams: 5.5
+    state: as_purchased
+    label_pct: 7.91
+    pct_stated_on_label: false
+    from_label:
+    - Dates
+    start_grams: 4.2
+  - id: almonds
+    name: Almonds
+    grams: 4.7
+    state: as_purchased
+    label_pct: 6.72
+    pct_stated_on_label: false
+    from_label:
+    - Almond
+    start_grams: 3.6
+  - id: cashews
+    name: Cashews
+    grams: 4.0
+    state: as_purchased
+    label_pct: 5.71
+    pct_stated_on_label: false
+    from_label:
+    - Cashew
+    start_grams: 3.1
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 2.1
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - No Added Sugar White Chocolate
+    start_grams: 1.6
+  - id: flour_plain
+    name: Plain flour
+    grams: 1.6
+    state: dry
+    label_pct: 2.33
+    pct_stated_on_label: false
+    from_label:
+    - Vanilla Biscuit Crumb
+    start_grams: 1.2
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 1.4
+    state: as_purchased
+    label_pct: 1.98
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 1.1
+  - id: salt
+    name: Salt
+    grams: 0.5
+    state: as_purchased
+    label_pct: 1.43
+    pct_stated_on_label: false
+    from_label:
+    - Sea Salt
+    start_grams: 0.8
+  nutrition_per_serve:
+    energy_kj: 619.3
+    protein_g: 10.5
+    fat_g: 6.8
+    sat_fat_g: 1.3
+    carbs_g: 10.7
+    sugars_g: 8.8
+    fibre_g: 1.5
+    sodium_mg: 214.6
+  calibration:
+    pass: true
+    ingoing_scale: 1.34
+    checks:
+      protein_g:
+        target: 10.0
+        got: 10.5
+        err: 0.5
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 640.0
+        got: 619.3
+        err: -20.7
+        limit: 51.2
+        ok: true
+      fat_g:
+        target: 5.3
+        got: 6.8
+        err: 1.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 7.6
+        got: 10.7
+        err: 3.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 50
+      estimate: 214.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 10.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.5
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 0.5
+    state: as_purchased
+  - id: dates
+    name: Dates, dried
+    grams: 5.5
+    state: as_purchased
+  - id: almonds
+    name: Almonds
+    grams: 4.7
+    state: as_purchased
+  - id: cashews
+    name: Cashews
+    grams: 4.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 2.1
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 1.6
+    state: dry
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 1.4
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 616.2
+    protein_g: 10.5
+    fat_g: 6.8
+    sat_fat_g: 1.3
+    carbs_g: 10.7
+    sugars_g: 8.8
+    fibre_g: 1.5
+    sodium_mg: 176.4
+  swaps:
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 0.5
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 10.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use light coconut milk where the recipe says coconut cream.
+ldl_overrides: {}
+equipment:
+- Nutribullet or food processor
+- digital scale
+prep_min: 15
+cook_min: 0
+fridge_days: 14
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Blend: unflavoured whey protein concentrate, dried dates, almonds, cashews, brown sugar, white chocolate
+    chips, plain flour, sunflower oil, coconut cream and salt.'
+  equipment: Nutribullet
+  minutes: 5
+  passive: false
+  n: 1
+- text: Roll into balls by weight. Chill 30 min to firm.
+  equipment: fridge
+  minutes: 30
+  passive: true
+  n: 2
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

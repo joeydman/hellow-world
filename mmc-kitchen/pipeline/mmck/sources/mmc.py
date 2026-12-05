@@ -201,18 +201,25 @@ def _grams(v: Any) -> float | None:
 
 
 def _strip(h: str) -> str:
-    return html.unescape(re.sub(r"<[^>]+>", "", h.replace("<br>", "\n"))).strip()
+    h = re.sub(r"</p>\s*<p>|<br\s*/?>", "\n", h)
+    return html.unescape(re.sub(r"<[^>]+>", "", h)).strip()
 
 
 def split_top_level(text: str) -> list[str]:
-    """Split on commas that are not inside brackets."""
+    """Split on commas, newlines and sentence-ending full stops that are not inside brackets.
+
+    Some labels run two paragraphs together ("...Citric Acid)).\nPeri Peri Sauce (33%) ...").
+    """
     out, depth, cur = [], 0, []
-    for ch in text:
+    n = len(text)
+    for idx, ch in enumerate(text):
         if ch in "([":
             depth += 1
         elif ch in ")]":
             depth = max(0, depth - 1)
-        if ch == "," and depth == 0:
+        sentence_end = (ch == "." and depth == 0 and idx + 1 < n and text[idx + 1].isspace()
+                        and not (idx > 0 and text[idx - 1].isdigit()))
+        if depth == 0 and (ch == "," or ch == "\n" or sentence_end):
             out.append("".join(cur).strip())
             cur = []
         else:
@@ -232,7 +239,7 @@ def parse_ingredients(ingredients_html: str) -> list[dict]:
     Sub-ingredients in brackets are kept as text in "detail".
     Component headings like "Chicken (55%) [..]" or "Rice: ..." are handled as plain items.
     """
-    text = _strip(ingredients_html).rstrip(".")
+    text = _strip(ingredients_html).strip().rstrip(".")
     items = []
     for raw in split_top_level(text):
         if not raw:

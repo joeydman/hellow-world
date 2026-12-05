@@ -1,0 +1,269 @@
+sku: SN028
+name: 'Protein Cookie: Salted Caramel and Macadamia'
+family: cookie
+category: SNACKS
+serving_g: 92.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 35.1
+    energy_cal: 426
+    energy_kj: 1780
+    fat_g: 20.1
+    fibre_g: 4.8
+    protein_g: 22
+    sat_fat_g: 10.6
+    sodium_mg: 388
+    sugars_g: 18
+  ingredients_text: Protein Blend (25%) (Wheat Protein, Whey Protein Concentrate (Milk)) Wheat Flour Dietary Fibre
+    (Inulin) Fructose White Chocolate Chips (Sugar, Milk Solids, Vegetable Fat, Emulsifier (Soy Lecithin), Natural
+    Flavour) Tapioca Blend Brown Sugar Egg Sweetener (Erythritol) Sunflower Oil Humectant (Glycerine) Caramel Fudge
+    Pieces (2%) (Milk, Soy, Wheat) Macadamia (2%) Creatine Monohydrate (1%) Natural Caramel Flavour Salt (0.5%)
+    Raising Agents (500, 450) (Wheat) Emulsifier (471) Preservative (202) Stabiliser (Xanthan Gum (Soy))
+  url: https://www.mymusclechef.com/products/salted-caramel-and-macadamia-protein-cookie-sn028
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 23.0
+    state: as_purchased
+    label_pct: 25.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 27.3
+  - id: flour_plain
+    name: Plain flour
+    grams: 18.0
+    state: dry
+    label_pct: 12.73
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 13.9
+  - id: sugar
+    name: White sugar
+    grams: 7.0
+    state: as_purchased
+    label_pct: 9.2
+    pct_stated_on_label: false
+    from_label:
+    - Fructose
+    start_grams: 10.0
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 11.0
+    state: as_purchased
+    label_pct: 7.82
+    pct_stated_on_label: false
+    from_label:
+    - White Chocolate Chips
+    start_grams: 8.5
+  - id: cornflour
+    name: Cornflour
+    grams: 9.5
+    state: dry
+    label_pct: 6.65
+    pct_stated_on_label: false
+    from_label:
+    - Tapioca Blend
+    start_grams: 7.2
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 6.0
+    state: as_purchased
+    label_pct: 7.65
+    pct_stated_on_label: true
+    from_label:
+    - Brown Sugar
+    - Caramel Fudge Pieces
+    start_grams: 8.3
+  - id: eggs
+    name: Eggs, whole
+    grams: 7.0
+    state: raw
+    label_pct: 4.8
+    pct_stated_on_label: false
+    from_label:
+    - Egg
+    start_grams: 5.2
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 4.9
+    state: as_purchased
+    label_pct: 3.47
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 3.8
+  - id: walnuts
+    name: Walnuts
+    grams: 2.8
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Macadamia
+    start_grams: 2.2
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Salt
+    start_grams: 0.5
+  - id: baking_powder
+    name: Baking powder
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.25
+    pct_stated_on_label: false
+    from_label:
+    - Raising Agents
+    start_grams: 0.3
+  nutrition_per_serve:
+    energy_kj: 1521.9
+    protein_g: 23.5
+    fat_g: 12.0
+    sat_fat_g: 3.5
+    carbs_g: 40.5
+    sugars_g: 19.6
+    fibre_g: 1.0
+    sodium_mg: 363.1
+  calibration:
+    pass: false
+    ingoing_scale: 1.19
+    checks:
+      protein_g:
+        target: 22.0
+        got: 23.5
+        err: 1.5
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1780.0
+        got: 1521.9
+        err: -258.1
+        limit: 142.4
+        ok: false
+      fat_g:
+        target: 20.1
+        got: 12.0
+        err: -8.1
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 35.1
+        got: 40.5
+        err: 5.4
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 388
+      estimate: 363.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 23.0
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 18.0
+    state: dry
+  - id: sugar
+    name: White sugar
+    grams: 7.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 11.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 9.5
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 6.0
+    state: as_purchased
+  - id: eggs
+    name: Eggs, whole
+    grams: 7.0
+    state: raw
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 4.9
+    state: as_purchased
+  - id: walnuts
+    name: Walnuts
+    grams: 2.8
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.5
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 0.4
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1521.9
+    protein_g: 23.5
+    fat_g: 12.0
+    sat_fat_g: 3.5
+    carbs_g: 40.5
+    sugars_g: 19.6
+    fibre_g: 1.0
+    sodium_mg: 286.8
+  swaps:
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 22.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 14
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 180 C (160 C fan). Line two trays.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, plain flour, white chocolate
+    chips, cornflour, white sugar, whole eggs, brown sugar, sunflower oil, walnuts, salt and baking powder.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Scoop into even balls on the scale and flatten slightly.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 3
+- text: Bake 10 to 12 min. They firm as they cool.
+  equipment: oven
+  minutes: 12
+  passive: true
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

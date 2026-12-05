@@ -1,0 +1,187 @@
+sku: SN044
+name: Cookies & Cream Recovery Bar
+family: cookie
+category: SNACKS
+serving_g: 55.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 5.3
+    energy_cal: 207
+    energy_kj: 866
+    fat_g: 7
+    fibre_g: 6.6
+    protein_g: 17.4
+    sat_fat_g: 3.2
+    sodium_mg: 84
+    sugars_g: 2.1
+  ingredients_text: Protein Blend (31%) (Soy Protein Isolate, Soy Protein Crisps (Isolated Soy Protein, Tapioca
+    Starch, Cocoa Powder, Salt), Milk Protein Concentrate, Hydrolysed Collagen, Whey Protein Isolate (Milk), Calcium
+    Caseinate (Milk)) No Added Sugar Protein White Chocolate (24%) (Sweetener (Maltitol), Cocoa Solids, Soy Protein
+    Isolate, Milk Solids, Emulsifiers (Soy Lecithin, 476), Food Acid (Citric Acid)) Isomalto-Oligosaccharide Humectant
+    (Glycerol) Brown Rice Syrup Sunflower Oil Cocoa Powder Natural Flavour Emulsifier (Soy Lecithin) Antioxidant
+    (Vitamin E) Sweetener (Steviol Glycosides)
+  url: https://www.mymusclechef.com/products/cookies-cream-recovery-bar-sn044
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.0
+    state: as_purchased
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 18.6
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 12.0
+    state: as_purchased
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - No Added Sugar Protein White Chocolate
+    start_grams: 14.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.7
+    state: as_purchased
+    label_pct: 6.35
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 3.8
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 4.2
+    state: as_purchased
+    label_pct: 5.39
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 3.2
+  - id: cocoa
+    name: Cocoa powder
+    grams: 3.6
+    state: as_purchased
+    label_pct: 4.59
+    pct_stated_on_label: false
+    from_label:
+    - Cocoa Powder
+    start_grams: 2.7
+  nutrition_per_serve:
+    energy_kj: 816.0
+    protein_g: 17.8
+    fat_g: 9.3
+    sat_fat_g: 3.6
+    carbs_g: 9.8
+    sugars_g: 9.5
+    fibre_g: 1.4
+    sodium_mg: 50.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.09
+    checks:
+      protein_g:
+        target: 17.4
+        got: 17.8
+        err: 0.4
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 866.0
+        got: 816.0
+        err: -50.0
+        limit: 69.3
+        ok: true
+      fat_g:
+        target: 7.0
+        got: 9.3
+        err: 2.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 5.3
+        got: 9.8
+        err: 4.5
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 84
+      estimate: 50.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 12.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 2.7
+    state: as_purchased
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 4.2
+    state: as_purchased
+  - id: cocoa
+    name: Cocoa powder
+    grams: 3.6
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 816.0
+    protein_g: 17.8
+    fat_g: 9.3
+    sat_fat_g: 3.6
+    carbs_g: 9.8
+    sugars_g: 9.5
+    fibre_g: 1.4
+    sodium_mg: 50.8
+  swaps: []
+  targets:
+    protein_g_min: 17.4
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 14
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 180 C (160 C fan). Line two trays.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, white chocolate chips, sunflower
+    oil, cocoa powder and brown sugar.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Scoop into even balls on the scale and flatten slightly.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 3
+- text: Bake 10 to 12 min. They firm as they cool.
+  equipment: oven
+  minutes: 12
+  passive: true
+  n: 4
+ldl_method_note: ''

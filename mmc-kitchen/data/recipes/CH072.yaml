@@ -1,0 +1,408 @@
+sku: CH072
+name: Honey Soy Chicken With Basmati Rice & Vegetables
+family: stir_fry
+category: MEALS
+serving_g: 330.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 55.2
+    energy_cal: 365
+    energy_kj: 1530
+    fat_g: 2.8
+    fibre_g: 3.3
+    protein_g: 27
+    sat_fat_g: 0.6
+    sodium_mg: 1680
+    sugars_g: 15.3
+  ingredients_text: Basmati Rice (36%) Vegetables (26%) (Carrot (9%), Capsicum (7%), Cabbage (7%), Onion, Garlic,
+    Ginger) Chicken Breast (24%) Soy Sauce (3.5%) (Wheat) Cooking Sake (Almond, Cashew, Crustacean, Egg, Fish, Milk,
+    Mollusc, Peanut, Sesame, Soy, Walnut, Wheat) Rice Wine Honey (2%) Cornflour Water Vinegar Caramel Sauce (Soy,
+    Wheat) Sesame Oil (Soy) Chilli Flakes Salt Vegetable Oil
+  url: https://www.mymusclechef.com/products/honey-soy-chicken-with-basmati-rice-vegetables-ch072
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 49.0
+    state: dry
+    cooked_grams: 127
+    label_pct: 36.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 51.7
+  - id: carrot
+    name: Carrot
+    grams: 24.0
+    state: raw
+    label_pct: 9.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 33.6
+  - id: capsicum
+    name: Capsicum, red
+    grams: 18.5
+    state: raw
+    label_pct: 7.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 26.2
+  - id: cabbage
+    name: Cabbage, white
+    grams: 18.5
+    state: raw
+    label_pct: 7.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cabbage
+    start_grams: 26.2
+  - id: onion
+    name: Onion, brown
+    grams: 5.0
+    state: raw
+    label_pct: 1.53
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 5.7
+  - id: garlic
+    name: Garlic
+    grams: 2.4
+    state: raw
+    label_pct: 0.92
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 3.4
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.4
+    state: raw
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 2.1
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 96.0
+    state: raw
+    cooked_grams: 72
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 89.7
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 15.5
+    state: as_purchased
+    label_pct: 3.5
+    pct_stated_on_label: true
+    from_label:
+    - Soy Sauce
+    start_grams: 13.1
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 9.0
+    state: as_purchased
+    label_pct: 3.4
+    pct_stated_on_label: false
+    from_label:
+    - Cooking Sake
+    - Rice Wine
+    start_grams: 12.7
+  - id: honey
+    name: Honey
+    grams: 9.5
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Honey
+    start_grams: 7.5
+  - id: cornflour
+    name: Cornflour
+    grams: 5.0
+    state: dry
+    label_pct: 1.05
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 3.9
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.76
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.8
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.65
+    pct_stated_on_label: false
+    from_label:
+    - Caramel Sauce
+    start_grams: 2.4
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.55
+    pct_stated_on_label: false
+    from_label:
+    - Sesame Oil
+    start_grams: 2.1
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.2
+    state: raw
+    label_pct: 0.47
+    pct_stated_on_label: false
+    from_label:
+    - Chilli Flakes
+    start_grams: 1.7
+  - id: salt
+    name: Salt
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.4
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.34
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.3
+  nutrition_per_serve:
+    energy_kj: 1550.4
+    protein_g: 27.0
+    fat_g: 3.7
+    sat_fat_g: 0.6
+    carbs_g: 54.6
+    sugars_g: 13.6
+    fibre_g: 2.4
+    sodium_mg: 1659.1
+  calibration:
+    pass: true
+    ingoing_scale: 1.13
+    checks:
+      protein_g:
+        target: 27.0
+        got: 27.0
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1530.0
+        got: 1550.4
+        err: 20.4
+        limit: 122.4
+        ok: true
+      fat_g:
+        target: 2.8
+        got: 3.7
+        err: 0.9
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 55.2
+        got: 54.6
+        err: -0.6
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1680
+      estimate: 1659.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 34.0
+    state: dry
+    cooked_grams: 88
+  - id: red_lentils
+    name: Red lentils
+    grams: 14.5
+    state: dry
+    cooked_grams: 35
+  - id: carrot
+    name: Carrot
+    grams: 24.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 18.5
+    state: raw
+  - id: cabbage
+    name: Cabbage, white
+    grams: 18.5
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 5.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 2.4
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 1.4
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 113.0
+    state: raw
+    cooked_grams: 85
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 15.5
+    state: as_purchased
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 9.0
+    state: as_purchased
+  - id: honey
+    name: Honey
+    grams: 9.5
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 5.0
+    state: dry
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.1
+    state: as_purchased
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 1.4
+    state: as_purchased
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.2
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 1.4
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1911.9
+    protein_g: 39.8
+    fat_g: 7.8
+    sat_fat_g: 1.2
+    carbs_g: 50.8
+    sugars_g: 14.7
+    fibre_g: 7.9
+    sodium_mg: 1222.8
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 49.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 15.5
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: salt
+    grams: 0.5
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 17.3
+    rule: add 17 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 7.9 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut carrot, red capsicum, white cabbage, brown onion,
+    garlic, fresh ginger and fresh red chilli. Mix the sauce: soy sauce, honey, white wine, cornflour, brown sugar,
+    white vinegar, sesame oil and canola oil.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry chicken breast fillet over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry carrot, red capsicum, white cabbage, brown onion, garlic, fresh ginger and fresh red chilli 2 to
+    3 min, add the sauce and chicken breast fillet, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

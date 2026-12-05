@@ -1,0 +1,445 @@
+sku: BE061
+name: Korean BBQ Beef With Sesame Carrots & Edamame Rice
+family: stir_fry
+category: MEALS
+serving_g: 395.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 56.9
+    energy_cal: 630
+    energy_kj: 2640
+    fat_g: 23.7
+    fibre_g: 7.4
+    protein_g: 40.1
+    sat_fat_g: 6
+    sodium_mg: 1500
+    sugars_g: 22.5
+  ingredients_text: Vegetables (40%) (Carrot (21%), Onion, Garlic, Edamame Beans (3%) (Soy), Cabbage, Ginger) Beef
+    Mince (31%) Water Basmati Rice (7%) Rice Wine (2%) Wheat Protein (Soy) Sesame Oil (1.5%) (Soy) Molasses (Milk)
+    Light Soy Sauce (1.5%) (Wheat) Rice Vinegar Brown Sugar Caramel Sauce (Soy, Wheat) Soy Sauce (0.5%) (Wheat)
+    Vinegar Vegetable Oil Honey Sesame Seeds (0.3%) Smoke Flavour (0.3%) Thickener (Guar Gum) Salt Pepper
+  url: https://www.mymusclechef.com/products/korean-bbq-beef-with-sesame-carrots-edamame-rice-be061
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 127.0
+    state: raw
+    label_pct: 21.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 97.4
+  - id: onion
+    name: Onion, brown
+    grams: 44.0
+    state: raw
+    label_pct: 7.35
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 34.1
+  - id: garlic
+    name: Garlic
+    grams: 27.0
+    state: raw
+    label_pct: 4.41
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 20.5
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 15.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Edamame Beans
+    start_grams: 13.9
+  - id: cabbage
+    name: Cabbage, white
+    grams: 14.5
+    state: raw
+    label_pct: 2.65
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cabbage
+    start_grams: 12.3
+  - id: ginger
+    name: Ginger, fresh
+    grams: 8.5
+    state: raw
+    label_pct: 1.59
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 7.4
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 123.0
+    state: raw
+    cooked_grams: 92
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 143.8
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 42.0
+    state: dry
+    cooked_grams: 109
+    label_pct: 7.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 32.5
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 11.5
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Rice Wine
+    start_grams: 9.3
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.2
+    state: as_purchased
+    label_pct: 0.79
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 3.6
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 8.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Sesame Oil
+    start_grams: 7.0
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 9.0
+    state: as_purchased
+    label_pct: 1.52
+    pct_stated_on_label: false
+    from_label:
+    - Molasses
+    - Brown Sugar
+    - Caramel Sauce
+    start_grams: 7.0
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 12.0
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Light Soy Sauce
+    - Soy Sauce
+    start_grams: 9.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.9
+    state: as_purchased
+    label_pct: 0.79
+    pct_stated_on_label: false
+    from_label:
+    - Rice Vinegar
+    - Vinegar
+    start_grams: 3.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.8
+  - id: honey
+    name: Honey
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Honey
+    start_grams: 0.7
+  - id: sesame_seeds
+    name: Sesame seeds
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Sesame Seeds
+    start_grams: 1.4
+  - id: paprika
+    name: Smoked paprika
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Smoke Flavour
+    start_grams: 1.4
+  - id: cornflour
+    name: Cornflour
+    grams: 0.6
+    state: dry
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.5
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.5
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.09
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 2629.5
+    protein_g: 40.0
+    fat_g: 23.7
+    sat_fat_g: 6.7
+    carbs_g: 56.7
+    sugars_g: 21.5
+    fibre_g: 12.5
+    sodium_mg: 1070.9
+  calibration:
+    pass: true
+    ingoing_scale: 1.17
+    checks:
+      protein_g:
+        target: 40.1
+        got: 40.0
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2640.0
+        got: 2629.5
+        err: -10.5
+        limit: 211.2
+        ok: true
+      fat_g:
+        target: 23.7
+        got: 23.7
+        err: 0.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 56.9
+        got: 56.7
+        err: -0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1500
+      estimate: 1070.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: carrot
+    name: Carrot
+    grams: 127.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 44.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 27.0
+    state: raw
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 66.0
+    state: as_purchased
+  - id: cabbage
+    name: Cabbage, white
+    grams: 14.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 8.5
+    state: raw
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 123.0
+    state: raw
+    cooked_grams: 92
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 29.0
+    state: dry
+    cooked_grams: 75
+  - id: red_lentils
+    name: Red lentils
+    grams: 12.5
+    state: dry
+    cooked_grams: 30
+  - id: white_wine
+    name: White wine (cooking)
+    grams: 11.5
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 3.2
+    state: as_purchased
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 8.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 9.0
+    state: as_purchased
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 12.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.9
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.8
+    state: as_purchased
+  - id: honey
+    name: Honey
+    grams: 0.7
+    state: as_purchased
+  - id: sesame_seeds
+    name: Sesame seeds
+    grams: 1.4
+    state: as_purchased
+  - id: paprika
+    name: Smoked paprika
+    grams: 1.6
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.6
+    state: dry
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.4
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2717.4
+    protein_g: 49.4
+    fat_g: 21.8
+    sat_fat_g: 4.7
+    carbs_g: 53.5
+    sugars_g: 22.5
+    fibre_g: 17.8
+    sodium_mg: 799.3
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 123.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 42.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 12.0
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.1
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice regular beef mince thinly. Cut carrot, brown onion, garlic, frozen, shelled edamame,
+    white cabbage and fresh ginger. Mix the sauce: soy sauce, white wine, brown sugar, sesame oil, white vinegar,
+    unflavoured whey protein concentrate, sesame seeds, canola oil, honey and cornflour.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry regular beef mince over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry carrot, brown onion, garlic, frozen, shelled edamame, white cabbage and fresh ginger 2 to 3 min,
+    add the sauce and regular beef mince, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

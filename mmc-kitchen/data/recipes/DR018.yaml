@@ -1,0 +1,143 @@
+sku: DR018
+name: Coffee Flavoured Protein Shake
+family: shake
+category: DRINKS
+serving_g: 374.5
+mmc:
+  price_pack: 5.95
+  servings_per_pack: 1
+  price_per_serve: 5.95
+  label_per_serve:
+    carbs_g: 8
+    energy_cal: 190
+    energy_kj: 794
+    fat_g: 1.7
+    fibre_g: 0
+    protein_g: 35
+    sat_fat_g: 1.2
+    sodium_mg: 447
+    sugars_g: 6.9
+  ingredients_text: Water Protein Blend (12%) (Milk Protein Concentrate, Sodium Caseinate (Milk), Milk Solids, Whey
+    Protein Concentrate (Milk)) Coffee Powder (0.6%) Flavours Stabilisers (Sodium Phosphate Dibasic, Cellulose Microcrystalline,
+    Sodium Carboxymethylcellulose, Carrageenan) Sweetener (Sucralose)
+  url: https://www.mymusclechef.com/products/coffee-flavoured-protein-shake-dr018
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: industrial protein blend in water; home is skim milk, whey and instant coffee (not priced)
+clone:
+  ingredients:
+  - id: milk_skim
+    name: Milk, skim
+    grams: 153.0
+    state: as_purchased
+    label_pct: 53.4
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend in water; home is skim milk, whey and instant coffee (not priced)'
+    start_grams: 196.0
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 35.0
+    state: as_purchased
+    label_pct: 8.81
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend in water; home is skim milk, whey and instant coffee (not priced)'
+    start_grams: 32.3
+  - id: vanilla
+    name: Vanilla extract
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend in water; home is skim milk, whey and instant coffee (not priced)'
+    start_grams: 1.0
+  nutrition_per_serve:
+    energy_kj: 787.8
+    protein_g: 35.3
+    fat_g: 0.8
+    sat_fat_g: 0.4
+    carbs_g: 8.8
+    sugars_g: 8.7
+    fibre_g: 0.6
+    sodium_mg: 128.3
+  calibration:
+    pass: true
+    ingoing_scale: 0.98
+    checks:
+      protein_g:
+        target: 35.0
+        got: 35.3
+        err: 0.3
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 794.0
+        got: 787.8
+        err: -6.2
+        limit: 63.5
+        ok: true
+      fat_g:
+        target: 1.7
+        got: 0.8
+        err: -0.9
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 8.0
+        got: 8.8
+        err: 0.8
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 447
+      estimate: 128.3
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: milk_skim
+    name: Milk, skim
+    grams: 153.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 35.0
+    state: as_purchased
+  - id: vanilla
+    name: Vanilla extract
+    grams: 1.3
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 787.8
+    protein_g: 35.3
+    fat_g: 0.8
+    sat_fat_g: 0.4
+    carbs_g: 8.8
+    sugars_g: 8.7
+    fibre_g: 0.6
+    sodium_mg: 128.3
+  swaps: []
+  targets:
+    protein_g_min: 35.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- Nutribullet
+- digital scale
+prep_min: 3
+cook_min: 0
+fridge_days: 1
+freezer_months: 0
+freeze_note: Make fresh.
+method:
+- text: 'Blend: skim milk, unflavoured whey protein concentrate and vanilla extract. Drink fresh, or refrigerate
+    up to 24 hours.'
+  equipment: Nutribullet
+  minutes: 2
+  passive: false
+  n: 1
+ldl_method_note: ''

@@ -1,0 +1,33 @@
+# Per-product overrides. Reviewed 2026-12-05.
+# `ingredients` replaces the label-derived draft with raw/dry grams per serve. Calibration still
+# runs against the MMC label within +-30%. `ldl` holds per-recipe LDL-smart changes (see ldl.py).
+# Use sparingly and always say why.
+
+overrides:
+  DR016:
+    reason: MMC uses an industrial protein blend in water; the home equivalent is skim milk and whey
+    ingredients: {milk_skim: 200, whey: 33, cocoa: 5}
+  DR017:
+    reason: industrial protein blend in water; home is skim milk, whey and vanilla
+    ingredients: {milk_skim: 200, whey: 33, vanilla: 2}
+  DR018:
+    reason: industrial protein blend in water; home is skim milk, whey and instant coffee (not priced)
+    ingredients: {milk_skim: 200, whey: 33, vanilla: 1}
+  DR019:
+    reason: industrial protein blend; home is skim milk, whey and frozen berries (raspberries stand in for strawberries)
+    ingredients: {milk_skim: 190, whey: 33, raspberries: 25}
+  DR020:
+    reason: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk
+    ingredients: {milk_skim: 170, whey: 33, mango: 30, coconut_milk_light: 25}
+  BK021:
+    reason: MMC uses a sweetened full-cream yoghurt base; home is Greek yoghurt with muesli parts
+    ingredients: {greek_yoghurt: 125, oats: 18, honey: 10, almonds: 5, coconut_desiccated: 4, vanilla: 3}
+  BK022:
+    reason: sweetened full-cream yoghurt base; home is Greek yoghurt, muesli parts and raspberries
+    ingredients: {greek_yoghurt: 120, oats: 18, honey: 10, almonds: 5, coconut_desiccated: 4, raspberries: 12}
+  BK023:
+    reason: sweetened full-cream yoghurt base; home is Greek yoghurt, muesli parts and mango
+    ingredients: {greek_yoghurt: 120, oats: 18, honey: 10, almonds: 5, coconut_desiccated: 4, mango: 14}
+  JK003:
+    reason: jerky is sold dried; about 2.4 g of raw lean beef makes 1 g of jerky
+    ingredients: {beef_rump: 105, bbq_sauce: 8, soy_sauce: 5, brown_sugar: 4, paprika: 1, black_pepper: 0.5}

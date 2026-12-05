@@ -1,0 +1,413 @@
+sku: CH029
+name: Peri Peri Chicken With Tomato Rice & Green Beans
+family: tray_roast
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 34
+    energy_cal: 470
+    energy_kj: 1970
+    fat_g: 13.3
+    fibre_g: 4.3
+    protein_g: 50.2
+    sat_fat_g: 3
+    sodium_mg: 950
+    sugars_g: 8.3
+  ingredients_text: Chicken Breast (39%) Brown Rice (21%) Green Beans (14%) Onion Roasted Capsicum (Red Capsicum,
+    Water, Vinegar, Salt, Sugar) Tomato Paste (3%) Garlic Tomato (1.5%) Olive Oil White Vinegar Peri Peri Spice
+    (0.5%) Ginger Lemon Juice Brown Sugar Chicken Stock Powder (Flavour Enhancer (635)) Chilli Parsley Salt Paprika
+    Pepper
+  url: https://www.mymusclechef.com/products/peri-peri-chicken-tomato-rice-green-beans-ch029
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 194.0
+    state: raw
+    cooked_grams: 146
+    label_pct: 39.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 191.1
+  - id: brown_rice
+    name: Brown rice
+    grams: 37.0
+    state: dry
+    cooked_grams: 96
+    label_pct: 21.0
+    pct_stated_on_label: true
+    from_label:
+    - Brown Rice
+    start_grams: 39.6
+  - id: green_beans
+    name: Green beans
+    grams: 48.0
+    state: raw
+    label_pct: 14.0
+    pct_stated_on_label: true
+    from_label:
+    - Green Beans
+    start_grams: 68.6
+  - id: onion
+    name: Onion, brown
+    grams: 29.0
+    state: raw
+    label_pct: 8.59
+    pct_stated_on_label: false
+    from_label:
+    - Onion
+    start_grams: 42.1
+  - id: capsicum
+    name: Capsicum, red
+    grams: 46.0
+    state: raw
+    label_pct: 7.3
+    pct_stated_on_label: false
+    from_label:
+    - Roasted Capsicum
+    start_grams: 35.8
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 19.0
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Tomato Paste
+    start_grams: 14.7
+  - id: garlic
+    name: Garlic
+    grams: 11.5
+    state: raw
+    label_pct: 1.84
+    pct_stated_on_label: false
+    from_label:
+    - Garlic
+    start_grams: 9.0
+  - id: tomato
+    name: Tomato
+    grams: 5.0
+    state: raw
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Tomato
+    start_grams: 7.3
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 6.0
+    state: as_purchased
+    label_pct: 0.92
+    pct_stated_on_label: false
+    from_label:
+    - Olive Oil
+    start_grams: 4.5
+  - id: vinegar_white
+    name: White vinegar
+    grams: 5.0
+    state: as_purchased
+    label_pct: 0.78
+    pct_stated_on_label: false
+    from_label:
+    - White Vinegar
+    start_grams: 3.8
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.2
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Peri Peri Spice
+    start_grams: 2.4
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.0
+    state: raw
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Ginger
+    start_grams: 1.5
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.26
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 1.3
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.1
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 0.9
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.0
+    state: raw
+    label_pct: 0.16
+    pct_stated_on_label: false
+    from_label:
+    - Chilli
+    start_grams: 0.8
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.9
+    state: raw
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 0.7
+  - id: salt
+    name: Salt
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.6
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Paprika
+    start_grams: 0.5
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.08
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 1905.1
+    protein_g: 50.3
+    fat_g: 9.9
+    sat_fat_g: 1.8
+    carbs_g: 35.8
+    sugars_g: 8.6
+    fibre_g: 8.7
+    sodium_mg: 710.6
+  calibration:
+    pass: false
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 50.2
+        got: 50.3
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1970.0
+        got: 1905.1
+        err: -64.9
+        limit: 157.6
+        ok: true
+      fat_g:
+        target: 13.3
+        got: 9.9
+        err: -3.4
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 34.0
+        got: 35.8
+        err: 1.8
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 950
+      estimate: 710.6
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 194.0
+    state: raw
+    cooked_grams: 146
+  - id: brown_rice
+    name: Brown rice
+    grams: 37.0
+    state: dry
+    cooked_grams: 96
+  - id: green_beans
+    name: Green beans
+    grams: 48.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 29.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 46.0
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 19.0
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 11.5
+    state: raw
+  - id: tomato
+    name: Tomato
+    grams: 5.0
+    state: raw
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 6.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 5.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 3.2
+    state: as_purchased
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.0
+    state: raw
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.7
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 0.8
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 0.9
+    state: as_purchased
+  - id: chilli
+    name: Chilli, fresh red
+    grams: 1.0
+    state: raw
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.9
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 0.5
+    state: as_purchased
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.6
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.5
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2186.8
+    protein_g: 54.1
+    fat_g: 11.2
+    sat_fat_g: 1.9
+    carbs_g: 43.7
+    sugars_g: 9.0
+    fibre_g: 12.1
+    sodium_mg: 729.1
+  swaps:
+  - from: stock_chicken
+    grams: 0.3
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 50.2
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut brown rice and green beans, red capsicum, brown
+    onion, garlic, tomato, fresh ginger, fresh red chilli and fresh parsley into even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss brown rice and green beans, red capsicum, brown onion, garlic, tomato, fresh ginger, fresh red chilli
+    and fresh parsley with the oil and seasoning. Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry powder or garam masala, salt, smoked paprika and ground black pepper.
+    Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest
+    5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: tomato paste, extra virgin olive oil, white vinegar, lemon juice, chicken stock
+    powder and brown sugar.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

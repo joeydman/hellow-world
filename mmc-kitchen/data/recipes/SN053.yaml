@@ -1,0 +1,154 @@
+sku: SN053
+name: Crunchy Chicken Bites
+family: crumbed
+category: SNACKS
+serving_g: 250.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 2
+  price_per_serve: 5.47
+  label_per_serve:
+    carbs_g: 24.9
+    energy_cal: 332
+    energy_kj: 1390
+    fat_g: 4
+    fibre_g: 0
+    protein_g: 47.6
+    sat_fat_g: 1.1
+    sodium_mg: 991
+    sugars_g: 1.7
+  ingredients_text: Skinless Chicken Breast (67%) Seasoned Crumb (17%) (Breadcrumbs (Wheat Flour (Thiamine, Folic
+    Acid), Water, Salt, Instant Yeast, Gluten), Salt, Spices, Dehydrated Vegetables, Thickener (1422), Mixed Herbs,
+    Rice Flour, Yeast Extract, Inactive Yeast, Natural Flavour, Food Acid (Citric Acid)) Marinade (Mineral Salts
+    (451, 452, 450), Vinegar, Fibres (Bamboo, Citrus), Sugar, Salt, Spice Extract, Modified Starch (1422), Vegetable
+    Gum (407), Food Acid (262))
+  url: https://www.mymusclechef.com/products/crunchy-chicken-bites-sn053
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 189.0
+    state: raw
+    cooked_grams: 142
+    label_pct: 67.0
+    pct_stated_on_label: true
+    from_label:
+    - Skinless Chicken Breast
+    start_grams: 178.0
+  - id: breadcrumbs
+    name: Breadcrumbs (panko)
+    grams: 37.0
+    state: dry
+    label_pct: 17.0
+    pct_stated_on_label: true
+    from_label:
+    - Seasoned Crumb
+    start_grams: 45.2
+  nutrition_per_serve:
+    energy_kj: 1369.9
+    protein_g: 47.7
+    fat_g: 3.0
+    sat_fat_g: 0.7
+    carbs_g: 25.3
+    sugars_g: 1.7
+    fibre_g: 1.7
+    sodium_mg: 331.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.06
+    checks:
+      protein_g:
+        target: 47.6
+        got: 47.7
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1390.0
+        got: 1369.9
+        err: -20.1
+        limit: 111.2
+        ok: true
+      fat_g:
+        target: 4.0
+        got: 3.0
+        err: -1.0
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 24.9
+        got: 25.3
+        err: 0.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 991
+      estimate: 331.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 189.0
+    state: raw
+    cooked_grams: 142
+  - id: breadcrumbs
+    name: Breadcrumbs (panko)
+    grams: 37.0
+    state: dry
+  nutrition_per_serve:
+    energy_kj: 1369.9
+    protein_g: 47.7
+    fat_g: 3.0
+    sat_fat_g: 0.7
+    carbs_g: 25.3
+    sugars_g: 1.7
+    fibre_g: 1.7
+    sodium_mg: 331.2
+  swaps: []
+  targets:
+    protein_g_min: 47.6
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- air fryer
+- oven
+- digital scale
+prep_min: 20
+cook_min: 25
+fridge_days: 3
+freezer_months: 2
+freeze_note: Re-crisp in the air fryer at 180 C for 5 to 8 min.
+method:
+- text: Weigh everything. Slice chicken breast fillet into even pieces. Set up flour, egg and crumb bowls.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Crumb the chicken breast fillet. Spray lightly with oil.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Air fry at 200 C for 12 to 14 min, turning halfway, to 74 C inside.
+  equipment: air fryer
+  minutes: 14
+  passive: true
+  n: 3
+- text: Roast or cook the the base and the vegetables (oven 220 C, 30 min, or per the recipe).
+  equipment: oven
+  minutes: 30
+  passive: true
+  n: 4
+- text: 'Make the sauce: breadcrumbs. Portion with the sauce in a small pot to keep the crumb crisp.'
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: ''

@@ -1,0 +1,350 @@
+sku: BE056
+name: Smashburger Beef With Roast Potatoes
+family: tray_roast
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 11.95
+  servings_per_pack: 1
+  price_per_serve: 11.95
+  label_per_serve:
+    carbs_g: 39.1
+    energy_cal: 525
+    energy_kj: 2200
+    fat_g: 21.8
+    fibre_g: 5
+    protein_g: 40.3
+    sat_fat_g: 5.2
+    sodium_mg: 1260
+    sugars_g: 11.3
+  ingredients_text: Vegetables (53%) (Potato (36%), Onion, Garlic) Beef Mince (28%) Burger Sauce (14%) (Water, Vinegar,
+    Sugar, Canola Oil, Gherkin Relish (Diced Gherkins, Sugar, Vinegar, Salt, Thickener (Xanthan Gum), Acidity Regulator
+    (Citric Acid), Spices, Firming Agent (509)), Mustard (Water, Mustard Seeds, Salt, Vinegar, Sugar, Acidity Regulator
+    (Acetic Acid), Spices), Tomato Paste, Food Starch (Maize), Salt, Modified Starch (1450), Roasted Garlic, Vinegar
+    Powder, Thickeners (Xanthan Gum, Guar Gum), Spices, Onion, Acidity Regulator (Citric Acid), Herbs, Natural Flavour)
+    Wheat Protein (Soy) Vegetable Oil Spices Vinegar Smokey BBQ Marinade (Soy) Salt Cornflour Mixed Herbs
+  url: https://www.mymusclechef.com/products/smashburger-beef-with-roast-potatoes-be056
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 131.0
+    state: raw
+    label_pct: 36.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 161.2
+  - id: onion
+    name: Onion, brown
+    grams: 33.0
+    state: raw
+    label_pct: 10.63
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    - Burger Sauce > Onion
+    start_grams: 47.6
+  - id: garlic
+    name: Garlic
+    grams: 20.0
+    state: raw
+    label_pct: 6.38
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 28.6
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 139.0
+    state: raw
+    cooked_grams: 104
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 125.4
+  - id: vinegar_white
+    name: White vinegar
+    grams: 13.0
+    state: as_purchased
+    label_pct: 4.14
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Vinegar
+    - Burger Sauce > Gherkin Relish > Vinegar
+    - Burger Sauce > Mustard > Vinegar
+    - Vinegar
+    start_grams: 18.5
+  - id: sugar
+    name: White sugar
+    grams: 13.0
+    state: as_purchased
+    label_pct: 2.22
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Sugar
+    - Burger Sauce > Gherkin Relish > Sugar
+    - Burger Sauce > Mustard > Sugar
+    start_grams: 9.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+    label_pct: 2.09
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Canola Oil
+    - Vegetable Oil
+    start_grams: 9.3
+  - id: salt
+    name: Salt
+    grams: 2.9
+    state: as_purchased
+    label_pct: 0.68
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Gherkin Relish > Salt
+    - Burger Sauce > Mustard > Salt
+    - Burger Sauce > Salt
+    - Salt
+    start_grams: 3.0
+  - id: cornflour
+    name: Cornflour
+    grams: 2.5
+    state: dry
+    label_pct: 0.43
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Gherkin Relish > Thickener
+    - Cornflour
+    start_grams: 1.9
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.4
+    state: as_purchased
+    label_pct: 0.77
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Gherkin Relish > Spices
+    - Burger Sauce > Mustard > Spices
+    - Burger Sauce > Spices
+    - Spices
+    start_grams: 3.5
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.26
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Tomato Paste
+    start_grams: 1.2
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Burger Sauce > Herbs
+    - Mixed Herbs
+    start_grams: 1.5
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.3
+    state: as_purchased
+    label_pct: 1.03
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Protein
+    start_grams: 4.6
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.54
+    pct_stated_on_label: false
+    from_label:
+    - Smokey BBQ Marinade
+    start_grams: 2.4
+  nutrition_per_serve:
+    energy_kj: 2215.5
+    protein_g: 40.2
+    fat_g: 21.7
+    sat_fat_g: 6.2
+    carbs_g: 39.0
+    sugars_g: 17.2
+    fibre_g: 8.9
+    sodium_mg: 1251.0
+  calibration:
+    pass: true
+    ingoing_scale: 1.28
+    checks:
+      protein_g:
+        target: 40.3
+        got: 40.2
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2200.0
+        got: 2215.5
+        err: 15.5
+        limit: 176.0
+        ok: true
+      fat_g:
+        target: 21.8
+        got: 21.7
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 39.1
+        got: 39.0
+        err: -0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1260
+      estimate: 1251.0
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 131.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 33.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 20.0
+    state: raw
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 139.0
+    state: raw
+    cooked_grams: 104
+  - id: vinegar_white
+    name: White vinegar
+    grams: 13.0
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 13.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.2
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.5
+    state: dry
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.4
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.1
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 4.3
+    state: as_purchased
+  - id: bbq_sauce
+    name: Barbecue sauce
+    grams: 3.1
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2264.9
+    protein_g: 44.7
+    fat_g: 16.3
+    sat_fat_g: 3.4
+    carbs_g: 46.9
+    sugars_g: 17.6
+    fibre_g: 12.3
+    sodium_mg: 1133.8
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 139.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.7
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.3
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and brown onion and garlic into
+    even pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and brown onion and garlic with the oil and seasoning. Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season regular beef mince with salt, curry powder or garam masala and dried oregano. Pan-sear 3 min a side,
+    then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: white vinegar, white sugar, canola oil, unflavoured whey protein concentrate, barbecue
+    sauce, cornflour and tomato paste.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice regular beef mince and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

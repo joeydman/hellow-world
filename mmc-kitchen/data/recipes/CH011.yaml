@@ -1,0 +1,394 @@
+sku: CH011
+name: Pesto Chicken With Penne Pasta & Green Vegetables
+family: pasta
+category: MEALS
+serving_g: 330.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 28.4
+    energy_cal: 487
+    energy_kj: 2040
+    fat_g: 21.6
+    fibre_g: 5.8
+    protein_g: 41.9
+    sat_fat_g: 9.4
+    sodium_mg: 1000
+    sugars_g: 4.2
+  ingredients_text: Chicken Breast (37%) Vegetables (27%) (Broccoli (20%), Green Peas (4%), Onion, Garlic) Penne
+    Pasta (18%) (Durum Wheat Semolina) Cream (Pasteurised Cream (Milk), Mineral Salts (450, 500), Thickener (400))
+    Basil Pesto (4.5%) (Cashew, Milk, Pine Nut, Pistachio) Vegetable Oil Parmesan Cheese (1%) (Milk) Cornflour Water
+    Vinegar Chicken Stock Powder Salt Pepper Basil
+  url: https://www.mymusclechef.com/products/chicken-green-vegetable-pesto-pasta-ch011
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 136.0
+    state: raw
+    cooked_grams: 102
+    label_pct: 37.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 132.2
+  - id: broccoli
+    name: Broccoli
+    grams: 72.0
+    state: raw
+    label_pct: 20.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 71.5
+  - id: peas
+    name: Green peas, frozen
+    grams: 12.0
+    state: as_purchased
+    label_pct: 4.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Peas
+    start_grams: 14.3
+  - id: onion
+    name: Onion, brown
+    grams: 7.0
+    state: raw
+    label_pct: 1.87
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 6.7
+  - id: garlic
+    name: Garlic
+    grams: 3.6
+    state: raw
+    label_pct: 1.13
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 4.0
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 32.0
+    state: dry
+    cooked_grams: 74
+    label_pct: 18.0
+    pct_stated_on_label: true
+    from_label:
+    - Penne Pasta
+    start_grams: 28.0
+  - id: cream
+    name: Cream, thickened
+    grams: 27.0
+    state: as_purchased
+    label_pct: 8.32
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 29.7
+  - id: cashews
+    name: Cashews
+    grams: 6.0
+    state: as_purchased
+    label_pct: 2.07
+    pct_stated_on_label: false
+    from_label:
+    - Basil Pesto > Cashew
+    start_grams: 7.4
+  - id: milk
+    name: Milk, full cream
+    grams: 4.7
+    state: as_purchased
+    label_pct: 1.24
+    pct_stated_on_label: false
+    from_label:
+    - Basil Pesto > Milk
+    start_grams: 4.4
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+    label_pct: 2.08
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 7.4
+  - id: parmesan
+    name: Parmesan
+    grams: 4.6
+    state: as_purchased
+    label_pct: 1.0
+    pct_stated_on_label: true
+    from_label:
+    - Parmesan Cheese
+    start_grams: 3.6
+  - id: cornflour
+    name: Cornflour
+    grams: 1.7
+    state: dry
+    label_pct: 0.46
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.7
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.2
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.28
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 1.0
+  - id: salt
+    name: Salt
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.9
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.21
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.7
+  - id: basil
+    name: Basil, fresh
+    grams: 0.6
+    state: raw
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Basil
+    start_grams: 0.6
+  nutrition_per_serve:
+    energy_kj: 2053.4
+    protein_g: 41.9
+    fat_g: 21.8
+    sat_fat_g: 8.7
+    carbs_g: 28.6
+    sugars_g: 2.9
+    fibre_g: 5.6
+    sodium_mg: 797.7
+  calibration:
+    pass: true
+    ingoing_scale: 1.08
+    checks:
+      protein_g:
+        target: 41.9
+        got: 41.9
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2040.0
+        got: 2053.4
+        err: 13.4
+        limit: 163.2
+        ok: true
+      fat_g:
+        target: 21.6
+        got: 21.8
+        err: 0.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 28.4
+        got: 28.6
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1000
+      estimate: 797.7
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 136.0
+    state: raw
+    cooked_grams: 102
+  - id: broccoli
+    name: Broccoli
+    grams: 72.0
+    state: raw
+  - id: peas
+    name: Green peas, frozen
+    grams: 12.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 7.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 3.6
+    state: raw
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 32.0
+    state: dry
+    cooked_grams: 74
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 27.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.5
+    state: dry
+  - id: cashews
+    name: Cashews
+    grams: 6.0
+    state: as_purchased
+  - id: milk
+    name: Milk, full cream
+    grams: 4.7
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 4.6
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.2
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+  - id: basil
+    name: Basil, fresh
+    grams: 0.6
+    state: raw
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2036.6
+    protein_g: 48.0
+    fat_g: 13.1
+    sat_fat_g: 2.8
+    carbs_g: 38.0
+    sugars_g: 5.7
+    fibre_g: 10.5
+    sodium_mg: 651.2
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 32.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 27.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 0.3
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 41.9
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop broccoli, frozen green peas, brown onion, garlic and
+    fresh basil.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: salt and ground black pepper; thickened cream, cashews, canola oil, full
+    cream milk, parmesan, cornflour, chicken stock powder and white vinegar. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add broccoli, frozen green peas, brown onion, garlic and fresh basil, the chicken breast fillet and the
+    pasta. Loosen with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

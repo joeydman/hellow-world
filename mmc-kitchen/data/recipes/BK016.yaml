@@ -1,0 +1,297 @@
+sku: BK016
+name: 'Protein Oat Slice: Maple Syrup & Almond Butter'
+family: oat_slice
+category: BREKKIE
+serving_g: 90.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 32.7
+    energy_cal: 375
+    energy_kj: 1571
+    fat_g: 18.1
+    fibre_g: 7.3
+    protein_g: 20.5
+    sat_fat_g: 10.6
+    sodium_mg: 298
+    sugars_g: 12.3
+  ingredients_text: Australian Oats (20.1%) Whey Protein Concentrate (19%) (Whey (Milk), Sunflower Lecithin) Butter
+    (Cream (Milk), Water) Self Raising Flour (Wheat Flour, Acidity Regulators (339, 341, 450, 500), Thiamine) Brown
+    Sugar Glucose Syrup (Glucose, Preservative (223) (Sulphites)) Polydextrose (4.8%) Humectant (Glycerine) Soy
+    Crisp Water Almond Butter (3%) Whole Egg Powder Golden Syrup Chia Seeds Maple Syrup (1.2%) Emulsifier (Soy Lecithin)
+    Vegetable Oil Salt Preservative (202) Vegetable Gum (Xanthan Gum) Antioxidants (304, 307b, Soybean Oil)
+  url: https://www.mymusclechef.com/products/oat-slice-maple-syrup-almond-butter-bk016
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: oats
+    name: Rolled oats
+    grams: 23.0
+    state: dry
+    label_pct: 20.1
+    pct_stated_on_label: true
+    from_label:
+    - Australian Oats
+    start_grams: 19.4
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 18.0
+    state: as_purchased
+    label_pct: 21.47
+    pct_stated_on_label: true
+    from_label:
+    - Whey Protein Concentrate
+    - Soy Crisp
+    start_grams: 20.7
+  - id: butter
+    name: Butter
+    grams: 14.5
+    state: as_purchased
+    label_pct: 11.52
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 11.1
+  - id: flour_sr
+    name: Self-raising flour
+    grams: 6.5
+    state: dry
+    label_pct: 9.79
+    pct_stated_on_label: false
+    from_label:
+    - Self Raising Flour
+    start_grams: 9.5
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 7.5
+    state: as_purchased
+    label_pct: 9.87
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    - Golden Syrup
+    start_grams: 9.5
+  - id: sugar
+    name: White sugar
+    grams: 6.5
+    state: as_purchased
+    label_pct: 7.08
+    pct_stated_on_label: false
+    from_label:
+    - Glucose Syrup
+    start_grams: 6.8
+  - id: almond_butter
+    name: Almond butter
+    grams: 3.8
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Almond Butter
+    start_grams: 2.9
+  - id: eggs
+    name: Eggs, whole
+    grams: 2.0
+    state: raw
+    label_pct: 1.82
+    pct_stated_on_label: false
+    from_label:
+    - Whole Egg Powder
+    start_grams: 1.8
+  - id: chia
+    name: Chia seeds
+    grams: 1.6
+    state: as_purchased
+    label_pct: 1.31
+    pct_stated_on_label: false
+    from_label:
+    - Chia Seeds
+    start_grams: 1.3
+  - id: maple_syrup
+    name: Maple syrup
+    grams: 1.1
+    state: as_purchased
+    label_pct: 1.2
+    pct_stated_on_label: true
+    from_label:
+    - Maple Syrup
+    start_grams: 1.2
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.62
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.6
+  - id: salt
+    name: Salt
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.53
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 1575.5
+    protein_g: 20.3
+    fat_g: 18.0
+    sat_fat_g: 9.2
+    carbs_g: 32.4
+    sugars_g: 15.3
+    fibre_g: 3.6
+    sodium_mg: 354.5
+  calibration:
+    pass: true
+    ingoing_scale: 1.07
+    checks:
+      protein_g:
+        target: 20.5
+        got: 20.3
+        err: -0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1571.0
+        got: 1575.5
+        err: 4.5
+        limit: 125.7
+        ok: true
+      fat_g:
+        target: 18.1
+        got: 18.0
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 32.7
+        got: 32.4
+        err: -0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 298
+      estimate: 354.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: oats
+    name: Rolled oats
+    grams: 23.0
+    state: dry
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 18.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 11.5
+    state: as_purchased
+  - id: flour_sr
+    name: Self-raising flour
+    grams: 6.5
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 7.5
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 6.5
+    state: as_purchased
+  - id: almond_butter
+    name: Almond butter
+    grams: 3.8
+    state: as_purchased
+  - id: eggs
+    name: Eggs, whole
+    grams: 2.0
+    state: raw
+  - id: chia
+    name: Chia seeds
+    grams: 1.6
+    state: as_purchased
+  - id: maple_syrup
+    name: Maple syrup
+    grams: 1.1
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.8
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 1.3
+    state: raw
+    cooked_grams: 1
+  nutrition_per_serve:
+    energy_kj: 1560.8
+    protein_g: 20.4
+    fat_g: 17.5
+    sat_fat_g: 2.7
+    carbs_g: 32.3
+    sugars_g: 15.2
+    fibre_g: 3.6
+    sodium_mg: 204.4
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 14.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chicken_breast
+    grams: 1.3
+    rule: add 1 g chicken_breast to reach 20 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 20.5
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 25
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 170 C (150 C fan). Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: rolled oats, unflavoured whey protein concentrate, butter, brown sugar, self-raising flour, white
+    sugar, almond butter, whole eggs, chia seeds, maple syrup, canola oil and salt. Press into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 22 to 25 min until golden. Cool before cutting by weight.
+  equipment: oven
+  minutes: 25
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

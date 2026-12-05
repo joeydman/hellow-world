@@ -1,0 +1,430 @@
+sku: CH003
+name: Crumbed Chicken With Roasted Potatoes
+family: crumbed
+category: MEALS
+serving_g: 340.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 45.2
+    energy_cal: 526
+    energy_kj: 2200
+    fat_g: 19.3
+    fibre_g: 1.6
+    protein_g: 41.5
+    sat_fat_g: 3.7
+    sodium_mg: 1550
+    sugars_g: 7.8
+  ingredients_text: Crumbed Chicken (52%) (Chicken Breast, Chicken Coating (Breadcrumbs (Wheat Flour (Thiamine,
+    Folic Acid), Water, Salt, Instant Yeast, Gluten), Spices, Salt, Dehydrated Vegetables, Modified Starch (1422),
+    Mixed Herbs, Rice Flour, Yeast Extract, Inactive Yeast, Natural Flavour, Food Acid (Citric Acid)), Marinade
+    (Mineral Salts (Xanthan Gum, 452, 450), Vinegar, Vegetable Gum (407), Food Acid (262))) Vegetables (31%) (Potato
+    (31%)) Chipotle Sauce (16%) (Water, Canola Oil, Yoghurt (Milk, Milk Solids, Culture), Liquid Sugar, White Vinegar,
+    Chipotle Peppers (Chipotle Peppers, Water, Tomato Paste, Vinegar, Salt, Sugar, Vegetable Oil (Soybean), Corn
+    Starch, Herbs & Spices, Garlic, Onion), Tomato Paste, Pasteurised Whole Egg, Milk Powder, Worcestershire Sauce,
+    Dijon Mustard, Capsicum, Onion Powder, Garlic Puree, Modified Starches (1442, 1450), Salt, Spices, Acidity Regulators
+    (Citric Acid, Lactic Acid), Vegetable Gums (Xanthan Gum, Guar Gum), Natural Flavours, Burnt Sugar, Flavours)
+    Vegetable Oil Seasonings (Soy, Wheat) (Flavour Enhancers (621, 635)) Vinegar Salt Paprika Parsley
+  url: https://www.mymusclechef.com/products/parmesan-crumbed-chicken-roast-potatoes-ch003
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 137.0
+    state: raw
+    cooked_grams: 103
+    label_pct: 26.53
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Breast
+    start_grams: 122.2
+  - id: breadcrumbs
+    name: Breadcrumbs (panko)
+    grams: 24.0
+    state: dry
+    label_pct: 6.39
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Coating > Breadcrumbs
+    start_grams: 29.4
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 12.5
+    state: as_purchased
+    label_pct: 3.84
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Coating > Spices
+    - Chipotle Sauce > Spices
+    start_grams: 17.7
+  - id: salt
+    name: Salt
+    grams: 8.0
+    state: as_purchased
+    label_pct: 2.48
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Coating > Salt
+    - Chipotle Sauce > Chipotle Peppers > Salt
+    - Chipotle Sauce > Salt
+    - Salt
+    start_grams: 11.4
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Coating > Mixed Herbs
+    start_grams: 2.3
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.18
+    pct_stated_on_label: false
+    from_label:
+    - Crumbed Chicken > Chicken Coating > Yeast Extract
+    start_grams: 0.8
+  - id: potato
+    name: Potato, washed
+    grams: 186.0
+    state: raw
+    label_pct: 31.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 142.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 14.0
+    state: as_purchased
+    label_pct: 4.09
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Canola Oil
+    - Chipotle Sauce > Chipotle Peppers > Vegetable Oil
+    - Vegetable Oil
+    start_grams: 18.8
+  - id: greek_yoghurt
+    name: Greek yoghurt, full fat
+    grams: 7.5
+    state: as_purchased
+    label_pct: 2.3
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Yoghurt
+    start_grams: 10.6
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.4
+    state: as_purchased
+    label_pct: 1.05
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > White Vinegar
+    - Chipotle Sauce > Chipotle Peppers > Vinegar
+    - Vinegar
+    start_grams: 4.8
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.37
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Chipotle Peppers > Tomato Paste
+    - Chipotle Sauce > Tomato Paste
+    start_grams: 1.7
+  - id: sugar
+    name: White sugar
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Chipotle Peppers > Sugar
+    start_grams: 0.1
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+    label_pct: 0.01
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Chipotle Peppers > Corn Starch
+    start_grams: 0.0
+  - id: garlic
+    name: Garlic
+    grams: 0.0
+    state: raw
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Chipotle Peppers > Garlic
+    start_grams: 0.0
+  - id: onion
+    name: Onion, brown
+    grams: 0.1
+    state: raw
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Chipotle Peppers > Onion
+    - Chipotle Sauce > Onion Powder
+    start_grams: 0.1
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.06
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Worcestershire Sauce
+    start_grams: 0.3
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.04
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Dijon Mustard
+    start_grams: 0.2
+  - id: capsicum
+    name: Capsicum, red
+    grams: 0.1
+    state: raw
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Chipotle Sauce > Capsicum
+    start_grams: 0.1
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Seasonings
+    start_grams: 0.9
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.13
+    pct_stated_on_label: false
+    from_label:
+    - Paprika
+    start_grams: 0.6
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.4
+    state: raw
+    label_pct: 0.11
+    pct_stated_on_label: false
+    from_label:
+    - Parsley
+    start_grams: 0.5
+  nutrition_per_serve:
+    energy_kj: 2254.3
+    protein_g: 41.4
+    fat_g: 18.7
+    sat_fat_g: 1.9
+    carbs_g: 44.2
+    sugars_g: 3.2
+    fibre_g: 12.8
+    sodium_mg: 3460.1
+  calibration:
+    pass: true
+    ingoing_scale: 1.35
+    checks:
+      protein_g:
+        target: 41.5
+        got: 41.4
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2200.0
+        got: 2254.3
+        err: 54.3
+        limit: 176.0
+        ok: true
+      fat_g:
+        target: 19.3
+        got: 18.7
+        err: -0.6
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 45.2
+        got: 44.2
+        err: -1.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1550
+      estimate: 3460.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 137.0
+    state: raw
+    cooked_grams: 103
+  - id: breadcrumbs
+    name: Breadcrumbs (panko)
+    grams: 24.0
+    state: dry
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 12.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 6.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.6
+    state: as_purchased
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.4
+    state: as_purchased
+  - id: potato
+    name: Potato, washed
+    grams: 186.0
+    state: raw
+  - id: canola_oil
+    name: Canola oil
+    grams: 14.0
+    state: as_purchased
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 7.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.4
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 1.2
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 0.1
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.1
+    state: dry
+  - id: onion
+    name: Onion, brown
+    grams: 0.1
+    state: raw
+  - id: worcestershire
+    name: Worcestershire sauce
+    grams: 0.2
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.1
+    state: as_purchased
+  - id: capsicum
+    name: Capsicum, red
+    grams: 0.1
+    state: raw
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 0.7
+    state: as_purchased
+  - id: paprika
+    name: Smoked paprika
+    grams: 0.4
+    state: as_purchased
+  - id: parsley
+    name: Parsley, fresh
+    grams: 0.4
+    state: raw
+  nutrition_per_serve:
+    energy_kj: 2246.6
+    protein_g: 41.7
+    fat_g: 18.4
+    sat_fat_g: 1.8
+    carbs_g: 44.0
+    sugars_g: 2.9
+    fibre_g: 12.8
+    sodium_mg: 2658.2
+  swaps:
+  - from: greek_yoghurt
+    to:
+    - hp_yoghurt
+    grams: 7.5
+    rule: full-fat Greek yoghurt to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 2.0
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.1
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 41.5
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+ldl_overrides: {}
+equipment:
+- air fryer
+- oven
+- digital scale
+prep_min: 20
+cook_min: 25
+fridge_days: 3
+freezer_months: 2
+freeze_note: Re-crisp in the air fryer at 180 C for 5 to 8 min.
+method:
+- text: Weigh everything. Slice chicken breast fillet into even pieces. Set up flour, egg and crumb bowls.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Crumb the chicken breast fillet. Spray lightly with oil.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Air fry at 200 C for 12 to 14 min, turning halfway, to 74 C inside.
+  equipment: air fryer
+  minutes: 14
+  passive: true
+  n: 3
+- text: Roast or cook the washed potato and fresh parsley, brown onion, red capsicum and garlic (oven 220 C, 30
+    min, or per the recipe).
+  equipment: oven
+  minutes: 30
+  passive: true
+  n: 4
+- text: 'Make the sauce: breadcrumbs, canola oil, full fat greek yoghurt, white vinegar, tomato paste, vegetable
+    stock powder, worcestershire sauce, white sugar, cornflour and dijon mustard. Portion with the sauce in a small
+    pot to keep the crumb crisp.'
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

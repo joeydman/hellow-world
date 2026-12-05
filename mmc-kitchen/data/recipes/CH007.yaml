@@ -1,0 +1,429 @@
+sku: CH007
+name: Satay Chicken With Basmati Rice & Green Peas
+family: stir_fry
+category: MEALS
+serving_g: 330.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 47.1
+    energy_cal: 517
+    energy_kj: 2160
+    fat_g: 16.8
+    fibre_g: 4.2
+    protein_g: 41.6
+    sat_fat_g: 5.1
+    sodium_mg: 1080
+    sugars_g: 8.2
+  ingredients_text: Chicken Breast (38%) Basmati Rice (35%) Vegetables (Green Peas (8%), Onion, Garlic, Ginger)
+    Peanut Butter (4.5%) Satay Sauce (4%) (Soy, Peanut, Crustacean, Shrimp) Coconut Cream (2%) Water Sweet Soy Sauce
+    (Wheat, Sulphites) Coconut Milk Powder (Milk) Chicken Stock Powder Vinegar Cornflour Palm Sugar Vegetable Oil
+    Fish Sauce (Anchovy) Salt Curry Powder (Barley, Oats, Wheat) Pepper
+  url: https://www.mymusclechef.com/products/satay-chicken-curry-basmati-rice-ch007
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 136.0
+    state: raw
+    cooked_grams: 102
+    label_pct: 38.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 139.4
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 54.0
+    state: dry
+    cooked_grams: 140
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 49.4
+  - id: peas
+    name: Green peas, frozen
+    grams: 21.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Green Peas
+    start_grams: 29.3
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+    label_pct: 2.26
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 8.3
+  - id: garlic
+    name: Garlic
+    grams: 3.5
+    state: raw
+    label_pct: 1.36
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 5.0
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.9
+    state: raw
+    label_pct: 0.81
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 3.0
+  - id: peanut_butter
+    name: Peanut butter, no added sugar or salt
+    grams: 17.0
+    state: as_purchased
+    label_pct: 4.5
+    pct_stated_on_label: true
+    from_label:
+    - Peanut Butter
+    start_grams: 16.5
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 4.0
+    state: as_purchased
+    label_pct: 1.1
+    pct_stated_on_label: false
+    from_label:
+    - Satay Sauce > Peanut
+    start_grams: 4.0
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 10.5
+    state: as_purchased
+    label_pct: 2.51
+    pct_stated_on_label: true
+    from_label:
+    - Coconut Cream
+    - Coconut Milk Powder
+    start_grams: 9.2
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 2.9
+    state: as_purchased
+    label_pct: 0.6
+    pct_stated_on_label: false
+    from_label:
+    - Sweet Soy Sauce
+    start_grams: 2.2
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.44
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 1.6
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.37
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 1.4
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+    label_pct: 0.32
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.2
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Palm Sugar
+    start_grams: 1.0
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.8
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 0.9
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Fish Sauce
+    start_grams: 0.7
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.16
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.6
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.5
+    state: as_purchased
+    label_pct: 0.14
+    pct_stated_on_label: false
+    from_label:
+    - Curry Powder
+    start_grams: 0.5
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.4
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.4
+  nutrition_per_serve:
+    energy_kj: 2169.6
+    protein_g: 41.7
+    fat_g: 16.7
+    sat_fat_g: 4.6
+    carbs_g: 47.3
+    sugars_g: 3.5
+    fibre_g: 4.3
+    sodium_mg: 1000.7
+  calibration:
+    pass: true
+    ingoing_scale: 1.11
+    checks:
+      protein_g:
+        target: 41.6
+        got: 41.7
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2160.0
+        got: 2169.6
+        err: 9.6
+        limit: 172.8
+        ok: true
+      fat_g:
+        target: 16.8
+        got: 16.7
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 47.1
+        got: 47.3
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1080
+      estimate: 1000.7
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 136.0
+    state: raw
+    cooked_grams: 102
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 38.0
+    state: dry
+    cooked_grams: 99
+  - id: red_lentils
+    name: Red lentils
+    grams: 16.0
+    state: dry
+    cooked_grams: 38
+  - id: peas
+    name: Green peas, frozen
+    grams: 21.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 3.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 2.9
+    state: raw
+  - id: peanut_butter
+    name: Peanut butter, no added sugar or salt
+    grams: 17.0
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 4.0
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 10.5
+    state: as_purchased
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 2.9
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.6
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.2
+    state: dry
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 0.9
+    state: as_purchased
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 0.7
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.6
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 0.5
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.4
+    state: as_purchased
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2397.3
+    protein_g: 50.9
+    fat_g: 19.0
+    sat_fat_g: 3.8
+    carbs_g: 43.3
+    sugars_g: 4.5
+    fibre_g: 10.0
+    sodium_mg: 772.1
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 54.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 10.5
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 2.9
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: stock_chicken
+    grams: 0.5
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: fish_sauce
+    grams: 0.2
+    rule: fish sauce cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 41.6
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Use light coconut milk where the recipe says coconut cream.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut frozen green peas, brown onion, garlic and fresh
+    ginger. Mix the sauce: no added sugar or salt peanut butter, coconut cream, roasted unsalted peanuts, soy sauce,
+    chicken stock powder, white vinegar, cornflour, brown sugar, canola oil and fish sauce.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry chicken breast fillet over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry frozen green peas, brown onion, garlic and fresh ginger 2 to 3 min, add the sauce and chicken breast
+    fillet, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

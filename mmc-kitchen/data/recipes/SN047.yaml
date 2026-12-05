@@ -1,0 +1,208 @@
+sku: SN047
+name: Peanut Butter Choc Recovery Bar
+family: bar
+category: SNACKS
+serving_g: 55.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 7
+    energy_cal: 216
+    energy_kj: 901
+    fat_g: 8
+    fibre_g: 6.8
+    protein_g: 16.6
+    sat_fat_g: 3.6
+    sodium_mg: 83
+    sugars_g: 3.8
+  ingredients_text: Protein Blend (28%) (Soy Protein Isolate, Milk Protein Concentrate, Hydrolysed Collagen, Whey
+    Protein Isolate (Milk), Calcium Caseinate (Milk), Soy Protein Crisps) No Added Sugar Protein Milk Chocolate
+    (24%) (Sweetener (Maltitol), Cocoa Solids, Milk Solids, Soy Protein Isolate, Emulsifiers (Soy Lecithin, 476),
+    Natural Vanilla Flavour) Isomalto-Oligosaccharide Humectant (Glycerol) Brown Rice Syrup Peanut (4%) Peanut Butter
+    (3%) Cocoa Powder (2%) Sunflower Oil Natural Flavour (Sesame) Emulsifier (Soy Lecithin) Natural Colour (150a)
+    Antioxidant (Vitamin E) Sweetener (Steviol Glycosides)
+  url: https://www.mymusclechef.com/products/peanut-butter-choc-recovery-bar-sn047
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 17.0
+    state: as_purchased
+    label_pct: 28.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 17.4
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 14.5
+    state: as_purchased
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - No Added Sugar Protein Milk Chocolate
+    start_grams: 15.0
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.2
+    state: as_purchased
+    label_pct: 9.65
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 6.0
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 3.2
+    state: as_purchased
+    label_pct: 4.0
+    pct_stated_on_label: true
+    from_label:
+    - Peanut
+    start_grams: 2.5
+  - id: peanut_butter
+    name: Peanut butter, no added sugar or salt
+    grams: 2.4
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Peanut Butter
+    start_grams: 1.9
+  - id: cocoa
+    name: Cocoa powder
+    grams: 1.6
+    state: as_purchased
+    label_pct: 2.0
+    pct_stated_on_label: true
+    from_label:
+    - Cocoa Powder
+    start_grams: 1.2
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 0.9
+    state: as_purchased
+    label_pct: 1.11
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 850.8
+    protein_g: 17.3
+    fat_g: 8.9
+    sat_fat_g: 3.7
+    carbs_g: 13.3
+    sugars_g: 12.5
+    fibre_g: 1.4
+    sodium_mg: 46.4
+  calibration:
+    pass: false
+    ingoing_scale: 1.13
+    checks:
+      protein_g:
+        target: 16.6
+        got: 17.3
+        err: 0.7
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 901.0
+        got: 850.8
+        err: -50.2
+        limit: 72.1
+        ok: true
+      fat_g:
+        target: 8.0
+        got: 8.9
+        err: 0.9
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 7.0
+        got: 13.3
+        err: 6.3
+        limit: 5.0
+        ok: false
+    sodium_mg:
+      label: 83
+      estimate: 46.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 17.0
+    state: as_purchased
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 14.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 4.2
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 3.2
+    state: as_purchased
+  - id: peanut_butter
+    name: Peanut butter, no added sugar or salt
+    grams: 2.4
+    state: as_purchased
+  - id: cocoa
+    name: Cocoa powder
+    grams: 1.6
+    state: as_purchased
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 0.9
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 850.8
+    protein_g: 17.3
+    fat_g: 8.9
+    sat_fat_g: 3.7
+    carbs_g: 13.3
+    sugars_g: 12.5
+    fibre_g: 1.4
+    sodium_mg: 46.4
+  swaps: []
+  targets:
+    protein_g_min: 16.6
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, milk chocolate chips, brown sugar, roasted unsalted peanuts,
+    no added sugar or salt peanut butter, cocoa powder and sunflower oil. Press firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: ''

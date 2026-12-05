@@ -108,7 +108,8 @@ worcestershire,Worcestershire sauce,pantry,Sauces and condiments,F008094,exact,a
 bbq_sauce,Barbecue sauce,pantry,Sauces and condiments,F007987,exact,as_purchased,,,bbq sauce,smokey bbq marinade|bbq spice glaze|bbq powder,,
 tomato_sauce,Tomato sauce,pantry,Sauces and condiments,F008085,exact,as_purchased,,,tomato sauce reduced salt,burger sauce,,
 dijon,Dijon mustard,pantry,Sauces and condiments,F005973,proxy,as_purchased,,,dijon mustard,dijon mustard|seeded mustard,,Proxy: AFCD cream-style mustard
-mayo_light,"Mayonnaise, light",pantry,Sauces and condiments,F005437,exact,as_purchased,,,light mayonnaise,mayonnaise|chimichurri mayo|garlic sauce,,
+mayo,"Mayonnaise, whole egg",pantry,Sauces and condiments,F005441,exact,as_purchased,,,whole egg mayonnaise,mayonnaise|chimichurri mayo|garlic sauce,swap_from,LDL-smart: light mayonnaise or high-protein yoghurt
+mayo_light,"Mayonnaise, light",pantry,Sauces and condiments,F005437,exact,as_purchased,,,light mayonnaise,,swap_to,
 pesto,Basil pesto,perishable,Sauces and condiments,F008029,exact,as_purchased,,,basil pesto,basil pesto,,
 curry_paste,"Curry paste (green, red, yellow, massaman)",pantry,Sauces and condiments,F005702,proxy,as_purchased,,,green curry paste,green curry paste|yellow curry paste|massaman curry paste|tandoori paste,,AFCD has no curry pastes; proxy is soybean paste. Override with store NIP per paste.
 gochujang,Gochujang,pantry,Sauces and condiments,F005702,proxy,as_purchased,,,gochujang,gochujang paste,,Proxy: soybean paste

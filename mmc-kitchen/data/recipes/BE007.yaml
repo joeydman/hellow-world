@@ -1,0 +1,327 @@
+sku: BE007
+name: Beef Massaman Curry With Basmati Rice
+family: curry
+category: MEALS
+serving_g: 400.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 57.3
+    energy_cal: 614
+    energy_kj: 2570
+    fat_g: 24.2
+    fibre_g: 2.4
+    protein_g: 40.1
+    sat_fat_g: 15.9
+    sodium_mg: 1420
+    sugars_g: 9.1
+  ingredients_text: Beef (35%) Basmati Rice (33%) Vegetables (16%) (Potato (10%), Onion, Ginger) Coconut Cream (Coconut
+    Cream, Stabilisers (Xanthan Gum, Guar Gum)) Massaman Curry Paste (4%) (Crustacean, Shrimp) Peanut Brown Sugar
+    Tamarind Paste Water Vinegar Herbs
+  url: https://www.mymusclechef.com/products/massaman-curry-slow-cooked-beef-be007
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 111.0
+    state: raw
+    cooked_grams: 83
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef
+    start_grams: 129.1
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 59.0
+    state: dry
+    cooked_grams: 153
+    label_pct: 33.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 46.8
+  - id: potato
+    name: Potato, washed
+    grams: 26.0
+    state: raw
+    label_pct: 10.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 36.9
+  - id: onion
+    name: Onion, brown
+    grams: 9.5
+    state: raw
+    label_pct: 3.75
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 13.8
+  - id: ginger
+    name: Ginger, fresh
+    grams: 11.0
+    state: raw
+    label_pct: 2.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 8.3
+  - id: coconut_cream
+    name: Coconut cream
+    grams: 28.0
+    state: as_purchased
+    label_pct: 5.89
+    pct_stated_on_label: false
+    from_label:
+    - Coconut Cream
+    start_grams: 21.7
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 19.0
+    state: as_purchased
+    label_pct: 4.0
+    pct_stated_on_label: true
+    from_label:
+    - Massaman Curry Paste
+    start_grams: 14.8
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 7.0
+    state: as_purchased
+    label_pct: 1.47
+    pct_stated_on_label: false
+    from_label:
+    - Peanut
+    start_grams: 5.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.2
+    state: as_purchased
+    label_pct: 1.25
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 4.6
+  - id: tamarind
+    name: Tamarind paste
+    grams: 5.0
+    state: as_purchased
+    label_pct: 1.06
+    pct_stated_on_label: false
+    from_label:
+    - Tamarind Paste
+    start_grams: 3.9
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.7
+    state: as_purchased
+    label_pct: 0.77
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.8
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.1
+    state: as_purchased
+    label_pct: 0.65
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 2.4
+  nutrition_per_serve:
+    energy_kj: 2307.3
+    protein_g: 41.0
+    fat_g: 14.9
+    sat_fat_g: 7.3
+    carbs_g: 60.2
+    sugars_g: 8.7
+    fibre_g: 4.4
+    sodium_mg: 775.4
+  calibration:
+    pass: false
+    ingoing_scale: 0.92
+    checks:
+      protein_g:
+        target: 40.1
+        got: 41.0
+        err: 0.9
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2570.0
+        got: 2307.3
+        err: -262.7
+        limit: 205.6
+        ok: false
+      fat_g:
+        target: 24.2
+        got: 14.9
+        err: -9.3
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 57.3
+        got: 60.2
+        err: 2.9
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1420
+      estimate: 775.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 111.0
+    state: raw
+    cooked_grams: 83
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 41.0
+    state: dry
+    cooked_grams: 107
+  - id: red_lentils
+    name: Red lentils
+    grams: 17.5
+    state: dry
+    cooked_grams: 42
+  - id: potato
+    name: Potato, washed
+    grams: 26.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 9.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 11.0
+    state: raw
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 28.0
+    state: as_purchased
+  - id: curry_paste
+    name: Curry paste (green, red, yellow, massaman)
+    grams: 19.0
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 7.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.2
+    state: as_purchased
+  - id: tamarind
+    name: Tamarind paste
+    grams: 5.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.7
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.1
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2448.2
+    protein_g: 47.9
+    fat_g: 12.1
+    sat_fat_g: 4.0
+    carbs_g: 64.1
+    sugars_g: 9.4
+    fibre_g: 10.6
+    sodium_mg: 950.3
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 59.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: coconut_cream
+    to:
+    - coconut_milk_light
+    grams: 28.0
+    rule: coconut cream to light coconut milk
+    claim: sfa_ldl
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.1
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Use light coconut milk where the recipe says coconut cream.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice lean diced beef into 3 cm pieces. Chop fresh ginger and brown onion.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the basmati rice and washed potato and cook it (pressure cooker, rice setting, or 12 to 15 min on
+    the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown lean diced beef in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry paste and dried oregano.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add fresh ginger and brown onion and the liquids (coconut cream, roasted unsalted peanuts, tamarind paste,
+    white vinegar and brown sugar). Pressure cook 25 min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the basmati rice and washed potato. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

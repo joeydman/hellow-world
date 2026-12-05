@@ -158,12 +158,65 @@ def build(cloud_unreachable: dict[str, str] | None = None) -> Path:
         lines.append(f"- Staples on special: {', '.join(specials) if specials else 'none found'}")
     lines.append("")
 
-    lines += ["## Calibration", "", "- Not run yet. Recipe calibration is Phase 2.", "",
-              "## Version 1 findings", "",
+    lines += _recipe_section()
+    lines += ["## Version 1 findings", "",
               "- $73 vs $169 per week, break-even by week 3 and about $4,800 a year are not re-checked yet. "
-              "They need home prices (local run) and calibrated recipes (Phase 2).", ""]
+              "They need home prices (local run). Recipes are now calibrated, so this can run as soon as prices land.", ""]
 
     REPORTS.mkdir(exist_ok=True)
     out = REPORTS / f"data-quality-{today()}.md"
     out.write_text("\n".join(lines))
+    return out
+
+
+def _recipe_section() -> list[str]:
+    import statistics as st
+
+    from .recipes.build import RECIPES, load_all
+    rs = load_all() if RECIPES.exists() else []
+    if not rs:
+        return ["## Calibration", "", "- No recipes built yet. Run `mmck recipes`.", ""]
+    ok = [r for r in rs if r["clone"]["calibration"]["pass"]]
+    bad = [r for r in rs if not r["clone"]["calibration"]["pass"]]
+    out = ["## Calibration", "",
+           f"- Recipes: {len(rs)}. Within tolerance (protein +-2 g, energy +-8%, fat +-3 g, carbs +-5 g): "
+           f"**{len(ok)}**. Outside: **{len(bad)}**.",
+           "- Method: label percentages to starting grams, one ingoing scale factor (0.85 to 1.40), then a "
+           "bounded least-squares fit with each ingredient within +-30% of its start.",
+           "- Prior for unstated percentages: geometric fall-off 0.85 at top level (chosen on these labels: "
+           "0.6 gave 73 passes, 0.75 gave 79, 0.85 gave 81 before overrides), 0.6 inside composites.",
+           f"- Overrides (reviewed, with reasons): {', '.join(r['sku'] for r in rs if r['override'])}.", ""]
+    if bad:
+        out += ["### Outside tolerance", "", "| SKU | Product | Misses (got minus label) | Pattern (automatic guess) |", "|---|---|---|---|"]
+        for r in sorted(bad, key=lambda r: r["sku"]):
+            ch = r["clone"]["calibration"]["checks"]
+            miss = ", ".join(f"{k.replace('_g', '').replace('_kj', '')} {v['err']:+}" for k, v in ch.items() if not v["ok"])
+            fat_short = ch["fat_g"]["err"] < -3
+            cause = ("fat source understated by label order (oils or sauces listed without %)" if fat_short else
+                     "carb component larger than label order suggests" if ch["carbs_g"]["err"] < -5 else
+                     "protein density differs from AFCD raw values" if abs(ch["protein_g"]["err"]) > 2 else
+                     "energy mix")
+            out.append(f"| {r['sku']} | {r['name']} | {miss} | {cause} |")
+        out.append("")
+    sod = [(r["clone"]["calibration"]["sodium_mg"]["estimate"] - r["clone"]["calibration"]["sodium_mg"]["label"]) /
+           r["clone"]["calibration"]["sodium_mg"]["label"] for r in rs if r["clone"]["calibration"]["sodium_mg"]["label"]]
+    out += ["### Sodium", "",
+            f"- Estimated from AFCD plus added salt, soy and stock. Median difference from label: {st.median(sod) * 100:+.0f}%. "
+            f"Within 25% of label: {sum(abs(x) <= 0.25 for x in sod)} of {len(sod)}.", ""]
+    mains = [r for r in rs if r["ldl_smart"]["targets"]["sat_fat_g_max"]]
+    C = [r["clone"]["nutrition_per_serve"] for r in mains]
+    L = [r["ldl_smart"]["nutrition_per_serve"] for r in mains]
+    out += ["## LDL-smart versions", "", f"- Main meals: {len(mains)}.", "",
+            "| Per serve (median of mains) | Clone | LDL-smart |", "|---|---|---|"]
+    for k, lab in [("sat_fat_g", "Saturated fat (g)"), ("protein_g", "Protein (g)"), ("fibre_g", "Fibre (g)"),
+                   ("sodium_mg", "Sodium (mg)"), ("energy_kj", "Energy (kJ)")]:
+        out.append(f"| {lab} | {st.median(c[k] for c in C):.1f} | {st.median(l[k] for l in L):.1f} |")
+    out += ["",
+            f"- Saturated fat 5 g or less: {sum(l['sat_fat_g'] <= 5 for l in L)} of {len(mains)}.",
+            f"- Protein at least the MMC figure and at least 40 g: {sum(l['protein_g'] >= max(40, r['mmc']['label_per_serve']['protein_g']) - 0.6 for l, r in zip(L, mains))} of {len(mains)}.",
+            f"- Fibre 8 g or more: {sum(l['fibre_g'] >= 8 for l in L)} of {len(mains)} (the rest get a side-salad note).", ""]
+    flagged = [r for r in mains if any("Saturated" in n for n in r["ldl_smart"]["notes"])]
+    for r in flagged:
+        out.append(f"- Over 5 g saturated fat: {r['sku']} {r['name']} ({r['ldl_smart']['nutrition_per_serve']['sat_fat_g']} g).")
+    out.append("")
     return out

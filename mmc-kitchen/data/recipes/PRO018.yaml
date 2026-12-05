@@ -1,0 +1,336 @@
+sku: PRO018
+name: Charcoal Chicken With Garlic Sauce & Pickled Carrot
+family: tray_roast
+category: MEALS
+serving_g: 350.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 36.1
+    energy_cal: 542
+    energy_kj: 2270
+    fat_g: 19.2
+    fibre_g: 4.7
+    protein_g: 50.4
+    sat_fat_g: 2.4
+    sodium_mg: 1700
+    sugars_g: 10.5
+  ingredients_text: Chicken Breast (42%) Vegetables (40%) (Potato (30%), Carrot (11%)) Garlic Sauce (7%) (Canola
+    Oil, Garlic (Garlic, Salt), Water, Pasteurised Whole Egg, Lemon Juice, Salt, Acidity Regulator (Acetic Acid),
+    Modified Starches (1442, 1450), Vinegar Powder, Vegetable Gums (Xanthan Gum, Guar Gum), Garlic Oil, Natural
+    Antioxidant) White Vinegar Brown Sugar Spices (1.5%) Vegetable Oil Vinegar Chicken Stock Powder Salt Smoke Flavour
+    (0.3%) Caramel Sauce (Soy, Wheat) Mixed Herbs (0.3%) Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/charcoal-chicken-with-garlic-sauce-pickled-carrot-pro018
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 202.0
+    state: raw
+    cooked_grams: 152
+    label_pct: 42.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 205.8
+  - id: potato
+    name: Potato, washed
+    grams: 76.0
+    state: raw
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 58.8
+  - id: carrot
+    name: Carrot
+    grams: 28.0
+    state: raw
+    label_pct: 4.4
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 21.6
+  - id: canola_oil
+    name: Canola oil
+    grams: 15.5
+    state: as_purchased
+    label_pct: 3.53
+    pct_stated_on_label: false
+    from_label:
+    - Garlic Sauce > Canola Oil
+    - Vegetable Oil
+    start_grams: 17.3
+  - id: garlic
+    name: Garlic
+    grams: 10.5
+    state: raw
+    label_pct: 1.68
+    pct_stated_on_label: false
+    from_label:
+    - Garlic Sauce > Garlic
+    start_grams: 8.2
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.36
+    pct_stated_on_label: false
+    from_label:
+    - Garlic Sauce > Lemon Juice
+    start_grams: 1.8
+  - id: salt
+    name: Salt
+    grams: 2.5
+    state: as_purchased
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Garlic Sauce > Salt
+    - Salt
+    start_grams: 3.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 26.0
+    state: as_purchased
+    label_pct: 4.02
+    pct_stated_on_label: false
+    from_label:
+    - White Vinegar
+    - Vinegar
+    start_grams: 19.7
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 19.5
+    state: as_purchased
+    label_pct: 3.03
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    - Caramel Sauce
+    start_grams: 14.9
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 9.5
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Spices
+    start_grams: 7.3
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.4
+    state: as_purchased
+    label_pct: 0.53
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 2.6
+  - id: paprika
+    name: Smoked paprika
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Smoke Flavour
+    start_grams: 1.5
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.3
+    pct_stated_on_label: true
+    from_label:
+    - Mixed Herbs
+    start_grams: 1.5
+  - id: cornflour
+    name: Cornflour
+    grams: 0.9
+    state: dry
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 2259.9
+    protein_g: 50.4
+    fat_g: 19.5
+    sat_fat_g: 2.1
+    carbs_g: 35.0
+    sugars_g: 21.8
+    fibre_g: 10.9
+    sodium_mg: 1707.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 50.4
+        got: 50.4
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2270.0
+        got: 2259.9
+        err: -10.1
+        limit: 181.6
+        ok: true
+      fat_g:
+        target: 19.2
+        got: 19.5
+        err: 0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 36.1
+        got: 35.0
+        err: -1.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1700
+      estimate: 1707.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 202.0
+    state: raw
+    cooked_grams: 152
+  - id: potato
+    name: Potato, washed
+    grams: 76.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 28.0
+    state: raw
+  - id: canola_oil
+    name: Canola oil
+    grams: 15.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 10.5
+    state: raw
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 2.3
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.9
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 26.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 19.5
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 9.5
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.6
+    state: as_purchased
+  - id: paprika
+    name: Smoked paprika
+    grams: 1.9
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.9
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.9
+    state: dry
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2537.1
+    protein_g: 54.1
+    fat_g: 20.7
+    sat_fat_g: 2.2
+    carbs_g: 42.8
+    sugars_g: 22.1
+    fibre_g: 14.3
+    sodium_mg: 1481.0
+  swaps:
+  - from: salt
+    grams: 0.6
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_chicken
+    grams: 0.8
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 50.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- oven
+- air fryer (small batches)
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot and garlic into even
+    pieces.
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Toss washed potato and carrot and garlic with the oil and seasoning. Roast 30 to 35 min, turning once.
+  equipment: oven
+  minutes: 35
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with curry powder or garam masala, salt, smoked paprika and dried oregano.
+    Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest
+    5 min.
+  equipment: stovetop
+  minutes: 15
+  passive: false
+  n: 3
+- text: 'Blend or mix any sauce: white vinegar, brown sugar, canola oil, chicken stock powder, lemon juice and cornflour.'
+  equipment: Nutribullet
+  minutes: 3
+  passive: false
+  n: 4
+- text: Slice chicken breast fillet and portion with the roast vegetables. Sauce in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

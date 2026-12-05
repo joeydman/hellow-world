@@ -1,0 +1,383 @@
+sku: CH088
+name: Japanese Sesame Chicken With Edamame Rice
+family: stir_fry
+category: MEALS
+serving_g: 360.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 51.8
+    energy_cal: 569
+    energy_kj: 2380
+    fat_g: 18
+    fibre_g: 1.9
+    protein_g: 45
+    sat_fat_g: 3.3
+    sodium_mg: 1180
+    sugars_g: 12.1
+  ingredients_text: Chicken Breast (36%) Water Vegetables (15%) (Edamame Beans (6%) (Soy), Cabbage, Onion, Carrot)
+    Basmati Rice (14%) Miso Sesame Dressing (13%) (Canola Oil, Water, Liquid Sugar, Soy Sauce (Water, Soybean, Wheat,
+    Salt), White Vinegar, Sesame Seeds, Sesame Oil, Sugar, Soybean Paste, Modified Starches (1442, 1450), Dijon
+    Mustard, Acidity Regulator (Citric Acid), Vinegar Powder, Yeast Extract, Vegetable Gum (Xanthan Gum), Salt,
+    Natural Flavours) Rice Vinegar Brown Sugar Vinegar Salt Pepper
+  url: https://www.mymusclechef.com/products/japanese-sesame-chicken-ch088
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 170.0
+    state: raw
+    cooked_grams: 128
+    label_pct: 36.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 139.0
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 16.0
+    state: as_purchased
+    label_pct: 6.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Edamame Beans
+    start_grams: 23.2
+  - id: cabbage
+    name: Cabbage, white
+    grams: 17.0
+    state: raw
+    label_pct: 4.59
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Cabbage
+    start_grams: 17.7
+  - id: onion
+    name: Onion, brown
+    grams: 12.5
+    state: raw
+    label_pct: 2.76
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 10.6
+  - id: carrot
+    name: Carrot
+    grams: 4.5
+    state: raw
+    label_pct: 1.65
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 6.4
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 46.0
+    state: dry
+    cooked_grams: 120
+    label_pct: 14.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 54.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 14.0
+    state: as_purchased
+    label_pct: 5.2
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Canola Oil
+    start_grams: 20.1
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 3.0
+    state: as_purchased
+    label_pct: 1.12
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Soy Sauce
+    start_grams: 4.3
+  - id: vinegar_white
+    name: White vinegar
+    grams: 33.0
+    state: as_purchased
+    label_pct: 6.52
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > White Vinegar
+    - Rice Vinegar
+    - Vinegar
+    start_grams: 25.2
+  - id: sesame_seeds
+    name: Sesame seeds
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.4
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Sesame Seeds
+    start_grams: 1.6
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Sesame Oil
+    start_grams: 0.9
+  - id: sugar
+    name: White sugar
+    grams: 0.6
+    state: as_purchased
+    label_pct: 0.15
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Sugar
+    start_grams: 0.6
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.03
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Dijon Mustard
+    start_grams: 0.1
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.0
+    state: as_purchased
+    label_pct: 0.01
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Yeast Extract
+    start_grams: 0.0
+  - id: salt
+    name: Salt
+    grams: 5.5
+    state: as_purchased
+    label_pct: 2.09
+    pct_stated_on_label: false
+    from_label:
+    - Miso Sesame Dressing > Salt
+    - Salt
+    start_grams: 8.1
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 13.5
+    state: as_purchased
+    label_pct: 2.89
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 11.1
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 4.8
+    state: as_purchased
+    label_pct: 1.77
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 6.8
+  nutrition_per_serve:
+    energy_kj: 2368.9
+    protein_g: 45.0
+    fat_g: 18.5
+    sat_fat_g: 2.0
+    carbs_g: 51.6
+    sugars_g: 15.6
+    fibre_g: 3.7
+    sodium_mg: 2363.9
+  calibration:
+    pass: true
+    ingoing_scale: 1.07
+    checks:
+      protein_g:
+        target: 45.0
+        got: 45.0
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2380.0
+        got: 2368.9
+        err: -11.1
+        limit: 190.4
+        ok: true
+      fat_g:
+        target: 18.0
+        got: 18.5
+        err: 0.5
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 51.8
+        got: 51.6
+        err: -0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1180
+      estimate: 2363.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 170.0
+    state: raw
+    cooked_grams: 128
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 66.0
+    state: as_purchased
+  - id: cabbage
+    name: Cabbage, white
+    grams: 17.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 12.5
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 4.5
+    state: raw
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 32.0
+    state: dry
+    cooked_grams: 83
+  - id: red_lentils
+    name: Red lentils
+    grams: 14.0
+    state: dry
+    cooked_grams: 34
+  - id: canola_oil
+    name: Canola oil
+    grams: 14.0
+    state: as_purchased
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 3.0
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 33.0
+    state: as_purchased
+  - id: sesame_seeds
+    name: Sesame seeds
+    grams: 1.1
+    state: as_purchased
+  - id: sesame_oil
+    name: Sesame oil
+    grams: 0.7
+    state: as_purchased
+  - id: sugar
+    name: White sugar
+    grams: 0.6
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 0.1
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 4.1
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 13.5
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 4.8
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2667.7
+    protein_g: 54.0
+    fat_g: 22.5
+    sat_fat_g: 2.5
+    carbs_g: 48.4
+    sugars_g: 16.7
+    fibre_g: 9.1
+    sodium_mg: 1784.2
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 46.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 3.0
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: salt
+    grams: 1.4
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 45.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut white cabbage, frozen, shelled edamame, brown
+    onion and carrot. Mix the sauce: white vinegar, canola oil, brown sugar, soy sauce, sesame seeds, sesame oil,
+    white sugar, dijon mustard and vegetable stock powder.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry chicken breast fillet over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry white cabbage, frozen, shelled edamame, brown onion and carrot 2 to 3 min, add the sauce and chicken
+    breast fillet, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

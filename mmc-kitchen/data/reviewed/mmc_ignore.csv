@@ -1,4 +1,5 @@
 mmc_name,treatment,reason
+"""",ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
 antioxidant,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
 antioxidants,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
 bamboo fibre,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
@@ -47,21 +48,26 @@ sweetener,ignore,industrial additive with no home equivalent; nutrition absorbed
 sweeteners,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
 vegetable gum,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
 water,ignore,industrial additive with no home equivalent; nutrition absorbed by calibration
-cake mix,composite,expanded into parts in the recipe YAML (Phase 2)
-caramel centre,composite,expanded into parts in the recipe YAML (Phase 2)
-caramel fudge,composite,expanded into parts in the recipe YAML (Phase 2)
-caramel fudge pieces,composite,expanded into parts in the recipe YAML (Phase 2)
-choc hazelnut centre,composite,expanded into parts in the recipe YAML (Phase 2)
-cookie pieces,composite,expanded into parts in the recipe YAML (Phase 2)
-crumbed chicken,composite,expanded into parts in the recipe YAML (Phase 2)
-hot & spicy crumbed chicken,composite,expanded into parts in the recipe YAML (Phase 2)
-lemongrass,composite,expanded into parts in the recipe YAML (Phase 2)
-marshmallow,composite,expanded into parts in the recipe YAML (Phase 2)
-miso sesame dressing,composite,expanded into parts in the recipe YAML (Phase 2)
-nam jim sauce,composite,expanded into parts in the recipe YAML (Phase 2)
-protein blend,composite,expanded into parts in the recipe YAML (Phase 2)
-soy crisp,composite,expanded into parts in the recipe YAML (Phase 2)
-strawberry centre,composite,expanded into parts in the recipe YAML (Phase 2)
-tabasco,composite,expanded into parts in the recipe YAML (Phase 2)
-vanilla biscuit crumb,composite,expanded into parts in the recipe YAML (Phase 2)
-vegetables,composite,expanded into parts in the recipe YAML (Phase 2)
+butter chicken sauce,composite,expanded into parts in the recipe (Phase 2)
+cake mix,composite,expanded into parts in the recipe (Phase 2)
+caramel centre,composite,expanded into parts in the recipe (Phase 2)
+caramel fudge,composite,expanded into parts in the recipe (Phase 2)
+caramel fudge pieces,composite,expanded into parts in the recipe (Phase 2)
+choc hazelnut centre,composite,expanded into parts in the recipe (Phase 2)
+cookie pieces,composite,expanded into parts in the recipe (Phase 2)
+crumbed chicken,composite,expanded into parts in the recipe (Phase 2)
+green curry sauce,composite,expanded into parts in the recipe (Phase 2)
+hot & spicy crumbed chicken,composite,expanded into parts in the recipe (Phase 2)
+lemongrass,composite,expanded into parts in the recipe (Phase 2)
+marshmallow,composite,expanded into parts in the recipe (Phase 2)
+massaman sauce,composite,expanded into parts in the recipe (Phase 2)
+miso sesame dressing,composite,expanded into parts in the recipe (Phase 2)
+mushroom sauce,composite,expanded into parts in the recipe (Phase 2)
+nam jim sauce,composite,expanded into parts in the recipe (Phase 2)
+peri peri sauce,composite,expanded into parts in the recipe (Phase 2)
+protein blend,composite,expanded into parts in the recipe (Phase 2)
+soy crisp,composite,expanded into parts in the recipe (Phase 2)
+strawberry centre,composite,expanded into parts in the recipe (Phase 2)
+tabasco,composite,expanded into parts in the recipe (Phase 2)
+vanilla biscuit crumb,composite,expanded into parts in the recipe (Phase 2)
+vegetables,composite,expanded into parts in the recipe (Phase 2)

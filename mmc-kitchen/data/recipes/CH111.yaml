@@ -1,0 +1,361 @@
+sku: CH111
+name: Lemongrass Chicken With Basmati Rice & Broccoli
+family: stir_fry
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 41.1
+    energy_cal: 377
+    energy_kj: 1580
+    fat_g: 5.7
+    fibre_g: 6.6
+    protein_g: 33.1
+    sat_fat_g: 1
+    sodium_mg: 1010
+    sugars_g: 7.7
+  ingredients_text: Vegetables (31%) (Broccoli (16%), Carrot, Capsicum, Onion, Ginger, Garlic) Basmati Rice (29%)
+    Chicken Breast (29%) Nam Jim Sauce (Red Chillies, Water, Sugar, Ginger Puree (Rehydrated Ginger & Onion, Citric
+    Acid), Reconstituted Garlic, Coriander Leaf, Tamarind Concentrate, Gluten Free Soy Sauce, Salt, Reconstituted
+    Lemon Juice (Preservative (223) (Sulphites), Antioxidant (300)), Citric Acid, Preservative (202)) Lemongrass
+    (1%) Peanut Fish Sauce (Anchovy) Vegetable Oil Vinegar Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/lemongrass-chicken-with-basmati-rice-broccoli-ch111
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 85.0
+    state: raw
+    label_pct: 16.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 65.3
+  - id: carrot
+    name: Carrot
+    grams: 35.0
+    state: raw
+    label_pct: 6.51
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 26.6
+  - id: capsicum
+    name: Capsicum, red
+    grams: 21.0
+    state: raw
+    label_pct: 3.9
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    start_grams: 15.9
+  - id: onion
+    name: Onion, brown
+    grams: 12.5
+    state: raw
+    label_pct: 2.34
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 9.6
+  - id: ginger
+    name: Ginger, fresh
+    grams: 13.0
+    state: raw
+    label_pct: 2.41
+    pct_stated_on_label: true
+    from_label:
+    - Vegetables > Ginger
+    - Lemongrass
+    start_grams: 9.8
+  - id: garlic
+    name: Garlic
+    grams: 4.5
+    state: raw
+    label_pct: 0.84
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 3.4
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 45.0
+    state: dry
+    cooked_grams: 117
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Basmati Rice
+    start_grams: 45.5
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 113.0
+    state: raw
+    cooked_grams: 85
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 118.4
+  - id: sugar
+    name: White sugar
+    grams: 3.7
+    state: as_purchased
+    label_pct: 1.28
+    pct_stated_on_label: false
+    from_label:
+    - Nam Jim Sauce > Sugar
+    start_grams: 5.2
+  - id: salt
+    name: Salt
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.06
+    pct_stated_on_label: false
+    from_label:
+    - Nam Jim Sauce > Salt
+    start_grams: 0.2
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 1.6
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Peanut
+    start_grams: 1.2
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 1.4
+    state: as_purchased
+    label_pct: 0.26
+    pct_stated_on_label: false
+    from_label:
+    - Fish Sauce
+    start_grams: 1.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 0.9
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.19
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 0.8
+  - id: cornflour
+    name: Cornflour
+    grams: 0.5
+    state: dry
+    label_pct: 0.16
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 1509.1
+    protein_g: 33.5
+    fat_g: 4.0
+    sat_fat_g: 0.6
+    carbs_g: 43.8
+    sugars_g: 9.0
+    fibre_g: 6.2
+    sodium_mg: 323.2
+  calibration:
+    pass: true
+    ingoing_scale: 1.1
+    checks:
+      protein_g:
+        target: 33.1
+        got: 33.5
+        err: 0.4
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1580.0
+        got: 1509.1
+        err: -70.9
+        limit: 126.4
+        ok: true
+      fat_g:
+        target: 5.7
+        got: 4.0
+        err: -1.7
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 41.1
+        got: 43.8
+        err: 2.7
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1010
+      estimate: 323.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: broccoli
+    name: Broccoli
+    grams: 85.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 35.0
+    state: raw
+  - id: capsicum
+    name: Capsicum, red
+    grams: 21.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 12.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 13.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 4.5
+    state: raw
+  - id: basmati_rice
+    name: Basmati rice
+    grams: 31.0
+    state: dry
+    cooked_grams: 81
+  - id: red_lentils
+    name: Red lentils
+    grams: 13.5
+    state: dry
+    cooked_grams: 32
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 113.0
+    state: raw
+    cooked_grams: 85
+  - id: sugar
+    name: White sugar
+    grams: 3.7
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+  - id: peanuts
+    name: Peanuts, roasted unsalted
+    grams: 1.6
+    state: as_purchased
+  - id: fish_sauce
+    name: Fish sauce
+    grams: 1.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 1.2
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 1.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.5
+    state: dry
+  - id: edamame
+    name: Edamame, frozen, shelled
+    grams: 50.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1800.3
+    protein_g: 42.3
+    fat_g: 7.9
+    sat_fat_g: 1.2
+    carbs_g: 40.3
+    sugars_g: 10.0
+    fibre_g: 11.5
+    sodium_mg: 256.6
+  swaps:
+  - from: basmati_rice
+    to:
+    - basmati_rice
+    - red_lentils
+    grams: 45.0
+    rule: basmati rice becomes 30% red lentils
+    claim: pulses_ldl
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: fish_sauce
+    grams: 0.3
+    rule: fish sauce cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - edamame
+    grams: 50
+    rule: add edamame (50 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Rinse the red lentils and cook them with the rice. They take the same time.
+  - Add the edamame for the last 3 min of cooking.
+ldl_overrides: {}
+equipment:
+- stovetop or wok
+- pressure cooker (rice)
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut broccoli, carrot, red capsicum, fresh ginger,
+    brown onion and garlic. Mix the sauce: white sugar, roasted unsalted peanuts, fish sauce, canola oil, white
+    vinegar and cornflour.'
+  equipment: bench
+  minutes: 12
+  passive: false
+  n: 1
+- text: Cook the basmati rice (pressure cooker rice setting or stovetop).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Stir-fry chicken breast fillet over high heat in 2 batches, 3 to 4 min each.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Stir-fry broccoli, carrot, red capsicum, fresh ginger, brown onion and garlic 2 to 3 min, add the sauce
+    and chicken breast fillet, toss until glossy.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion with basmati rice. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

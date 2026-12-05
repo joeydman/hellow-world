@@ -1,0 +1,286 @@
+sku: PRO016
+name: Garlic & Herb Butter Chicken With Roast Vegetables
+family: curry
+category: MEALS
+serving_g: 370.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 23.5
+    energy_cal: 472
+    energy_kj: 1970
+    fat_g: 17.7
+    fibre_g: 8.2
+    protein_g: 50.2
+    sat_fat_g: 7.6
+    sodium_mg: 852
+    sugars_g: 9.4
+  ingredients_text: Vegetables (60%) (Potato (28%), Carrot (19%), Broccoli (13%), Garlic) Chicken Breast (35%) Herb
+    & Garlic Butter (3%) (Milk) Vegetable Oil Vinegar Lemon Pepper Seasoning (Wheat) (Flavour Enhancer (621)) Salt
+    Flavour
+  url: https://www.mymusclechef.com/products/garlic-herb-butter-chicken-with-roast-vegetables-pro016
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 120.0
+    state: raw
+    label_pct: 28.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 145.0
+  - id: carrot
+    name: Carrot
+    grams: 81.0
+    state: raw
+    label_pct: 19.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 98.4
+  - id: broccoli
+    name: Broccoli
+    grams: 56.0
+    state: raw
+    label_pct: 13.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Broccoli
+    start_grams: 67.3
+  - id: garlic
+    name: Garlic
+    grams: 0.0
+    state: raw
+    label_pct: 0.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 0.0
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 196.0
+    state: raw
+    cooked_grams: 147
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 181.3
+  - id: butter
+    name: Butter
+    grams: 15.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: true
+    from_label:
+    - Herb & Garlic Butter
+    start_grams: 15.5
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.8
+    state: as_purchased
+    label_pct: 0.54
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 2.8
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.46
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.4
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.39
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Pepper Seasoning
+    start_grams: 2.0
+  - id: salt
+    name: Salt
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.7
+  nutrition_per_serve:
+    energy_kj: 1967.5
+    protein_g: 50.2
+    fat_g: 17.6
+    sat_fat_g: 9.5
+    carbs_g: 23.4
+    sugars_g: 6.3
+    fibre_g: 7.7
+    sodium_mg: 844.7
+  calibration:
+    pass: true
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 50.2
+        got: 50.2
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1970.0
+        got: 1967.5
+        err: -2.5
+        limit: 157.6
+        ok: true
+      fat_g:
+        target: 17.7
+        got: 17.6
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 23.5
+        got: 23.4
+        err: -0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 852
+      estimate: 844.7
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: potato
+    name: Potato, washed
+    grams: 120.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 81.0
+    state: raw
+  - id: broccoli
+    name: Broccoli
+    grams: 56.0
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 196.0
+    state: raw
+    cooked_grams: 147
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 12.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.8
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.3
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 2.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.1
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 70.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2285.5
+    protein_g: 54.4
+    fat_g: 18.9
+    sat_fat_g: 2.8
+    carbs_g: 32.7
+    sugars_g: 6.6
+    fibre_g: 11.7
+    sodium_mg: 746.8
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 15.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.4
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 70
+    rule: add chickpeas (70 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 50.2
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 35
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop carrot, broccoli and garlic.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Rinse the washed potato and cook it (pressure cooker, rice setting, or 12 to 15 min on the stove).
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Brown chicken breast fillet in batches in a little oil on saute, 4 to 5 min.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: ground black pepper and salt.'
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 4
+- text: Add carrot, broccoli and garlic and the liquids (butter, canola oil and white vinegar). Pressure cook 8
+    min, natural release 10 min.
+  equipment: pressure cooker
+  minutes: 25
+  passive: true
+  n: 5
+- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 6
+- text: Portion into containers with the washed potato. Cool, lid and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 7
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

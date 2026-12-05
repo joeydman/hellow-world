@@ -1,0 +1,441 @@
+sku: CH097
+name: Marry Me Chicken With Penne Pasta
+family: pasta
+category: MEALS
+serving_g: 415.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 60.5
+    energy_cal: 649
+    energy_kj: 2710
+    fat_g: 25.9
+    fibre_g: 2.7
+    protein_g: 41.4
+    sat_fat_g: 12
+    sodium_mg: 1680
+    sugars_g: 10
+  ingredients_text: Chicken Breast (30%) Penne Pasta (27%) (Durum Wheat Semolina) Milk Vegetables (10%) (Onion,
+    Sundried Tomatoes (4%) (Sulphites), Spinach, Garlic) Cream (4.5%) (Milk) Wheat Flour Butter (Milk) Parmesan
+    Cheese (Milk) Vegetable Oil Vinegar Lemon Juice Spices Salt Brown Sugar Chicken Stock Powder Herbs Thickener
+    (Guar Gum)
+  url: https://www.mymusclechef.com/products/marry-me-chicken-with-penne-pasta-ch097
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 117.0
+    state: raw
+    cooked_grams: 88
+    label_pct: 30.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 120.6
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 53.0
+    state: dry
+    cooked_grams: 122
+    label_pct: 27.0
+    pct_stated_on_label: true
+    from_label:
+    - Penne Pasta
+    start_grams: 47.2
+  - id: milk
+    name: Milk, full cream
+    grams: 76.0
+    state: as_purchased
+    label_pct: 14.59
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 58.7
+  - id: onion
+    name: Onion, brown
+    grams: 8.5
+    state: raw
+    label_pct: 3.06
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 12.3
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 11.5
+    state: as_purchased
+    label_pct: 4.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sundried Tomatoes
+    start_grams: 16.1
+  - id: spinach
+    name: Baby spinach
+    grams: 5.0
+    state: raw
+    label_pct: 1.84
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 7.4
+  - id: garlic
+    name: Garlic
+    grams: 3.1
+    state: raw
+    label_pct: 1.1
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 4.4
+  - id: cream
+    name: Cream, thickened
+    grams: 19.0
+    state: as_purchased
+    label_pct: 4.5
+    pct_stated_on_label: true
+    from_label:
+    - Cream
+    start_grams: 18.1
+  - id: flour_plain
+    name: Plain flour
+    grams: 12.0
+    state: dry
+    label_pct: 2.43
+    pct_stated_on_label: false
+    from_label:
+    - Wheat Flour
+    start_grams: 9.8
+  - id: butter
+    name: Butter
+    grams: 7.5
+    state: as_purchased
+    label_pct: 2.07
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 8.3
+  - id: parmesan
+    name: Parmesan
+    grams: 4.9
+    state: as_purchased
+    label_pct: 1.76
+    pct_stated_on_label: false
+    from_label:
+    - Parmesan Cheese
+    start_grams: 7.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+    label_pct: 1.49
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 6.0
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.6
+    state: as_purchased
+    label_pct: 1.27
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 5.1
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 3.0
+    state: as_purchased
+    label_pct: 1.08
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 4.3
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.92
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 3.7
+  - id: salt
+    name: Salt
+    grams: 2.7
+    state: as_purchased
+    label_pct: 0.78
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 3.1
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.5
+    state: as_purchased
+    label_pct: 0.66
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 2.7
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.56
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 2.3
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.48
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 1.9
+  - id: cornflour
+    name: Cornflour
+    grams: 1.8
+    state: dry
+    label_pct: 0.41
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.6
+  nutrition_per_serve:
+    energy_kj: 2728.9
+    protein_g: 41.3
+    fat_g: 25.6
+    sat_fat_g: 12.5
+    carbs_g: 60.4
+    sugars_g: 12.9
+    fibre_g: 6.5
+    sodium_mg: 1668.4
+  calibration:
+    pass: true
+    ingoing_scale: 0.97
+    checks:
+      protein_g:
+        target: 41.4
+        got: 41.3
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2710.0
+        got: 2728.9
+        err: 18.9
+        limit: 216.8
+        ok: true
+      fat_g:
+        target: 25.9
+        got: 25.6
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 60.5
+        got: 60.4
+        err: -0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1680
+      estimate: 1668.4
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 117.0
+    state: raw
+    cooked_grams: 88
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 53.0
+    state: dry
+    cooked_grams: 122
+  - id: milk
+    name: Milk, full cream
+    grams: 76.0
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 8.5
+    state: raw
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 11.5
+    state: as_purchased
+  - id: spinach
+    name: Baby spinach
+    grams: 5.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 3.1
+    state: raw
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 19.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.4
+    state: dry
+  - id: flour_plain
+    name: Plain flour
+    grams: 12.0
+    state: dry
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 6.0
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 4.9
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 5.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 3.6
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 3.0
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 2.6
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 2.0
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.5
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 1.7
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.3
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2770.0
+    protein_g: 46.8
+    fat_g: 19.6
+    sat_fat_g: 5.0
+    carbs_g: 67.3
+    sugars_g: 15.0
+    fibre_g: 12.8
+    sodium_mg: 1251.0
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 53.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 19.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 7.5
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.7
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_chicken
+    grams: 0.6
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 41.4
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop sundried tomatoes, brown onion, baby spinach and garlic.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: salt, curry powder or garam masala and dried oregano; full cream milk,
+    thickened cream, plain flour, butter, canola oil, parmesan, white vinegar, brown sugar, lemon juice, chicken
+    stock powder and cornflour. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add sundried tomatoes, brown onion, baby spinach and garlic, the chicken breast fillet and the pasta. Loosen
+    with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

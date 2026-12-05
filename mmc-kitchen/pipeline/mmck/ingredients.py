@@ -41,6 +41,8 @@ def alias_index(ingredients: dict[str, dict]) -> dict[str, str]:
 
 def classify(mmc_name: str, idx: dict[str, str], ignore: dict[str, str]) -> tuple[str, str | None]:
     n = norm(mmc_name)
+    if not n:
+        return "ignore", None  # stray punctuation on the label, e.g. a lone quote mark
     if n in idx:
         return "mapped", idx[n]
     if n in ignore:

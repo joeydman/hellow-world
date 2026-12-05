@@ -1,0 +1,298 @@
+sku: SN031
+name: 'Protein Muffin: Raspberry & White Choc Flavour'
+family: muffin
+category: SNACKS
+serving_g: 90.0
+mmc:
+  price_pack: 4.95
+  servings_per_pack: 1
+  price_per_serve: 4.95
+  label_per_serve:
+    carbs_g: 28.3
+    energy_cal: 305
+    energy_kj: 1277
+    fat_g: 14.2
+    fibre_g: 3.2
+    protein_g: 16.1
+    sat_fat_g: 7.4
+    sodium_mg: 358
+    sugars_g: 15.7
+  ingredients_text: Whey Protein Concentrate (19%) (Whey (Milk), Sunflower Lecithin) Cake Mix (17%) (Wheat Flour,
+    Sugar, Milk Solids, Raising Agents (500, 541), Emulsifiers (471, 472b, 475, 477, 472a), Starch, Maltodextrin,
+    Vegetable Oil, Thickeners (Guar Gum, Xanthan Gum), Stabiliser (450), Colours (110, 102)) Humectant (Glycerine)
+    Brown Sugar Butter (Cream (Milk), Water) Sour Cream (Cream (Milk), Skim Milk, Milk Solids, Culture) Glucose
+    Syrup (Glucose, Preservative (223) (Sulphites)) Polydextrose White Choc Chips (5%) (Milk, Soy) Whole Egg Powder
+    Vegetable Oil Raspberry Flavours and Colours (124, 122) Emulsifier (Soy Lecithin) Salt Baking Powder Preservatives
+    (202, 282) Food Acids (Citric Acid, Ascorbic Acid) Vegetable Gum (Xanthan Gum) Cake Softener Antioxidants (304,
+    307, Soybean Oil)
+  url: https://www.mymusclechef.com/products/protein-muffin-raspberry-white-choc-sn031
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 16.5
+    state: as_purchased
+    label_pct: 19.0
+    pct_stated_on_label: true
+    from_label:
+    - Whey Protein Concentrate
+    start_grams: 18.9
+  - id: flour_plain
+    name: Plain flour
+    grams: 9.0
+    state: dry
+    label_pct: 6.82
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Wheat Flour
+    start_grams: 6.8
+  - id: sugar
+    name: White sugar
+    grams: 11.5
+    state: as_purchased
+    label_pct: 9.42
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Sugar
+    - Glucose Syrup
+    start_grams: 9.4
+  - id: milk
+    name: Milk, full cream
+    grams: 2.6
+    state: as_purchased
+    label_pct: 2.46
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Milk Solids
+    start_grams: 2.4
+  - id: baking_powder
+    name: Baking powder
+    grams: 2.0
+    state: as_purchased
+    label_pct: 2.81
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Raising Agents
+    - Baking Powder
+    start_grams: 2.8
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+    label_pct: 2.74
+    pct_stated_on_label: false
+    from_label:
+    - Cake Mix > Vegetable Oil
+    - Vegetable Oil
+    start_grams: 2.7
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 6.0
+    state: as_purchased
+    label_pct: 8.67
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 8.6
+  - id: butter
+    name: Butter
+    grams: 6.0
+    state: as_purchased
+    label_pct: 7.37
+    pct_stated_on_label: false
+    from_label:
+    - Butter
+    start_grams: 7.3
+  - id: sour_cream
+    name: Sour cream
+    grams: 8.0
+    state: as_purchased
+    label_pct: 6.26
+    pct_stated_on_label: false
+    from_label:
+    - Sour Cream
+    start_grams: 6.2
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 6.5
+    state: as_purchased
+    label_pct: 5.0
+    pct_stated_on_label: true
+    from_label:
+    - White Choc Chips
+    start_grams: 5.0
+  - id: eggs
+    name: Eggs, whole
+    grams: 2.1
+    state: raw
+    label_pct: 3.0
+    pct_stated_on_label: false
+    from_label:
+    - Whole Egg Powder
+    start_grams: 3.0
+  - id: salt
+    name: Salt
+    grams: 1.1
+    state: as_purchased
+    label_pct: 1.57
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.6
+  nutrition_per_serve:
+    energy_kj: 1268.9
+    protein_g: 16.0
+    fat_g: 14.3
+    sat_fat_g: 7.3
+    carbs_g: 28.4
+    sugars_g: 21.6
+    fibre_g: 0.5
+    sodium_mg: 648.9
+  calibration:
+    pass: true
+    ingoing_scale: 1.1
+    checks:
+      protein_g:
+        target: 16.1
+        got: 16.0
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1277.0
+        got: 1268.9
+        err: -8.1
+        limit: 102.2
+        ok: true
+      fat_g:
+        target: 14.2
+        got: 14.3
+        err: 0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 28.3
+        got: 28.4
+        err: 0.1
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 358
+      estimate: 648.9
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 16.5
+    state: as_purchased
+  - id: flour_plain
+    name: Plain flour
+    grams: 9.0
+    state: dry
+  - id: sugar
+    name: White sugar
+    grams: 11.5
+    state: as_purchased
+  - id: milk
+    name: Milk, full cream
+    grams: 2.6
+    state: as_purchased
+  - id: baking_powder
+    name: Baking powder
+    grams: 2.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 6.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 4.8
+    state: as_purchased
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 8.0
+    state: as_purchased
+  - id: white_choc_chips
+    name: White chocolate chips
+    grams: 6.5
+    state: as_purchased
+  - id: eggs
+    name: Eggs, whole
+    grams: 2.1
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 0.8
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1167.2
+    protein_g: 16.5
+    fat_g: 11.3
+    sat_fat_g: 2.7
+    carbs_g: 28.4
+    sugars_g: 21.5
+    fibre_g: 0.5
+    sodium_mg: 489.2
+  swaps:
+  - from: butter
+    to:
+    - evoo
+    grams: 6.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: sour_cream
+    to:
+    - hp_yoghurt
+    grams: 8.0
+    rule: sour cream to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 16.1
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+ldl_overrides: {}
+equipment:
+- oven
+- digital scale
+prep_min: 15
+cook_min: 22
+fridge_days: 5
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Heat the oven to 180 C (160 C fan). Line a muffin tin.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 1
+- text: 'Whisk the wet ingredients, fold in the dry: unflavoured whey protein concentrate, white sugar, plain flour,
+    sour cream, white chocolate chips, brown sugar, butter, canola oil, full cream milk, whole eggs, baking powder
+    and salt.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Divide evenly by weight and bake 20 to 22 min until a skewer comes out clean.
+  equipment: oven
+  minutes: 22
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

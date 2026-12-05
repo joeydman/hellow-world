@@ -1,0 +1,435 @@
+sku: CH106
+name: Mediterranean Chicken With Braised Capsicum & Quinoa
+family: risotto
+category: MEALS
+serving_g: 415.0
+mmc:
+  price_pack: 12.95
+  servings_per_pack: 1
+  price_per_serve: 12.95
+  label_per_serve:
+    carbs_g: 43.1
+    energy_cal: 523
+    energy_kj: 2190
+    fat_g: 18
+    fibre_g: 7.3
+    protein_g: 40
+    sat_fat_g: 5.1
+    sodium_mg: 1530
+    sugars_g: 9.7
+  ingredients_text: Vegetables (43%) (Capsicum (15%), Onion, Pumpkin, Sundried Tomatoes (3%) (Sulphites), Garlic,
+    Crushed Tomatoes, Roasted Capsicum (1%), Tomato Paste) Chicken Breast (31%) Water Quinoa (8%) Cream (Milk) Vegetable
+    Oil Apple Cider Vinegar Vinegar Herbs Chicken Stock Powder Dijon Mustard White Vinegar Lemon Juice Parmesan
+    Cheese (Milk) Spices Brown Sugar Salt Thickener (Guar Gum)
+  url: https://www.mymusclechef.com/products/mediterranean-chicken-with-braised-capsicum-quinoa-ch106
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: capsicum
+    name: Capsicum, red
+    grams: 73.0
+    state: raw
+    label_pct: 16.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Capsicum
+    - Vegetables > Roasted Capsicum
+    start_grams: 70.4
+  - id: onion
+    name: Onion, brown
+    grams: 44.0
+    state: raw
+    label_pct: 10.41
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 45.8
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 27.0
+    state: raw
+    label_pct: 6.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 27.5
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 10.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Sundried Tomatoes
+    start_grams: 13.2
+  - id: garlic
+    name: Garlic
+    grams: 11.5
+    state: raw
+    label_pct: 3.75
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 16.5
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 10.0
+    state: as_purchased
+    label_pct: 2.25
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 9.9
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 6.0
+    state: as_purchased
+    label_pct: 1.35
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 5.9
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 136.5
+  - id: quinoa
+    name: Quinoa
+    grams: 44.0
+    state: dry
+    cooked_grams: 119
+    label_pct: 8.0
+    pct_stated_on_label: true
+    from_label:
+    - Quinoa
+    start_grams: 35.2
+  - id: cream
+    name: Cream, thickened
+    grams: 9.0
+    state: as_purchased
+    label_pct: 1.83
+    pct_stated_on_label: false
+    from_label:
+    - Cream
+    start_grams: 8.0
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.5
+    state: as_purchased
+    label_pct: 1.55
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 6.8
+  - id: vinegar_white
+    name: White vinegar
+    grams: 10.5
+    state: as_purchased
+    label_pct: 3.03
+    pct_stated_on_label: false
+    from_label:
+    - Apple Cider Vinegar
+    - Vinegar
+    - White Vinegar
+    start_grams: 13.3
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.0
+    state: as_purchased
+    label_pct: 0.95
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 4.2
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 4.5
+    state: as_purchased
+    label_pct: 0.81
+    pct_stated_on_label: false
+    from_label:
+    - Chicken Stock Powder
+    start_grams: 3.6
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.0
+    state: as_purchased
+    label_pct: 0.69
+    pct_stated_on_label: false
+    from_label:
+    - Dijon Mustard
+    start_grams: 3.0
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 2.1
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 2.2
+  - id: parmesan
+    name: Parmesan
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.42
+    pct_stated_on_label: false
+    from_label:
+    - Parmesan Cheese
+    start_grams: 1.9
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.36
+    pct_stated_on_label: false
+    from_label:
+    - Spices
+    start_grams: 1.6
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 1.3
+  - id: salt
+    name: Salt
+    grams: 1.3
+    state: as_purchased
+    label_pct: 0.26
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.1
+  - id: cornflour
+    name: Cornflour
+    grams: 1.0
+    state: dry
+    label_pct: 0.22
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 1.0
+  nutrition_per_serve:
+    energy_kj: 2199.0
+    protein_g: 40.0
+    fat_g: 18.2
+    sat_fat_g: 4.2
+    carbs_g: 43.1
+    sugars_g: 15.7
+    fibre_g: 13.5
+    sodium_mg: 1512.0
+  calibration:
+    pass: true
+    ingoing_scale: 1.06
+    checks:
+      protein_g:
+        target: 40.0
+        got: 40.0
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2190.0
+        got: 2199.0
+        err: 9.0
+        limit: 175.2
+        ok: true
+      fat_g:
+        target: 18.0
+        got: 18.2
+        err: 0.2
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 43.1
+        got: 43.1
+        err: 0.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1530
+      estimate: 1512.0
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: capsicum
+    name: Capsicum, red
+    grams: 73.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 44.0
+    state: raw
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 27.0
+    state: raw
+  - id: sundried_tomato
+    name: Sundried tomatoes
+    grams: 10.5
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 11.5
+    state: raw
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 10.0
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 6.0
+    state: as_purchased
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 127.0
+    state: raw
+    cooked_grams: 95
+  - id: quinoa
+    name: Quinoa
+    grams: 44.0
+    state: dry
+    cooked_grams: 119
+  - id: evap_milk_light
+    name: Evaporated milk, light
+    grams: 9.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.3
+    state: dry
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.5
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 10.5
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 3.0
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 3.4
+    state: as_purchased
+  - id: dijon
+    name: Dijon mustard
+    grams: 3.0
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 2.1
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 1.9
+    state: as_purchased
+  - id: curry_powder
+    name: Curry powder or garam masala
+    grams: 1.3
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 1.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.0
+    state: as_purchased
+  - id: chickpeas
+    name: Chickpeas, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 2384.1
+    protein_g: 44.2
+    fat_g: 16.3
+    sat_fat_g: 2.2
+    carbs_g: 51.8
+    sugars_g: 16.7
+    fibre_g: 16.9
+    sodium_mg: 1352.1
+  swaps:
+  - from: cream
+    to:
+    - evap_milk_light
+    - cornflour
+    grams: 9.0
+    rule: cream to light evaporated milk plus cornflour
+    claim: sfa_ldl
+  - from: stock_chicken
+    grams: 1.1
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.3
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - chickpeas
+    grams: 60
+    rule: add chickpeas (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
+    hard.
+  - Drain and rinse the chickpeas and stir them in with the vegetables.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet and red capsicum, brown onion, kent pumpkin, garlic and sundried
+    tomatoes.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Cook chicken breast fillet in a pan 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 2
+- text: 'Toast the quinoa 1 min, then add hot stock a ladle at a time for 18 min (quinoa: simmer 12 min covered).'
+  equipment: stovetop
+  minutes: 18
+  passive: false
+  n: 3
+- text: Stir in red capsicum, brown onion, kent pumpkin, garlic and sundried tomatoes, dried oregano, curry powder
+    or garam masala and salt, white vinegar, canned crushed tomatoes, thickened cream, canola oil, tomato paste,
+    chicken stock powder, dijon mustard, lemon juice, parmesan, brown sugar and cornflour and the protein.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 4
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

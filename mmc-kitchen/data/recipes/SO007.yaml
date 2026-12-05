@@ -1,0 +1,353 @@
+sku: SO007
+name: Chicken and Corn Soup
+family: soup
+category: SOUPS
+serving_g: 400.0
+mmc:
+  price_pack: 6.95
+  servings_per_pack: 1
+  price_per_serve: 6.95
+  label_per_serve:
+    carbs_g: 23.4
+    energy_cal: 228
+    energy_kj: 952
+    fat_g: 3.8
+    fibre_g: 5.7
+    protein_g: 20.6
+    sat_fat_g: 0.7
+    sodium_mg: 1080
+    sugars_g: 10.2
+  ingredients_text: Vegetables (49%) (Corn (20%), Celery, Onion, Potato, Ginger, Spring Onion, Garlic) Water Chicken
+    (15%) (Chicken Breast, Water, Maltodextrin, Sugar, Yeast Extract, Onion, Salt, Spice Extracts (Celery, Pepper),
+    Natural Flavours, Sage, Natural Colours (150a, 160c), Dextrose, Potato Starch, Citrus Fibre, Salt, Thickener
+    (412)) Pea Protein Natural Chicken Flavour (Milk) Canola Oil Modified Corn Starch (1422) Soy Sauce (Wheat, Gluten,
+    Soy) Salt Pepper
+  url: https://www.mymusclechef.com/products/chicken-and-corn-soup-so007
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 48.0
+    state: as_purchased
+    label_pct: 20.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Corn
+    start_grams: 68.0
+  - id: celery
+    name: Celery
+    grams: 29.0
+    state: raw
+    label_pct: 12.17
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Celery
+    start_grams: 41.4
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+    label_pct: 7.3
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 24.8
+  - id: potato
+    name: Potato, washed
+    grams: 10.5
+    state: raw
+    label_pct: 4.38
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Potato
+    start_grams: 14.9
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+    label_pct: 2.63
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Ginger
+    start_grams: 8.9
+  - id: spring_onion
+    name: Spring onion
+    grams: 3.8
+    state: raw
+    label_pct: 1.58
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spring Onion
+    start_grams: 5.4
+  - id: garlic
+    name: Garlic
+    grams: 2.3
+    state: raw
+    label_pct: 0.95
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 3.2
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 36.0
+    state: raw
+    cooked_grams: 27
+    label_pct: 15.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken
+    start_grams: 51.0
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 11.0
+    state: as_purchased
+    label_pct: 4.62
+    pct_stated_on_label: false
+    from_label:
+    - Pea Protein
+    start_grams: 15.7
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 9.5
+    state: as_purchased
+    label_pct: 3.93
+    pct_stated_on_label: false
+    from_label:
+    - Natural Chicken Flavour
+    start_grams: 13.3
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+    label_pct: 3.34
+    pct_stated_on_label: false
+    from_label:
+    - Canola Oil
+    start_grams: 11.3
+  - id: cornflour
+    name: Cornflour
+    grams: 6.5
+    state: dry
+    label_pct: 2.84
+    pct_stated_on_label: false
+    from_label:
+    - Modified Corn Starch
+    start_grams: 9.6
+  - id: soy_sauce
+    name: Soy sauce
+    grams: 5.5
+    state: as_purchased
+    label_pct: 2.41
+    pct_stated_on_label: false
+    from_label:
+    - Soy Sauce
+    start_grams: 8.2
+  - id: salt
+    name: Salt
+    grams: 4.9
+    state: as_purchased
+    label_pct: 2.05
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 7.0
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 4.1
+    state: as_purchased
+    label_pct: 1.74
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 5.9
+  nutrition_per_serve:
+    energy_kj: 1145.6
+    protein_g: 21.7
+    fat_g: 10.1
+    sat_fat_g: 1.4
+    carbs_g: 21.6
+    sugars_g: 4.0
+    fibre_g: 4.2
+    sodium_mg: 3999.1
+  calibration:
+    pass: false
+    ingoing_scale: 0.85
+    checks:
+      protein_g:
+        target: 20.6
+        got: 21.7
+        err: 1.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 952.0
+        got: 1145.6
+        err: 193.6
+        limit: 76.2
+        ok: false
+      fat_g:
+        target: 3.8
+        got: 10.1
+        err: 6.3
+        limit: 3.0
+        ok: false
+      carbs_g:
+        target: 23.4
+        got: 21.6
+        err: -1.8
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1080
+      estimate: 3999.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: corn
+    name: Corn kernels, frozen
+    grams: 48.0
+    state: as_purchased
+  - id: celery
+    name: Celery
+    grams: 29.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 17.5
+    state: raw
+  - id: potato
+    name: Potato, washed
+    grams: 10.5
+    state: raw
+  - id: ginger
+    name: Ginger, fresh
+    grams: 6.5
+    state: raw
+  - id: spring_onion
+    name: Spring onion
+    grams: 3.8
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 2.3
+    state: raw
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 98.0
+    state: raw
+    cooked_grams: 74
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 11.0
+    state: as_purchased
+  - id: stock_chicken
+    name: Stock powder, chicken
+    grams: 7.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 8.0
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 6.5
+    state: dry
+  - id: soy_sauce_rs
+    name: Soy sauce, salt reduced
+    grams: 5.5
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 3.7
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 4.1
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 1651.4
+    protein_g: 40.0
+    fat_g: 10.8
+    sat_fat_g: 1.5
+    carbs_g: 30.2
+    sugars_g: 4.5
+    fibre_g: 6.9
+    sodium_mg: 3019.6
+  swaps:
+  - from: soy_sauce
+    to:
+    - soy_sauce_rs
+    grams: 5.5
+    rule: salt-reduced soy sauce
+    claim: sodium_bp
+  - from: stock_chicken
+    grams: 2.4
+    rule: stock chicken cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 1.2
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: null
+    to:
+    - chicken_breast
+    grams: 62.2
+    rule: add 62 g chicken_breast to reach 40 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 40.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 6.9 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- digital scale
+prep_min: 15
+cook_min: 25
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Dice chicken breast fillet and frozen corn kernels, celery, brown onion, fresh ginger,
+    spring onion and garlic.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Saute onion, garlic and salt and ground black pepper 3 min.
+  equipment: pressure cooker
+  minutes: 4
+  passive: false
+  n: 2
+- text: Add chicken breast fillet, frozen corn kernels, celery, brown onion, fresh ginger, spring onion and garlic,
+    stock and water. Pressure cook 10 min, quick release.
+  equipment: pressure cooker
+  minutes: 20
+  passive: true
+  n: 3
+- text: Shred the chicken, thicken with cornflour slurry if wanted, season and portion.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 4
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

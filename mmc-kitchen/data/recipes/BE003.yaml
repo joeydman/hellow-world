@@ -1,0 +1,464 @@
+sku: BE003
+name: Beef Lasagne
+family: lasagne
+category: MEALS
+serving_g: 300.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 30.3
+    energy_cal: 507
+    energy_kj: 2120
+    fat_g: 21.7
+    fibre_g: 3.1
+    protein_g: 45.9
+    sat_fat_g: 10.6
+    sodium_mg: 1580
+    sugars_g: 12
+  ingredients_text: Vegetables (40%) (Crushed Tomatoes (13%) (Tomatoes, Tomato Juice, Acidity Regulator (Citric
+    Acid)), Mushroom (12%), Tomato Paste (3%), Onion, Carrot, Celery, Spinach, Garlic) Beef Mince (29%) Cottage
+    Cheese (8%) (Skim Milk Curd (Skim Milk, Culture, Non Animal Rennet), Water, Cream (Milk), Concentrated Skim
+    Milk, Salt, Whey Powder (Milk), Vegetable Gums (410, Guar Gum, Xanthan Gum), Acidity Regulator (Citric Acid),
+    Preservative (202)) Milk Lasagne Sheets (7%) (Durum Wheat Semolina, Egg) Mozzarella Cheese (6%) (Pasteurised
+    Milk, Non Animal Rennet, Salt, Coagulating Agents, Anticaking Agent (Tapioca Starch)) Red Wine (1.5%) (Milk)
+    Vinegar Brown Sugar Herbs Beef Stock Powder Vegetable Oil Salt Cornflour Pepper
+  url: https://www.mymusclechef.com/products/beef-lasagne-broccoli-rice-green-beans-be003
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 37.0
+    state: as_purchased
+    label_pct: 13.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 53.3
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 34.0
+    state: raw
+    label_pct: 12.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Mushroom
+    start_grams: 49.2
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 8.5
+    state: as_purchased
+    label_pct: 3.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 12.3
+  - id: onion
+    name: Onion, brown
+    grams: 15.0
+    state: raw
+    label_pct: 5.2
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 21.3
+  - id: carrot
+    name: Carrot
+    grams: 9.0
+    state: raw
+    label_pct: 3.12
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 12.8
+  - id: celery
+    name: Celery
+    grams: 6.5
+    state: raw
+    label_pct: 1.87
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Celery
+    start_grams: 7.7
+  - id: spinach
+    name: Baby spinach
+    grams: 3.8
+    state: raw
+    label_pct: 1.12
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 4.6
+  - id: garlic
+    name: Garlic
+    grams: 1.9
+    state: raw
+    label_pct: 0.67
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 2.8
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 141.0
+    state: raw
+    cooked_grams: 106
+    label_pct: 29.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 118.9
+  - id: cottage_cheese
+    name: Cottage cheese
+    grams: 23.0
+    state: as_purchased
+    label_pct: 8.0
+    pct_stated_on_label: true
+    from_label:
+    - Cottage Cheese
+    start_grams: 32.8
+  - id: milk
+    name: Milk, full cream
+    grams: 22.0
+    state: as_purchased
+    label_pct: 4.45
+    pct_stated_on_label: false
+    from_label:
+    - Milk
+    start_grams: 18.3
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 26.0
+    state: dry
+    cooked_grams: 60
+    label_pct: 7.0
+    pct_stated_on_label: true
+    from_label:
+    - Lasagne Sheets
+    start_grams: 28.7
+  - id: mozzarella
+    name: Mozzarella
+    grams: 17.0
+    state: as_purchased
+    label_pct: 6.0
+    pct_stated_on_label: true
+    from_label:
+    - Mozzarella Cheese
+    start_grams: 24.6
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 4.3
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Red Wine
+    start_grams: 6.1
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.4
+    state: as_purchased
+    label_pct: 0.83
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 3.4
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.8
+    state: as_purchased
+    label_pct: 0.71
+    pct_stated_on_label: false
+    from_label:
+    - Brown Sugar
+    start_grams: 2.9
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.6
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 2.5
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 2.6
+    state: as_purchased
+    label_pct: 0.51
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 2.1
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.44
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 1.8
+  - id: salt
+    name: Salt
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.37
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.5
+  - id: cornflour
+    name: Cornflour
+    grams: 1.4
+    state: dry
+    label_pct: 0.31
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 1.3
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.8
+    state: as_purchased
+    label_pct: 0.27
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 1.1
+  nutrition_per_serve:
+    energy_kj: 2127.2
+    protein_g: 45.7
+    fat_g: 21.4
+    sat_fat_g: 9.6
+    carbs_g: 30.1
+    sugars_g: 9.3
+    fibre_g: 4.1
+    sodium_mg: 1553.1
+  calibration:
+    pass: true
+    ingoing_scale: 1.37
+    checks:
+      protein_g:
+        target: 45.9
+        got: 45.7
+        err: -0.2
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2120.0
+        got: 2127.2
+        err: 7.2
+        limit: 169.6
+        ok: true
+      fat_g:
+        target: 21.7
+        got: 21.4
+        err: -0.3
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 30.3
+        got: 30.1
+        err: -0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1580
+      estimate: 1553.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 37.0
+    state: as_purchased
+  - id: mushroom
+    name: Mushrooms, cup
+    grams: 34.0
+    state: raw
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 8.5
+    state: as_purchased
+  - id: onion
+    name: Onion, brown
+    grams: 15.0
+    state: raw
+  - id: carrot
+    name: Carrot
+    grams: 9.0
+    state: raw
+  - id: celery
+    name: Celery
+    grams: 6.5
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 3.8
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 1.9
+    state: raw
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 141.0
+    state: raw
+    cooked_grams: 106
+  - id: cottage_cheese
+    name: Cottage cheese
+    grams: 23.0
+    state: as_purchased
+  - id: milk
+    name: Milk, full cream
+    grams: 22.0
+    state: as_purchased
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 26.0
+    state: dry
+    cooked_grams: 60
+  - id: parmesan
+    name: Parmesan
+    grams: 4.1
+    state: as_purchased
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 4.3
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.4
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.8
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.7
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 2.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.4
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 1.4
+    state: dry
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.8
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2000.4
+    protein_g: 48.4
+    fat_g: 12.5
+    sat_fat_g: 5.0
+    carbs_g: 37.1
+    sugars_g: 9.8
+    fibre_g: 8.5
+    sodium_mg: 1206.1
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 141.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 26.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: mozzarella
+    to:
+    - parmesan
+    grams: 17.0
+    rule: mozzarella halved and swapped to parmesan
+    claim: sfa_ldl
+  - from: stock_beef
+    grams: 0.7
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.5
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  - from: parmesan
+    grams: 2.7
+    rule: reduce parmesan by 3 g for saturated fat
+    claim: sfa_ldl
+  targets:
+    protein_g_min: 45.9
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- oven
+- stovetop
+- digital scale
+prep_min: 25
+cook_min: 60
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Brown regular beef mince with onion and garlic, 8 min.
+  equipment: stovetop
+  minutes: 10
+  passive: false
+  n: 1
+- text: Add cup mushrooms, brown onion, carrot, celery, baby spinach and garlic and the sauce items (canned crushed
+    tomatoes, cottage cheese, full cream milk, mozzarella, tomato paste, red wine, brown sugar, beef stock powder,
+    white vinegar, canola oil and cornflour). Simmer 20 min.
+  equipment: stovetop
+  minutes: 20
+  passive: true
+  n: 2
+- text: 'Make the white sauce: salt, dried oregano and ground black pepper.'
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: Layer sheets, meat sauce and white sauce in a dish. Top with cheese.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 4
+- text: Bake at 180 C (160 C fan) for 40 min. Rest 10 min before cutting.
+  equipment: oven
+  minutes: 50
+  passive: true
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

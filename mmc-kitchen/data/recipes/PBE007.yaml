@@ -1,0 +1,422 @@
+sku: PBE007
+name: PLUS+ Spaghetti Bolognese
+family: pasta
+category: MEALS
+serving_g: 535.0
+mmc:
+  price_pack: 13.95
+  servings_per_pack: 1
+  price_per_serve: 13.95
+  label_per_serve:
+    carbs_g: 61.3
+    energy_cal: 734
+    energy_kj: 3070
+    fat_g: 25.9
+    fibre_g: 4.8
+    protein_g: 60.6
+    sat_fat_g: 9.7
+    sodium_mg: 2240
+    sugars_g: 17.9
+  ingredients_text: Vegetables (39%) (Crushed Tomatoes (25%) (Tomatoes, Tomato Juice, Acidity Regulator (Citric
+    Acid)), Tomato Paste (3.5%), Carrot, Celery, Onion, Garlic) Beef Mince (32%) Spaghetti Pasta (25%) (Durum Wheat
+    Semolina) Red Wine (1.5%) (Milk, Sulphites) Vegetable Oil Vinegar Herbs Beef Stock Powder Parmesan Cheese (Milk)
+    Salt Balsamic Vinegar Cornflour Vegetable Stock Powder (Flavour Enhancers (621, 631)) Pepper Thickener (Guar
+    Gum)
+  url: https://www.mymusclechef.com/products/plus-spaghetti-bolognese-pbe007
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 116.0
+    state: as_purchased
+    label_pct: 25.0
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Crushed Tomatoes
+    start_grams: 165.0
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 24.0
+    state: as_purchased
+    label_pct: 3.5
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Tomato Paste
+    start_grams: 23.1
+  - id: carrot
+    name: Carrot
+    grams: 41.0
+    state: raw
+    label_pct: 4.83
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Carrot
+    start_grams: 31.8
+  - id: celery
+    name: Celery
+    grams: 23.0
+    state: raw
+    label_pct: 2.9
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Celery
+    start_grams: 19.1
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+    label_pct: 1.74
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Onion
+    start_grams: 11.5
+  - id: garlic
+    name: Garlic
+    grams: 9.0
+    state: raw
+    label_pct: 1.04
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Garlic
+    start_grams: 6.9
+  - id: beef_mince_regular
+    name: Beef mince, regular
+    grams: 213.0
+    state: raw
+    cooked_grams: 160
+    label_pct: 32.0
+    pct_stated_on_label: true
+    from_label:
+    - Beef Mince
+    start_grams: 211.2
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 68.0
+    state: dry
+    cooked_grams: 156
+    label_pct: 25.0
+    pct_stated_on_label: true
+    from_label:
+    - Spaghetti Pasta
+    start_grams: 71.7
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 7.0
+    state: as_purchased
+    label_pct: 1.5
+    pct_stated_on_label: true
+    from_label:
+    - Red Wine
+    start_grams: 9.9
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.9
+    state: as_purchased
+    label_pct: 0.45
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.0
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.38
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.5
+  - id: oregano
+    name: Oregano, dried
+    grams: 2.8
+    state: as_purchased
+    label_pct: 0.33
+    pct_stated_on_label: false
+    from_label:
+    - Herbs
+    start_grams: 2.1
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 2.4
+    state: as_purchased
+    label_pct: 0.28
+    pct_stated_on_label: false
+    from_label:
+    - Beef Stock Powder
+    start_grams: 1.8
+  - id: parmesan
+    name: Parmesan
+    grams: 2.0
+    state: as_purchased
+    label_pct: 0.24
+    pct_stated_on_label: false
+    from_label:
+    - Parmesan Cheese
+    start_grams: 1.6
+  - id: salt
+    name: Salt
+    grams: 1.7
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.3
+  - id: balsamic
+    name: Balsamic vinegar
+    grams: 1.2
+    state: as_purchased
+    label_pct: 0.17
+    pct_stated_on_label: false
+    from_label:
+    - Balsamic Vinegar
+    start_grams: 1.1
+  - id: cornflour
+    name: Cornflour
+    grams: 2.0
+    state: dry
+    label_pct: 0.23
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    - Thickener
+    start_grams: 1.5
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 1.1
+    state: as_purchased
+    label_pct: 0.12
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Stock Powder
+    start_grams: 0.8
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+    label_pct: 0.1
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.7
+  nutrition_per_serve:
+    energy_kj: 3084.9
+    protein_g: 60.6
+    fat_g: 25.2
+    sat_fat_g: 9.3
+    carbs_g: 61.0
+    sugars_g: 9.9
+    fibre_g: 9.0
+    sodium_mg: 1717.5
+  calibration:
+    pass: true
+    ingoing_scale: 1.23
+    checks:
+      protein_g:
+        target: 60.6
+        got: 60.6
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 3070.0
+        got: 3084.9
+        err: 14.9
+        limit: 245.6
+        ok: true
+      fat_g:
+        target: 25.9
+        got: 25.2
+        err: -0.7
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 61.3
+        got: 61.0
+        err: -0.3
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 2240
+      estimate: 1717.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: crushed_tomatoes
+    name: Crushed tomatoes, canned
+    grams: 116.0
+    state: as_purchased
+  - id: tomato_paste
+    name: Tomato paste
+    grams: 24.0
+    state: as_purchased
+  - id: carrot
+    name: Carrot
+    grams: 41.0
+    state: raw
+  - id: celery
+    name: Celery
+    grams: 23.0
+    state: raw
+  - id: onion
+    name: Onion, brown
+    grams: 8.0
+    state: raw
+  - id: garlic
+    name: Garlic
+    grams: 9.0
+    state: raw
+  - id: beef_mince_5star
+    name: Beef mince, 5 star (lean)
+    grams: 213.0
+    state: raw
+    cooked_grams: 160
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 68.0
+    state: dry
+    cooked_grams: 156
+  - id: red_wine
+    name: Red wine (cooking)
+    grams: 7.0
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 3.9
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.0
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 2.8
+    state: as_purchased
+  - id: stock_beef
+    name: Stock powder, beef
+    grams: 1.8
+    state: as_purchased
+  - id: parmesan
+    name: Parmesan
+    grams: 2.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.3
+    state: as_purchased
+  - id: balsamic
+    name: Balsamic vinegar
+    grams: 1.2
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 2.0
+    state: dry
+  - id: stock_veg
+    name: Stock powder, vegetable
+    grams: 0.8
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.7
+    state: as_purchased
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2952.9
+    protein_g: 66.0
+    fat_g: 15.8
+    sat_fat_g: 4.9
+    carbs_g: 64.5
+    sugars_g: 10.4
+    fibre_g: 16.2
+    sodium_mg: 1403.7
+  swaps:
+  - from: beef_mince_regular
+    to:
+    - beef_mince_5star
+    grams: 213.0
+    rule: regular mince to 5-star mince
+    claim: sfa_ldl
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 68.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: stock_beef
+    grams: 0.6
+    rule: stock beef cut by a quarter
+    claim: sodium_bp
+  - from: salt
+    grams: 0.4
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: stock_veg
+    grams: 0.3
+    rule: stock veg cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 60.6
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice regular beef mince. Chop carrot, celery, garlic and brown onion.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook regular beef mince in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: dried oregano, salt and ground black pepper; canned crushed tomatoes,
+    tomato paste, red wine, canola oil, beef stock powder, white vinegar, parmesan, cornflour, balsamic vinegar
+    and vegetable stock powder. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add carrot, celery, garlic and brown onion, the regular beef mince and the pasta. Loosen with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

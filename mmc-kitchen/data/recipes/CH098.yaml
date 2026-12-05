@@ -1,0 +1,334 @@
+sku: CH098
+name: Burnt Butter & Sage Chicken Pasta
+family: pasta
+category: MEALS
+serving_g: 400.0
+mmc:
+  price_pack: 10.95
+  servings_per_pack: 1
+  price_per_serve: 10.95
+  label_per_serve:
+    carbs_g: 52.6
+    energy_cal: 598
+    energy_kj: 2500
+    fat_g: 22.5
+    fibre_g: 3.1
+    protein_g: 44
+    sat_fat_g: 12
+    sodium_mg: 1320
+    sugars_g: 7.4
+  ingredients_text: Chicken Breast (37%) Shell Pasta (35%) (Durum Wheat Semolina) Vegetables (19%) (Pumpkin, Spinach)
+    Butter (5%) (Cream (Milk), Water) Vegetable Oil Vinegar Skim Milk Powder Lemon Juice Salt Flavour (Milk) Sage
+    (0.5%) Pepper Thickener (Xanthan Gum) (Soy)
+  url: https://www.mymusclechef.com/products/burnt-butter-sage-chicken-pasta-ch098
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 147.0
+    state: raw
+    cooked_grams: 110
+    label_pct: 37.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 155.6
+  - id: pasta_white
+    name: Pasta, white (penne, spirals, shells)
+    grams: 73.0
+    state: dry
+    cooked_grams: 168
+    label_pct: 35.0
+    pct_stated_on_label: true
+    from_label:
+    - Shell Pasta
+    start_grams: 64.0
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 35.0
+    state: raw
+    label_pct: 11.88
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Pumpkin
+    start_grams: 49.9
+  - id: spinach
+    name: Baby spinach
+    grams: 31.0
+    state: raw
+    label_pct: 7.12
+    pct_stated_on_label: false
+    from_label:
+    - Vegetables > Spinach
+    start_grams: 30.0
+  - id: butter
+    name: Butter
+    grams: 22.0
+    state: as_purchased
+    label_pct: 5.0
+    pct_stated_on_label: true
+    from_label:
+    - Butter
+    start_grams: 21.0
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.4
+    state: as_purchased
+    label_pct: 0.81
+    pct_stated_on_label: false
+    from_label:
+    - Vegetable Oil
+    start_grams: 3.4
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.5
+    state: as_purchased
+    label_pct: 0.69
+    pct_stated_on_label: false
+    from_label:
+    - Vinegar
+    start_grams: 2.9
+  - id: milk_skim
+    name: Milk, skim
+    grams: 2.5
+    state: as_purchased
+    label_pct: 0.58
+    pct_stated_on_label: false
+    from_label:
+    - Skim Milk Powder
+    start_grams: 2.5
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.9
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 2.1
+  - id: salt
+    name: Salt
+    grams: 2.3
+    state: as_purchased
+    label_pct: 0.42
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 1.8
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.5
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Sage
+    start_grams: 2.1
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.3
+    state: as_purchased
+    label_pct: 0.08
+    pct_stated_on_label: false
+    from_label:
+    - Pepper
+    start_grams: 0.3
+  - id: cornflour
+    name: Cornflour
+    grams: 0.3
+    state: dry
+    label_pct: 0.07
+    pct_stated_on_label: false
+    from_label:
+    - Thickener
+    start_grams: 0.3
+  nutrition_per_serve:
+    energy_kj: 2526.6
+    protein_g: 44.1
+    fat_g: 22.9
+    sat_fat_g: 13.3
+    carbs_g: 52.6
+    sugars_g: 1.7
+    fibre_g: 4.5
+    sodium_mg: 1151.1
+  calibration:
+    pass: true
+    ingoing_scale: 1.05
+    checks:
+      protein_g:
+        target: 44.0
+        got: 44.1
+        err: 0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 2500.0
+        got: 2526.6
+        err: 26.6
+        limit: 200.0
+        ok: true
+      fat_g:
+        target: 22.5
+        got: 22.9
+        err: 0.4
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 52.6
+        got: 52.6
+        err: 0.0
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 1320
+      estimate: 1151.1
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 147.0
+    state: raw
+    cooked_grams: 110
+  - id: pasta_wholemeal
+    name: Pasta, wholemeal
+    grams: 73.0
+    state: dry
+    cooked_grams: 168
+  - id: pumpkin
+    name: Pumpkin, kent
+    grams: 35.0
+    state: raw
+  - id: spinach
+    name: Baby spinach
+    grams: 31.0
+    state: raw
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 17.5
+    state: as_purchased
+  - id: canola_oil
+    name: Canola oil
+    grams: 2.4
+    state: as_purchased
+  - id: vinegar_white
+    name: White vinegar
+    grams: 2.5
+    state: as_purchased
+  - id: milk_skim
+    name: Milk, skim
+    grams: 2.5
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 1.9
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 1.7
+    state: as_purchased
+  - id: oregano
+    name: Oregano, dried
+    grams: 1.5
+    state: as_purchased
+  - id: black_pepper
+    name: Black pepper, ground
+    grams: 0.3
+    state: as_purchased
+  - id: cornflour
+    name: Cornflour
+    grams: 0.3
+    state: dry
+  - id: red_lentils
+    name: Red lentils
+    grams: 20.0
+    state: dry
+    cooked_grams: 48
+  nutrition_per_serve:
+    energy_kj: 2731.4
+    protein_g: 48.3
+    fat_g: 23.2
+    sat_fat_g: 3.6
+    carbs_g: 55.8
+    sugars_g: 2.1
+    fibre_g: 12.1
+    sodium_mg: 756.1
+  swaps:
+  - from: pasta_white
+    to:
+    - pasta_wholemeal
+    grams: 73.0
+    rule: white pasta to wholemeal pasta
+    claim: wholegrain_ldl
+  - from: butter
+    to:
+    - evoo
+    grams: 22.0
+    rule: butter to extra virgin olive oil at 80% of the weight
+    claim: butter_vs_olive
+  - from: salt
+    grams: 0.6
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - red_lentils
+    grams: 20
+    rule: add red_lentils (20 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 44.0
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes: []
+  method_changes:
+  - Cook the wholemeal pasta 1 to 2 min longer than white.
+  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
+    herbs.
+  - Rinse the red lentils and simmer them in the sauce with 3 times their weight of water for 15 min. They break
+    down and thicken it.
+ldl_overrides: {}
+equipment:
+- stovetop
+- digital scale
+prep_min: 10
+cook_min: 20
+fridge_days: 3
+freezer_months: 3
+freeze_note: Freezes well. Add a splash of water when reheating.
+method:
+- text: Weigh everything. Slice chicken breast fillet. Chop kent pumpkin and baby spinach.
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 1
+- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+  equipment: stovetop
+  minutes: 12
+  passive: true
+  n: 2
+- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+  equipment: stovetop
+  minutes: 8
+  passive: false
+  n: 3
+- text: 'Build the sauce in the same pan: salt, dried oregano and ground black pepper; butter, white vinegar, skim
+    milk, canola oil, lemon juice and cornflour. Simmer 5 min.'
+  equipment: stovetop
+  minutes: 7
+  passive: false
+  n: 4
+- text: Add kent pumpkin and baby spinach, the chicken breast fillet and the pasta. Loosen with pasta water.
+  equipment: stovetop
+  minutes: 3
+  passive: false
+  n: 5
+- text: Portion. Cool and refrigerate within 2 hours.
+  equipment: bench
+  minutes: 5
+  passive: false
+  n: 6
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

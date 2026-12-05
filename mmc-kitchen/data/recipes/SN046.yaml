@@ -1,0 +1,187 @@
+sku: SN046
+name: Salted Caramel Choc Recovery Bar
+family: bar
+category: SNACKS
+serving_g: 55.0
+mmc:
+  price_pack: 4.5
+  servings_per_pack: 1
+  price_per_serve: 4.5
+  label_per_serve:
+    carbs_g: 6.3
+    energy_cal: 199
+    energy_kj: 833
+    fat_g: 7.2
+    fibre_g: 8.3
+    protein_g: 17
+    sat_fat_g: 3.3
+    sodium_mg: 128
+    sugars_g: 2.7
+  ingredients_text: Protein Blend (31%) (*Soy* Protein Isolate, Milk Protein Concentrate, Soy Protein Crisps (Isolated
+    Soy Protein, Tapioca Starch, Salt), Hydrolysed Collagen, Whey Protein Isolate (Milk), Calcium Caseinate (Milk))
+    No Added Sugar Milk Chocolate (24%) (Cocoa Solids (40%), Sweeteners (Erythritol, Steviol Glycosides, Monk Fruit
+    Extract), Milk Solids (20%), Inulin, Emulsifier (Soy Lecithin), Natural Flavour) Isomalto-Oligosaccharide Humectant
+    (Glycerol) Brown Rice Syrup Sunflower Oil Natural Flavour Sugar Free Caramel Chips (2%) (Isomalt, Cocoa Butter,
+    Natural Colour (Apple Extract), Natural Flavour) Natural Colours (Caramel I, Beta Carotene) Emulsifier (Soy
+    Lecithin) Salt (0.2%) Antioxidant (Mixed Tocopherols) Sweetener (Steviol Glycosides)
+  url: https://www.mymusclechef.com/products/salted-caramel-choc-recovery-bar-sn046
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: null
+clone:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+    label_pct: 31.0
+    pct_stated_on_label: true
+    from_label:
+    - Protein Blend
+    start_grams: 18.3
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 11.5
+    state: as_purchased
+    label_pct: 24.0
+    pct_stated_on_label: true
+    from_label:
+    - No Added Sugar Milk Chocolate
+    start_grams: 14.2
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.3
+    state: as_purchased
+    label_pct: 7.97
+    pct_stated_on_label: false
+    from_label:
+    - Brown Rice Syrup
+    start_grams: 4.7
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 5.0
+    state: as_purchased
+    label_pct: 6.78
+    pct_stated_on_label: false
+    from_label:
+    - Sunflower Oil
+    start_grams: 4.0
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+    label_pct: 0.2
+    pct_stated_on_label: true
+    from_label:
+    - Salt
+    start_grams: 0.1
+  nutrition_per_serve:
+    energy_kj: 792.6
+    protein_g: 17.5
+    fat_g: 8.9
+    sat_fat_g: 2.9
+    carbs_g: 9.9
+    sugars_g: 9.7
+    fibre_g: 0.6
+    sodium_mg: 123.8
+  calibration:
+    pass: true
+    ingoing_scale: 1.07
+    checks:
+      protein_g:
+        target: 17.0
+        got: 17.5
+        err: 0.5
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 833.0
+        got: 792.6
+        err: -40.4
+        limit: 66.6
+        ok: true
+      fat_g:
+        target: 7.2
+        got: 8.9
+        err: 1.7
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 6.3
+        got: 9.9
+        err: 3.6
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 128
+      estimate: 123.8
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 19.5
+    state: as_purchased
+  - id: milk_choc_chips
+    name: Milk chocolate chips
+    grams: 11.5
+    state: as_purchased
+  - id: brown_sugar
+    name: Brown sugar
+    grams: 3.3
+    state: as_purchased
+  - id: sunflower_oil
+    name: Sunflower oil
+    grams: 5.0
+    state: as_purchased
+  - id: salt
+    name: Salt
+    grams: 0.2
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 792.6
+    protein_g: 17.5
+    fat_g: 8.9
+    sat_fat_g: 2.9
+    carbs_g: 9.9
+    sugars_g: 9.7
+    fibre_g: 0.6
+    sodium_mg: 123.8
+  swaps:
+  - from: salt
+    grams: 0.1
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  targets:
+    protein_g_min: 17.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes: []
+ldl_overrides: {}
+equipment:
+- oven or fridge set
+- digital scale
+prep_min: 15
+cook_min: 20
+fridge_days: 7
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Line a slice tin.
+  equipment: bench
+  minutes: 4
+  passive: false
+  n: 1
+- text: 'Mix: unflavoured whey protein concentrate, milk chocolate chips, sunflower oil, brown sugar and salt. Press
+    firmly into the tin.'
+  equipment: bench
+  minutes: 8
+  passive: false
+  n: 2
+- text: Bake 18 to 20 min at 170 C (or chill 2 hours for a no-bake bar). Cut by weight once cool.
+  equipment: oven
+  minutes: 20
+  passive: true
+  n: 3
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

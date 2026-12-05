@@ -1,0 +1,163 @@
+sku: DR020
+name: Mango Coconut Flavoured Protein Shake
+family: shake
+category: DRINKS
+serving_g: 374.4
+mmc:
+  price_pack: 5.95
+  servings_per_pack: 1
+  price_per_serve: 5.95
+  label_per_serve:
+    carbs_g: 8
+    energy_cal: 196
+    energy_kj: 820
+    fat_g: 2.4
+    fibre_g: 0
+    protein_g: 35
+    sat_fat_g: 1.9
+    sodium_mg: 422
+    sugars_g: 7.8
+  ingredients_text: Water Protein Blend (12%) (Milk Protein Concentrate, Sodium Caseinate (Milk), Milk Solids, Whey
+    Protein Concentrate (Milk)) Flavours Coconut Milk Powder Stabilisers (Sodium Phosphate Dibasic, Cellulose Microcrystalline,
+    Sodium Carboxymethylcellulose, Carrageenan) Colour (Curcumin) Sweetener (Sucralose)
+  url: https://www.mymusclechef.com/products/mango-coconut-flavoured-protein-shake-dr020
+  checked: '2026-12-05'
+  bulk_discount_eligible: false
+override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk
+clone:
+  ingredients:
+  - id: milk_skim
+    name: Milk, skim
+    grams: 115.0
+    state: as_purchased
+    label_pct: 45.41
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk'
+    start_grams: 164.4
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 36.0
+    state: as_purchased
+    label_pct: 8.81
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk'
+    start_grams: 31.9
+  - id: mango
+    name: Mango, frozen
+    grams: 20.0
+    state: as_purchased
+    label_pct: 8.01
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk'
+    start_grams: 29.0
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 17.0
+    state: as_purchased
+    label_pct: 6.68
+    pct_stated_on_label: false
+    from_label:
+    - 'override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk'
+    start_grams: 24.2
+  nutrition_per_serve:
+    energy_kj: 827.5
+    protein_g: 34.9
+    fat_g: 2.0
+    sat_fat_g: 1.5
+    carbs_g: 9.4
+    sugars_g: 9.2
+    fibre_g: 0.9
+    sodium_mg: 118.2
+  calibration:
+    pass: true
+    ingoing_scale: 0.97
+    checks:
+      protein_g:
+        target: 35.0
+        got: 34.9
+        err: -0.1
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 820.0
+        got: 827.5
+        err: 7.5
+        limit: 65.6
+        ok: true
+      fat_g:
+        target: 2.4
+        got: 2.0
+        err: -0.4
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 8.0
+        got: 9.4
+        err: 1.4
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 422
+      estimate: 118.2
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: milk_skim
+    name: Milk, skim
+    grams: 115.0
+    state: as_purchased
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 36.0
+    state: as_purchased
+  - id: mango
+    name: Mango, frozen
+    grams: 20.0
+    state: as_purchased
+  - id: coconut_milk_light
+    name: Coconut milk, light
+    grams: 17.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 827.5
+    protein_g: 34.9
+    fat_g: 2.0
+    sat_fat_g: 1.5
+    carbs_g: 9.4
+    sugars_g: 9.2
+    fibre_g: 0.9
+    sodium_mg: 118.2
+  swaps:
+  - from: null
+    to:
+    - whey
+    grams: 0.1
+    rule: add 0 g whey to reach 35 g protein
+    claim: protein_muscle
+  targets:
+    protein_g_min: 35.0
+    sat_fat_g_max: null
+    fibre_g_min: null
+  notes: []
+  method_changes:
+  - Mix the extra whey in with the dry ingredients.
+ldl_overrides: {}
+equipment:
+- Nutribullet
+- digital scale
+prep_min: 3
+cook_min: 0
+fridge_days: 1
+freezer_months: 0
+freeze_note: Make fresh.
+method:
+- text: 'Blend: skim milk, unflavoured whey protein concentrate, frozen mango and light coconut milk. Drink fresh,
+    or refrigerate up to 24 hours.'
+  equipment: Nutribullet
+  minutes: 2
+  passive: false
+  n: 1
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

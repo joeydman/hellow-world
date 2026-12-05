@@ -1,0 +1,284 @@
+sku: PP002
+name: Chipotle Chicken
+family: mexican
+category: MEALS
+serving_g: 200.0
+mmc:
+  price_pack: 13.95
+  servings_per_pack: 2
+  price_per_serve: 6.97
+  label_per_serve:
+    carbs_g: 5.1
+    energy_cal: 416
+    energy_kj: 1740
+    fat_g: 18.8
+    fibre_g: 0
+    protein_g: 56.5
+    sat_fat_g: 3.1
+    sodium_mg: 890
+    sugars_g: 2.5
+  ingredients_text: Chicken Breast (86%) Mayonnaise (Canola Oil, Whole Egg, Water, White Vinegar, Liquid Sugar,
+    Salt, Mustard, Natural Flavour, Dijon Mustard, Lemon Juice, Spice Extract, Acidity Regulator (Citric Acid),
+    Colour (161b)) Taco Seasoning (Soy) Light Sour Cream (Milk) Olive Oil Chipotle Pepper (0.5%) Lemon Juice Garlic
+    Cornflour Salt
+  url: https://www.mymusclechef.com/products/protein-chipotle-chicken-pp002
+  checked: '2026-12-05'
+  bulk_discount_eligible: true
+override: null
+clone:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 248.0
+    state: raw
+    cooked_grams: 186
+    label_pct: 86.0
+    pct_stated_on_label: true
+    from_label:
+    - Chicken Breast
+    start_grams: 240.8
+  - id: mayo
+    name: Mayonnaise, whole egg
+    grams: 8.5
+    state: as_purchased
+    label_pct: 4.21
+    pct_stated_on_label: false
+    from_label:
+    - Mayonnaise
+    start_grams: 11.8
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 7.0
+    state: as_purchased
+    label_pct: 3.58
+    pct_stated_on_label: false
+    from_label:
+    - Taco Seasoning
+    start_grams: 10.0
+  - id: sour_cream_light
+    name: Sour cream, light
+    grams: 6.0
+    state: as_purchased
+    label_pct: 3.04
+    pct_stated_on_label: false
+    from_label:
+    - Light Sour Cream
+    start_grams: 8.5
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 9.5
+    state: as_purchased
+    label_pct: 2.59
+    pct_stated_on_label: false
+    from_label:
+    - Olive Oil
+    start_grams: 7.2
+  - id: chipotle_adobo
+    name: Chipotle in adobo
+    grams: 1.0
+    state: as_purchased
+    label_pct: 0.5
+    pct_stated_on_label: true
+    from_label:
+    - Chipotle Pepper
+    start_grams: 1.4
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Lemon Juice
+    start_grams: 0.1
+  - id: garlic
+    name: Garlic
+    grams: 0.1
+    state: raw
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Garlic
+    start_grams: 0.1
+  - id: cornflour
+    name: Cornflour
+    grams: 0.0
+    state: dry
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Cornflour
+    start_grams: 0.0
+  - id: salt
+    name: Salt
+    grams: 0.1
+    state: as_purchased
+    label_pct: 0.02
+    pct_stated_on_label: false
+    from_label:
+    - Salt
+    start_grams: 0.0
+  nutrition_per_serve:
+    energy_kj: 1748.7
+    protein_g: 56.5
+    fat_g: 18.7
+    sat_fat_g: 3.7
+    carbs_g: 5.3
+    sugars_g: 3.2
+    fibre_g: 0.7
+    sodium_mg: 644.5
+  calibration:
+    pass: true
+    ingoing_scale: 1.4
+    checks:
+      protein_g:
+        target: 56.5
+        got: 56.5
+        err: 0.0
+        limit: 2.0
+        ok: true
+      energy_kj:
+        target: 1740.0
+        got: 1748.7
+        err: 8.7
+        limit: 139.2
+        ok: true
+      fat_g:
+        target: 18.8
+        got: 18.7
+        err: -0.1
+        limit: 3.0
+        ok: true
+      carbs_g:
+        target: 5.1
+        got: 5.3
+        err: 0.2
+        limit: 5.0
+        ok: true
+    sodium_mg:
+      label: 890
+      estimate: 644.5
+    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+ldl_smart:
+  ingredients:
+  - id: chicken_breast
+    name: Chicken breast fillet
+    grams: 248.0
+    state: raw
+    cooked_grams: 186
+  - id: mayo_light
+    name: Mayonnaise, light
+    grams: 8.5
+    state: as_purchased
+  - id: taco_seasoning
+    name: Taco or fajita seasoning
+    grams: 7.0
+    state: as_purchased
+  - id: hp_yoghurt
+    name: High-protein yoghurt, plain
+    grams: 6.0
+    state: as_purchased
+  - id: evoo
+    name: Extra virgin olive oil
+    grams: 9.5
+    state: as_purchased
+  - id: chipotle_adobo
+    name: Chipotle in adobo
+    grams: 1.0
+    state: as_purchased
+  - id: lemon_juice
+    name: Lemon juice
+    grams: 0.1
+    state: as_purchased
+  - id: garlic
+    name: Garlic
+    grams: 0.1
+    state: raw
+  - id: salt
+    name: Salt
+    grams: 0.1
+    state: as_purchased
+  - id: black_beans
+    name: Black beans, canned
+    grams: 60.0
+    state: as_purchased
+  nutrition_per_serve:
+    energy_kj: 1793.1
+    protein_g: 60.8
+    fat_g: 12.3
+    sat_fat_g: 2.3
+    carbs_g: 15.2
+    sugars_g: 5.5
+    fibre_g: 4.6
+    sodium_mg: 854.3
+  swaps:
+  - from: mayo
+    to:
+    - mayo_light
+    grams: 8.5
+    rule: whole-egg mayonnaise to light mayonnaise
+    claim: sfa_ldl
+  - from: sour_cream_light
+    to:
+    - hp_yoghurt
+    grams: 6.0
+    rule: light sour cream to high-protein yoghurt
+    claim: sfa_ldl
+  - from: salt
+    grams: 0.0
+    rule: salt cut by a quarter
+    claim: sodium_bp
+  - from: null
+    to:
+    - black_beans
+    grams: 60
+    rule: add black_beans (60 g) for fibre and LDL
+    claim: pulses_ldl
+  targets:
+    protein_g_min: 56.5
+    sat_fat_g_max: 5.0
+    fibre_g_min: 8.0
+  notes:
+  - Fibre 4.6 g is under the 8 g target. Add a side salad or extra vegetables.
+  method_changes:
+  - Stir the high-protein yoghurt in off the heat so it does not split.
+  - Drain and rinse the black beans and warm them with the other beans or vegetables.
+ldl_overrides: {}
+equipment:
+- pressure cooker
+- stovetop
+- digital scale
+prep_min: 15
+cook_min: 30
+fridge_days: 3
+freezer_months: 3
+freeze_note: ''
+method:
+- text: Weigh everything. Chop garlic. Rinse canned beans.
+  equipment: bench
+  minutes: 10
+  passive: false
+  n: 1
+- text: Cook the the base with a pinch of the spice mix.
+  equipment: pressure cooker
+  minutes: 15
+  passive: true
+  n: 2
+- text: Season chicken breast fillet with taco or fajita seasoning and salt. Cook in a hot pan 6 to 8 min (or pressure
+    cook 10 min and shred).
+  equipment: stovetop
+  minutes: 10
+  passive: false
+  n: 3
+- text: Warm the beans and garlic with extra virgin olive oil, whole egg mayonnaise, light sour cream, chipotle
+    in adobo, lemon juice and cornflour, 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 4
+- text: Portion the base, beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
+  equipment: bench
+  minutes: 6
+  passive: false
+  n: 5
+ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.
