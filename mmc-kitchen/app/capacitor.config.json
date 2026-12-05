@@ -1,0 +1,9 @@
+{
+  "appId": "app.mmckitchen",
+  "appName": "MMC Kitchen",
+  "webDir": "dist-android",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto",
+    "backgroundColor": "#f7f6f2"
+  }
+}

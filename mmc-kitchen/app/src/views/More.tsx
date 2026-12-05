@@ -1,6 +1,6 @@
 import { useState } from "preact/hooks";
 import { BY_SKU, DATA, ING } from "../data";
-import { CAN_DOWNLOAD, download, toCSV } from "../logic/csv";
+import { CAN_DOWNLOAD, CAN_EXPORT_FILE, download, NATIVE, toCSV } from "../logic/csv";
 import { fmtDay, fmtLong } from "../logic/dates";
 import { slotMeal } from "../logic/plan";
 import { DEFAULT_SETTINGS, importState, planFor, state, update, week } from "../store";
@@ -122,7 +122,7 @@ function Export() {
       </div>}
       <div class="card stack">
         <h3>Backup</h3>
-        <p class="muted">Plans, log, ticks and settings live on this device only{CAN_DOWNLOAD ? "" : ", in this browser"}. Save a backup now and then.</p>
+        <p class="muted">Plans, log, ticks and settings live on this device only{CAN_EXPORT_FILE ? "" : ", in this browser"}.{NATIVE ? " Uninstalling the app deletes them." : ""} Save a backup now and then.</p>
         <div class="row">
           <button class="btn primary" onClick={() => download(`mmc-kitchen-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(state.value, null, 1), "application/json")}>Save backup</button>
           <label class="btn">Restore backup<input type="file" accept="application/json,.json" onChange={onImport} style="display:none" /></label>

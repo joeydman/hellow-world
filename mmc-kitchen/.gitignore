@@ -9,3 +9,4 @@ data/raw/
 app/node_modules/
 app/dist/
 app/dist-single/
+app/dist-android/
