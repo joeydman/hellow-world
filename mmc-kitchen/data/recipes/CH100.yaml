@@ -34,7 +34,7 @@ clone:
     grams: 120.0
     state: as_purchased
     label_pct: 35.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 171.5
@@ -52,7 +52,7 @@ clone:
     grams: 32.0
     state: as_purchased
     label_pct: 5.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Corn
     start_grams: 24.5

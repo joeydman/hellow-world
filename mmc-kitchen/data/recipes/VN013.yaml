@@ -41,7 +41,7 @@ clone:
     grams: 31.0
     state: raw
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
     start_grams: 43.7
@@ -50,7 +50,7 @@ clone:
     grams: 31.0
     state: raw
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Beans
     start_grams: 43.7
@@ -59,7 +59,7 @@ clone:
     grams: 23.0
     state: raw
     label_pct: 6.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Sweet Potato
     start_grams: 29.2

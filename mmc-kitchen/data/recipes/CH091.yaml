@@ -31,7 +31,7 @@ clone:
     grams: 119.0
     state: raw
     label_pct: 26.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
     start_grams: 114.3

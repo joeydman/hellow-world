@@ -52,7 +52,7 @@ clone:
     grams: 35.0
     state: raw
     label_pct: 6.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Beans
     start_grams: 33.6
@@ -61,7 +61,7 @@ clone:
     grams: 29.0
     state: raw
     label_pct: 5.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Capsicum
     start_grams: 28.0
@@ -79,7 +79,7 @@ clone:
     grams: 15.0
     state: as_purchased
     label_pct: 2.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Bamboo Shoots
     start_grams: 14.0

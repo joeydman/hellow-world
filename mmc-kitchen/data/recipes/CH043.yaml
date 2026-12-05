@@ -31,7 +31,7 @@ clone:
     grams: 65.0
     state: raw
     label_pct: 21.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Pumpkin
     start_grams: 92.6
@@ -40,7 +40,7 @@ clone:
     grams: 46.0
     state: raw
     label_pct: 15.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Beans
     start_grams: 66.2
@@ -68,7 +68,7 @@ clone:
     grams: 13.0
     state: as_purchased
     label_pct: 4.14
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Chimichurri Mayo > Herbs
     - Herbs
@@ -78,7 +78,7 @@ clone:
     grams: 15.0
     state: as_purchased
     label_pct: 3.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Chimichurri Mayo > Mayonnaise
     start_grams: 13.2

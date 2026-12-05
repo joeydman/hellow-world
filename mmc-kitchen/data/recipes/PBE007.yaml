@@ -33,7 +33,7 @@ clone:
     grams: 116.0
     state: as_purchased
     label_pct: 25.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 165.0
@@ -42,7 +42,7 @@ clone:
     grams: 24.0
     state: as_purchased
     label_pct: 3.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Tomato Paste
     start_grams: 23.1

@@ -31,7 +31,7 @@ clone:
     grams: 112.0
     state: raw
     label_pct: 22.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
     start_grams: 112.2
@@ -40,7 +40,7 @@ clone:
     grams: 146.0
     state: raw
     label_pct: 22.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
     start_grams: 112.2

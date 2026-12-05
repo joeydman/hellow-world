@@ -35,7 +35,7 @@ clone:
     grams: 138.0
     state: raw
     label_pct: 26.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 106.5
@@ -44,7 +44,7 @@ clone:
     grams: 138.0
     state: raw
     label_pct: 26.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Cauliflower
     start_grams: 106.5

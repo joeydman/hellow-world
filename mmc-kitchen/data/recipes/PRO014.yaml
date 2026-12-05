@@ -31,7 +31,7 @@ clone:
     grams: 106.0
     state: raw
     label_pct: 16.74
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Sweet Potato
     start_grams: 81.3
@@ -40,7 +40,7 @@ clone:
     grams: 31.0
     state: raw
     label_pct: 4.86
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Kale
     start_grams: 23.6
@@ -49,7 +49,7 @@ clone:
     grams: 16.5
     state: raw
     label_pct: 4.86
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 23.6
@@ -58,7 +58,7 @@ clone:
     grams: 24.0
     state: raw
     label_pct: 3.77
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Onion
     - Fried Onion
@@ -69,7 +69,7 @@ clone:
     grams: 1.7
     state: raw
     label_pct: 0.27
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Garlic
     start_grams: 1.3

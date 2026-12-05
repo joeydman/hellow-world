@@ -51,7 +51,7 @@ clone:
     grams: 53.0
     state: as_purchased
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Corn
     start_grams: 41.1

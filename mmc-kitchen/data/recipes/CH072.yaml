@@ -42,7 +42,7 @@ clone:
     grams: 24.0
     state: raw
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
     start_grams: 33.6
@@ -51,7 +51,7 @@ clone:
     grams: 18.5
     state: raw
     label_pct: 7.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Capsicum
     start_grams: 26.2
@@ -60,7 +60,7 @@ clone:
     grams: 18.5
     state: raw
     label_pct: 7.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Cabbage
     start_grams: 26.2

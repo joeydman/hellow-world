@@ -36,7 +36,7 @@ clone:
     state: raw
     cooked_grams: 132
     label_pct: 62.98
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Marinated Chicken Breast > Chicken
     start_grams: 157.7
@@ -83,7 +83,7 @@ clone:
     grams: 46.0
     state: as_purchased
     label_pct: 26.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Green Curry Sauce > Coconut Cream
     start_grams: 65.1
@@ -137,7 +137,7 @@ clone:
     grams: 8.0
     state: as_purchased
     label_pct: 2.4
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Green Curry Sauce > Green Curry Paste
     start_grams: 6.0

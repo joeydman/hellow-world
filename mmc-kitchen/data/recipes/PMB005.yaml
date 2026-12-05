@@ -35,7 +35,7 @@ clone:
     state: raw
     cooked_grams: 109
     label_pct: 62.1
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Marinated Beef > Beef
     start_grams: 154.1
@@ -54,7 +54,7 @@ clone:
     grams: 33.0
     state: as_purchased
     label_pct: 10.23
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Massaman Sauce > Coconut Cream
     start_grams: 25.4

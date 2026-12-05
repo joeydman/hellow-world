@@ -52,7 +52,7 @@ clone:
     grams: 18.0
     state: as_purchased
     label_pct: 7.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Peas
     start_grams: 25.9
@@ -70,7 +70,7 @@ clone:
     grams: 7.0
     state: as_purchased
     label_pct: 1.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Tomato Paste
     start_grams: 5.6

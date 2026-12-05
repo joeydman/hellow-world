@@ -35,7 +35,7 @@ clone:
     state: raw
     cooked_grams: 136
     label_pct: 62.98
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Marinated Chicken Breast > Chicken
     start_grams: 189.6
@@ -82,7 +82,7 @@ clone:
     grams: 92.0
     state: raw
     label_pct: 23.6
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Peri Peri Sauce > Roasted Capsicum
     start_grams: 71.1

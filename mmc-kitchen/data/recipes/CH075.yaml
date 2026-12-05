@@ -51,7 +51,7 @@ clone:
     grams: 42.0
     state: as_purchased
     label_pct: 8.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Tomato Paste
     start_grams: 32.8
@@ -60,7 +60,7 @@ clone:
     grams: 2.9
     state: raw
     label_pct: 1.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Garlic
     start_grams: 4.1

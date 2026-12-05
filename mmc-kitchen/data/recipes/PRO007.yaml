@@ -31,7 +31,7 @@ clone:
     grams: 199.0
     state: raw
     label_pct: 31.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 152.9
@@ -49,7 +49,7 @@ clone:
     grams: 38.0
     state: as_purchased
     label_pct: 6.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Black Beans
     start_grams: 29.6

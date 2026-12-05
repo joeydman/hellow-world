@@ -41,7 +41,7 @@ clone:
     grams: 95.0
     state: raw
     label_pct: 27.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 136.0

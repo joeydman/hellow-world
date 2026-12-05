@@ -45,7 +45,7 @@ clone:
     grams: 60.0
     state: as_purchased
     label_pct: 13.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 45.9
@@ -63,7 +63,7 @@ clone:
     grams: 23.0
     state: raw
     label_pct: 5.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 17.6

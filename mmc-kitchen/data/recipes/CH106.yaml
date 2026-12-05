@@ -32,7 +32,7 @@ clone:
     grams: 73.0
     state: raw
     label_pct: 16.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Capsicum
     - Vegetables > Roasted Capsicum
@@ -60,7 +60,7 @@ clone:
     grams: 10.5
     state: as_purchased
     label_pct: 3.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Sundried Tomatoes
     start_grams: 13.2

@@ -33,7 +33,7 @@ clone:
     grams: 62.0
     state: as_purchased
     label_pct: 18.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Tomato Puree
     start_grams: 88.1
@@ -51,7 +51,7 @@ clone:
     grams: 15.5
     state: raw
     label_pct: 4.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 22.0
@@ -60,7 +60,7 @@ clone:
     grams: 7.0
     state: as_purchased
     label_pct: 2.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Sundried Tomatoes
     start_grams: 9.8

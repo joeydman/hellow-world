@@ -6,3 +6,6 @@ node_modules/
 app/dist/
 data/raw/
 *.egg-info/
+app/node_modules/
+app/dist/
+app/dist-single/

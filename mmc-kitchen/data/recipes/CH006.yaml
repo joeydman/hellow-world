@@ -95,7 +95,7 @@ clone:
     grams: 1.3
     state: raw
     label_pct: 0.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Garlic
     start_grams: 1.8

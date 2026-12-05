@@ -1,6 +1,6 @@
 # MMC Kitchen: plan (version 2)
 
-Status: approved 25 Nov 2026. Phase 1 (cloud part) and Phase 2 done 5 Dec 2026; supermarket prices wait for the local run.
+Status: approved 25 Nov 2026. Phases 1 (cloud part), 2 and 3 done 5 Dec 2026. Prices and the cost model are deferred at Joseph's request.
 Date: 25 Nov 2026. Branch: `ccr-ffc7ecdf-qpm9l1`.
 
 ## 1. Decisions from Phase 0
@@ -215,3 +215,47 @@ Changes from the plan:
 - LDL-smart also cuts added salt, stock powder and fish sauce by a quarter, so sodium falls.
 - The unstated-percentage prior (0.85) was chosen on these same labels. It is one parameter, and the
   report shows the pass count for each value tried.
+
+## 13. Phase 3 status (5 Dec 2026)
+
+Joseph asked on 5 Dec 2026 to set aside the cost and price analysis and finish the app. So the app is
+built on recipes, nutrition and planning, and every price-dependent part waits for supermarket prices.
+
+Built (`app/`, Vite + TypeScript + Preact, no backend):
+- `mmck app` writes `data/build/app-data.json` (117 products, 161 ingredients, claims, offers), which
+  the app bundles. Every figure carries a confidence tag (checked, derived, estimate) and a source
+  sheet with its date.
+- Screens: Home (verdict), Plan, Shop, Prep, Menu (catalogue and recipe detail), More (meal log,
+  export and backup, settings, evidence, MMC prices and offers, about the data). GP footer on every screen.
+- Verdict: average per meal, MMC label against the home version, for saturated fat, protein, fibre and
+  sodium, with targets marked; protein a day against 150 g; what the planned meals would cost from MMC.
+- Planner: 14 slots, Sunday cook (Monday to Wednesday) and Wednesday cook (Thursday to Sunday).
+  Automatic fill ranks mains by your ratings, protein, saturated fat and fibre, avoids meals from the
+  last 14 days and repeats across sessions, and honours won't-eat meals and ingredients. Meals eaten
+  after their fridge life are marked freeze.
+- Shopping list per session or week, grouped by aisle, raw or dry weights, ticks saved, pantry items
+  set apart. Share, CSV and print.
+- Prep timeline: one cook, shared equipment (one pressure cooker, air fryer and Nutribullet, two oven
+  trays, two burners). Passive steps free the cook, rice and pasta cook alongside, times grow with
+  portions. Clock times from an editable start. LDL-smart step changes listed. Print and CSV.
+- Meal log: cooked, eaten or skipped, rating 1 to 5, note. Ratings feed the planner.
+- Export: CSV of the plan, log, all recipes, shopping list and timeline; PDF by print; JSON backup and restore.
+- Two builds: `app/dist/` is the installable offline PWA (service worker, manifest);
+  `app/dist-single/index.html` is one file, published as a private claude.ai artifact. Inside the
+  artifact, downloads and printing are blocked, so exports open as text with a Copy button.
+
+Tests: `app/tests/logic.test.ts` (37 vitest tests: data bundle, sessions and fridge life, planner,
+shopping list, timeline constraints, CSV, writing style with no dashes or emoji). `app/tests/e2e.mjs`
+runs both builds in Chromium at 360 px, light and dark: no horizontal scroll, every tap target 44 px or
+more, no console errors, logging and ticking work. Screenshots in `reports/screenshots/phase3/`.
+
+Deferred (need supermarket prices): home cost on the verdict, split-shop optimiser, price history and
+specials alerts for supermarkets (MMC price history shows once a second snapshot exists), long-run cost
+model, the cost-model tests, and re-checking the version 1 findings.
+
+Known limits:
+- Personal state is kept in the browser (localStorage) with a backup file. In the artifact it is per
+  browser. The artifact's `db` and `downloads` capabilities could make it sync and save files; not done yet.
+- Method text is written for the MMC copy. The LDL-smart changes are listed above the steps, not
+  merged into them.
+- Prep times are estimates from the recipe templates, not measured.

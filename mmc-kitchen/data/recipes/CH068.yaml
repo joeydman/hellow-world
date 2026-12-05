@@ -41,7 +41,7 @@ clone:
     grams: 18.0
     state: raw
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
     start_grams: 26.0
@@ -50,7 +50,7 @@ clone:
     grams: 16.0
     state: as_purchased
     label_pct: 8.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 23.1
@@ -59,7 +59,7 @@ clone:
     grams: 14.0
     state: raw
     label_pct: 7.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 20.2
@@ -68,7 +68,7 @@ clone:
     grams: 5.0
     state: raw
     label_pct: 2.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Kale
     start_grams: 7.2
@@ -77,7 +77,7 @@ clone:
     grams: 2.0
     state: raw
     label_pct: 1.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Chilli
     start_grams: 2.9

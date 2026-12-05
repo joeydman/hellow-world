@@ -52,7 +52,7 @@ clone:
     grams: 60.0
     state: raw
     label_pct: 12.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Mushroom
     start_grams: 85.4
@@ -70,7 +70,7 @@ clone:
     grams: 15.0
     state: raw
     label_pct: 3.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 21.4

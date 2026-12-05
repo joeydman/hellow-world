@@ -33,7 +33,7 @@ clone:
     grams: 91.0
     state: as_purchased
     label_pct: 14.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Kidney Beans
     start_grams: 69.8
@@ -42,7 +42,7 @@ clone:
     grams: 65.0
     state: as_purchased
     label_pct: 10.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 49.9
@@ -51,7 +51,7 @@ clone:
     grams: 65.0
     state: as_purchased
     label_pct: 10.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Corn
     start_grams: 49.9
@@ -60,7 +60,7 @@ clone:
     grams: 35.0
     state: raw
     label_pct: 10.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Sweet Potato
     start_grams: 49.9
@@ -69,7 +69,7 @@ clone:
     grams: 58.0
     state: as_purchased
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Black Beans
     start_grams: 44.9
@@ -87,7 +87,7 @@ clone:
     grams: 16.0
     state: raw
     label_pct: 2.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Kale
     start_grams: 12.5

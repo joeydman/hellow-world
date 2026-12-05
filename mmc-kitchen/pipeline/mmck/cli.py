@@ -4,6 +4,7 @@
   mmck afcd     download AFCD Release 3 and write data/afcd/afcd_r3.csv
   mmck prices   build a price snapshot from raw supermarket responses and manual prices
   mmck recipes  draft, calibrate and write data/recipes/<SKU>.yaml (clone and LDL-smart)
+  mmck app      write data/build/app-data.json for the app
   mmck report   write reports/data-quality-<date>.md
   mmck all      mmc + afcd + prices + report
 """
@@ -57,6 +58,12 @@ def cmd_recipes() -> None:
     print(f"Recipes: {len(rs)} written, {ok} within label tolerance, {len(rs) - ok} outside")
 
 
+def cmd_app() -> None:
+    from . import appdata
+    d = appdata.build()
+    print(f"App data: {len(d['products'])} products, {len(d['ingredients'])} ingredients -> {appdata.OUT}")
+
+
 def cmd_report() -> None:
     unreachable = {s: CLOUD_NOTE for s in ("woolworths", "coles", "aldi", "harrisfarm")}
     print(report.build(unreachable))
@@ -64,7 +71,7 @@ def cmd_report() -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(prog="mmck")
-    ap.add_argument("cmd", choices=["mmc", "afcd", "prices", "recipes", "report", "all"])
+    ap.add_argument("cmd", choices=["mmc", "afcd", "prices", "recipes", "app", "report", "all"])
     a = ap.parse_args()
     if a.cmd in ("mmc", "all"):
         cmd_mmc()
@@ -74,6 +81,8 @@ def main() -> None:
         cmd_prices()
     if a.cmd in ("recipes", "all"):
         cmd_recipes()
+    if a.cmd in ("app", "all"):
+        cmd_app()
     if a.cmd in ("report", "all"):
         cmd_report()
 

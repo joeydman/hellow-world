@@ -36,7 +36,7 @@ clone:
     grams: 94.0
     state: as_purchased
     label_pct: 29.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 134.8

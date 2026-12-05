@@ -52,7 +52,7 @@ clone:
     grams: 38.0
     state: as_purchased
     label_pct: 12.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 53.8
@@ -70,7 +70,7 @@ clone:
     grams: 11.5
     state: raw
     label_pct: 2.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Kale
     start_grams: 9.0

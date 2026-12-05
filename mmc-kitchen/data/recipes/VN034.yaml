@@ -33,7 +33,7 @@ clone:
     grams: 45.0
     state: as_purchased
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Chickpeas
     start_grams: 34.9

@@ -31,7 +31,7 @@ clone:
     grams: 59.0
     state: raw
     label_pct: 19.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Green Beans
     start_grams: 84.0

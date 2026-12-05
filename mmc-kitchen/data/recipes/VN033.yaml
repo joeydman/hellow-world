@@ -42,7 +42,7 @@ clone:
     grams: 43.0
     state: raw
     label_pct: 17.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Mushroom
     start_grams: 62.1

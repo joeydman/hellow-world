@@ -50,7 +50,7 @@ clone:
     grams: 19.0
     state: raw
     label_pct: 9.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
     start_grams: 27.1

@@ -102,7 +102,7 @@ def _expand(label: str, pct: float, detail: str, idx, ignore, add, depth: int) -
         if not n:
             continue
         kind, iid = classify(n, idx, ignore)
-        subs.append({"label": n, "pct": p, "kind": kind, "iid": iid, "detail": d})
+        subs.append({"label": n, "pct": p, "kind": kind, "iid": iid, "detail": d, "stated": bool(p)})
     if not subs:
         return False
     # Sub-percentages are of the whole product ("Vegetables (32%) (Tomatoes (19%) ...)") unless they
@@ -125,12 +125,12 @@ def _expand(label: str, pct: float, detail: str, idx, ignore, add, depth: int) -
         if x["kind"] == "ignore":
             continue
         if x["kind"] == "mapped" and not (norm(x["label"]) in EXPAND_LABELS and x["detail"]):
-            add(x["iid"], x["pct"], path, False)
+            add(x["iid"], x["pct"], path, x["stated"])
             any_mapped = True
         elif _expand(path, x["pct"], x["detail"], idx, ignore, add, depth + 1):
             any_mapped = True
         elif x["kind"] == "mapped":
-            add(x["iid"], x["pct"], path, False)
+            add(x["iid"], x["pct"], path, x["stated"])
             any_mapped = True
         elif norm(x["label"]) in COMPOSITE_FALLBACK:
             add(COMPOSITE_FALLBACK[norm(x["label"])], x["pct"], path, False)

@@ -44,7 +44,7 @@ clone:
     grams: 82.0
     state: raw
     label_pct: 14.5
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Capsicum
     start_grams: 63.1

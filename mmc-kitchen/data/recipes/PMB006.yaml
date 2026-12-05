@@ -35,7 +35,7 @@ clone:
     state: raw
     cooked_grams: 132
     label_pct: 62.98
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Marinated Chicken Breast > Chicken
     start_grams: 175.9
@@ -82,7 +82,7 @@ clone:
     grams: 29.0
     state: raw
     label_pct: 7.92
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Butter Chicken Sauce > Tomato
     start_grams: 22.1
@@ -100,7 +100,7 @@ clone:
     grams: 16.5
     state: as_purchased
     label_pct: 5.28
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Butter Chicken Sauce > Cream
     start_grams: 14.7
@@ -109,7 +109,7 @@ clone:
     grams: 2.3
     state: as_purchased
     label_pct: 1.16
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Butter Chicken Sauce > Butter
     start_grams: 3.2

@@ -43,7 +43,7 @@ clone:
     grams: 16.0
     state: as_purchased
     label_pct: 6.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Edamame Beans
     start_grams: 23.2

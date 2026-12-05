@@ -35,7 +35,7 @@ clone:
     grams: 37.0
     state: as_purchased
     label_pct: 13.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Crushed Tomatoes
     start_grams: 53.3
@@ -44,7 +44,7 @@ clone:
     grams: 34.0
     state: raw
     label_pct: 12.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Mushroom
     start_grams: 49.2
@@ -53,7 +53,7 @@ clone:
     grams: 8.5
     state: as_purchased
     label_pct: 3.0
-    pct_stated_on_label: false
+    pct_stated_on_label: true
     from_label:
     - Vegetables > Tomato Paste
     start_grams: 12.3
