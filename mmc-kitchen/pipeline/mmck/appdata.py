@@ -45,7 +45,23 @@ def _nut(n):
     return {k: round(float(n[k]), 1) if n.get(k) is not None else None for k in keys}
 
 
-def product(r: dict) -> dict:
+def full_nutrients(lines, ings: dict, afcd: dict) -> list:
+    """All tracker nutrients (foods.KEYS order) for a recipe version, from AFCD per-100 g values."""
+    from .sources.foods import KEYS
+    tot = [0.0] * len(KEYS)
+    seen = [False] * len(KEYS)
+    for l in lines:
+        row = afcd.get(ings.get(l["id"], {}).get("afcd", ""))
+        if not row:
+            continue
+        for i, v in enumerate(row):
+            if v is not None:
+                tot[i] += v * l["grams"] / 100
+                seen[i] = True
+    return [round(t, 3 if KEYS[i] == "tf" else 1) if seen[i] else None for i, t in enumerate(tot)]
+
+
+def product(r: dict, ings: dict | None = None, afcd: dict | None = None) -> dict:
     m = r["mmc"]
     cal = r["clone"]["calibration"]
     main = r["category"] in MAIN_CATEGORIES or r["sku"] == "BK018"
@@ -63,6 +79,8 @@ def product(r: dict) -> dict:
                              "rule": s["rule"], "claim": s.get("claim")} for s in r["ldl_smart"]["swaps"]],
                   "targets": r["ldl_smart"]["targets"], "notes": r["ldl_smart"]["notes"],
                   "how": r["ldl_smart"]["method_changes"] or []},
+        "full": ({"clone": full_nutrients(r["clone"]["ingredients"], ings, afcd),
+                  "smart": full_nutrients(r["ldl_smart"]["ingredients"], ings, afcd)} if afcd else None),
         "override": r.get("override"),
         "equipment": r["equipment"], "prep_min": r["prep_min"], "cook_min": r["cook_min"],
         "fridge_days": r["fridge_days"], "freezer_months": r["freezer_months"], "freeze_note": r["freeze_note"],
@@ -85,6 +103,9 @@ def build() -> dict:
     snap_date, mmc = latest_mmc()
     claims = yaml.safe_load(CLAIMS.read_text())
     recipes = load_all()
+    from .sources.foods import afcd_table
+    afcd = afcd_table()
+    ings = ingredients()
     data = {
         "meta": {"built": snap_date, "mmc_checked": snap_date, "afcd": "AFCD Release 3, FSANZ, Dec 2025",
                  "footer": claims["footer"], "excluded": claims["excluded"],
@@ -96,8 +117,8 @@ def build() -> dict:
         "bundles": [{"sku": b["sku"], "name": b["name"], "price": b["net_price"],
                      "items": [[s.get("sku"), s.get("qty")] for s in (b.get("sub_products") or [])]}
                     for b in mmc["bundles"]],
-        "ingredients": ingredients(),
-        "products": [product(r) for r in recipes],
+        "ingredients": ings,
+        "products": [product(r, ings, afcd) for r in recipes],
     }
     data = clean(data)
     BUILD.mkdir(parents=True, exist_ok=True)

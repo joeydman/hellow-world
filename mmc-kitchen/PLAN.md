@@ -259,3 +259,99 @@ Known limits:
 - Method text is written for the MMC copy. The LDL-smart changes are listed above the steps, not
   merged into them.
 - Prep times are estimates from the recipe templates, not measured.
+
+## 14. Phase 4 plan: daily tracker that replaces MyFitnessPal (5 Dec 2026)
+
+Joseph's ask: a complete MyFitnessPal replacement inside MMC Kitchen, with a similar layout, every food he
+might meet, barcode scanning, Garmin Connect data, weight trend, clear "eat more, eat less, move more"
+advice backed by evidence, and home-screen widgets. Feature-dense but clean.
+
+### 14.1 The method, and why not the MyFitnessPal method
+
+MyFitnessPal's model is: goal = estimated burn minus a fixed deficit, then "eat back" the exercise calories
+the watch reports. Two problems, both well documented:
+
+1. Wrist-worn energy expenditure is the least accurate thing these devices measure. Error above 30% (mean
+   absolute percentage error) for every brand in a 2022 systematic review (Germini 2022, JMIR,
+   doi:10.2196/30791). Accuracy varies by activity type (O'Driscoll 2020, BJSM, doi:10.1136/bjsports-2018-099643).
+   For Garmin specifically, steps are valid, energy expenditure less so (Evenson and Spade 2020, J Meas Phys
+   Behav, doi:10.1123/jmpb.2019-0035). Eating back watch calories therefore adds a large, biased error.
+2. Logged intake is also biased low. In Lichtman 1992 (NEJM, doi:10.1056/NEJM199212313272701), people who
+   believed they ate little under-reported by 47% on average. Labels themselves run a little high or low
+   (Jumpertz 2013, Obesity, doi:10.1002/oby.20185).
+
+What the app does instead (the method used in metabolic research to estimate free-living intake):
+
+- **Trend weight.** Daily weigh-ins smoothed with an exponentially weighted moving average, so water and
+  glycogen swings do not drive decisions. Daily weighing is linked to better outcomes (Steinberg 2015,
+  J Acad Nutr Diet, doi:10.1016/j.jand.2014.12.011; self-monitoring review: Burke 2011, J Am Diet Assoc,
+  doi:10.1016/j.jada.2010.10.008).
+- **Adaptive expenditure.** Over the last 28 days: expenditure = average logged intake minus the energy in
+  the change of trend weight. This is the energy-balance back-calculation of Hall and Chow 2011 (Am J Clin
+  Nutr, doi:10.3945/ajcn.111.014399), who show it needs daily weights over 28 days or more to be precise
+  (95% CI under 300 kcal a day). Any constant logging bias cancels out, because the same habits produce both
+  the intake figure and the weight change.
+- **Garmin as a prior, not the answer.** Until 28 days of data exist, the estimate starts from Garmin's total
+  daily calories (BMR plus active) blended with a Mifflin-St Jeor estimate, and moves to the measured figure as
+  days accumulate. The app shows how far the watch reads above or below the measured figure, so its exercise
+  numbers can be read in context.
+- **Energy per kilogram.** 7,700 kcal per kg of trend change is a rough figure; the static "3,500 kcal per pound"
+  rule overstates long-term loss because expenditure adapts (Thomas 2013, Int J Obes, doi:10.1038/ijo.2013.51;
+  Hall 2011, Lancet, doi:10.1016/S0140-6736(11)60812-X). The adaptive estimate is recalculated weekly, which
+  absorbs that adaptation instead of assuming it away.
+- **Rate targets.** Goal set as % of body weight per week. Loss of 0.5 to 1% per week to keep muscle (Helms
+  2014, JISSN, doi:10.1186/1550-2783-11-20); about 0.7% per week preserved strength and gained lean mass in
+  strength-trained athletes, where about 1.4% did not (Garthe 2011, IJSNEM 21(2):97-104). Presets: lose
+  0.25 / 0.5 / 0.75% a week, recomposition (maintenance, trend within 0.1% a week), lean gain 0.25% a week.
+- **Weekly check-in.** Every week the app compares the trend rate with the target and suggests one change:
+  a calorie change sized from the gap (capped at 200 kcal a day per week), or a step target change, never both
+  at once. Protein stays fixed at the target (1.6 g/kg or more; Morton 2018), and the three lifting sessions stay.
+  Advice is worded as "suggested", and the app shows the numbers behind it.
+- **LDL and liver lens (Joseph's GP results).** Saturated fat plus trans fat at or under 10% of energy (NHMRC
+  and WHO), fibre 30 g a day (NHMRC adequate intake for men), sodium under 2,000 mg (NHMRC suggested dietary
+  target). Cholesterol and trans fat are tracked and shown. Weight loss of 5 to 10% improves liver fat and
+  enzymes (Romero-Gomez 2017, tier B, already in claims). The GP footer stays on every screen.
+
+### 14.2 Data sources for "every food", ranked by accuracy
+
+| Source | What | Where | Confidence |
+|---|---|---|---|
+| MMC Kitchen recipes | 117 calibrated home recipes, clone and LDL-smart | bundled | derived |
+| AFCD Release 3 (FSANZ) | about 1,600 Australian foods, analysed | bundled, offline | checked |
+| AUSNUT 2011-13 (FSANZ) | 5,740 foods as eaten in Australia, incl. takeaway, mixed dishes, with household measures | bundled, offline | checked (some values imputed by FSANZ) |
+| Label entry | the Australian nutrition panel per 100 g, typed in | device | checked by you |
+| Open Food Facts | barcode products, crowd-sourced, strong for packaged foods | online | estimate until checked |
+| USDA FoodData Central | US generic, branded and restaurant foods | online, free key | checked (lab) or label |
+| Quick add | calories and macros only | device | estimate |
+
+Every logged item stores a nutrient snapshot and its source, so later database changes never rewrite history.
+Restaurant chains without published data fall back to AUSNUT takeaway equivalents. Photo calorie estimation
+is left out on purpose: its errors are larger than the decisions it would drive.
+
+### 14.3 Feature list (MyFitnessPal parity, then more)
+
+Parity: calorie goal, macro goals in grams or %, nutrient goals (heart healthy, low carb presets), diary by
+breakfast, lunch, dinner, snacks; search, barcode, quick add, custom foods, saved meals, recent and frequent
+foods, copy a meal or a day, water, notes, exercise from Garmin, steps, weight and measurements, progress
+charts, nutrition reports by day and week, streaks and weekly habits, Discover.
+
+More: planned MMC meals appear in the diary as one-tap entries; adaptive expenditure and weekly check-in;
+watch-accuracy view; saturated fat, fibre and sodium against LDL targets every day; sleep, resting heart rate,
+HRV, stress and Body Battery from Garmin on the Progress screen; "what to eat to close the gap" suggestions
+from the MMC menu and your foods; every number with source and confidence; Android widgets (Today ring,
+Quick add, Weight trend, Next meal).
+
+### 14.4 Garmin
+
+Garmin Connect Personal API (Joseph has a key). The key is typed into the app's Settings on the phone and
+stored in app-private storage; it is never put in the repo or in chat. Flow (from Garmin's official client,
+github.com/garmin/connect-personal-api-python): POST the key with `Authorization: ApiKey <key>` to
+`/personalapitoken-service/personal-api/personal-api-key/token` on `personal.connectapi.garmin.com`, get a
+JWT, then GET daily summaries, weight range, activities, sleep and HRV with `Authorization: Bearer`. Calls go
+through Capacitor's native HTTP, so they only work in the Android app. Field mapping is defensive, with a
+"raw data" view in Settings to fix any field name the first sync does not recognise.
+
+### 14.5 Build order
+
+1. Food database pipeline. 2. Tracker data layer and engine with tests. 3. Screens. 4. Garmin sync, barcode
+scanner, online lookups. 5. Widgets, deep links, APK, end-to-end checks, screenshots.
