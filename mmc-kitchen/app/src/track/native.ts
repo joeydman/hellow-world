@@ -26,3 +26,11 @@ export async function scanBarcode(): Promise<{ code: string | null; error?: stri
     return { code: null, error: `Scanner error: ${msg}` };
   }
 }
+
+/** A short tap of vibration, like MyFitnessPal when food is added. Does nothing in a browser. */
+export function buzz(kind: "light" | "medium" | "success" = "light") {
+  if (!IS_ANDROID) { try { navigator.vibrate?.(kind === "success" ? [10, 40, 10] : 10); } catch { /* ignore */ } return; }
+  void import("@capacitor/haptics").then(({ Haptics, ImpactStyle, NotificationType }) =>
+    kind === "success" ? Haptics.notification({ type: NotificationType.Success }) : Haptics.impact({ style: kind === "medium" ? ImpactStyle.Medium : ImpactStyle.Light }),
+  ).catch(() => {});
+}

@@ -146,29 +146,37 @@ export function GpFooter() {
 
 // ---------- icons (inline, no network) ----------
 const P = (d: string) => <path d={d} fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />;
+const Fl = (d: string) => <path d={d} fill="currentColor" fill-rule="evenodd" />;
 export const Icon = {
   home: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z")}</svg>,
-  plan: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 5h16v15H4zM4 9h16M8 3v4M16 3v4")}</svg>,
+  plan: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M7 2h2v2h6V2h2v2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2zM5 9v11h14V9zM7 11h3v3H7zM11 11h3v3h-3zM15 11h3v3h-3z")}</svg>,
   shop: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 7h14l-1.5 12h-11zM9 7a3 3 0 0 1 6 0")}</svg>,
   prep: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z")}</svg>,
   menu: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 6h16M4 12h16M4 18h10")}</svg>,
-  more: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 12h.01M12 12h.01M19 12h.01")}</svg>,
-  today: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5h4")}</svg>,
-  diary: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM6 3v18M9 8h6M9 12h6")}</svg>,
+  more: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M5 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM12 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM19 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4z")}</svg>,
+  today: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z")}</svg>,
+  diary: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM8 7v1.8h8V7zM8 11v1.8h8V11zM8 15v1.8h5V15z")}</svg>,
   plus: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 5v14M5 12h14")}</svg>,
   progress: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 19h16M6 15l4-5 3 3 5-7")}</svg>,
   flag: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 21V4M5 4h11l-2 4 2 4H5")}</svg>,
   food: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 0-3 3-3 6s1 4 3 4v8")}</svg>,
-  flame: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 21c-4 0-6-3-6-6 0-4 4-6 4-10 3 2 4 4 4 6 1-1 2-2 2-3 2 2 2 4 2 7 0 3-2 6-6 6z")}</svg>,
+  flame: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M12 22c-4.4 0-7-3-7-6.6 0-4.4 4.2-6.4 4.4-11.4 3.3 2 4.6 4.6 4.6 6.8 1-.8 1.8-2 2-3.2 2.2 2.2 3 4.6 3 7.8 0 3.6-2.6 6.6-7 6.6z")}</svg>,
   weight: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 8h14l-1.5 12h-11zM12 8V5M9 13l3-2")}</svg>,
   steps: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M8 3c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM6 15h4v2a2 2 0 0 1-4 0zM16 7c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM14 19h4v1a2 2 0 0 1-4 0z")}</svg>,
   bell: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0")}</svg>,
   gear: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12l2-1-2-4-2 1-2-1V4h-4v3l-2 1-2-1-2 4 2 1v0l-2 1 2 4 2-1 2 1v3h4v-3l2-1 2 1 2-4z")}</svg>,
   link: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1")}</svg>,
   book: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 5v16")}</svg>,
-  bolt: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M13 3L5 14h6l-1 7 8-11h-6z")}</svg>,
+  bolt: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M13.5 2L4 14h6.5L9.5 22 20 9.5h-6.6z")}</svg>,
   chart: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 20V10M12 20V4M19 20v-7")}</svg>,
   upload: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 16V4M7 9l5-5 5 5M5 20h14")}</svg>,
+  bellf: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M12 2a6 6 0 0 0-6 6v5l-2 3v1h16v-1l-2-3V8a6 6 0 0 0-6-6zM9.5 19h5a2.5 2.5 0 0 1-5 0z")}</svg>,
+  search: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5L20 20")}</svg>,
+  barcode: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M3 5h2v14H3zM6.5 5h1v14h-1zM9 5h2v14H9zM12.5 5h1v14h-1zM15 5h1.5v14H15zM18 5h1v14h-1zM20.5 5H22v14h-1.5z")}</svg>,
+  pie: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M11 3.05A9 9 0 1 0 20.95 13H11zM13 2.05V11h8.95A9 9 0 0 0 13 2.05z")}</svg>,
+  scale: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M6 3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM12 6a5 5 0 0 0-5 5h2.2l2.3-3 .9.6-1.7 2.4H17a5 5 0 0 0-5-5z")}</svg>,
+  run: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M14 2.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 8l4-.5 2.5 3.5H20v2h-4.5L14 11l-1 3.5 3 3V22h-2v-3.5l-3.2-2.7L9.5 21H7.4l2.4-7.5-1.3.5L7 17H5l2-5 3-1.5.5-1.5-1.5.7L7.5 12 6 11z")}</svg>,
+  drop: <svg viewBox="0 0 24 24" aria-hidden="true">{Fl("M12 2.5c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z")}</svg>,
   kitchen: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 10h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2M16 7c0-1 1-1 1-2")}</svg>,
 };
 

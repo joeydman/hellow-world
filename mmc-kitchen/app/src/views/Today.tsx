@@ -1,8 +1,8 @@
 import { useState } from "preact/hooks";
 import { addEntries, dailyWeights, dayList, garminList, rid, setT, setWeight, tset } from "../track/db";
-import { addDays, checkIn, dayVec, fmtRate, gaps, habits, MACRO_PRESETS, PRESETS, trend } from "../track/engine";
+import { addDays, checkIn, dayVec, fmtRate, gaps, habits, MACRO_PRESETS, PRESETS, trend, type Targets } from "../track/engine";
 import { dayModel, E, EU, model, plannedFor, planEntryVec, say, today } from "../track/model";
-import { val } from "../track/nutrients";
+import { IDX, LABEL, UNIT, val } from "../track/nutrients";
 import { Carousel, Meter, Ring, LineChart } from "../track/widgets";
 import { go, Icon, sheet, Tag } from "../ui";
 import { weekStart } from "../logic/dates";
@@ -70,35 +70,42 @@ export function Today() {
 
       <Gaps />
 
-      <div class="tiles" style="margin-bottom:12px">
-        <a class="tile" href="#/progress/weight">
-          <span>Trend weight</span>
-          <b>{m.trendKg == null ? "None yet" : `${m.trendKg.toFixed(1)} kg`}</b>
-          <span>{m.exp.kgWeek == null ? "Weigh in daily" : fmtRate(m.exp.kgWeek)}</span>
-        </a>
-        <button class="tile" onClick={() => weighIn(date)}>
-          <span>Weigh in</span>
-          <b>{dailyWeights.value.find((w) => w.date === date)?.kg.toFixed(1) ?? "Add"}</b>
-          <span>Morning, after the toilet</span>
-        </button>
+      <div class="tiles2">
         <a class="tile" href="#/progress/garmin">
-          <span>Steps</span>
-          <b>{g?.steps != null ? g.steps.toLocaleString("en-AU") : "No data"}</b>
-          <span>Goal {s.goal.stepGoal.toLocaleString("en-AU")}</span>
+          <span class="th">Steps <i style="color:var(--fat)">{Icon.steps}</i></span>
+          <b>{g?.steps != null ? g.steps.toLocaleString("en-AU") : "--"}</b>
+          <span>Goal: {s.goal.stepGoal.toLocaleString("en-AU")} steps</span>
+          <div class="mini"><div style={{ width: `${Math.min(100, ((g?.steps ?? 0) / s.goal.stepGoal) * 100)}%` }} /></div>
         </a>
-        <a class="tile" href="#/progress/garmin">
-          <span>Active calories</span>
-          <b>{g?.active != null ? E(g.active) : "No data"}</b>
-          <span>{g?.total != null ? `Total ${E(g.total)} ${EU()}, watch` : "Garmin not synced"}</span>
+        <a class="tile" href={`#/diary/${date}`}>
+          <span class="th">Exercise <i style="color:var(--prot)">{Icon.flame}</i></span>
+          <b>{g?.active != null ? E(g.active) : E(dm.exercise)} <small>{EU()}</small></b>
+          <span>{g?.active != null ? "Active, from Garmin" : "Logged today"}</span>
+          <span>{(dm.d.exercise || []).reduce((a, x) => a + x.min, 0)} min logged</span>
         </a>
-        {g?.sleepMin != null && <a class="tile" href="#/progress/garmin"><span>Sleep</span><b>{Math.floor(g.sleepMin / 60)} h {g.sleepMin % 60} m</b><span>{g.sleepScore != null ? `Score ${g.sleepScore}` : "Last night"}</span></a>}
-        {g?.rhr != null && <a class="tile" href="#/progress/garmin"><span>Resting heart rate</span><b>{g.rhr}</b><span>beats a minute</span></a>}
+        {s.tiles.map((k) => {
+          const key = k as keyof typeof IDX;
+          const x = v[IDX[key]];
+          const tg = TILE_TARGET[k]?.(t);
+          return (
+            <button class="tile" key={k} onClick={chooseTiles}>
+              <span class="th">{LABEL[key]}</span>
+              <b>{x == null ? "--" : x < 10 ? (Math.round(x * 10) / 10).toString() : Math.round(x).toLocaleString("en-AU")} <small>{UNIT[key]}</small></b>
+              <span>{tg ? `${tg[1] === "limit" ? "Limit" : "Goal"}: ${tg[0].toLocaleString("en-AU")} ${UNIT[key]}` : "Today"}</span>
+              {tg && <div class="mini"><div class={tg[1] === "limit" && (x ?? 0) > tg[0] ? "over" : ""} style={{ width: `${Math.min(100, ((x ?? 0) / tg[0]) * 100)}%` }} /></div>}
+            </button>
+          );
+        })}
+        <button class="tile addtile" onClick={chooseTiles}><span>{Icon.plus}</span><span>Customise tiles</span></button>
+        {g?.sleepMin != null && <a class="tile" href="#/progress/garmin"><span class="th">Sleep</span><b>{Math.floor(g.sleepMin / 60)} h {g.sleepMin % 60} m</b><span>{g.sleepScore != null ? `Score ${g.sleepScore}` : "Last night"}</span></a>}
+        {g?.rhr != null && <a class="tile" href="#/progress/garmin"><span class="th">Resting heart rate</span><b>{g.rhr} <small>bpm</small></b><span>Garmin</span></a>}
       </div>
 
       <CheckInCard />
       <Planned date={date} />
       <HabitsCard />
       <WeightSpark />
+      <DiscoverGrid />
       {!s.garmin.key && <div class="card stack"><h3>Connect Garmin</h3><p class="muted">Steps, calories burned, sleep, resting heart rate and your workouts, synced from Garmin Connect.</p><button class="btn" onClick={() => go("more", "garmin")}>Connect</button></div>}
     </div>
   );
@@ -233,14 +240,52 @@ function HabitsCard() {
 }
 
 function WeightSpark() {
-  const t = trend(dailyWeights.value).slice(-30);
-  if (t.length < 3) return null;
+  const t = trend(dailyWeights.value).slice(-90);
+  const m = model.value;
   return (
-    <a class="card" href="#/progress/weight" style="display:block;text-decoration:none;color:inherit">
-      <h2>Weight, last 30 days</h2>
-      <LineChart pts={t.map((p) => ({ x: p.date, y: p.kg, y2: p.trend }))} label="Weight and trend, last 30 days" unit="kg" dotsLabel="Scale" lineLabel="Trend" h={140} />
-    </a>
+    <div class="card">
+      <div class="card-h"><h2>Weight</h2><button class="addc" onClick={() => weighIn(today.value)} aria-label="Add a weight">{Icon.plus}</button></div>
+      <div class="sub tiny" style="margin:-6px 0 8px">Last 90 days{m.trendKg != null ? `. Trend ${m.trendKg.toFixed(1)} kg${m.exp.kgWeek != null ? `, ${fmtRate(m.exp.kgWeek)}` : ""}` : ""}</div>
+      {t.length >= 3
+        ? <a href="#/progress/weight" style="display:block;text-decoration:none;color:inherit"><LineChart pts={t.map((p) => ({ x: p.date, y: p.kg, y2: p.trend }))} label="Weight and trend, last 90 days" unit="kg" dotsLabel="Scale" lineLabel="Trend" h={150} /></a>
+        : <p class="muted">Weigh in on 3 days to see your trend.</p>}
+    </div>
   );
+}
+
+const DISCOVER: [string, string, keyof typeof Icon][] = [
+  ["#/discover", "Close today's gaps", "food"],
+  ["#/kitchen", "This week's meals", "kitchen"],
+  ["#/progress/energy", "Your real burn", "flame"],
+  ["#/progress/habits", "Weekly report", "chart"],
+];
+function DiscoverGrid() {
+  return (
+    <div class="card">
+      <div class="card-h"><h2>Discover</h2><a class="btn ghost small" href="#/discover">See all</a></div>
+      <div class="dgrid">{DISCOVER.map(([h, l, ic]) => <a key={h} href={h}><span>{Icon[ic]}</span>{l}</a>)}</div>
+    </div>
+  );
+}
+
+const TILE_OPTIONS = ["sf", "tf", "chol", "fb", "na", "s", "k", "ca", "fe", "caf", "alc", "pf", "mf"];
+const TILE_TARGET: Record<string, (t: Targets) => [number, "goal" | "limit"] | null> = {
+  sf: (t) => [Math.round(t.satMaxG), "limit"], tf: (t) => [Math.round(t.transMaxG * 10) / 10, "limit"], chol: (t) => [t.cholRef, "limit"],
+  fb: (t) => [t.fibre, "goal"], na: (t) => [t.sodium, "limit"],
+};
+function chooseTiles() {
+  const C = () => {
+    const sel = tset.value.tiles;
+    const toggle = (k: string) => setT((x) => { x.tiles = x.tiles.includes(k) ? x.tiles.filter((y) => y !== k) : [...x.tiles, k].slice(-6); });
+    return (
+      <div class="stack">
+        <p class="muted">Pick up to 6 nutrients to show as tiles on the dashboard.</p>
+        <div class="chips" style="flex-wrap:wrap">{TILE_OPTIONS.map((k) => <button key={k} class="chip" aria-pressed={sel.includes(k)} onClick={() => toggle(k)}>{LABEL[k as keyof typeof LABEL]}</button>)}</div>
+        <button class="btn primary" onClick={() => (sheet.value = null)}>Done</button>
+      </div>
+    );
+  };
+  sheet.value = { title: "Dashboard tiles", body: <C /> };
 }
 
 export { dayVec };

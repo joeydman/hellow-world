@@ -22,7 +22,7 @@ To install on a phone, serve `app/dist/` over HTTPS (for example GitHub Pages) a
 
 ## Tracker (replaces MyFitnessPal)
 
-Version 0.5.0 (6 Dec 2026): dark navy layout modelled on MyFitnessPal, five tabs (Dashboard, Diary, add, Plan, More),
+Version 0.6.0 (6 Dec 2026): closer MyFitnessPal match (filled icons, header streak and icons, raised + button with a quick menu, Add food tabs with one-tap plus buttons and an in-bar barcode button, Steps and Exercise tiles, choosable nutrient tiles, weight card, Discover grid, water cups, ring and sheet animations, haptics). Version 0.5.0: dark navy layout modelled on MyFitnessPal, five tabs (Dashboard, Diary, add, Plan, More),
 MyFitnessPal history import (More, Import from MyFitnessPal), weigh-in and logging reminders, backup reminder,
 theme and meal-goal settings. Installs over 0.4.0 and keeps your data (same app id and signing key).
 Review: `reports/devils-advocate-2026-12-06.md`.

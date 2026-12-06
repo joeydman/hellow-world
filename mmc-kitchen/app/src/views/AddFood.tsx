@@ -5,8 +5,8 @@ import { amountVec, customToFood, loadFoods, mmcFood, mmcFoods, search, toFood, 
 import { E, EU, MEALS, say, today } from "../track/model";
 import { energyFromMacros, fromRecord, KJ_PER_KCAL, scale, val, type Vec } from "../track/nutrients";
 import { lookupBarcode, searchOff, searchUsda } from "../track/online";
-import { scanBarcode } from "../track/native";
-import { go, route, sheet, Tag } from "../ui";
+import { buzz, scanBarcode } from "../track/native";
+import { go, Icon, route, sheet, Tag } from "../ui";
 import { NutTable } from "./Diary";
 
 let DB: FoodsDb | null = null;
@@ -18,6 +18,7 @@ export function AddFood() {
   const [db, setDb] = useState<FoodsDb | null>(DB);
   const [q, setQ] = useState("");
   const [tab, setTab] = useState<"recent" | "frequent" | "mine" | "meals" | "mmc">(mode === "meals" ? "meals" : "recent");
+  const [sort, setSort] = useState<"recent" | "frequent">("recent");
   const [online, setOnline] = useState<{ q: string; items: CustomFood[]; busy: boolean; err?: string } | null>(null);
   const [code, setCode] = useState("");
   const inp = useRef<HTMLInputElement>(null);
@@ -57,19 +58,30 @@ export function AddFood() {
 
   return (
     <div>
-      <div class="chips" style="margin-bottom:8px">{MEALS.map((m, i) => <button key={m} class="chip" aria-pressed={meal === i} onClick={() => setMeal(i)}>{m}</button>)}</div>
-      <input ref={inp} type="search" placeholder="Search foods, brands, MMC meals" value={q} onInput={(e) => { setQ((e.target as HTMLInputElement).value); setOnline(null); }} aria-label="Search foods" />
-      <div class="row" style="margin:8px 0">
-        <button class="btn" onClick={scan}>Scan barcode</button>
-        <a class="btn" href={`#/add/${date}/${meal}/quick`}>Quick add</a>
-        <a class="btn" href={`#/add/${date}/${meal}/create`}>Create food</a>
+      <div class="addhead">
+        <select class="mealsel" value={meal} onChange={(e) => setMeal(Number((e.target as HTMLSelectElement).value))} aria-label="Meal">
+          {MEALS.map((m, i) => <option key={m} value={i}>{m}</option>)}
+        </select>
       </div>
+      <div class="searchbar">
+        <span class="sic" aria-hidden="true">{Icon.search}</span>
+        <input ref={inp} type="search" placeholder="Search for a food" value={q} onInput={(e) => { setQ((e.target as HTMLInputElement).value); setOnline(null); }} aria-label="Search foods" />
+        <button class="scanbtn" onClick={scan} aria-label="Scan a barcode">{Icon.barcode}</button>
+      </div>
+      {q.trim().length < 2 && (
+        <div class="quicktools">
+          <button onClick={scan}><span>{Icon.barcode}</span>Barcode scan</button>
+          <a href={`#/add/${date}/${meal}/quick`}><span>{Icon.bolt}</span>Quick add</a>
+          <a href={`#/add/${date}/${meal}/create`}><span>{Icon.plus}</span>Create food</a>
+          <button onClick={() => setTab("meals")}><span>{Icon.food}</span>Saved meals</button>
+        </div>
+      )}
 
       {q.trim().length >= 2 ? (
         <>
           {!db && <p class="muted">Loading the food database...</p>}
           <ul class="list card" style="padding:0 14px">
-            {results.map((f) => <FoodRow key={f.src + f.ref} f={f} onPick={() => openFood(f, date, meal)} />)}
+            {results.map((f) => <FoodRow key={f.src + f.ref} f={f} onPick={() => openFood(f, date, meal)} onAdd={() => quickAdd(f, date, meal)} />)}
             {db && !results.length && <li><p class="muted" style="padding:12px 0">No match in the {db.foods.length.toLocaleString("en-AU")} local foods.</p></li>}
           </ul>
           {tset.value.onlineLookup && (!online || online.q !== q.trim()) && <button class="btn" style="width:100%" onClick={goOnline}>Search online for "{q.trim()}"</button>}
@@ -88,9 +100,15 @@ export function AddFood() {
         </>
       ) : (
         <>
-          <div class="chips" style="margin-bottom:8px">
-            {([["recent", "Recent"], ["frequent", "Frequent"], ["mine", "My foods"], ["meals", "Meals"], ["mmc", "MMC"]] as const).map(([k, l]) => <button key={k} class="chip" aria-pressed={tab === k} onClick={() => setTab(k)}>{l}</button>)}
+          <div class="utabs" role="tablist">
+            {([["recent", "All"], ["meals", "My Meals"], ["mmc", "My Recipes"], ["mine", "My Foods"]] as const).map(([k, l]) => <button key={k} role="tab" aria-selected={(k === "recent" ? tab === "recent" || tab === "frequent" : tab === k)} onClick={() => setTab(k)}>{l}</button>)}
           </div>
+          {(tab === "recent" || tab === "frequent") && (
+            <div class="row between" style="margin:6px 0 2px"><h3 style="margin:0">History</h3>
+              <select class="sortsel" value={sort} onChange={(e) => { const v = (e.target as HTMLSelectElement).value as "recent" | "frequent"; setSort(v); setTab(v); }} aria-label="Sort history">
+                <option value="recent">Most recent</option><option value="frequent">Most often</option>
+              </select></div>
+          )}
           <Tab tab={tab} date={date} meal={meal} db={db} />
           <details class="card"><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer">Type a barcode</summary>
             <div class="row"><input type="text" inputMode="numeric" value={code} placeholder="9300000000000" onInput={(e) => setCode((e.target as HTMLInputElement).value.replace(/\D/g, ""))} aria-label="Barcode number" style="flex:1" /><button class="btn" onClick={() => byCode(code)}>Look up</button></div>
@@ -110,9 +128,9 @@ function Tab({ tab, date, meal, db }: { tab: string; date: string; meal: number;
         {rs.map((r) => (
           <li key={r.key}><div class="item">
             <button class="grow" style="background:none;border:0;text-align:left;cursor:pointer;min-height:44px;padding:0" onClick={() => reopen(r.e, db, date, meal)}>
-              <span class="t">{r.e.name}</span><br /><span class="s">{[r.e.brand, `${r.e.qty} x ${r.e.unit}`, `${E(val(r.e.n, "kj") / KJ_PER_KCAL)} ${EU()}`].filter(Boolean).join(", ")}</span>
+              <span class="t">{r.e.name}</span><br /><span class="s">{[`${E(val(r.e.n, "kj") / KJ_PER_KCAL)} ${EU()}`, `${r.e.qty} ${r.e.unit}`, r.e.brand].filter(Boolean).join(", ")}</span>
             </button>
-            <button class="btn small" aria-label={`Add ${r.e.name}`} onClick={() => { addEntries(date, [{ ...structuredClone(r.e), id: rid(), meal }]); say(`Added to ${MEALS[meal].toLowerCase()}`); }}>Add</button>
+            <button class="addc" aria-label={`Add ${r.e.name}`} onClick={() => { addEntries(date, [{ ...structuredClone(r.e), id: rid(), meal }]); buzz(); say(`Added to ${MEALS[meal].toLowerCase()}`); }}>{Icon.plus}</button>
           </div></li>
         ))}
       </ul>
@@ -120,7 +138,7 @@ function Tab({ tab, date, meal, db }: { tab: string; date: string; meal: number;
   }
   if (tab === "mine") {
     if (!custom.value.length) return <p class="muted card">Foods you create, scan or find online are kept here and work offline.</p>;
-    return <ul class="list card" style="padding:0 14px">{custom.value.map((c) => <FoodRow key={c.id} f={customToFood(c)} onPick={() => openFood(customToFood(c), date, meal)} />)}</ul>;
+    return <ul class="list card" style="padding:0 14px">{custom.value.map((c) => <FoodRow key={c.id} f={customToFood(c)} onPick={() => openFood(customToFood(c), date, meal)} onAdd={() => quickAdd(customToFood(c), date, meal)} />)}</ul>;
   }
   if (tab === "meals") {
     if (!savedMeals.value.length) return <p class="muted card">Save a meal from the diary (Options on any meal) to add it here in one tap.</p>;
@@ -132,27 +150,37 @@ function Tab({ tab, date, meal, db }: { tab: string; date: string; meal: number;
             <li key={m.id}><div class="item">
               <span class="grow"><span class="t">{m.name}</span><br /><span class="s">{m.entries.length} items, {E(k)} {EU()}</span></span>
               <button class="btn ghost small" onClick={() => { deleteMeal(m.id); say("Meal deleted"); }} aria-label={`Delete ${m.name}`}>Delete</button>
-              <button class="btn small" onClick={() => { addEntries(date, m.entries.map((e) => ({ ...structuredClone(e), id: rid(), meal }))); say("Meal added"); go("diary", date); }}>Add</button>
+              <button class="addc" aria-label={`Add ${m.name}`} onClick={() => { addEntries(date, m.entries.map((e) => ({ ...structuredClone(e), id: rid(), meal }))); buzz(); say("Meal added"); go("diary", date); }}>{Icon.plus}</button>
             </div></li>
           );
         })}
       </ul>
     );
   }
-  return <ul class="list card" style="padding:0 14px">{mmcFoods().map((f) => <FoodRow key={f.ref} f={f} onPick={() => openFood(f, date, meal)} />)}</ul>;
+  return <ul class="list card" style="padding:0 14px">{mmcFoods().map((f) => <FoodRow key={f.ref} f={f} onPick={() => openFood(f, date, meal)} onAdd={() => quickAdd(f, date, meal)} />)}</ul>;
 }
 
-function FoodRow({ f, onPick }: { f: Food; onPick: () => void }) {
+function FoodRow({ f, onPick, onAdd }: { f: Food; onPick: () => void; onAdd?: () => void }) {
   const s = f.servings[0];
   const v = f.per100 ? (s ? scale(f.per100, s[1] / 100) : f.per100) : f.perServe!;
   const per = f.per100 ? (s ? s[0] : "100 g") : "1 serve";
   const src = f.src === "a" ? "AUSNUT" : f.src === "f" ? "AFCD" : f.src === "mmc" ? f.brand : f.src === "off" ? "Open Food Facts" : f.src === "usda" ? "USDA" : "My food";
   return (
-    <li><button class="item" onClick={onPick}>
-      <span class="grow"><span class="t">{f.name}</span><br /><span class="s">{[f.src !== "mmc" ? f.brand : null, src, per].filter(Boolean).join(", ")}</span></span>
-      <span class="kpi">{E(val(v, "kj") / KJ_PER_KCAL)}</span>
-    </button></li>
+    <li><div class="item">
+      <button class="grow" style="background:none;border:0;text-align:left;cursor:pointer;min-height:44px;padding:0;color:inherit" onClick={onPick}>
+        <span class="t">{f.name}</span><br /><span class="s">{[`${E(val(v, "kj") / KJ_PER_KCAL)} ${EU()}`, per, f.src !== "mmc" ? f.brand : null, src].filter(Boolean).join(", ")}</span>
+      </button>
+      {onAdd && <button class="addc" aria-label={`Add ${f.name}`} onClick={onAdd}>{Icon.plus}</button>}
+    </div></li>
   );
+}
+
+/** One tap add at the first listed serving, as MyFitnessPal's blue plus does. */
+function quickAdd(f: Food, date: string, meal: number) {
+  const s: Serving = f.per100 ? (f.servings[0] || ["100 g", 100]) : ["1 serve", f.servings[0]?.[1] || 0];
+  const grams = f.per100 ? s[1] : null;
+  addEntries(date, [{ id: rid(), meal, name: f.name, brand: f.brand, src: f.src, ref: f.ref, qty: 1, unit: s[0].replace(/^1 /, ""), grams, n: amountVec(f, grams, 1) }]);
+  buzz(); say(`Added to ${MEALS[meal].toLowerCase()}`);
 }
 
 function reopen(e: Entry, db: FoodsDb | null, date: string, meal: number) {
@@ -178,7 +206,7 @@ export function openFood(f: Food, date: string, meal: number) {
     const unit = opts[si][0].replace(/^1 /, "");
     const add = () => {
       addEntries(date, [{ id: rid(), meal: m, name: f.name, brand: f.brand, src: f.src, ref: f.ref, qty: q, unit, grams, n: v }]);
-      sheet.value = null; say(`Added to ${MEALS[m].toLowerCase()}`); go("diary", date);
+      buzz(); sheet.value = null; say(`Added to ${MEALS[m].toLowerCase()}`); go("diary", date);
     };
     return (
       <div class="stack">

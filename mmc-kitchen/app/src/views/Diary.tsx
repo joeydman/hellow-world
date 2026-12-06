@@ -5,7 +5,8 @@ import { dayModel, E, EU, MEALS, model, plannedFor, planEntryVec, say, today } f
 import { IDX, KEYS, LABEL, scale, UNIT, val, type Vec } from "../track/nutrients";
 import { MMC_KIND_LABEL } from "../track/foods";
 import { fmtDay } from "../logic/dates";
-import { go, route, sheet } from "../ui";
+import { go, Icon, route, sheet } from "../ui";
+import { buzz } from "../track/native";
 
 const kc = (v: Vec) => val(v, "kj") / 4.184;
 
@@ -78,7 +79,7 @@ export function Diary() {
         <button class="btn" onClick={() => notes(date)}>Notes{d.note ? " (1)" : ""}</button>
       </div>
 
-      <button class={`btn block${complete ? "" : " primary"}`} onClick={() => editDay(date, (x) => { x.complete = x.complete === true ? null : true; })} aria-pressed={d.complete === true}>
+      <button class={`btn block${complete ? "" : " primary"}`} onClick={() => { editDay(date, (x) => { x.complete = x.complete === true ? null : true; }); buzz("success"); }} aria-pressed={d.complete === true}>
         {d.complete === true ? "Diary complete. Tap to undo" : "Complete diary"}
       </button>
       <p class="tiny" style="margin:8px 0 4px">{complete ? "Counted as a complete day." : "Not counted as complete."} Only complete days feed your burn estimate, so a half-logged day does not drag it down.</p>
@@ -182,8 +183,8 @@ function Exercise({ date }: { date: string }) {
     sheet.value = { title: "Add exercise", body: <A /> };
   };
   return (
-    <section class="card" aria-label="Exercise">
-      <div class="meal-h"><h3>Exercise</h3><span class="kpi">{E(dm.exercise)} {EU()} added</span></div>
+    <section class="mealcard" id="exercise" aria-label="Exercise">
+      <div class="mh" style="margin-bottom:6px"><h3>Exercise</h3><span class="kc">{E(dm.exercise)} <span class="tiny">added</span></span></div>
       {g?.active != null && <div class="entry" style="cursor:default"><span class="grow"><span class="nm">Garmin, whole day</span><span class="sub">{g.steps?.toLocaleString("en-AU") ?? "?"} steps, active {E(g.active)} {EU()}</span></span></div>}
       {ex.map((x) => (
         <div class="entry" key={x.id} style="cursor:default">
@@ -195,7 +196,7 @@ function Exercise({ date }: { date: string }) {
       <p class="tiny">{credit === 0
         ? "Exercise is not added back to your goal. Your goal already comes from what you actually burn, including training, and watch calorie figures can be 30% or more out. Change this in Goals."
         : `${credit * 100}% of activity above your usual level is added back.`}</p>
-      <button class="btn ghost" style="padding-left:0" onClick={add}>Add exercise</button>
+      <div class="addlink"><button class="lnk" onClick={add}>Add exercise</button><a class="dots-btn" href="#/goals" aria-label="Exercise settings">...</a></div>
     </section>
   );
 }
@@ -206,9 +207,14 @@ function Water({ date }: { date: string }) {
   const goal = tset.value.waterGoal;
   const add = (n: number) => editDay(date, (x) => { x.water = Math.max(0, (x.water || 0) + n); });
   return (
-    <section class="card" aria-label="Water">
-      <div class="meal-h"><h3>Water</h3><span class="kpi">{(w / 1000).toFixed(2)} of {(goal / 1000).toFixed(1)} L</span></div>
-      <div class="row"><button class="btn" onClick={() => add(250)}>+250 mL</button><button class="btn" onClick={() => add(500)}>+500 mL</button><button class="btn" onClick={() => add(-250)} aria-label="Remove 250 mL">-250 mL</button></div>
+    <section class="mealcard" aria-label="Water">
+      <div class="mh"><h3>Water</h3><span class="kc">{(w / 1000).toFixed(2)} <span class="tiny">of {(goal / 1000).toFixed(1)} L</span></span></div>
+      <div class="cups" role="group" aria-label="Glasses of water, 250 mL each">
+        {Array.from({ length: Math.max(8, Math.ceil(goal / 250)) }, (_, i) => (
+          <button key={i} class={(i + 1) * 250 <= w ? "on" : ""} aria-label={`${(i + 1) * 250} mL`} onClick={() => { editDay(date, (x) => { x.water = (i + 1) * 250 === w ? i * 250 : (i + 1) * 250; }); buzz(); }}>{Icon.drop}</button>
+        ))}
+      </div>
+      <div class="addlink"><button class="lnk" onClick={() => { add(250); buzz(); }}>Add water</button><button class="dots-btn" onClick={() => add(-250)} aria-label="Remove 250 mL">-</button></div>
     </section>
   );
 }

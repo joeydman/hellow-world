@@ -26,6 +26,8 @@ export type TrackSettings = {
   mealSplit: [number, number, number, number];
   reminders: { weigh: string | null; log: string | null; backupDays: number };
   lastBackup: string | null;
+  /** Nutrient tiles on the dashboard, chosen by you (nutrient keys). */
+  tiles: string[];
 };
 export const DEFAULT_TRACK: TrackSettings = {
   profile: { sex: "m", age: 30, heightCm: null, activity: 1.55 },
@@ -34,7 +36,7 @@ export const DEFAULT_TRACK: TrackSettings = {
   garmin: { key: "", lastSync: null, auto: true },
   setupDone: false, lastCheckIn: null, unit: "kcal",
   name: "Joseph", theme: "dark", mealSplit: [0.25, 0.35, 0.3, 0.1],
-  reminders: { weigh: null, log: null, backupDays: 14 }, lastBackup: null,
+  reminders: { weigh: null, log: null, backupDays: 14 }, lastBackup: null, tiles: ["sf", "fb", "na", "chol"],
 };
 
 const SKEY = "mmck-track-v1";
