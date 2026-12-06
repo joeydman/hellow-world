@@ -57,7 +57,7 @@ clone:
     start_grams: 49.9
   - id: spinach
     name: Baby spinach
-    grams: 31.0
+    grams: 30.0
     state: raw
     label_pct: 7.12
     pct_stated_on_label: false
@@ -66,7 +66,7 @@ clone:
     start_grams: 30.0
   - id: butter
     name: Butter
-    grams: 22.0
+    grams: 21.0
     state: as_purchased
     label_pct: 5.0
     pct_stated_on_label: true
@@ -84,7 +84,7 @@ clone:
     start_grams: 3.4
   - id: vinegar_white
     name: White vinegar
-    grams: 2.5
+    grams: 2.4
     state: as_purchased
     label_pct: 0.69
     pct_stated_on_label: false
@@ -102,7 +102,7 @@ clone:
     start_grams: 2.5
   - id: lemon_juice
     name: Lemon juice
-    grams: 1.9
+    grams: 1.8
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: false
@@ -120,7 +120,7 @@ clone:
     start_grams: 1.8
   - id: oregano
     name: Oregano, dried
-    grams: 1.5
+    grams: 1.8
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: true
@@ -146,14 +146,15 @@ clone:
     - Thickener
     start_grams: 0.3
   nutrition_per_serve:
-    energy_kj: 2526.6
+    energy_kj: 2498.3
     protein_g: 44.1
-    fat_g: 22.9
-    sat_fat_g: 13.3
+    fat_g: 22.1
+    sat_fat_g: 12.7
     carbs_g: 52.6
     sugars_g: 1.7
-    fibre_g: 4.5
-    sodium_mg: 1151.1
+    fibre_g: 4.6
+    sodium_mg: 1142.5
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.05
@@ -166,14 +167,14 @@ clone:
         ok: true
       energy_kj:
         target: 2500.0
-        got: 2526.6
-        err: 26.6
+        got: 2498.3
+        err: -1.7
         limit: 200.0
         ok: true
       fat_g:
         target: 22.5
-        got: 22.9
-        err: 0.4
+        got: 22.1
+        err: -0.4
         limit: 3.0
         ok: true
       carbs_g:
@@ -184,8 +185,10 @@ clone:
         ok: true
     sodium_mg:
       label: 1320
-      estimate: 1151.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1142.5
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -204,11 +207,11 @@ ldl_smart:
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 31.0
+    grams: 30.0
     state: raw
   - id: evoo
     name: Extra virgin olive oil
-    grams: 17.5
+    grams: 17.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -216,7 +219,7 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 2.5
+    grams: 2.4
     state: as_purchased
   - id: milk_skim
     name: Milk, skim
@@ -224,7 +227,7 @@ ldl_smart:
     state: as_purchased
   - id: lemon_juice
     name: Lemon juice
-    grams: 1.9
+    grams: 1.8
     state: as_purchased
   - id: salt
     name: Salt
@@ -232,7 +235,7 @@ ldl_smart:
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 1.5
+    grams: 1.8
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
@@ -248,14 +251,14 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2731.4
+    energy_kj: 2715.4
     protein_g: 48.3
-    fat_g: 23.2
-    sat_fat_g: 3.6
-    carbs_g: 55.8
+    fat_g: 22.7
+    sat_fat_g: 3.5
+    carbs_g: 55.9
     sugars_g: 2.1
-    fibre_g: 12.1
-    sodium_mg: 756.1
+    fibre_g: 12.2
+    sodium_mg: 755.3
   swaps:
   - from: pasta_white
     to:
@@ -266,7 +269,7 @@ ldl_smart:
   - from: butter
     to:
     - evoo
-    grams: 22.0
+    grams: 21.0
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: salt
@@ -277,7 +280,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 44.0
@@ -295,7 +298,7 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
@@ -305,25 +308,26 @@ method:
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
-  equipment: stovetop
-  minutes: 12
-  passive: true
-  n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
+  n: 2
+- text: 'Add the sauce: salt, dried oregano and ground black pepper; butter, skim milk, canola oil, white vinegar,
+    lemon juice and cornflour. Simmer 5 min, stirring now and then.'
+  equipment: stovetop
+  minutes: 15
+  passive: true
   n: 3
-- text: 'Build the sauce in the same pan: salt, dried oregano and ground black pepper; butter, white vinegar, skim
-    milk, canola oil, lemon juice and cornflour. Simmer 5 min.'
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 12
+  passive: true
   n: 4
-- text: Add kent pumpkin and baby spinach, the chicken breast fillet and the pasta. Loosen with pasta water.
+- text: Add kent pumpkin and baby spinach for the last 3 min. Add the pasta and loosen with a splash of pasta water.
   equipment: stovetop
-  minutes: 3
+  minutes: 4
   passive: false
   n: 5
 - text: Portion. Cool and refrigerate within 2 hours.

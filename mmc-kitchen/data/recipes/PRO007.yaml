@@ -173,6 +173,7 @@ clone:
     sugars_g: 5.6
     fibre_g: 14.8
     sodium_mg: 843.0
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.33
@@ -204,7 +205,9 @@ clone:
     sodium_mg:
       label: 1470
       estimate: 843.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: broccoli

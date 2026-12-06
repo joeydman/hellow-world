@@ -218,6 +218,7 @@ clone:
     sugars_g: 8.6
     fibre_g: 8.7
     sodium_mg: 710.6
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.4
@@ -249,7 +250,9 @@ clone:
     sodium_mg:
       label: 950
       estimate: 710.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -399,9 +402,9 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: tomato paste, extra virgin olive oil, white vinegar, lemon juice, chicken stock
-    powder and brown sugar.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk tomato paste, white vinegar, lemon juice, chicken stock powder and
+    brown sugar into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

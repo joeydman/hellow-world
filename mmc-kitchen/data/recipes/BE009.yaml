@@ -29,9 +29,9 @@ clone:
   ingredients:
   - id: beef_strips
     name: Beef stir-fry strips, lean
-    grams: 170.0
+    grams: 180.0
     state: raw
-    cooked_grams: 128
+    cooked_grams: 135
     label_pct: 49.0
     pct_stated_on_label: true
     from_label:
@@ -39,9 +39,9 @@ clone:
     start_grams: 188.4
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 48.0
+    grams: 42.0
     state: dry
-    cooked_grams: 110
+    cooked_grams: 97
     label_pct: 22.0
     pct_stated_on_label: true
     from_label:
@@ -67,7 +67,7 @@ clone:
     start_grams: 17.3
   - id: spinach
     name: Baby spinach
-    grams: 20.0
+    grams: 17.5
     state: raw
     label_pct: 4.0
     pct_stated_on_label: true
@@ -85,7 +85,7 @@ clone:
     start_grams: 9.0
   - id: garlic
     name: Garlic
-    grams: 4.2
+    grams: 7.0
     state: raw
     label_pct: 1.41
     pct_stated_on_label: false
@@ -103,7 +103,7 @@ clone:
     start_grams: 3.2
   - id: sour_cream
     name: Sour cream
-    grams: 30.0
+    grams: 27.0
     state: as_purchased
     label_pct: 6.0
     pct_stated_on_label: true
@@ -112,7 +112,7 @@ clone:
     start_grams: 23.1
   - id: canola_oil
     name: Canola oil
-    grams: 7.0
+    grams: 7.5
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: false
@@ -121,7 +121,7 @@ clone:
     start_grams: 5.8
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 5.5
+    grams: 6.5
     state: as_purchased
     label_pct: 1.28
     pct_stated_on_label: false
@@ -130,7 +130,7 @@ clone:
     start_grams: 4.9
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 5.0
+    grams: 2.9
     state: as_purchased
     label_pct: 1.09
     pct_stated_on_label: false
@@ -139,7 +139,7 @@ clone:
     start_grams: 4.2
   - id: dijon
     name: Dijon mustard
-    grams: 5.0
+    grams: 4.4
     state: as_purchased
     label_pct: 1.0
     pct_stated_on_label: true
@@ -166,7 +166,7 @@ clone:
     start_grams: 0.8
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 0.5
+    grams: 0.9
     state: as_purchased
     label_pct: 0.18
     pct_stated_on_label: false
@@ -175,7 +175,7 @@ clone:
     start_grams: 0.7
   - id: parsley
     name: Parsley, fresh
-    grams: 0.6
+    grams: 0.8
     state: raw
     label_pct: 0.15
     pct_stated_on_label: false
@@ -193,7 +193,7 @@ clone:
     start_grams: 0.5
   - id: vinegar_white
     name: White vinegar
-    grams: 0.4
+    grams: 0.5
     state: as_purchased
     label_pct: 0.11
     pct_stated_on_label: false
@@ -202,7 +202,7 @@ clone:
     start_grams: 0.4
   - id: cream
     name: Cream, thickened
-    grams: 0.4
+    grams: 0.5
     state: as_purchased
     label_pct: 0.09
     pct_stated_on_label: false
@@ -210,58 +210,61 @@ clone:
     - Cream
     start_grams: 0.4
   nutrition_per_serve:
-    energy_kj: 2590.5
-    protein_g: 59.9
-    fat_g: 22.9
-    sat_fat_g: 9.2
-    carbs_g: 40.4
+    energy_kj: 2519.5
+    protein_g: 60.3
+    fat_g: 22.5
+    sat_fat_g: 8.6
+    carbs_g: 36.5
     sugars_g: 5.5
-    fibre_g: 4.3
-    sodium_mg: 770.2
+    fibre_g: 4.7
+    sodium_mg: 759.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.95
     checks:
       protein_g:
         target: 60.2
-        got: 59.9
-        err: -0.3
+        got: 60.3
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 2580.0
-        got: 2590.5
-        err: 10.5
+        got: 2519.5
+        err: -60.5
         limit: 206.4
         ok: true
       fat_g:
         target: 22.9
-        got: 22.9
-        err: 0.0
+        got: 22.5
+        err: -0.4
         limit: 3.0
         ok: true
       carbs_g:
         target: 40.5
-        got: 40.4
-        err: -0.1
+        got: 36.5
+        err: -4.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1410
-      estimate: 770.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 759.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: beef_strips
     name: Beef stir-fry strips, lean
-    grams: 170.0
+    grams: 180.0
     state: raw
-    cooked_grams: 128
+    cooked_grams: 135
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 48.0
+    grams: 42.0
     state: dry
-    cooked_grams: 110
+    cooked_grams: 97
   - id: onion
     name: Onion, brown
     grams: 19.5
@@ -272,7 +275,7 @@ ldl_smart:
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 20.0
+    grams: 17.5
     state: raw
   - id: gherkin
     name: Gherkins
@@ -280,7 +283,7 @@ ldl_smart:
     state: as_purchased
   - id: garlic
     name: Garlic
-    grams: 4.2
+    grams: 7.0
     state: raw
   - id: tomato_paste
     name: Tomato paste
@@ -288,19 +291,19 @@ ldl_smart:
     state: as_purchased
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 36.0
+    grams: 34.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 7.0
+    grams: 7.5
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 5.0
+    grams: 2.9
     state: as_purchased
   - id: dijon
     name: Dijon mustard
-    grams: 5.0
+    grams: 4.4
     state: as_purchased
   - id: stock_beef
     name: Stock powder, beef
@@ -312,11 +315,11 @@ ldl_smart:
     state: dry
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 0.5
+    grams: 0.9
     state: as_purchased
   - id: parsley
     name: Parsley, fresh
-    grams: 0.6
+    grams: 0.8
     state: raw
   - id: salt
     name: Salt
@@ -324,43 +327,43 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 0.4
+    grams: 0.5
     state: as_purchased
   - id: evap_milk_light
     name: Evaporated milk, light
-    grams: 0.4
+    grams: 0.5
     state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2487.1
-    protein_g: 65.9
-    fat_g: 13.6
-    sat_fat_g: 2.3
-    carbs_g: 44.7
+    energy_kj: 2454.0
+    protein_g: 66.1
+    fat_g: 14.2
+    sat_fat_g: 2.4
+    carbs_g: 41.3
     sugars_g: 5.8
     fibre_g: 11.1
-    sodium_mg: 796.8
+    sodium_mg: 785.3
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 48.0
+    grams: 42.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: sour_cream
     to:
     - hp_yoghurt
-    grams: 30.0
+    grams: 27.0
     rule: sour cream to high-protein yoghurt
     claim: sfa_ldl
   - from: cream
     to:
     - evap_milk_light
     - cornflour
-    grams: 0.4
+    grams: 0.5
     rule: cream to light evaporated milk plus cornflour
     claim: sfa_ldl
   - from: stock_beef
@@ -398,7 +401,7 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: Cream sauces can split when frozen. Stir well when reheating.
 method:
-- text: Weigh everything. Slice lean beef stir-fry strips thinly. Slice cup mushrooms, baby spinach, brown onion,
+- text: Weigh everything. Slice lean beef stir-fry strips thinly. Slice cup mushrooms, brown onion, baby spinach,
     garlic and fresh parsley.
   equipment: bench
   minutes: 8
@@ -414,10 +417,10 @@ method:
   minutes: 6
   passive: false
   n: 3
-- text: Cook cup mushrooms, baby spinach, brown onion, garlic and fresh parsley until browned, then add salt and
-    curry powder or garam masala and sour cream, gherkins, canola oil, plain high-protein yoghurt, unflavoured whey
-    protein concentrate, dijon mustard, tomato paste, beef stock powder, cornflour, white vinegar and thickened
-    cream. Simmer 5 min.
+- text: Cook cup mushrooms, brown onion, baby spinach, garlic and fresh parsley until browned, then add curry powder
+    or garam masala and salt and sour cream, gherkins, canola oil, plain high-protein yoghurt, dijon mustard, tomato
+    paste, unflavoured whey protein concentrate, beef stock powder, cornflour, white vinegar and thickened cream.
+    Simmer 5 min.
   equipment: stovetop
   minutes: 10
   passive: false

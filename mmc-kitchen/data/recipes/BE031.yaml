@@ -216,6 +216,7 @@ clone:
     sugars_g: 8.1
     fibre_g: 7.6
     sodium_mg: 1615.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.91
@@ -247,7 +248,9 @@ clone:
     sodium_mg:
       label: 1520
       estimate: 1615.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: crushed_tomatoes
@@ -364,7 +367,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.0

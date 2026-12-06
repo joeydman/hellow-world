@@ -75,58 +75,23 @@ clone:
     start_grams: 7.2
   - id: chipotle_adobo
     name: Chipotle in adobo
-    grams: 1.0
+    grams: 1.2
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: true
     from_label:
     - Chipotle Pepper
     start_grams: 1.4
-  - id: lemon_juice
-    name: Lemon juice
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Lemon Juice
-    start_grams: 0.1
-  - id: garlic
-    name: Garlic
-    grams: 0.1
-    state: raw
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Garlic
-    start_grams: 0.1
-  - id: cornflour
-    name: Cornflour
-    grams: 0.0
-    state: dry
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Cornflour
-    start_grams: 0.0
-  - id: salt
-    name: Salt
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Salt
-    start_grams: 0.0
   nutrition_per_serve:
-    energy_kj: 1748.7
+    energy_kj: 1748.9
     protein_g: 56.5
     fat_g: 18.7
     sat_fat_g: 3.7
-    carbs_g: 5.3
+    carbs_g: 5.4
     sugars_g: 3.2
     fibre_g: 0.7
-    sodium_mg: 644.5
+    sodium_mg: 608.1
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.4
@@ -139,8 +104,8 @@ clone:
         ok: true
       energy_kj:
         target: 1740.0
-        got: 1748.7
-        err: 8.7
+        got: 1748.9
+        err: 8.9
         limit: 139.2
         ok: true
       fat_g:
@@ -151,14 +116,16 @@ clone:
         ok: true
       carbs_g:
         target: 5.1
-        got: 5.3
-        err: 0.2
+        got: 5.4
+        err: 0.3
         limit: 5.0
         ok: true
     sodium_mg:
       label: 890
-      estimate: 644.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 608.1
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -184,33 +151,21 @@ ldl_smart:
     state: as_purchased
   - id: chipotle_adobo
     name: Chipotle in adobo
-    grams: 1.0
-    state: as_purchased
-  - id: lemon_juice
-    name: Lemon juice
-    grams: 0.1
-    state: as_purchased
-  - id: garlic
-    name: Garlic
-    grams: 0.1
-    state: raw
-  - id: salt
-    name: Salt
-    grams: 0.1
+    grams: 1.2
     state: as_purchased
   - id: black_beans
     name: Black beans, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1793.1
+    energy_kj: 1793.4
     protein_g: 60.8
     fat_g: 12.3
     sat_fat_g: 2.3
     carbs_g: 15.2
-    sugars_g: 5.5
-    fibre_g: 4.6
-    sodium_mg: 854.3
+    sugars_g: 5.6
+    fibre_g: 4.5
+    sodium_mg: 817.9
   swaps:
   - from: mayo
     to:
@@ -224,22 +179,18 @@ ldl_smart:
     grams: 6.0
     rule: light sour cream to high-protein yoghurt
     claim: sfa_ldl
-  - from: salt
-    grams: 0.0
-    rule: salt cut by a quarter
-    claim: sodium_bp
   - from: null
     to:
     - black_beans
     grams: 60
-    rule: add black_beans (60 g) for fibre and LDL
+    rule: add black beans (60 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 56.5
     sat_fat_g_max: 5.0
     fibre_g_min: 8.0
   notes:
-  - Fibre 4.6 g is under the 8 g target. Add a side salad or extra vegetables.
+  - Fibre 4.5 g is under the 8 g target. Add a side salad or extra vegetables.
   method_changes:
   - Stir the high-protein yoghurt in off the heat so it does not split.
   - Drain and rinse the black beans and warm them with the other beans or vegetables.
@@ -254,31 +205,26 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop garlic. Rinse canned beans.
+- text: Weigh everything. Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
   n: 1
-- text: Cook the the base with a pinch of the spice mix.
-  equipment: pressure cooker
-  minutes: 15
-  passive: true
-  n: 2
-- text: Season chicken breast fillet with taco or fajita seasoning and salt. Cook in a hot pan 6 to 8 min (or pressure
-    cook 10 min and shred).
+- text: Season chicken breast fillet with taco or fajita seasoning. Cook in a hot pan 6 to 8 min (or pressure cook
+    10 min and shred).
   equipment: stovetop
   minutes: 10
   passive: false
-  n: 3
-- text: Warm the beans and garlic with extra virgin olive oil, whole egg mayonnaise, light sour cream, chipotle
-    in adobo, lemon juice and cornflour, 5 min.
+  n: 2
+- text: Add the beans, extra virgin olive oil, whole egg mayonnaise, light sour cream and chipotle in adobo. Simmer
+    5 min.
   equipment: stovetop
   minutes: 5
   passive: false
-  n: 4
-- text: Portion the base, beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
+  n: 3
+- text: Portion beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false
-  n: 5
+  n: 4
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

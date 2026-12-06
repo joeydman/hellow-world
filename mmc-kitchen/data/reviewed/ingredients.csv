@@ -128,7 +128,7 @@ peanut_butter,"Peanut butter, no added sugar or salt",pantry,Sauces and condimen
 almond_butter,Almond butter,pantry,Sauces and condiments,F006077,proxy,as_purchased,,,almond butter,almond butter,,Proxy: almond meal
 tahini,Tahini,pantry,Sauces and condiments,F009076,exact,as_purchased,,,tahini,,,
 stock_chicken,"Stock powder, chicken",pantry,Sauces and condiments,F008933,exact,as_purchased,,,chicken stock powder,chicken stock powder|natural chicken flavour|mushroom seasoning|flavour stock,,AFCD generic stock powder
-stock_beef,"Stock powder, beef",pantry,Sauces and condiments,F008933,exact,as_purchased,,,beef stock powder,beef stock powder|natural beef flavour|beef jus powder|gravy powder,,
+stock_beef,"Stock powder, beef",pantry,Sauces and condiments,F008933,exact,as_purchased,,,beef stock powder,beef stock powder|natural beef flavour|beef jus powder,,
 stock_veg,"Stock powder, vegetable",pantry,Sauces and condiments,F008933,exact,as_purchased,,,vegetable stock powder,vegetable stock powder|vegetable powders|yeast extract|nutritional yeast,,
 salt,Salt,pantry,Herbs and spices,F007878,exact,as_purchased,,,iodised salt,salt|sea salt,,
 black_pepper,"Black pepper, ground",pantry,Herbs and spices,F006618,exact,as_purchased,,,black pepper ground,pepper|black pepper|white pepper|green peppercorns|lemon pepper seasoning|lemon pepper spice,,
@@ -159,4 +159,8 @@ popcorn_kernels,Popcorn kernels,pantry,Baking,F006844,proxy,as_purchased,,,poppi
 banana,Banana,perishable,Fruit and veg,F000262,exact,raw,,,bananas,,,
 raspberries,"Raspberries, frozen",frozen,Frozen,F007618,exact,as_purchased,,,frozen raspberries,raspberry mix|raspberry powder,,
 mango,"Mango, frozen",frozen,Frozen,F009887,exact,as_purchased,,,frozen mango,mango & passionfruit preparation,,
-apple,Apple,perishable,Fruit and veg,F000110,exact,raw,,,pink lady apples,dried apple|apple juice,,
+apple,Apple,perishable,Fruit and veg,F000110,exact,raw,,,pink lady apples,dried apple,,
+apple_juice,"Juice, apple",pantry,Other,F004663,exact,as_purchased,,,apple juice 1l,apple juice|apple juice concentrate|concentrated apple juice,,
+gravy_powder,Gravy powder,pantry,Sauces and condiments,F004263,exact,dry,,,gravy powder,gravy powder|gravy mix|gravy,,
+psyllium,Psyllium husk,pantry,Health foods,F007502,proxy,dry,,,psyllium husk,inulin|dietary fibre|chicory root fibre|polydextrose|soluble fibre|soluble corn fibre|fibre,,"Proxy: inulin and polydextrose are not in AFCD; psyllium husk gives the home cook the same fibre and also lowers LDL"
+water,Water,pantry,Other,F009527,exact,as_purchased,,,tap water,,,"Added at home to make up drinks to the MMC serve weight; not bought"

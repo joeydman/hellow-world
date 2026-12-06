@@ -28,171 +28,174 @@ clone:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 168.0
+    grams: 187.0
     state: raw
     label_pct: 45.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
-    start_grams: 183.5
+    start_grams: 220.5
   - id: broccoli
     name: Broccoli
-    grams: 76.0
+    grams: 67.0
     state: raw
     label_pct: 16.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
-    start_grams: 65.2
+    start_grams: 78.4
   - id: garlic
     name: Garlic
-    grams: 4.5
+    grams: 3.4
     state: raw
     label_pct: 1.0
     pct_stated_on_label: false
     from_label:
     - Vegetables > Garlic
-    start_grams: 4.1
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 135.0
+    start_grams: 4.9
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 184.0
     state: raw
-    cooked_grams: 101
+    cooked_grams: 138
     label_pct: 34.0
     pct_stated_on_label: true
     from_label:
     - Beef
-    start_grams: 138.6
+    start_grams: 166.6
   - id: butter
     name: Butter
-    grams: 16.0
+    grams: 13.5
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
     from_label:
     - Chipotle Butter
-    start_grams: 12.2
+    start_grams: 14.7
   - id: canola_oil
     name: Canola oil
-    grams: 1.7
+    grams: 2.0
     state: as_purchased
     label_pct: 0.31
     pct_stated_on_label: false
     from_label:
     - Vegetable Oil
-    start_grams: 1.3
+    start_grams: 1.5
   - id: vinegar_white
     name: White vinegar
-    grams: 1.1
+    grams: 0.9
     state: as_purchased
     label_pct: 0.27
     pct_stated_on_label: false
     from_label:
     - Vinegar
-    start_grams: 1.1
+    start_grams: 1.3
   - id: salt
     name: Salt
-    grams: 1.2
+    grams: 1.4
     state: as_purchased
     label_pct: 0.23
     pct_stated_on_label: false
     from_label:
     - Salt
-    start_grams: 0.9
+    start_grams: 1.1
   nutrition_per_serve:
-    energy_kj: 1963.9
-    protein_g: 45.4
-    fat_g: 19.3
-    sat_fat_g: 10.6
-    carbs_g: 24.7
+    energy_kj: 1991.0
+    protein_g: 45.2
+    fat_g: 19.0
+    sat_fat_g: 9.7
+    carbs_g: 27.0
     sugars_g: 1.7
-    fibre_g: 7.1
-    sodium_mg: 655.8
+    fibre_g: 7.0
+    sodium_mg: 752.3
+  notes: []
   calibration:
     pass: true
-    ingoing_scale: 1.17
+    ingoing_scale: 1.4
     checks:
       protein_g:
         target: 45.4
-        got: 45.4
-        err: 0.0
+        got: 45.2
+        err: -0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 1960.0
-        got: 1963.9
-        err: 3.9
+        got: 1991.0
+        err: 31.0
         limit: 156.8
         ok: true
       fat_g:
         target: 19.2
-        got: 19.3
-        err: 0.1
+        got: 19.0
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 24.7
-        got: 24.7
-        err: 0.0
+        got: 27.0
+        err: 2.3
         limit: 5.0
         ok: true
     sodium_mg:
       label: 768
-      estimate: 655.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 752.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 168.0
+    grams: 187.0
     state: raw
   - id: broccoli
     name: Broccoli
-    grams: 76.0
+    grams: 67.0
     state: raw
   - id: garlic
     name: Garlic
-    grams: 4.5
+    grams: 3.4
     state: raw
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 135.0
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 184.0
     state: raw
-    cooked_grams: 101
+    cooked_grams: 138
   - id: evoo
     name: Extra virgin olive oil
-    grams: 13.0
+    grams: 11.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 1.7
+    grams: 2.0
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 1.1
+    grams: 0.9
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 0.9
+    grams: 1.0
     state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2237.6
-    protein_g: 49.0
-    fat_g: 20.4
-    sat_fat_g: 3.6
-    carbs_g: 32.5
+    energy_kj: 2267.6
+    protein_g: 48.9
+    fat_g: 20.1
+    sat_fat_g: 3.8
+    carbs_g: 34.9
     sugars_g: 2.0
     fibre_g: 10.5
-    sodium_mg: 567.1
+    sodium_mg: 644.9
   swaps:
   - from: butter
     to:
     - evoo
-    grams: 16.0
+    grams: 13.5
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: salt
@@ -236,18 +239,18 @@ method:
   minutes: 35
   passive: true
   n: 2
-- text: Season lean diced beef with salt. Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken)
+- text: Season beef rump steak with salt. Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken)
     or to your liking (beef). Rest 5 min.
   equipment: stovetop
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: butter, canola oil and white vinegar.'
-  equipment: Nutribullet
+- text: 'Mix the sauce: butter and white vinegar.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+- text: Slice beef rump steak and portion with the roast vegetables. Sauce in a small pot.
   equipment: bench
   minutes: 6
   passive: false

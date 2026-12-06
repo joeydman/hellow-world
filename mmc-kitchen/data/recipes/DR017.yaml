@@ -53,6 +53,15 @@ clone:
     from_label:
     - 'override: industrial protein blend in water; home is skim milk, whey and vanilla'
     start_grams: 1.9
+  - id: water
+    name: Water
+    grams: 200.0
+    state: as_purchased
+    label_pct: null
+    pct_stated_on_label: false
+    from_label:
+    - water (made up to the serve weight)
+    start_grams: 200.0
   nutrition_per_serve:
     energy_kj: 777.4
     protein_g: 34.6
@@ -62,6 +71,7 @@ clone:
     sugars_g: 8.0
     fibre_g: 0.6
     sodium_mg: 121.9
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.97
@@ -93,7 +103,9 @@ clone:
     sodium_mg:
       label: 425
       estimate: 121.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: milk_skim
@@ -102,27 +114,31 @@ ldl_smart:
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 35.0
+    grams: 36.0
     state: as_purchased
   - id: vanilla
     name: Vanilla extract
     grams: 2.5
     state: as_purchased
+  - id: water
+    name: Water
+    grams: 200.0
+    state: as_purchased
   nutrition_per_serve:
-    energy_kj: 777.4
-    protein_g: 34.6
+    energy_kj: 793.1
+    protein_g: 35.5
     fat_g: 0.8
     sat_fat_g: 0.4
     carbs_g: 8.1
     sugars_g: 8.0
     fibre_g: 0.6
-    sodium_mg: 121.9
+    sodium_mg: 123.9
   swaps:
   - from: null
     to:
     - whey
-    grams: 0.5
-    rule: add 0 g whey to reach 35 g protein
+    grams: 1.0
+    rule: add 1 g whey to reach 35 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 35.0
@@ -130,7 +146,7 @@ ldl_smart:
     fibre_g_min: null
   notes: []
   method_changes:
-  - Mix the extra whey in with the dry ingredients.
+  - Add the extra whey with the other powders before blending.
 ldl_overrides: {}
 equipment:
 - Nutribullet
@@ -141,10 +157,15 @@ fridge_days: 1
 freezer_months: 0
 freeze_note: Make fresh.
 method:
-- text: 'Blend: skim milk, unflavoured whey protein concentrate and vanilla extract. Drink fresh, or refrigerate
-    up to 24 hours.'
+- text: Pour 200 mL cold water into the jug. Swap up to half of it for ice for a thicker, colder shake.
+  equipment: Nutribullet
+  minutes: 1
+  passive: false
+  n: 1
+- text: Add skim milk, unflavoured whey protein concentrate and vanilla extract and blend 30 seconds. Drink fresh,
+    or refrigerate up to 24 hours.
   equipment: Nutribullet
   minutes: 2
   passive: false
-  n: 1
+  n: 2
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

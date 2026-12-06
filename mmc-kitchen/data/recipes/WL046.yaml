@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: cornflour
     name: Cornflour
-    grams: 10.5
+    grams: 10.0
     state: dry
     label_pct: 31.97
     pct_stated_on_label: false
@@ -91,24 +91,16 @@ clone:
     from_label:
     - Soy Sauce Powder
     start_grams: 0.2
-  - id: spring_onion
-    name: Spring onion
-    grams: 0.1
-    state: raw
-    label_pct: 0.25
-    pct_stated_on_label: false
-    from_label:
-    - Chive Flakes
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 495.1
+    energy_kj: 487.7
     protein_g: 0.4
     fat_g: 8.3
     sat_fat_g: 0.7
-    carbs_g: 10.3
+    carbs_g: 9.9
     sugars_g: 1.3
     fibre_g: 0.7
-    sodium_mg: 541.1
+    sodium_mg: 541.0
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.19
@@ -121,8 +113,8 @@ clone:
         ok: true
       energy_kj:
         target: 502.0
-        got: 495.1
-        err: -6.9
+        got: 487.7
+        err: -14.3
         limit: 40.2
         ok: true
       fat_g:
@@ -133,19 +125,21 @@ clone:
         ok: true
       carbs_g:
         target: 7.1
-        got: 10.3
-        err: 3.2
+        got: 9.9
+        err: 2.8
         limit: 5.0
         ok: true
     sodium_mg:
       label: 180
-      estimate: 541.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 541.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: cornflour
     name: Cornflour
-    grams: 10.5
+    grams: 10.0
     state: dry
   - id: canola_oil
     name: Canola oil
@@ -171,23 +165,19 @@ ldl_smart:
     name: Soy sauce, salt reduced
     grams: 0.2
     state: as_purchased
-  - id: spring_onion
-    name: Spring onion
-    grams: 0.1
-    state: raw
-  - id: tofu_firm
-    name: Tofu, firm
-    grams: 8.0
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 1.2
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 536.7
+    energy_kj: 504.7
     protein_g: 1.4
-    fat_g: 9.0
+    fat_g: 8.4
     sat_fat_g: 0.7
-    carbs_g: 10.3
+    carbs_g: 9.9
     sugars_g: 1.3
     fibre_g: 0.8
-    sodium_mg: 426.4
+    sodium_mg: 427.0
   swaps:
   - from: soy_sauce
     to:
@@ -205,9 +195,9 @@ ldl_smart:
     claim: sodium_bp
   - from: null
     to:
-    - tofu_firm
-    grams: 7.8
-    rule: add 8 g tofu_firm to reach 1 g protein
+    - whey
+    grams: 1.2
+    rule: add 1.2 g whey to reach 1 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 1.3
@@ -215,7 +205,7 @@ ldl_smart:
     fibre_g_min: null
   notes: []
   method_changes:
-  - Press the extra tofu, cube it and brown it with the rest.
+  - Mix the extra whey in with the dry ingredients.
 ldl_overrides: {}
 equipment:
 - air fryer or oven
@@ -226,8 +216,8 @@ fridge_days: 7
 freezer_months: 0
 freeze_note: Store airtight at room temperature.
 method:
-- text: 'Prepare: cornflour, canola oil, curry powder or garam masala, white sugar, vegetable stock powder, salt,
-    soy sauce and spring onion. Air fry or roast until crisp (popcorn: stovetop in a lidded pot).'
+- text: 'Prepare: cornflour, canola oil, curry powder or garam masala, white sugar, vegetable stock powder, salt
+    and soy sauce. Air fry or roast until crisp (popcorn: stovetop in a lidded pot).'
   equipment: air fryer
   minutes: 15
   passive: true

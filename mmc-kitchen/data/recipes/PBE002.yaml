@@ -206,6 +206,7 @@ clone:
     sugars_g: 9.9
     fibre_g: 12.9
     sodium_mg: 3509.9
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 0.9
@@ -237,7 +238,9 @@ clone:
     sodium_mg:
       label: 3130
       estimate: 3509.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: pasta_filled
@@ -350,7 +353,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 59.7

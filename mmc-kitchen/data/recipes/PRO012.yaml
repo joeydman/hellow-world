@@ -28,44 +28,44 @@ clone:
   ingredients:
   - id: carrot
     name: Carrot
-    grams: 88.0
+    grams: 132.0
     state: raw
     label_pct: 23.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
-    start_grams: 116.0
+    start_grams: 115.1
   - id: potato
     name: Potato, washed
-    grams: 151.0
+    grams: 98.0
     state: raw
     label_pct: 23.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
-    start_grams: 116.0
+    start_grams: 115.1
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 155.0
+    grams: 159.0
     state: raw
-    cooked_grams: 116
+    cooked_grams: 119
     label_pct: 32.0
     pct_stated_on_label: true
     from_label:
     - Chicken Breast
-    start_grams: 161.4
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 7.0
-    state: as_purchased
+    start_grams: 160.1
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 11.5
+    state: dry
     label_pct: 2.0
     pct_stated_on_label: true
     from_label:
     - Gravy Powder
-    start_grams: 10.1
+    start_grams: 10.0
   - id: cream
     name: Cream, thickened
-    grams: 6.5
+    grams: 6.0
     state: as_purchased
     label_pct: 0.95
     pct_stated_on_label: false
@@ -98,10 +98,10 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Caramel Sauce
-    start_grams: 3.0
+    start_grams: 2.9
   - id: worcestershire
     name: Worcestershire sauce
-    grams: 1.8
+    grams: 2.7
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: false
@@ -110,7 +110,7 @@ clone:
     start_grams: 2.5
   - id: cornflour
     name: Cornflour
-    grams: 2.4
+    grams: 1.8
     state: dry
     label_pct: 0.51
     pct_stated_on_label: false
@@ -120,7 +120,7 @@ clone:
     start_grams: 2.6
   - id: oregano
     name: Oregano, dried
-    grams: 2.0
+    grams: 1.7
     state: as_purchased
     label_pct: 0.3
     pct_stated_on_label: true
@@ -129,7 +129,7 @@ clone:
     start_grams: 1.5
   - id: salt
     name: Salt
-    grams: 0.5
+    grams: 0.9
     state: as_purchased
     label_pct: 0.14
     pct_stated_on_label: false
@@ -138,7 +138,7 @@ clone:
     start_grams: 0.7
   - id: stock_chicken
     name: Stock powder, chicken
-    grams: 0.4
+    grams: 0.8
     state: as_purchased
     label_pct: 0.12
     pct_stated_on_label: false
@@ -155,34 +155,35 @@ clone:
     - Pepper
     start_grams: 0.5
   nutrition_per_serve:
-    energy_kj: 1692.4
-    protein_g: 40.4
-    fat_g: 10.2
-    sat_fat_g: 2.7
+    energy_kj: 1687.1
+    protein_g: 40.5
+    fat_g: 10.1
+    sat_fat_g: 2.6
     carbs_g: 33.6
-    sugars_g: 9.0
-    fibre_g: 7.2
-    sodium_mg: 1700.3
+    sugars_g: 11.4
+    fibre_g: 7.3
+    sodium_mg: 1362.3
+  notes: []
   calibration:
     pass: true
-    ingoing_scale: 1.36
+    ingoing_scale: 1.35
     checks:
       protein_g:
         target: 40.5
-        got: 40.4
-        err: -0.1
+        got: 40.5
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1690.0
-        got: 1692.4
-        err: 2.4
+        got: 1687.1
+        err: -2.9
         limit: 135.2
         ok: true
       fat_g:
         target: 10.5
-        got: 10.2
-        err: -0.3
+        got: 10.1
+        err: -0.4
         limit: 3.0
         ok: true
       carbs_g:
@@ -193,34 +194,36 @@ clone:
         ok: true
     sodium_mg:
       label: 1460
-      estimate: 1700.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1362.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: carrot
     name: Carrot
-    grams: 88.0
+    grams: 132.0
     state: raw
   - id: potato
     name: Potato, washed
-    grams: 151.0
+    grams: 98.0
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 155.0
+    grams: 159.0
     state: raw
-    cooked_grams: 116
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 5.0
-    state: as_purchased
+    cooked_grams: 119
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 11.5
+    state: dry
   - id: evap_milk_light
     name: Evaporated milk, light
-    grams: 6.5
+    grams: 6.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 2.6
+    grams: 2.0
     state: dry
   - id: canola_oil
     name: Canola oil
@@ -236,19 +239,19 @@ ldl_smart:
     state: as_purchased
   - id: worcestershire
     name: Worcestershire sauce
-    grams: 1.8
+    grams: 2.7
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 2.0
+    grams: 1.7
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 0.4
+    grams: 0.7
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
-    grams: 0.3
+    grams: 0.6
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
@@ -259,32 +262,28 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1893.1
-    protein_g: 44.4
-    fat_g: 9.0
-    sat_fat_g: 1.3
-    carbs_g: 41.8
-    sugars_g: 9.8
-    fibre_g: 10.6
-    sodium_mg: 1430.8
+    energy_kj: 1910.1
+    protein_g: 44.6
+    fat_g: 9.2
+    sat_fat_g: 1.4
+    carbs_g: 42.2
+    sugars_g: 12.2
+    fibre_g: 10.7
+    sodium_mg: 1403.8
   swaps:
   - from: cream
     to:
     - evap_milk_light
     - cornflour
-    grams: 6.5
+    grams: 6.0
     rule: cream to light evaporated milk plus cornflour
     claim: sfa_ldl
-  - from: stock_beef
-    grams: 1.8
-    rule: stock beef cut by a quarter
-    claim: sodium_bp
   - from: salt
-    grams: 0.1
+    grams: 0.2
     rule: salt cut by a quarter
     claim: sodium_bp
   - from: stock_chicken
-    grams: 0.1
+    grams: 0.2
     rule: stock chicken cut by a quarter
     claim: sodium_bp
   - from: null
@@ -323,15 +322,16 @@ method:
   minutes: 35
   passive: true
   n: 2
-- text: Season chicken breast fillet with dried oregano, ground black pepper and salt. Pan-sear 3 min a side, then
+- text: Season chicken breast fillet with dried oregano, salt and ground black pepper. Pan-sear 3 min a side, then
     finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
   equipment: stovetop
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: beef stock powder, thickened cream, canola oil, white vinegar, cornflour, brown
-    sugar, worcestershire sauce and chicken stock powder.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk gravy powder, thickened cream, white vinegar, worcestershire sauce,
+    brown sugar, cornflour and chicken stock powder into about 150 mL cold water, bring to a simmer and stir 2 min
+    until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

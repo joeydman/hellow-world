@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -30,15 +31,28 @@ def load_overrides() -> dict:
 def build_one(product: dict, ingredients: dict, overrides: dict, snap_date: str) -> dict:
     label = product["page"]["panel_per_serve"]
     d = draft(product, ingredients, overrides)
+    if re.search(r"\bSteak\b", product["name"]):  # a steak dish is a steak cut, not diced beef
+        for l in d["ingredients"]:
+            if l["id"] == "beef_diced_lean":
+                l["id"] = "beef_rump"
     cal = calibrate(d, label)
     fam = family_for(product["sku"], product["name"])
     tmpl = F[fam]
     ov = overrides.get(product["sku"], {})
     smart = ldl.make(product, fam, cal["ingredients"], label, ov.get("ldl"))
+    if fam == "shake":
+        # MMC shakes are mostly water (first ingredient on the label). The label-derived recipe lists only
+        # milk, whey and flavour, which makes about half a shake. Water makes up the MMC serve weight.
+        for lines in (cal["ingredients"], smart["ingredients"]):
+            gap = d["serving_g"] - sum(l["grams"] for l in lines if l["id"] != "water")
+            if gap >= 20:
+                lines.append({"id": "water", "grams": float(round(gap / 10) * 10), "pct": None, "pct_stated": False,
+                              "labels": ["water (made up to the serve weight)"], "start_grams": float(round(gap / 10) * 10)})
 
     def lines_out(lines, with_label=False):
         out = []
         for l in lines:
+            l.setdefault("pct", None); l.setdefault("pct_stated", False); l.setdefault("labels", []); l.setdefault("start_grams", l["grams"])
             ing = ingredients[l["id"]]
             row = {"id": l["id"], "name": ing["name"], "grams": l["grams"], "state": ing["state"]}
             if ing["cooked_yield"]:
@@ -52,6 +66,11 @@ def build_one(product: dict, ingredients: dict, overrides: dict, snap_date: str)
         return out
 
     serves = product["page"]["servings_per_package"] or 1
+    raw_ing = " ".join(i["raw"] for i in product["page"]["ingredients"]).lower()
+    clone_notes = []
+    if re.search(r"glycer", raw_ing):
+        clone_notes.append("MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; "
+                           "expect a slightly firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.")
     return {
         "sku": product["sku"],
         "name": product["name"].strip(),
@@ -72,11 +91,13 @@ def build_one(product: dict, ingredients: dict, overrides: dict, snap_date: str)
         "clone": {
             "ingredients": lines_out(cal["ingredients"], with_label=True),
             "nutrition_per_serve": cal["result"],
+            "notes": clone_notes,
             "calibration": {
                 "pass": cal["pass"], "ingoing_scale": cal["scale"],
                 "checks": cal["checks"],
                 "sodium_mg": {"label": label.get("sodium_mg"), "estimate": cal["result"]["sodium_mg"]},
-                "method": "scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start",
+                "method": "scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow) or +-30% of its scaled label-derived start",
+                "stated_bound": cal["stated_bound"],
             },
         },
         "ldl_smart": {
@@ -84,7 +105,7 @@ def build_one(product: dict, ingredients: dict, overrides: dict, snap_date: str)
             "nutrition_per_serve": smart["totals"],
             "swaps": smart["swaps"],
             "targets": smart["targets"],
-            "notes": smart["notes"],
+            "notes": smart["notes"] + clone_notes,
             "method_changes": smart["method_changes"],
         },
         "ldl_overrides": ov.get("ldl") or {},

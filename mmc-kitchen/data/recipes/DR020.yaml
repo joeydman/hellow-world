@@ -62,6 +62,15 @@ clone:
     from_label:
     - 'override: industrial protein blend; home is skim milk, whey, frozen mango and light coconut milk'
     start_grams: 24.2
+  - id: water
+    name: Water
+    grams: 190.0
+    state: as_purchased
+    label_pct: null
+    pct_stated_on_label: false
+    from_label:
+    - water (made up to the serve weight)
+    start_grams: 190.0
   nutrition_per_serve:
     energy_kj: 827.5
     protein_g: 34.9
@@ -71,6 +80,7 @@ clone:
     sugars_g: 9.2
     fibre_g: 0.9
     sodium_mg: 118.2
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.97
@@ -102,7 +112,9 @@ clone:
     sodium_mg:
       label: 422
       estimate: 118.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: milk_skim
@@ -111,7 +123,7 @@ ldl_smart:
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 36.0
+    grams: 37.0
     state: as_purchased
   - id: mango
     name: Mango, frozen
@@ -121,21 +133,25 @@ ldl_smart:
     name: Coconut milk, light
     grams: 17.0
     state: as_purchased
+  - id: water
+    name: Water
+    grams: 190.0
+    state: as_purchased
   nutrition_per_serve:
-    energy_kj: 827.5
-    protein_g: 34.9
+    energy_kj: 843.2
+    protein_g: 35.8
     fat_g: 2.0
     sat_fat_g: 1.5
     carbs_g: 9.4
     sugars_g: 9.2
     fibre_g: 0.9
-    sodium_mg: 118.2
+    sodium_mg: 120.2
   swaps:
   - from: null
     to:
     - whey
-    grams: 0.1
-    rule: add 0 g whey to reach 35 g protein
+    grams: 1.0
+    rule: add 1 g whey to reach 35 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 35.0
@@ -143,7 +159,7 @@ ldl_smart:
     fibre_g_min: null
   notes: []
   method_changes:
-  - Mix the extra whey in with the dry ingredients.
+  - Add the extra whey with the other powders before blending.
 ldl_overrides: {}
 equipment:
 - Nutribullet
@@ -154,10 +170,15 @@ fridge_days: 1
 freezer_months: 0
 freeze_note: Make fresh.
 method:
-- text: 'Blend: skim milk, unflavoured whey protein concentrate, frozen mango and light coconut milk. Drink fresh,
-    or refrigerate up to 24 hours.'
+- text: Pour 190 mL cold water into the jug. Swap up to half of it for ice for a thicker, colder shake.
+  equipment: Nutribullet
+  minutes: 1
+  passive: false
+  n: 1
+- text: Add skim milk, unflavoured whey protein concentrate, frozen mango and light coconut milk and blend 30 seconds.
+    Drink fresh, or refrigerate up to 24 hours.
   equipment: Nutribullet
   minutes: 2
   passive: false
-  n: 1
+  n: 2
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

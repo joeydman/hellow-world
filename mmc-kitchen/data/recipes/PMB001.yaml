@@ -141,84 +141,30 @@ clone:
     from_label:
     - Green Curry Sauce > Green Curry Paste
     start_grams: 6.0
-  - id: garlic
-    name: Garlic
-    grams: 0.1
-    state: raw
-    label_pct: 0.03
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Garlic
-    start_grams: 0.1
-  - id: ginger
-    name: Ginger, fresh
-    grams: 0.1
-    state: raw
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Lemongrass
-    - Green Curry Sauce > Ginger
-    start_grams: 0.1
-  - id: fish_sauce
-    name: Fish sauce
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.01
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Fish Sauce
-    start_grams: 0.0
-  - id: vinegar_white
-    name: White vinegar
-    grams: 0.0
-    state: as_purchased
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Vinegar
-    start_grams: 0.0
-  - id: coriander
-    name: Coriander, fresh
-    grams: 0.1
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Coriander
-    start_grams: 0.0
-  - id: black_pepper
-    name: Black pepper, ground
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Green Curry Sauce > Pepper
-    start_grams: 0.0
   nutrition_per_serve:
-    energy_kj: 1350.2
-    protein_g: 41.6
+    energy_kj: 1348.1
+    protein_g: 41.5
     fat_g: 15.5
     sat_fat_g: 9.4
     carbs_g: 4.0
     sugars_g: 2.9
-    fibre_g: 0.7
-    sodium_mg: 746.5
+    fibre_g: 0.6
+    sodium_mg: 738.2
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.11
     checks:
       protein_g:
         target: 41.6
-        got: 41.6
-        err: 0.0
+        got: 41.5
+        err: -0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1340.0
-        got: 1350.2
-        err: 10.2
+        got: 1348.1
+        err: 8.1
         limit: 107.2
         ok: true
       fat_g:
@@ -235,8 +181,10 @@ clone:
         ok: false
     sodium_mg:
       label: 950
-      estimate: 746.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 738.2
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -288,39 +236,19 @@ ldl_smart:
     name: Curry paste (green, red, yellow, massaman)
     grams: 8.0
     state: as_purchased
-  - id: garlic
-    name: Garlic
-    grams: 0.1
-    state: raw
-  - id: ginger
-    name: Ginger, fresh
-    grams: 0.1
-    state: raw
-  - id: fish_sauce
-    name: Fish sauce
-    grams: 0.1
-    state: as_purchased
-  - id: coriander
-    name: Coriander, fresh
-    grams: 0.1
-    state: raw
-  - id: black_pepper
-    name: Black pepper, ground
-    grams: 0.1
-    state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1349.4
+    energy_kj: 1347.3
     protein_g: 44.9
     fat_g: 9.3
     sat_fat_g: 3.8
-    carbs_g: 11.8
+    carbs_g: 11.7
     sugars_g: 3.0
-    fibre_g: 4.1
-    sodium_mg: 819.7
+    fibre_g: 4.0
+    sodium_mg: 811.4
   swaps:
   - from: coconut_cream
     to:
@@ -331,10 +259,6 @@ ldl_smart:
   - from: salt
     grams: 0.2
     rule: salt cut by a quarter
-    claim: sodium_bp
-  - from: fish_sauce
-    grams: 0.0
-    rule: fish sauce cut by a quarter
     claim: sodium_bp
   - from: null
     to:
@@ -347,7 +271,7 @@ ldl_smart:
     sat_fat_g_max: 5.0
     fibre_g_min: 8.0
   notes:
-  - Fibre 4.1 g is under the 8 g target. Add a side salad or extra vegetables.
+  - Fibre 4.0 g is under the 8 g target. Add a side salad or extra vegetables.
   method_changes:
   - Use light coconut milk where the recipe says coconut cream.
   - Drain and rinse the chickpeas and stir them in with the vegetables.
@@ -371,16 +295,20 @@ method:
   minutes: 6
   passive: false
   n: 2
-- text: 'Add the sauce parts: curry paste, taco or fajita seasoning, salt and ground black pepper; coconut cream,
-    canola oil, white sugar, brown sugar, fish sauce and white vinegar; green beans, red capsicum, brown onion,
-    canned bamboo shoots, garlic, fresh ginger and fresh coriander. Pressure cook 8 min.'
+- text: 'Add the sauce parts: curry paste, taco or fajita seasoning and salt; coconut cream, canola oil, white sugar
+    and brown sugar; green beans, red capsicum, brown onion and canned bamboo shoots. Pressure cook 8 min.'
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 3
+- text: Do not boil hard.
+  equipment: pressure cooker
+  minutes: 3
+  passive: false
+  n: 4
 - text: Reduce until thick. Portion into 2 serves per batch as MMC does.
   equipment: bench
   minutes: 5
   passive: false
-  n: 4
+  n: 5
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

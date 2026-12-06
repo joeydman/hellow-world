@@ -39,9 +39,9 @@ clone:
     start_grams: 198.7
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 65.0
+    grams: 64.0
     state: dry
-    cooked_grams: 150
+    cooked_grams: 147
     label_pct: 26.0
     pct_stated_on_label: true
     from_label:
@@ -58,7 +58,7 @@ clone:
     start_grams: 41.1
   - id: peas
     name: Green peas, frozen
-    grams: 15.0
+    grams: 18.5
     state: as_purchased
     label_pct: 4.0
     pct_stated_on_label: true
@@ -67,7 +67,7 @@ clone:
     start_grams: 21.5
   - id: onion
     name: Onion, brown
-    grams: 19.5
+    grams: 19.0
     state: raw
     label_pct: 4.59
     pct_stated_on_label: false
@@ -94,7 +94,7 @@ clone:
     start_grams: 32.8
   - id: cashews
     name: Cashews
-    grams: 9.5
+    grams: 9.0
     state: as_purchased
     label_pct: 2.07
     pct_stated_on_label: false
@@ -130,7 +130,7 @@ clone:
     start_grams: 6.6
   - id: vinegar_white
     name: White vinegar
-    grams: 4.3
+    grams: 4.2
     state: as_purchased
     label_pct: 1.04
     pct_stated_on_label: false
@@ -183,14 +183,15 @@ clone:
     - Basil
     start_grams: 2.1
   nutrition_per_serve:
-    energy_kj: 3310.1
+    energy_kj: 3291.2
     protein_g: 61.0
-    fat_g: 33.3
+    fat_g: 33.1
     sat_fat_g: 13.2
-    carbs_g: 57.5
-    sugars_g: 4.0
-    fibre_g: 7.3
+    carbs_g: 56.9
+    sugars_g: 4.1
+    fibre_g: 7.4
     sodium_mg: 1537.1
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.07
@@ -203,26 +204,28 @@ clone:
         ok: true
       energy_kj:
         target: 3290.0
-        got: 3310.1
-        err: 20.1
+        got: 3291.2
+        err: 1.2
         limit: 263.2
         ok: true
       fat_g:
         target: 33.4
-        got: 33.3
-        err: -0.1
+        got: 33.1
+        err: -0.3
         limit: 3.0
         ok: true
       carbs_g:
         target: 57.1
-        got: 57.5
-        err: 0.4
+        got: 56.9
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1540
       estimate: 1537.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -232,20 +235,20 @@ ldl_smart:
     cooked_grams: 149
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 65.0
+    grams: 64.0
     state: dry
-    cooked_grams: 150
+    cooked_grams: 147
   - id: broccoli
     name: Broccoli
     grams: 29.0
     state: raw
   - id: peas
     name: Green peas, frozen
-    grams: 15.0
+    grams: 18.5
     state: as_purchased
   - id: onion
     name: Onion, brown
-    grams: 19.5
+    grams: 19.0
     state: raw
   - id: garlic
     name: Garlic
@@ -261,7 +264,7 @@ ldl_smart:
     state: dry
   - id: cashews
     name: Cashews
-    grams: 9.5
+    grams: 9.0
     state: as_purchased
   - id: milk
     name: Milk, full cream
@@ -277,7 +280,7 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 4.3
+    grams: 4.2
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
@@ -301,19 +304,19 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 3127.9
+    energy_kj: 3109.6
     protein_g: 67.8
-    fat_g: 20.1
+    fat_g: 19.8
     sat_fat_g: 4.2
-    carbs_g: 65.6
+    carbs_g: 65.0
     sugars_g: 7.9
-    fibre_g: 14.4
-    sodium_mg: 1235.1
+    fibre_g: 14.5
+    sodium_mg: 1235.0
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 65.0
+    grams: 64.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: cream
@@ -335,7 +338,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 61.0
@@ -353,42 +356,48 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice chicken breast fillet. Chop broccoli, brown onion, frozen green peas, garlic and
-    fresh basil.
+- text: Weigh everything. Slice chicken breast fillet. Finely chop brown onion and garlic. Chop broccoli, frozen
+    green peas and fresh basil.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften brown onion and garlic in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt and ground black pepper; thickened cream, cashews, canola oil, full
-    cream milk, parmesan, cornflour, white vinegar and chicken stock powder. Simmer 5 min.'
+- text: 'Add the sauce: salt and ground black pepper; thickened cream, cashews, canola oil, full cream milk, parmesan,
+    cornflour, white vinegar and chicken stock powder. Simmer 5 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add broccoli, brown onion, frozen green peas, garlic and fresh basil, the chicken breast fillet and the
-    pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add broccoli, frozen green peas and fresh basil for the last 3 min. Add the pasta and loosen with a splash
+    of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

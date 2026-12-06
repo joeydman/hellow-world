@@ -71,7 +71,7 @@ clone:
     start_grams: 0.8
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 1.8
+    grams: 1.6
     state: as_purchased
     label_pct: 5.0
     pct_stated_on_label: true
@@ -79,14 +79,15 @@ clone:
     - BBQ Powder
     start_grams: 1.4
   nutrition_per_serve:
-    energy_kj: 368.8
+    energy_kj: 367.4
     protein_g: 4.9
     fat_g: 1.8
     sat_fat_g: 0.2
-    carbs_g: 10.8
+    carbs_g: 10.7
     sugars_g: 2.4
     fibre_g: 3.7
-    sodium_mg: 246.3
+    sodium_mg: 244.8
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.38
@@ -99,8 +100,8 @@ clone:
         ok: true
       energy_kj:
         target: 378.0
-        got: 368.8
-        err: -9.2
+        got: 367.4
+        err: -10.6
         limit: 30.2
         ok: true
       fat_g:
@@ -111,14 +112,16 @@ clone:
         ok: true
       carbs_g:
         target: 11.7
-        got: 10.8
-        err: -0.9
+        got: 10.7
+        err: -1.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 195
-      estimate: 246.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 244.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: fava_beans
@@ -143,17 +146,17 @@ ldl_smart:
     state: as_purchased
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 1.8
+    grams: 1.6
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 368.8
+    energy_kj: 367.4
     protein_g: 4.9
     fat_g: 1.8
     sat_fat_g: 0.2
-    carbs_g: 10.8
+    carbs_g: 10.7
     sugars_g: 2.4
     fibre_g: 3.7
-    sodium_mg: 169.9
+    sodium_mg: 168.5
   swaps:
   - from: salt
     grams: 0.1
@@ -175,7 +178,7 @@ fridge_days: 7
 freezer_months: 0
 freeze_note: Store airtight at room temperature.
 method:
-- text: 'Prepare: dried fava beans, barbecue sauce, cornflour, canola oil, white sugar and salt. Air fry or roast
+- text: 'Prepare: dried fava beans, cornflour, barbecue sauce, canola oil, white sugar and salt. Air fry or roast
     until crisp (popcorn: stovetop in a lidded pot).'
   equipment: air fryer
   minutes: 15

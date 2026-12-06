@@ -30,9 +30,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 189.0
+    grams: 188.0
     state: raw
-    cooked_grams: 142
+    cooked_grams: 141
     label_pct: 67.0
     pct_stated_on_label: true
     from_label:
@@ -40,7 +40,7 @@ clone:
     start_grams: 178.0
   - id: breadcrumbs
     name: Breadcrumbs (panko)
-    grams: 37.0
+    grams: 38.0
     state: dry
     label_pct: 17.0
     pct_stated_on_label: true
@@ -48,66 +48,69 @@ clone:
     - Seasoned Crumb
     start_grams: 45.2
   nutrition_per_serve:
-    energy_kj: 1369.9
-    protein_g: 47.7
-    fat_g: 3.0
+    energy_kj: 1381.8
+    protein_g: 47.6
+    fat_g: 3.1
     sat_fat_g: 0.7
-    carbs_g: 25.3
+    carbs_g: 26.0
     sugars_g: 1.7
-    fibre_g: 1.7
-    sodium_mg: 331.2
+    fibre_g: 1.8
+    sodium_mg: 337.2
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.06
     checks:
       protein_g:
         target: 47.6
-        got: 47.7
-        err: 0.1
+        got: 47.6
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1390.0
-        got: 1369.9
-        err: -20.1
+        got: 1381.8
+        err: -8.2
         limit: 111.2
         ok: true
       fat_g:
         target: 4.0
-        got: 3.0
-        err: -1.0
+        got: 3.1
+        err: -0.9
         limit: 3.0
         ok: true
       carbs_g:
         target: 24.9
-        got: 25.3
-        err: 0.4
+        got: 26.0
+        err: 1.1
         limit: 5.0
         ok: true
     sodium_mg:
       label: 991
-      estimate: 331.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 337.2
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 189.0
+    grams: 188.0
     state: raw
-    cooked_grams: 142
+    cooked_grams: 141
   - id: breadcrumbs
     name: Breadcrumbs (panko)
-    grams: 37.0
+    grams: 38.0
     state: dry
   nutrition_per_serve:
-    energy_kj: 1369.9
-    protein_g: 47.7
-    fat_g: 3.0
+    energy_kj: 1381.8
+    protein_g: 47.6
+    fat_g: 3.1
     sat_fat_g: 0.7
-    carbs_g: 25.3
+    carbs_g: 26.0
     sugars_g: 1.7
-    fibre_g: 1.7
-    sodium_mg: 331.2
+    fibre_g: 1.8
+    sodium_mg: 337.2
   swaps: []
   targets:
     protein_g_min: 47.6
@@ -141,14 +144,9 @@ method:
   minutes: 14
   passive: true
   n: 3
-- text: Roast or cook the the base and the vegetables (oven 220 C, 30 min, or per the recipe).
-  equipment: oven
-  minutes: 30
-  passive: true
-  n: 4
-- text: 'Make the sauce: breadcrumbs. Portion with the sauce in a small pot to keep the crumb crisp.'
-  equipment: bench
+- text: 'Mix the sauce: breadcrumbs. Portion with the sauce in a small pot to keep the crumb crisp.'
+  equipment: stovetop
   minutes: 6
   passive: false
-  n: 5
+  n: 4
 ldl_method_note: ''

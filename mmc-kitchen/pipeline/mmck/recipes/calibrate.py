@@ -1,7 +1,8 @@
 """Constrained least-squares calibration of ingredient grams to the MMC label.
 
 Targets and tolerances (brief): protein +-2 g, energy +-8%, fat +-3 g, carbs +-5 g.
-Each ingredient stays within +-30% of its label-derived starting weight.
+Each ingredient stays within +-30% of its label-derived starting weight (+-15% where the label
+states the percentage).
 Residuals are scaled by their tolerance so all four count equally. Sodium is a weak target
 (it mostly moves salt, soy and stock) and is reported, not required.
 """
@@ -13,6 +14,8 @@ from scipy.optimize import lsq_linear
 from .nutrition import NUTRIENTS, table, totals
 
 BOUND = 0.30
+BOUND_STATED = 0.15  # tighter where MMC prints the percentage on the label
+MIN_LINE_G = 0.2  # below this a line is dropped (a 0.1 g garlic is noise, not a step)
 TOL = {"protein_g": ("abs", 2.0), "energy_kj": ("rel", 0.08), "fat_g": ("abs", 3.0), "carbs_g": ("abs", 5.0)}
 SODIUM_WEIGHT = 0.15
 REG_WEIGHT = 0.05  # gentle pull towards the label-derived start
@@ -28,7 +31,7 @@ def within(target: dict, got: dict) -> dict[str, dict]:
     return res
 
 
-def solve(lines: list[dict], target: dict, bound: float = BOUND) -> list[dict]:
+def solve(lines: list[dict], target: dict, bound: float = BOUND, stated: float = BOUND_STATED) -> list[dict]:
     tab = table()
     x0 = np.array([max(l["start_grams"], 0.05) for l in lines])
     rows, b = [], []
@@ -48,7 +51,8 @@ def solve(lines: list[dict], target: dict, bound: float = BOUND) -> list[dict]:
         r[i] = REG_WEIGHT / xi
         rows.append(r)
         b.append(REG_WEIGHT)
-    lo, hi = x0 * (1 - bound), x0 * (1 + bound)
+    bnd = np.array([min(bound, stated) if l.get("pct_stated") else bound for l in lines])
+    lo, hi = x0 * (1 - bnd), x0 * (1 + bnd)
     sol = lsq_linear(np.array(rows), np.array(b), bounds=(lo, hi), method="bvls")
     return [{**l, "grams": float(g)} for l, g in zip(lines, sol.x)]
 
@@ -84,11 +88,16 @@ def calibrate(draft: dict, label: dict) -> dict:
     start = totals([{**l, "grams": l["start_grams"]} for l in draft["ingredients"]])
     f = ingoing_scale(draft["ingredients"], target)
     scaled = [{**l, "start_grams": l["start_grams"] * f} for l in draft["ingredients"]]
-    solved = solve(scaled, target)
-    for l in solved:
-        l["grams"] = round_grams(l["grams"])
-    got = totals(solved)
-    checks = within(target, got)
+    # Try to honour stated label percentages closely; fall back to the wider bound if the macros miss
+    for stated in (BOUND_STATED, BOUND):
+        solved = solve(scaled, target, stated=stated)
+        for l in solved:
+            l["grams"] = round_grams(l["grams"])
+        solved = [l for l in solved if l["grams"] >= MIN_LINE_G]
+        got = totals(solved)
+        checks = within(target, got)
+        if all(c["ok"] for c in checks.values()):
+            break
     return {"ingredients": solved, "start": start, "scale": round(f, 3), "result": got, "checks": checks,
-            "pass": all(c["ok"] for c in checks.values()),
+            "pass": all(c["ok"] for c in checks.values()), "stated_bound": stated,
             "sodium": {"label": label.get("sodium_mg"), "estimate": got["sodium_mg"]}}

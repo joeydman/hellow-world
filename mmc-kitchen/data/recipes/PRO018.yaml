@@ -30,9 +30,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 202.0
+    grams: 204.0
     state: raw
-    cooked_grams: 152
+    cooked_grams: 153
     label_pct: 42.0
     pct_stated_on_label: true
     from_label:
@@ -40,7 +40,7 @@ clone:
     start_grams: 205.8
   - id: potato
     name: Potato, washed
-    grams: 76.0
+    grams: 68.0
     state: raw
     label_pct: 12.0
     pct_stated_on_label: true
@@ -49,7 +49,7 @@ clone:
     start_grams: 58.8
   - id: carrot
     name: Carrot
-    grams: 28.0
+    grams: 25.0
     state: raw
     label_pct: 4.4
     pct_stated_on_label: true
@@ -58,7 +58,7 @@ clone:
     start_grams: 21.6
   - id: canola_oil
     name: Canola oil
-    grams: 15.5
+    grams: 16.0
     state: as_purchased
     label_pct: 3.53
     pct_stated_on_label: false
@@ -116,7 +116,7 @@ clone:
     start_grams: 14.9
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -134,7 +134,7 @@ clone:
     start_grams: 2.6
   - id: paprika
     name: Smoked paprika
-    grams: 1.9
+    grams: 1.7
     state: as_purchased
     label_pct: 0.3
     pct_stated_on_label: true
@@ -143,7 +143,7 @@ clone:
     start_grams: 1.5
   - id: oregano
     name: Oregano, dried
-    grams: 1.9
+    grams: 1.7
     state: as_purchased
     label_pct: 0.3
     pct_stated_on_label: true
@@ -160,14 +160,15 @@ clone:
     - Thickener
     start_grams: 0.7
   nutrition_per_serve:
-    energy_kj: 2259.9
+    energy_kj: 2240.9
     protein_g: 50.4
-    fat_g: 19.5
+    fat_g: 19.9
     sat_fat_g: 2.1
-    carbs_g: 35.0
-    sugars_g: 21.8
-    fibre_g: 10.9
-    sodium_mg: 1707.2
+    carbs_g: 33.6
+    sugars_g: 21.5
+    fibre_g: 10.0
+    sodium_mg: 1705.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.4
@@ -180,44 +181,46 @@ clone:
         ok: true
       energy_kj:
         target: 2270.0
-        got: 2259.9
-        err: -10.1
+        got: 2240.9
+        err: -29.1
         limit: 181.6
         ok: true
       fat_g:
         target: 19.2
-        got: 19.5
-        err: 0.3
+        got: 19.9
+        err: 0.7
         limit: 3.0
         ok: true
       carbs_g:
         target: 36.1
-        got: 35.0
-        err: -1.1
+        got: 33.6
+        err: -2.5
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1700
-      estimate: 1707.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1705.6
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 202.0
+    grams: 204.0
     state: raw
-    cooked_grams: 152
+    cooked_grams: 153
   - id: potato
     name: Potato, washed
-    grams: 76.0
+    grams: 68.0
     state: raw
   - id: carrot
     name: Carrot
-    grams: 28.0
+    grams: 25.0
     state: raw
   - id: canola_oil
     name: Canola oil
-    grams: 15.5
+    grams: 16.0
     state: as_purchased
   - id: garlic
     name: Garlic
@@ -241,7 +244,7 @@ ldl_smart:
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
@@ -249,11 +252,11 @@ ldl_smart:
     state: as_purchased
   - id: paprika
     name: Smoked paprika
-    grams: 1.9
+    grams: 1.7
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 1.9
+    grams: 1.7
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -264,14 +267,14 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2537.1
+    energy_kj: 2518.1
     protein_g: 54.1
-    fat_g: 20.7
+    fat_g: 21.0
     sat_fat_g: 2.2
-    carbs_g: 42.8
-    sugars_g: 22.1
-    fibre_g: 14.3
-    sodium_mg: 1481.0
+    carbs_g: 41.4
+    sugars_g: 21.9
+    fibre_g: 13.4
+    sodium_mg: 1479.4
   swaps:
   - from: salt
     grams: 0.6
@@ -323,8 +326,9 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: white vinegar, brown sugar, canola oil, chicken stock powder, lemon juice and cornflour.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk white vinegar, brown sugar, chicken stock powder, lemon juice and
+    cornflour into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

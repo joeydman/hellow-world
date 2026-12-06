@@ -173,6 +173,7 @@ clone:
     sugars_g: 4.0
     fibre_g: 4.2
     sodium_mg: 3999.1
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 0.85
@@ -204,7 +205,9 @@ clone:
     sodium_mg:
       label: 1080
       estimate: 3999.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: corn
@@ -301,13 +304,13 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   - from: null
     to:
     - chicken_breast
-    grams: 62.2
-    rule: add 62 g chicken_breast to reach 40 g protein
+    grams: 62.0
+    rule: add 62 g chicken breast to reach 40 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 40.0
@@ -345,7 +348,7 @@ method:
   minutes: 20
   passive: true
   n: 3
-- text: Shred the chicken, thicken with cornflour slurry if wanted, season and portion.
+- text: Shred the chicken. Thicken with a cornflour slurry if wanted, season and portion.
   equipment: bench
   minutes: 6
   passive: false

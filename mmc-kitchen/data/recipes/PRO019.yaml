@@ -204,6 +204,7 @@ clone:
     sugars_g: 10.3
     fibre_g: 12.9
     sodium_mg: 1238.6
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.11
@@ -235,7 +236,9 @@ clone:
     sodium_mg:
       label: 1630
       estimate: 1238.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: onion
@@ -350,7 +353,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.0

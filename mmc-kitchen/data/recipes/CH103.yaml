@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 51.0
+    grams: 62.0
     state: raw
     label_pct: 15.0
     pct_stated_on_label: true
@@ -46,7 +46,7 @@ clone:
     start_grams: 40.2
   - id: black_beans
     name: Black beans, canned
-    grams: 17.0
+    grams: 21.0
     state: as_purchased
     label_pct: 5.0
     pct_stated_on_label: true
@@ -91,9 +91,9 @@ clone:
     start_grams: 5.2
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 130.0
+    grams: 128.0
     state: raw
-    cooked_grams: 98
+    cooked_grams: 96
     label_pct: 26.0
     pct_stated_on_label: true
     from_label:
@@ -101,9 +101,9 @@ clone:
     start_grams: 126.8
   - id: brown_rice
     name: Brown rice
-    grams: 55.0
+    grams: 54.0
     state: dry
-    cooked_grams: 143
+    cooked_grams: 140
     label_pct: 26.0
     pct_stated_on_label: true
     from_label:
@@ -200,34 +200,35 @@ clone:
     - Thickener
     start_grams: 1.9
   nutrition_per_serve:
-    energy_kj: 2190.0
-    protein_g: 40.0
-    fat_g: 7.4
+    energy_kj: 2199.6
+    protein_g: 40.2
+    fat_g: 7.5
     sat_fat_g: 1.2
     carbs_g: 67.2
-    sugars_g: 19.5
-    fibre_g: 12.1
-    sodium_mg: 1352.4
+    sugars_g: 19.7
+    fibre_g: 12.7
+    sodium_mg: 1366.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.13
     checks:
       protein_g:
         target: 40.2
-        got: 40.0
-        err: -0.2
+        got: 40.2
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 2180.0
-        got: 2190.0
-        err: 10.0
+        got: 2199.6
+        err: 19.6
         limit: 174.4
         ok: true
       fat_g:
         target: 7.2
-        got: 7.4
-        err: 0.2
+        got: 7.5
+        err: 0.3
         limit: 3.0
         ok: true
       carbs_g:
@@ -238,13 +239,15 @@ clone:
         ok: true
     sodium_mg:
       label: 1320
-      estimate: 1352.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1366.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 51.0
+    grams: 62.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -252,7 +255,7 @@ ldl_smart:
     state: raw
   - id: black_beans
     name: Black beans, canned
-    grams: 17.0
+    grams: 21.0
     state: as_purchased
   - id: corn
     name: Corn kernels, frozen
@@ -272,14 +275,14 @@ ldl_smart:
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 130.0
+    grams: 128.0
     state: raw
-    cooked_grams: 98
+    cooked_grams: 96
   - id: brown_rice
     name: Brown rice
-    grams: 55.0
+    grams: 54.0
     state: dry
-    cooked_grams: 143
+    cooked_grams: 140
   - id: tamarind
     name: Tamarind paste
     grams: 10.5
@@ -326,14 +329,14 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2457.4
-    protein_g: 44.5
+    energy_kj: 2467.0
+    protein_g: 44.7
     fat_g: 7.8
     sat_fat_g: 1.3
     carbs_g: 76.2
-    sugars_g: 20.0
-    fibre_g: 14.9
-    sodium_mg: 1089.7
+    sugars_g: 20.2
+    fibre_g: 15.5
+    sodium_mg: 1103.8
   swaps:
   - from: stock_chicken
     grams: 0.6
@@ -347,7 +350,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.2
@@ -368,7 +371,7 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Trim chicken breast fillet and cut into large chunks. Chop brown onion, broccoli, canned
+- text: Weigh everything. Trim chicken breast fillet and cut into large chunks. Chop broccoli, brown onion, canned
     black beans, frozen corn kernels, garlic and fresh ginger.
   equipment: bench
   minutes: 12
@@ -395,7 +398,7 @@ method:
   minutes: 20
   passive: true
   n: 5
-- text: Reduce the sauce on saute if thin. Portion with brown rice and brown onion, broccoli, canned black beans,
+- text: Reduce the sauce on saute if thin. Portion with brown rice and broccoli, brown onion, canned black beans,
     frozen corn kernels, garlic and fresh ginger. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 8

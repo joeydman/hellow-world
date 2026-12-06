@@ -30,13 +30,13 @@ clone:
   ingredients:
   - id: oats
     name: Rolled oats
-    grams: 23.0
+    grams: 22.0
     state: dry
     label_pct: 20.1
     pct_stated_on_label: true
     from_label:
     - Australian Oats
-    start_grams: 19.4
+    start_grams: 19.2
   - id: whey
     name: Whey protein concentrate, unflavoured
     grams: 18.0
@@ -46,7 +46,7 @@ clone:
     from_label:
     - Whey Protein Concentrate
     - Soy Crisp
-    start_grams: 20.7
+    start_grams: 20.5
   - id: butter
     name: Butter
     grams: 14.5
@@ -55,7 +55,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Butter
-    start_grams: 11.1
+    start_grams: 11.0
   - id: flour_sr
     name: Self-raising flour
     grams: 6.5
@@ -64,7 +64,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Self Raising Flour
-    start_grams: 9.5
+    start_grams: 9.3
   - id: brown_sugar
     name: Brown sugar
     grams: 7.5
@@ -74,19 +74,28 @@ clone:
     from_label:
     - Brown Sugar
     - Golden Syrup
-    start_grams: 9.5
+    start_grams: 9.4
   - id: sugar
     name: White sugar
-    grams: 6.5
+    grams: 7.0
     state: as_purchased
     label_pct: 7.08
     pct_stated_on_label: false
     from_label:
     - Glucose Syrup
-    start_grams: 6.8
+    start_grams: 6.7
+  - id: psyllium
+    name: Psyllium husk
+    grams: 3.9
+    state: dry
+    label_pct: 4.8
+    pct_stated_on_label: true
+    from_label:
+    - Polydextrose
+    start_grams: 4.6
   - id: almond_butter
     name: Almond butter
-    grams: 3.8
+    grams: 3.3
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -95,13 +104,13 @@ clone:
     start_grams: 2.9
   - id: eggs
     name: Eggs, whole
-    grams: 2.0
+    grams: 2.3
     state: raw
     label_pct: 1.82
     pct_stated_on_label: false
     from_label:
     - Whole Egg Powder
-    start_grams: 1.8
+    start_grams: 1.7
   - id: chia
     name: Chia seeds
     grams: 1.6
@@ -119,7 +128,7 @@ clone:
     pct_stated_on_label: true
     from_label:
     - Maple Syrup
-    start_grams: 1.2
+    start_grams: 1.1
   - id: canola_oil
     name: Canola oil
     grams: 0.8
@@ -139,34 +148,37 @@ clone:
     - Salt
     start_grams: 0.5
   nutrition_per_serve:
-    energy_kj: 1575.5
-    protein_g: 20.3
-    fat_g: 18.0
+    energy_kj: 1589.8
+    protein_g: 20.2
+    fat_g: 17.7
     sat_fat_g: 9.2
     carbs_g: 32.4
-    sugars_g: 15.3
-    fibre_g: 3.6
-    sodium_mg: 354.5
+    sugars_g: 15.8
+    fibre_g: 6.9
+    sodium_mg: 357.0
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
-    ingoing_scale: 1.07
+    ingoing_scale: 1.06
     checks:
       protein_g:
         target: 20.5
-        got: 20.3
-        err: -0.2
+        got: 20.2
+        err: -0.3
         limit: 2.0
         ok: true
       energy_kj:
         target: 1571.0
-        got: 1575.5
-        err: 4.5
+        got: 1589.8
+        err: 18.8
         limit: 125.7
         ok: true
       fat_g:
         target: 18.1
-        got: 18.0
-        err: -0.1
+        got: 17.7
+        err: -0.4
         limit: 3.0
         ok: true
       carbs_g:
@@ -177,17 +189,19 @@ clone:
         ok: true
     sodium_mg:
       label: 298
-      estimate: 354.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 357.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: oats
     name: Rolled oats
-    grams: 23.0
+    grams: 22.0
     state: dry
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 18.0
+    grams: 18.5
     state: as_purchased
   - id: evoo
     name: Extra virgin olive oil
@@ -203,15 +217,19 @@ ldl_smart:
     state: as_purchased
   - id: sugar
     name: White sugar
-    grams: 6.5
+    grams: 7.0
     state: as_purchased
+  - id: psyllium
+    name: Psyllium husk
+    grams: 3.9
+    state: dry
   - id: almond_butter
     name: Almond butter
-    grams: 3.8
+    grams: 3.3
     state: as_purchased
   - id: eggs
     name: Eggs, whole
-    grams: 2.0
+    grams: 2.3
     state: raw
   - id: chia
     name: Chia seeds
@@ -229,20 +247,15 @@ ldl_smart:
     name: Salt
     grams: 0.3
     state: as_purchased
-  - id: chicken_breast
-    name: Chicken breast fillet
-    grams: 1.3
-    state: raw
-    cooked_grams: 1
   nutrition_per_serve:
-    energy_kj: 1560.8
-    protein_g: 20.4
-    fat_g: 17.5
+    energy_kj: 1577.5
+    protein_g: 20.5
+    fat_g: 17.3
     sat_fat_g: 2.7
     carbs_g: 32.3
-    sugars_g: 15.2
-    fibre_g: 3.6
-    sodium_mg: 204.4
+    sugars_g: 15.7
+    fibre_g: 6.9
+    sodium_mg: 207.3
   swaps:
   - from: butter
     to:
@@ -256,18 +269,20 @@ ldl_smart:
     claim: sodium_bp
   - from: null
     to:
-    - chicken_breast
-    grams: 1.3
-    rule: add 1 g chicken_breast to reach 20 g protein
+    - whey
+    grams: 0.5
+    rule: add 0.5 g whey to reach 20 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 20.5
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
+  - Mix the extra whey in with the dry ingredients.
 ldl_overrides: {}
 equipment:
 - oven
@@ -283,8 +298,9 @@ method:
   minutes: 4
   passive: false
   n: 1
-- text: 'Mix: rolled oats, unflavoured whey protein concentrate, butter, brown sugar, self-raising flour, white
-    sugar, almond butter, whole eggs, chia seeds, maple syrup, canola oil and salt. Press into the tin.'
+- text: 'Mix: rolled oats, unflavoured whey protein concentrate, butter, brown sugar, white sugar, self-raising
+    flour, psyllium husk, almond butter, whole eggs, chia seeds, maple syrup, canola oil and salt. Press into the
+    tin.'
   equipment: bench
   minutes: 8
   passive: false

@@ -22,7 +22,7 @@ export function shoppingList(plan: WeekPlan, s: Session | "all", by: Record<stri
     if (!p) continue;
     for (const [id, g] of lines(p, v)) {
       const ing = ings[id];
-      if (!ing) continue;
+      if (!ing || id === "water") continue; // tap water, not bought
       const it = acc.get(id) || { id, name: ing.name, aisle: ing.aisle || "Other", grams: 0, pantry: isPantry(id, ing), uses: [] };
       it.grams += g * n;
       if (!it.uses.includes(sku)) it.uses.push(sku);

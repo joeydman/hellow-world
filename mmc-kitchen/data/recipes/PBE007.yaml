@@ -30,7 +30,7 @@ clone:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 116.0
+    grams: 140.0
     state: as_purchased
     label_pct: 25.0
     pct_stated_on_label: true
@@ -39,7 +39,7 @@ clone:
     start_grams: 165.0
   - id: tomato_paste
     name: Tomato paste
-    grams: 24.0
+    grams: 21.0
     state: as_purchased
     label_pct: 3.5
     pct_stated_on_label: true
@@ -57,7 +57,7 @@ clone:
     start_grams: 31.8
   - id: celery
     name: Celery
-    grams: 23.0
+    grams: 22.0
     state: raw
     label_pct: 2.9
     pct_stated_on_label: false
@@ -104,7 +104,7 @@ clone:
     start_grams: 71.7
   - id: red_wine
     name: Red wine (cooking)
-    grams: 7.0
+    grams: 8.5
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -203,28 +203,29 @@ clone:
     - Pepper
     start_grams: 0.7
   nutrition_per_serve:
-    energy_kj: 3084.9
-    protein_g: 60.6
+    energy_kj: 3096.6
+    protein_g: 60.7
     fat_g: 25.2
     sat_fat_g: 9.3
-    carbs_g: 61.0
-    sugars_g: 9.9
-    fibre_g: 9.0
-    sodium_mg: 1717.5
+    carbs_g: 61.3
+    sugars_g: 10.3
+    fibre_g: 9.1
+    sodium_mg: 1710.2
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.23
     checks:
       protein_g:
         target: 60.6
-        got: 60.6
-        err: 0.0
+        got: 60.7
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 3070.0
-        got: 3084.9
-        err: 14.9
+        got: 3096.6
+        err: 26.6
         limit: 245.6
         ok: true
       fat_g:
@@ -235,23 +236,25 @@ clone:
         ok: true
       carbs_g:
         target: 61.3
-        got: 61.0
-        err: -0.3
+        got: 61.3
+        err: 0.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 2240
-      estimate: 1717.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1710.2
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 116.0
+    grams: 140.0
     state: as_purchased
   - id: tomato_paste
     name: Tomato paste
-    grams: 24.0
+    grams: 21.0
     state: as_purchased
   - id: carrot
     name: Carrot
@@ -259,7 +262,7 @@ ldl_smart:
     state: raw
   - id: celery
     name: Celery
-    grams: 23.0
+    grams: 22.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -281,7 +284,7 @@ ldl_smart:
     cooked_grams: 156
   - id: red_wine
     name: Red wine (cooking)
-    grams: 7.0
+    grams: 8.5
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -329,14 +332,14 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2952.9
-    protein_g: 66.0
+    energy_kj: 2964.6
+    protein_g: 66.1
     fat_g: 15.8
     sat_fat_g: 4.9
-    carbs_g: 64.5
-    sugars_g: 10.4
-    fibre_g: 16.2
-    sodium_mg: 1403.7
+    carbs_g: 64.9
+    sugars_g: 10.8
+    fibre_g: 16.4
+    sodium_mg: 1396.4
   swaps:
   - from: beef_mince_regular
     to:
@@ -366,7 +369,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 60.6
@@ -382,41 +385,47 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice regular beef mince. Chop carrot, celery, garlic and brown onion.
+- text: Weigh everything. Finely chop carrot, celery, garlic and brown onion.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften carrot, celery, garlic and brown onion in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook regular beef mince in a large pan, 6 to 8 min. Set aside.
+- text: Add regular beef mince and brown, 6 to 8 min. Break up the mince with a spoon.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: dried oregano, salt and ground black pepper; canned crushed tomatoes,
-    tomato paste, red wine, canola oil, beef stock powder, white vinegar, parmesan, cornflour, balsamic vinegar
-    and vegetable stock powder. Simmer 5 min.'
+- text: 'Add the sauce: dried oregano, salt and ground black pepper; canned crushed tomatoes, tomato paste, red
+    wine, canola oil, beef stock powder, white vinegar, parmesan, cornflour, balsamic vinegar and vegetable stock
+    powder. Simmer 15 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add carrot, celery, garlic and brown onion, the regular beef mince and the pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add the pasta and loosen with a splash of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

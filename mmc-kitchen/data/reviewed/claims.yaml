@@ -67,6 +67,22 @@ claims:
       meta-regression of the effect of protein supplementation on resistance training-induced gains
       in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.
     url: https://doi.org/10.1136/bjsports-2017-097608
+  soy_ldl:
+    text: About 25 g of soy protein a day lowers LDL cholesterol by about 3 to 4%.
+    tier: A
+    source: >-
+      Blanco Mejia S, Messina M, Li SS, et al. A meta-analysis of 46 studies identified by the FDA
+      demonstrates that soy protein decreases circulating LDL and total cholesterol concentrations in
+      adults. J Nutr. 2019;149(6):968-981.
+    url: https://doi.org/10.1093/jn/nxz020
+  psyllium_ldl:
+    text: Psyllium fibre, about 10 g a day, lowers LDL cholesterol by about 0.3 mmol/L.
+    tier: A
+    source: >-
+      Jovanovski E, Yashpal S, Komishon A, et al. Effect of psyllium (Plantago ovata) fiber on LDL
+      cholesterol and alternative lipid targets, non-HDL cholesterol and apolipoprotein B: a systematic
+      review and meta-analysis of randomized controlled trials. Am J Clin Nutr. 2018;108(5):922-932.
+    url: https://doi.org/10.1093/ajcn/nqy115
   liver_diet:
     text: >-
       Weight loss and a Mediterranean-style diet are associated with lower liver enzymes and liver

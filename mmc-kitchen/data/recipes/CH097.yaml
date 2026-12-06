@@ -39,9 +39,9 @@ clone:
     start_grams: 120.6
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 53.0
+    grams: 51.0
     state: dry
-    cooked_grams: 122
+    cooked_grams: 117
     label_pct: 27.0
     pct_stated_on_label: true
     from_label:
@@ -67,7 +67,7 @@ clone:
     start_grams: 12.3
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 11.5
+    grams: 13.5
     state: as_purchased
     label_pct: 4.0
     pct_stated_on_label: true
@@ -210,14 +210,15 @@ clone:
     - Thickener
     start_grams: 1.6
   nutrition_per_serve:
-    energy_kj: 2728.9
+    energy_kj: 2721.8
     protein_g: 41.3
-    fat_g: 25.6
+    fat_g: 25.7
     sat_fat_g: 12.5
-    carbs_g: 60.4
-    sugars_g: 12.9
-    fibre_g: 6.5
-    sodium_mg: 1668.4
+    carbs_g: 59.8
+    sugars_g: 13.6
+    fibre_g: 6.7
+    sodium_mg: 1669.8
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.97
@@ -230,26 +231,28 @@ clone:
         ok: true
       energy_kj:
         target: 2710.0
-        got: 2728.9
-        err: 18.9
+        got: 2721.8
+        err: 11.8
         limit: 216.8
         ok: true
       fat_g:
         target: 25.9
-        got: 25.6
-        err: -0.3
+        got: 25.7
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 60.5
-        got: 60.4
-        err: -0.1
+        got: 59.8
+        err: -0.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1680
-      estimate: 1668.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1669.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -259,9 +262,9 @@ ldl_smart:
     cooked_grams: 88
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 53.0
+    grams: 51.0
     state: dry
-    cooked_grams: 122
+    cooked_grams: 117
   - id: milk
     name: Milk, full cream
     grams: 76.0
@@ -272,7 +275,7 @@ ldl_smart:
     state: raw
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 11.5
+    grams: 13.5
     state: as_purchased
   - id: spinach
     name: Baby spinach
@@ -340,19 +343,19 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2770.0
-    protein_g: 46.8
-    fat_g: 19.6
+    energy_kj: 2764.0
+    protein_g: 46.7
+    fat_g: 19.7
     sat_fat_g: 5.0
-    carbs_g: 67.3
-    sugars_g: 15.0
-    fibre_g: 12.8
-    sodium_mg: 1251.0
+    carbs_g: 66.8
+    sugars_g: 15.6
+    fibre_g: 12.9
+    sodium_mg: 1252.2
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 53.0
+    grams: 51.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: cream
@@ -380,7 +383,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 41.4
@@ -400,42 +403,49 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice chicken breast fillet. Chop sundried tomatoes, brown onion, baby spinach and garlic.
+- text: Weigh everything. Slice chicken breast fillet. Finely chop brown onion and garlic. Chop sundried tomatoes
+    and baby spinach.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften brown onion and garlic in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt, curry powder or garam masala and dried oregano; full cream milk,
-    thickened cream, plain flour, butter, canola oil, parmesan, white vinegar, brown sugar, lemon juice, chicken
-    stock powder and cornflour. Simmer 5 min.'
+- text: 'Add the sauce: salt, curry powder or garam masala and dried oregano; full cream milk, thickened cream,
+    plain flour, butter, canola oil, parmesan, white vinegar, brown sugar, lemon juice, chicken stock powder and
+    cornflour. Simmer 5 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add sundried tomatoes, brown onion, baby spinach and garlic, the chicken breast fillet and the pasta. Loosen
-    with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add sundried tomatoes and baby spinach for the last 3 min. Add the pasta and loosen with a splash of pasta
+    water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

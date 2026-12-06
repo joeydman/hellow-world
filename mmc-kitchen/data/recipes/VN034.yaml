@@ -192,42 +192,16 @@ clone:
     from_label:
     - Vegetable Stock Powder
     start_grams: 0.2
-  - id: tamarind
-    name: Tamarind paste
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.04
-    pct_stated_on_label: false
-    from_label:
-    - Tamarind Paste
-    start_grams: 0.1
-  - id: salt
-    name: Salt
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.03
-    pct_stated_on_label: false
-    from_label:
-    - Salt
-    start_grams: 0.1
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Cornflour
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 1953.1
+    energy_kj: 1950.5
     protein_g: 18.3
     fat_g: 14.6
     sat_fat_g: 3.2
-    carbs_g: 59.2
+    carbs_g: 59.1
     sugars_g: 8.0
     fibre_g: 10.6
-    sodium_mg: 226.6
+    sodium_mg: 188.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.97
@@ -240,8 +214,8 @@ clone:
         ok: true
       energy_kj:
         target: 1840.0
-        got: 1953.1
-        err: 113.1
+        got: 1950.5
+        err: 110.5
         limit: 147.2
         ok: true
       fat_g:
@@ -252,14 +226,16 @@ clone:
         ok: true
       carbs_g:
         target: 60.5
-        got: 59.2
-        err: -1.3
+        got: 59.1
+        err: -1.4
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1290
-      estimate: 226.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 188.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chickpeas
@@ -336,27 +312,15 @@ ldl_smart:
     name: Stock powder, vegetable
     grams: 0.2
     state: as_purchased
-  - id: tamarind
-    name: Tamarind paste
-    grams: 0.1
-    state: as_purchased
-  - id: salt
-    name: Salt
-    grams: 0.1
-    state: as_purchased
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
   nutrition_per_serve:
-    energy_kj: 2709.7
+    energy_kj: 2707.2
     protein_g: 40.1
     fat_g: 25.9
     sat_fat_g: 3.9
-    carbs_g: 54.6
-    sugars_g: 8.4
+    carbs_g: 54.5
+    sugars_g: 8.3
     fibre_g: 14.2
-    sodium_mg: 259.3
+    sodium_mg: 221.1
   swaps:
   - from: basmati_rice
     to:
@@ -381,16 +345,12 @@ ldl_smart:
     grams: 0.1
     rule: stock veg cut by a quarter
     claim: sodium_bp
-  - from: salt
-    grams: 0.0
-    rule: salt cut by a quarter
-    claim: sodium_bp
   - from: null
     to:
     - tofu_firm
-    grams: 150.8
-    rule: add 151 g tofu_firm to reach 40 g protein
-    claim: protein_muscle
+    grams: 151.0
+    rule: add 151 g tofu firm to reach 40 g protein
+    claim: soy_ldl
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0
@@ -411,14 +371,13 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Dice firm tofu into 3 cm pieces. Chop eggplant, canned chickpeas, kent pumpkin, brown
-    onion, baby spinach, garlic and fresh ginger.
+- text: Weigh everything. Dice firm tofu into 3 cm pieces. Chop eggplant, canned chickpeas, washed potato, kent
+    pumpkin, brown onion, baby spinach, garlic and fresh ginger.
   equipment: bench
   minutes: 10
   passive: false
   n: 1
-- text: Rinse the basmati rice and washed potato and cook it (pressure cooker, rice setting, or 12 to 15 min on
-    the stove).
+- text: Rinse the basmati rice and cook it (pressure cooker, rice setting, or 12 to 15 min on the stove).
   equipment: pressure cooker
   minutes: 15
   passive: true
@@ -428,25 +387,25 @@ method:
   minutes: 8
   passive: false
   n: 3
-- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala, dried
-    oregano and salt.'
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: curry powder or garam masala and dried
+    oregano.'
   equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Add eggplant, canned chickpeas, kent pumpkin, brown onion, baby spinach, garlic and fresh ginger and the
-    liquids (canned crushed tomatoes, coconut milk, coconut cream, canola oil, brown sugar, vegetable stock powder,
-    tamarind paste and cornflour). Pressure cook 8 min, natural release 10 min.
+- text: Add eggplant, canned chickpeas, washed potato, kent pumpkin, brown onion, baby spinach, garlic and fresh
+    ginger and the liquids (canned crushed tomatoes, coconut milk, coconut cream, canola oil, brown sugar and vegetable
+    stock powder). Pressure cook 8 min, natural release 10 min.
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 5
-- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+- text: Season to taste.
   equipment: stovetop
   minutes: 3
   passive: false
   n: 6
-- text: Portion into containers with the basmati rice and washed potato. Cool, lid and refrigerate within 2 hours.
+- text: Portion into containers with the basmati rice. Cool, lid and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false

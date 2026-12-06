@@ -31,23 +31,23 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 112.0
+    grams: 123.0
     state: raw
-    cooked_grams: 84
+    cooked_grams: 92
     label_pct: 33.0
     pct_stated_on_label: true
     from_label:
     - Chicken Breast
-    start_grams: 143.5
+    start_grams: 144.4
   - id: capsicum
     name: Capsicum, red
-    grams: 82.0
+    grams: 73.0
     state: raw
     label_pct: 14.5
     pct_stated_on_label: true
     from_label:
     - Vegetables > Capsicum
-    start_grams: 63.1
+    start_grams: 63.5
   - id: onion
     name: Onion, brown
     grams: 41.0
@@ -56,43 +56,43 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Vegetables > Onion
-    start_grams: 31.3
+    start_grams: 31.5
   - id: garlic
     name: Garlic
-    grams: 24.0
+    grams: 25.0
     state: raw
     label_pct: 4.31
     pct_stated_on_label: false
     from_label:
     - Vegetables > Garlic
-    start_grams: 18.8
+    start_grams: 18.9
   - id: noodles_hokkien
     name: Hokkien noodles
-    grams: 141.0
+    grams: 126.0
     state: as_purchased
     label_pct: 25.0
     pct_stated_on_label: true
     from_label:
     - Hokkien Noodles
-    start_grams: 108.7
-  - id: apple
-    name: Apple
-    grams: 38.0
-    state: raw
+    start_grams: 109.4
+  - id: apple_juice
+    name: Juice, apple
+    grams: 39.0
+    state: as_purchased
     label_pct: 6.8
     pct_stated_on_label: false
     from_label:
     - Apple Juice
-    start_grams: 29.6
+    start_grams: 29.8
   - id: gochujang
     name: Gochujang
-    grams: 25.0
+    grams: 23.0
     state: as_purchased
     label_pct: 4.5
     pct_stated_on_label: true
     from_label:
     - Gochujang Paste
-    start_grams: 19.6
+    start_grams: 19.7
   - id: vinegar_white
     name: White vinegar
     grams: 9.0
@@ -102,16 +102,16 @@ clone:
     from_label:
     - Rice Vinegar
     - Vinegar
-    start_grams: 6.8
+    start_grams: 6.9
   - id: honey
     name: Honey
-    grams: 5.0
+    grams: 7.5
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
     from_label:
     - Honey
-    start_grams: 6.5
+    start_grams: 6.6
   - id: canola_oil
     name: Canola oil
     grams: 2.3
@@ -132,7 +132,7 @@ clone:
     start_grams: 1.3
   - id: soy_sauce
     name: Soy sauce
-    grams: 1.1
+    grams: 0.8
     state: as_purchased
     label_pct: 0.25
     pct_stated_on_label: false
@@ -141,7 +141,7 @@ clone:
     start_grams: 1.1
   - id: brown_sugar
     name: Brown sugar
-    grams: 0.9
+    grams: 1.2
     state: as_purchased
     label_pct: 0.21
     pct_stated_on_label: false
@@ -159,7 +159,7 @@ clone:
     start_grams: 0.8
   - id: salt
     name: Salt
-    grams: 0.6
+    grams: 0.9
     state: as_purchased
     label_pct: 0.15
     pct_stated_on_label: false
@@ -176,56 +176,59 @@ clone:
     - Pepper
     start_grams: 0.6
   nutrition_per_serve:
-    energy_kj: 2128.4
-    protein_g: 40.5
-    fat_g: 8.6
+    energy_kj: 2050.4
+    protein_g: 41.7
+    fat_g: 8.4
     sat_fat_g: 1.7
-    carbs_g: 61.3
-    sugars_g: 18.2
-    fibre_g: 10.5
-    sodium_mg: 1444.7
+    carbs_g: 56.5
+    sugars_g: 17.7
+    fibre_g: 9.4
+    sodium_mg: 1458.8
+  notes: []
   calibration:
     pass: true
-    ingoing_scale: 1.14
+    ingoing_scale: 1.15
     checks:
       protein_g:
         target: 40.3
-        got: 40.5
-        err: 0.2
+        got: 41.7
+        err: 1.4
         limit: 2.0
         ok: true
       energy_kj:
         target: 2190.0
-        got: 2128.4
-        err: -61.6
+        got: 2050.4
+        err: -139.6
         limit: 175.2
         ok: true
       fat_g:
         target: 10.7
-        got: 8.6
-        err: -2.1
+        got: 8.4
+        err: -2.3
         limit: 3.0
         ok: true
       carbs_g:
         target: 61.0
-        got: 61.3
-        err: 0.3
+        got: 56.5
+        err: -4.5
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1460
-      estimate: 1444.7
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1458.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 112.0
+    grams: 123.0
     state: raw
-    cooked_grams: 84
+    cooked_grams: 92
   - id: capsicum
     name: Capsicum, red
-    grams: 82.0
+    grams: 73.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -233,19 +236,19 @@ ldl_smart:
     state: raw
   - id: garlic
     name: Garlic
-    grams: 24.0
+    grams: 25.0
     state: raw
   - id: noodles_hokkien
     name: Hokkien noodles
-    grams: 141.0
+    grams: 126.0
     state: as_purchased
-  - id: apple
-    name: Apple
-    grams: 38.0
-    state: raw
+  - id: apple_juice
+    name: Juice, apple
+    grams: 39.0
+    state: as_purchased
   - id: gochujang
     name: Gochujang
-    grams: 25.0
+    grams: 23.0
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
@@ -253,7 +256,7 @@ ldl_smart:
     state: as_purchased
   - id: honey
     name: Honey
-    grams: 5.0
+    grams: 7.5
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -265,11 +268,11 @@ ldl_smart:
     state: as_purchased
   - id: soy_sauce_rs
     name: Soy sauce, salt reduced
-    grams: 1.1
+    grams: 0.8
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
-    grams: 0.9
+    grams: 1.2
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -277,7 +280,7 @@ ldl_smart:
     state: dry
   - id: salt
     name: Salt
-    grams: 0.4
+    grams: 0.7
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
@@ -288,23 +291,23 @@ ldl_smart:
     grams: 40.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2374.0
-    protein_g: 45.9
-    fat_g: 11.7
-    sat_fat_g: 2.2
-    carbs_g: 61.9
-    sugars_g: 18.7
-    fibre_g: 13.4
-    sodium_mg: 1353.7
+    energy_kj: 2296.0
+    protein_g: 47.1
+    fat_g: 11.5
+    sat_fat_g: 2.1
+    carbs_g: 57.1
+    sugars_g: 18.3
+    fibre_g: 12.2
+    sodium_mg: 1372.7
   swaps:
   - from: soy_sauce
     to:
     - soy_sauce_rs
-    grams: 1.1
+    grams: 0.8
     rule: salt-reduced soy sauce
     claim: sodium_bp
   - from: salt
-    grams: 0.1
+    grams: 0.2
     rule: salt cut by a quarter
     claim: sodium_bp
   - from: null
@@ -312,7 +315,7 @@ ldl_smart:
     - edamame
     grams: 40
     rule: add edamame (40 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   targets:
     protein_g_min: 40.3
     sat_fat_g_max: 5.0
@@ -330,8 +333,8 @@ fridge_days: 3
 freezer_months: 2
 freeze_note: Noodles soften after freezing. Best from the fridge.
 method:
-- text: 'Weigh everything. Slice chicken breast fillet. Cut red capsicum, brown onion, apple and garlic. Mix the
-    sauce: gochujang, white vinegar, honey, canola oil, sesame oil, soy sauce, cornflour and brown sugar.'
+- text: 'Weigh everything. Slice chicken breast fillet. Cut red capsicum, brown onion and garlic. Mix the sauce:
+    apple juice, gochujang, white vinegar, honey, canola oil, sesame oil, brown sugar, cornflour and soy sauce.'
   equipment: bench
   minutes: 12
   passive: false
@@ -341,8 +344,7 @@ method:
   minutes: 3
   passive: false
   n: 2
-- text: Stir-fry chicken breast fillet over high heat, 4 min. Add red capsicum, brown onion, apple and garlic, 2
-    min.
+- text: Stir-fry chicken breast fillet over high heat, 4 min. Add red capsicum, brown onion and garlic, 2 min.
   equipment: stovetop
   minutes: 6
   passive: false

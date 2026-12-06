@@ -82,53 +82,38 @@ clone:
     from_label:
     - Caramel Fudge > Cashew
     start_grams: 0.3
-  - id: peanuts
-    name: Peanuts, roasted unsalted
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.13
-    pct_stated_on_label: false
-    from_label:
-    - Peanut
-    start_grams: 0.1
-  - id: almonds
-    name: Almonds
-    grams: 0.0
-    state: as_purchased
-    label_pct: 0.11
-    pct_stated_on_label: false
-    from_label:
-    - Almond
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 730.3
-    protein_g: 20.9
-    fat_g: 5.2
+    energy_kj: 727.6
+    protein_g: 20.8
+    fat_g: 5.1
     sat_fat_g: 3.3
     carbs_g: 11.3
     sugars_g: 11.2
     fibre_g: 0.5
     sodium_mg: 79.2
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 0.94
     checks:
       protein_g:
         target: 20.3
-        got: 20.9
-        err: 0.6
+        got: 20.8
+        err: 0.5
         limit: 2.0
         ok: true
       energy_kj:
         target: 737.0
-        got: 730.3
-        err: -6.7
+        got: 727.6
+        err: -9.4
         limit: 59.0
         ok: true
       fat_g:
         target: 3.7
-        got: 5.2
-        err: 1.5
+        got: 5.1
+        err: 1.4
         limit: 3.0
         ok: true
       carbs_g:
@@ -140,7 +125,9 @@ clone:
     sodium_mg:
       label: 271
       estimate: 79.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -167,14 +154,10 @@ ldl_smart:
     name: Cashews
     grams: 0.2
     state: as_purchased
-  - id: peanuts
-    name: Peanuts, roasted unsalted
-    grams: 0.1
-    state: as_purchased
   nutrition_per_serve:
-    energy_kj: 725.7
+    energy_kj: 723.0
     protein_g: 20.8
-    fat_g: 5.1
+    fat_g: 5.0
     sat_fat_g: 1.8
     carbs_g: 11.3
     sugars_g: 11.1
@@ -191,10 +174,11 @@ ldl_smart:
     protein_g_min: 20.3
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
 ldl_overrides: {}
 equipment:
 - oven or fridge set
@@ -210,8 +194,8 @@ method:
   minutes: 4
   passive: false
   n: 1
-- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, white sugar, butter, cashews,
-    roasted unsalted peanuts and almonds. Press firmly into the tin.'
+- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, white sugar, butter and
+    cashews. Press firmly into the tin.'
   equipment: bench
   minutes: 8
   passive: false

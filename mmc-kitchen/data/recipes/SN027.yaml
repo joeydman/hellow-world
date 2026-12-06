@@ -30,13 +30,13 @@ clone:
   ingredients:
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 23.0
+    grams: 22.0
     state: as_purchased
     label_pct: 27.0
     pct_stated_on_label: true
     from_label:
     - Protein Blend
-    start_grams: 25.8
+    start_grams: 25.4
   - id: butter
     name: Butter
     grams: 15.0
@@ -45,7 +45,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Butter
-    start_grams: 17.8
+    start_grams: 17.5
   - id: flour_plain
     name: Plain flour
     grams: 19.5
@@ -54,25 +54,34 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Wheat Flour
-    start_grams: 15.1
+    start_grams: 14.9
   - id: milk_choc_chips
     name: Milk chocolate chips
-    grams: 10.0
+    grams: 8.5
     state: as_purchased
     label_pct: 8.0
     pct_stated_on_label: true
     from_label:
     - Milk Chocolate Chips
-    start_grams: 7.6
+    start_grams: 7.5
+  - id: psyllium
+    name: Psyllium husk
+    grams: 6.5
+    state: dry
+    label_pct: 5.51
+    pct_stated_on_label: false
+    from_label:
+    - Dietary Fibre
+    start_grams: 5.2
   - id: sugar
     name: White sugar
-    grams: 6.0
+    grams: 5.5
     state: as_purchased
     label_pct: 4.68
     pct_stated_on_label: false
     from_label:
     - Fructose
-    start_grams: 4.5
+    start_grams: 4.4
   - id: brown_sugar
     name: Brown sugar
     grams: 4.9
@@ -84,7 +93,7 @@ clone:
     start_grams: 3.8
   - id: cornflour
     name: Cornflour
-    grams: 4.2
+    grams: 4.1
     state: dry
     label_pct: 3.38
     pct_stated_on_label: false
@@ -102,7 +111,7 @@ clone:
     start_grams: 2.3
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 2.6
+    grams: 2.5
     state: as_purchased
     label_pct: 2.08
     pct_stated_on_label: false
@@ -111,13 +120,13 @@ clone:
     start_grams: 2.0
   - id: vanilla
     name: Vanilla extract
-    grams: 0.9
+    grams: 0.8
     state: as_purchased
     label_pct: 0.69
     pct_stated_on_label: false
     from_label:
     - Natural Vanilla Flavour
-    start_grams: 0.7
+    start_grams: 0.6
   - id: baking_powder
     name: Baking powder
     grams: 0.4
@@ -137,46 +146,51 @@ clone:
     - Salt
     start_grams: 0.5
   nutrition_per_serve:
-    energy_kj: 1678.7
-    protein_g: 22.7
-    fat_g: 18.9
-    sat_fat_g: 11.0
-    carbs_g: 34.8
-    sugars_g: 17.1
-    fibre_g: 1.1
-    sodium_mg: 316.2
+    energy_kj: 1669.6
+    protein_g: 21.9
+    fat_g: 18.4
+    sat_fat_g: 10.8
+    carbs_g: 33.4
+    sugars_g: 15.7
+    fibre_g: 6.8
+    sodium_mg: 316.8
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
-    ingoing_scale: 1.04
+    ingoing_scale: 1.02
     checks:
       protein_g:
         target: 22.1
-        got: 22.7
-        err: 0.6
+        got: 21.9
+        err: -0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 1720.0
-        got: 1678.7
-        err: -41.3
+        got: 1669.6
+        err: -50.4
         limit: 137.6
         ok: true
       fat_g:
         target: 18.2
-        got: 18.9
-        err: 0.7
+        got: 18.4
+        err: 0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 35.6
-        got: 34.8
-        err: -0.8
+        got: 33.4
+        err: -2.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 270
-      estimate: 316.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 316.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -193,11 +207,15 @@ ldl_smart:
     state: dry
   - id: milk_choc_chips
     name: Milk chocolate chips
-    grams: 10.0
+    grams: 8.5
     state: as_purchased
+  - id: psyllium
+    name: Psyllium husk
+    grams: 6.5
+    state: dry
   - id: sugar
     name: White sugar
-    grams: 6.0
+    grams: 5.5
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
@@ -205,7 +223,7 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 4.2
+    grams: 4.1
     state: dry
   - id: eggs
     name: Eggs, whole
@@ -213,11 +231,11 @@ ldl_smart:
     state: raw
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 2.6
+    grams: 2.5
     state: as_purchased
   - id: vanilla
     name: Vanilla extract
-    grams: 0.9
+    grams: 0.8
     state: as_purchased
   - id: baking_powder
     name: Baking powder
@@ -228,14 +246,14 @@ ldl_smart:
     grams: 0.2
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1661.7
-    protein_g: 22.5
-    fat_g: 18.6
-    sat_fat_g: 4.4
-    carbs_g: 34.7
-    sugars_g: 17.0
-    fibre_g: 1.1
-    sodium_mg: 161.7
+    energy_kj: 1668.3
+    protein_g: 22.6
+    fat_g: 18.1
+    sat_fat_g: 4.1
+    carbs_g: 33.3
+    sugars_g: 15.7
+    fibre_g: 6.8
+    sodium_mg: 164.2
   swaps:
   - from: butter
     to:
@@ -247,14 +265,22 @@ ldl_smart:
     grams: 0.1
     rule: salt cut by a quarter
     claim: sodium_bp
+  - from: null
+    to:
+    - whey
+    grams: 1.0
+    rule: add 1 g whey to reach 22 g protein
+    claim: protein_muscle
   targets:
     protein_g_min: 22.1
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
+  - Mix the extra whey in with the dry ingredients.
 ldl_overrides: {}
 equipment:
 - oven
@@ -271,18 +297,19 @@ method:
   passive: false
   n: 1
 - text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, plain flour, butter, milk
-    chocolate chips, white sugar, brown sugar, cornflour, sunflower oil, whole eggs, vanilla extract, baking powder
-    and salt.'
+    chocolate chips, psyllium husk, white sugar, brown sugar, cornflour, sunflower oil, whole eggs, vanilla extract,
+    baking powder and salt.'
   equipment: bench
   minutes: 8
   passive: false
   n: 2
-- text: Scoop into even balls on the scale and flatten slightly.
+- text: Weigh the raw dough and divide it by the number of serves. Scoop even balls on the scale and flatten slightly.
   equipment: bench
   minutes: 6
   passive: false
   n: 3
-- text: Bake 10 to 12 min. They firm as they cool.
+- text: Bake 10 to 12 min. They firm as they cool. Each cookie weighs about 10% less once baked because water bakes
+    off; the nutrition is per cookie, not per baked gram.
   equipment: oven
   minutes: 12
   passive: true

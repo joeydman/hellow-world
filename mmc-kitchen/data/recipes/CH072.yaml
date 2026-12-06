@@ -39,7 +39,7 @@ clone:
     start_grams: 51.7
   - id: carrot
     name: Carrot
-    grams: 24.0
+    grams: 29.0
     state: raw
     label_pct: 9.0
     pct_stated_on_label: true
@@ -48,7 +48,7 @@ clone:
     start_grams: 33.6
   - id: capsicum
     name: Capsicum, red
-    grams: 18.5
+    grams: 22.0
     state: raw
     label_pct: 7.0
     pct_stated_on_label: true
@@ -57,7 +57,7 @@ clone:
     start_grams: 26.2
   - id: cabbage
     name: Cabbage, white
-    grams: 18.5
+    grams: 22.0
     state: raw
     label_pct: 7.0
     pct_stated_on_label: true
@@ -93,9 +93,9 @@ clone:
     start_grams: 2.1
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 96.0
+    grams: 95.0
     state: raw
-    cooked_grams: 72
+    cooked_grams: 71
     label_pct: 24.0
     pct_stated_on_label: true
     from_label:
@@ -103,7 +103,7 @@ clone:
     start_grams: 89.7
   - id: soy_sauce
     name: Soy sauce
-    grams: 15.5
+    grams: 15.0
     state: as_purchased
     label_pct: 3.5
     pct_stated_on_label: true
@@ -122,7 +122,7 @@ clone:
     start_grams: 12.7
   - id: honey
     name: Honey
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
     label_pct: 2.0
     pct_stated_on_label: true
@@ -193,28 +193,29 @@ clone:
     - Vegetable Oil
     start_grams: 1.3
   nutrition_per_serve:
-    energy_kj: 1550.4
-    protein_g: 27.0
+    energy_kj: 1548.4
+    protein_g: 26.8
     fat_g: 3.7
     sat_fat_g: 0.6
-    carbs_g: 54.6
-    sugars_g: 13.6
-    fibre_g: 2.4
-    sodium_mg: 1659.1
+    carbs_g: 54.5
+    sugars_g: 13.5
+    fibre_g: 2.7
+    sodium_mg: 1633.7
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.13
     checks:
       protein_g:
         target: 27.0
-        got: 27.0
-        err: 0.0
+        got: 26.8
+        err: -0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 1530.0
-        got: 1550.4
-        err: 20.4
+        got: 1548.4
+        err: 18.4
         limit: 122.4
         ok: true
       fat_g:
@@ -225,14 +226,16 @@ clone:
         ok: true
       carbs_g:
         target: 55.2
-        got: 54.6
-        err: -0.6
+        got: 54.5
+        err: -0.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1680
-      estimate: 1659.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1633.7
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: basmati_rice
@@ -247,15 +250,15 @@ ldl_smart:
     cooked_grams: 35
   - id: carrot
     name: Carrot
-    grams: 24.0
+    grams: 29.0
     state: raw
   - id: capsicum
     name: Capsicum, red
-    grams: 18.5
+    grams: 22.0
     state: raw
   - id: cabbage
     name: Cabbage, white
-    grams: 18.5
+    grams: 22.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -271,12 +274,12 @@ ldl_smart:
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 113.0
+    grams: 114.0
     state: raw
-    cooked_grams: 85
+    cooked_grams: 86
   - id: soy_sauce_rs
     name: Soy sauce, salt reduced
-    grams: 15.5
+    grams: 15.0
     state: as_purchased
   - id: white_wine
     name: White wine (cooking)
@@ -284,7 +287,7 @@ ldl_smart:
     state: as_purchased
   - id: honey
     name: Honey
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -319,14 +322,14 @@ ldl_smart:
     grams: 50.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1911.9
-    protein_g: 39.8
+    energy_kj: 1918.2
+    protein_g: 40.1
     fat_g: 7.8
     sat_fat_g: 1.2
-    carbs_g: 50.8
-    sugars_g: 14.7
-    fibre_g: 7.9
-    sodium_mg: 1222.8
+    carbs_g: 50.7
+    sugars_g: 14.6
+    fibre_g: 8.2
+    sodium_mg: 1206.7
   swaps:
   - from: basmati_rice
     to:
@@ -338,7 +341,7 @@ ldl_smart:
   - from: soy_sauce
     to:
     - soy_sauce_rs
-    grams: 15.5
+    grams: 15.0
     rule: salt-reduced soy sauce
     claim: sodium_bp
   - from: salt
@@ -350,19 +353,18 @@ ldl_smart:
     - edamame
     grams: 50
     rule: add edamame (50 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   - from: null
     to:
     - chicken_breast
-    grams: 17.3
-    rule: add 17 g chicken_breast to reach 40 g protein
+    grams: 19.0
+    rule: add 19 g chicken breast to reach 40 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0
     fibre_g_min: 8.0
-  notes:
-  - Fibre 7.9 g is under the 8 g target. Add a side salad or extra vegetables.
+  notes: []
   method_changes:
   - Rinse the red lentils and cook them with the rice. They take the same time.
   - Add the edamame for the last 3 min of cooking.
@@ -378,7 +380,7 @@ freezer_months: 3
 freeze_note: ''
 method:
 - text: 'Weigh everything. Slice chicken breast fillet thinly. Cut carrot, red capsicum, white cabbage, brown onion,
-    garlic, fresh ginger and fresh red chilli. Mix the sauce: soy sauce, honey, white wine, cornflour, brown sugar,
+    garlic, fresh ginger and fresh red chilli. Mix the sauce: soy sauce, white wine, honey, cornflour, brown sugar,
     white vinegar, sesame oil and canola oil.'
   equipment: bench
   minutes: 12

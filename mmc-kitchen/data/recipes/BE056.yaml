@@ -31,7 +31,7 @@ clone:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 131.0
+    grams: 137.0
     state: raw
     label_pct: 36.0
     pct_stated_on_label: true
@@ -114,7 +114,7 @@ clone:
     start_grams: 3.0
   - id: cornflour
     name: Cornflour
-    grams: 2.5
+    grams: 1.8
     state: dry
     label_pct: 0.43
     pct_stated_on_label: false
@@ -155,7 +155,7 @@ clone:
     start_grams: 1.5
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 4.3
+    grams: 4.2
     state: as_purchased
     label_pct: 1.03
     pct_stated_on_label: false
@@ -164,7 +164,7 @@ clone:
     start_grams: 4.6
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 3.1
+    grams: 2.5
     state: as_purchased
     label_pct: 0.54
     pct_stated_on_label: false
@@ -172,28 +172,29 @@ clone:
     - Smokey BBQ Marinade
     start_grams: 2.4
   nutrition_per_serve:
-    energy_kj: 2215.5
-    protein_g: 40.2
+    energy_kj: 2217.5
+    protein_g: 40.3
     fat_g: 21.7
     sat_fat_g: 6.2
-    carbs_g: 39.0
-    sugars_g: 17.2
-    fibre_g: 8.9
-    sodium_mg: 1251.0
+    carbs_g: 38.9
+    sugars_g: 17.0
+    fibre_g: 9.0
+    sodium_mg: 1246.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.28
     checks:
       protein_g:
         target: 40.3
-        got: 40.2
-        err: -0.1
+        got: 40.3
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 2200.0
-        got: 2215.5
-        err: 15.5
+        got: 2217.5
+        err: 17.5
         limit: 176.0
         ok: true
       fat_g:
@@ -204,19 +205,21 @@ clone:
         ok: true
       carbs_g:
         target: 39.1
-        got: 39.0
-        err: -0.1
+        got: 38.9
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1260
-      estimate: 1251.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1246.6
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 131.0
+    grams: 137.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -249,7 +252,7 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 2.5
+    grams: 1.8
     state: dry
   - id: curry_powder
     name: Curry powder or garam masala
@@ -265,25 +268,25 @@ ldl_smart:
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 4.3
+    grams: 4.2
     state: as_purchased
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 3.1
+    grams: 2.5
     state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2264.9
+    energy_kj: 2267.0
     protein_g: 44.7
     fat_g: 16.3
     sat_fat_g: 3.4
     carbs_g: 46.9
-    sugars_g: 17.6
-    fibre_g: 12.3
-    sodium_mg: 1133.8
+    sugars_g: 17.4
+    fibre_g: 12.4
+    sodium_mg: 1129.5
   swaps:
   - from: beef_mince_regular
     to:
@@ -336,13 +339,14 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: white vinegar, white sugar, canola oil, unflavoured whey protein concentrate, barbecue
-    sauce, cornflour and tomato paste.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk white vinegar, white sugar, unflavoured whey protein concentrate,
+    barbecue sauce, cornflour and tomato paste into about 150 mL cold water, bring to a simmer and stir 2 min until
+    thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Slice regular beef mince and portion with the roast vegetables. Sauce in a small pot.
+- text: Sauce in a small pot.
   equipment: bench
   minutes: 6
   passive: false

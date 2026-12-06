@@ -155,6 +155,7 @@ clone:
     sugars_g: 5.1
     fibre_g: 3.7
     sodium_mg: 2023.7
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.15
@@ -186,7 +187,9 @@ clone:
     sodium_mg:
       label: 1590
       estimate: 2023.7
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: flour_plain
@@ -195,9 +198,9 @@ ldl_smart:
     state: dry
   - id: beef_diced_lean
     name: Beef, lean diced (topside or round)
-    grams: 86.0
+    grams: 87.0
     state: raw
-    cooked_grams: 64
+    cooked_grams: 65
   - id: evoo
     name: Extra virgin olive oil
     grams: 11.5
@@ -243,14 +246,14 @@ ldl_smart:
     grams: 1.8
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2156.6
-    protein_g: 39.8
+    energy_kj: 2162.4
+    protein_g: 40.1
     fat_g: 15.8
     sat_fat_g: 3.2
     carbs_g: 51.0
     sugars_g: 5.0
     fibre_g: 3.7
-    sodium_mg: 1551.0
+    sodium_mg: 1551.4
   swaps:
   - from: butter
     to:
@@ -269,8 +272,8 @@ ldl_smart:
   - from: null
     to:
     - beef_diced_lean
-    grams: 35.5
-    rule: add 35 g beef_diced_lean to reach 40 g protein
+    grams: 36.0
+    rule: add 36 g beef diced lean to reach 40 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 40.0

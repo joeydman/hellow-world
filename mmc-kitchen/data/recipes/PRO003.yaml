@@ -181,6 +181,7 @@ clone:
     sugars_g: 11.6
     fibre_g: 11.9
     sodium_mg: 525.2
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.38
@@ -212,7 +213,9 @@ clone:
     sodium_mg:
       label: 1460
       estimate: 525.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: potato
@@ -347,8 +350,9 @@ method:
   minutes: 12
   passive: false
   n: 3
-- text: 'Steam the green vegetables 4 min. Make the sauce: full cream milk, white vinegar, thickened cream, canola
-    oil, lemon juice, dijon mustard and cornflour.'
+- text: 'Steam the green vegetables 4 min. Make the sauce in a small pan: whisk full cream milk, white vinegar,
+    thickened cream, lemon juice, dijon mustard and cornflour into about 150 mL cold water, bring to a simmer and
+    stir 2 min until thick.'
   equipment: stovetop
   minutes: 5
   passive: false

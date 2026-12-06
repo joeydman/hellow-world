@@ -30,9 +30,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 170.0
+    grams: 160.0
     state: raw
-    cooked_grams: 128
+    cooked_grams: 120
     label_pct: 36.0
     pct_stated_on_label: true
     from_label:
@@ -40,7 +40,7 @@ clone:
     start_grams: 139.0
   - id: edamame
     name: Edamame, frozen, shelled
-    grams: 16.0
+    grams: 23.0
     state: as_purchased
     label_pct: 6.0
     pct_stated_on_label: true
@@ -49,7 +49,7 @@ clone:
     start_grams: 23.2
   - id: cabbage
     name: Cabbage, white
-    grams: 17.0
+    grams: 23.0
     state: raw
     label_pct: 4.59
     pct_stated_on_label: false
@@ -58,7 +58,7 @@ clone:
     start_grams: 17.7
   - id: onion
     name: Onion, brown
-    grams: 12.5
+    grams: 14.0
     state: raw
     label_pct: 2.76
     pct_stated_on_label: false
@@ -76,9 +76,9 @@ clone:
     start_grams: 6.4
   - id: basmati_rice
     name: Basmati rice
-    grams: 46.0
+    grams: 51.0
     state: dry
-    cooked_grams: 120
+    cooked_grams: 133
     label_pct: 14.0
     pct_stated_on_label: true
     from_label:
@@ -104,7 +104,7 @@ clone:
     start_grams: 4.3
   - id: vinegar_white
     name: White vinegar
-    grams: 33.0
+    grams: 17.5
     state: as_purchased
     label_pct: 6.52
     pct_stated_on_label: false
@@ -133,31 +133,13 @@ clone:
     start_grams: 0.9
   - id: sugar
     name: White sugar
-    grams: 0.6
+    grams: 0.4
     state: as_purchased
     label_pct: 0.15
     pct_stated_on_label: false
     from_label:
     - Miso Sesame Dressing > Sugar
     start_grams: 0.6
-  - id: dijon
-    name: Dijon mustard
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.03
-    pct_stated_on_label: false
-    from_label:
-    - Miso Sesame Dressing > Dijon Mustard
-    start_grams: 0.1
-  - id: stock_veg
-    name: Stock powder, vegetable
-    grams: 0.0
-    state: as_purchased
-    label_pct: 0.01
-    pct_stated_on_label: false
-    from_label:
-    - Miso Sesame Dressing > Yeast Extract
-    start_grams: 0.0
   - id: salt
     name: Salt
     grams: 5.5
@@ -170,7 +152,7 @@ clone:
     start_grams: 8.1
   - id: brown_sugar
     name: Brown sugar
-    grams: 13.5
+    grams: 8.0
     state: as_purchased
     label_pct: 2.89
     pct_stated_on_label: false
@@ -179,7 +161,7 @@ clone:
     start_grams: 11.1
   - id: black_pepper
     name: Black pepper, ground
-    grams: 4.8
+    grams: 9.0
     state: as_purchased
     label_pct: 1.77
     pct_stated_on_label: false
@@ -187,64 +169,67 @@ clone:
     - Pepper
     start_grams: 6.8
   nutrition_per_serve:
-    energy_kj: 2368.9
-    protein_g: 45.0
-    fat_g: 18.5
-    sat_fat_g: 2.0
-    carbs_g: 51.6
-    sugars_g: 15.6
-    fibre_g: 3.7
-    sodium_mg: 2363.9
+    energy_kj: 2399.4
+    protein_g: 44.6
+    fat_g: 19.1
+    sat_fat_g: 2.1
+    carbs_g: 51.8
+    sugars_g: 10.6
+    fibre_g: 5.4
+    sodium_mg: 2358.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.07
     checks:
       protein_g:
         target: 45.0
-        got: 45.0
-        err: 0.0
+        got: 44.6
+        err: -0.4
         limit: 2.0
         ok: true
       energy_kj:
         target: 2380.0
-        got: 2368.9
-        err: -11.1
+        got: 2399.4
+        err: 19.4
         limit: 190.4
         ok: true
       fat_g:
         target: 18.0
-        got: 18.5
-        err: 0.5
+        got: 19.1
+        err: 1.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 51.8
-        got: 51.6
-        err: -0.2
+        got: 51.8
+        err: 0.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1180
-      estimate: 2363.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 2358.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 170.0
+    grams: 160.0
     state: raw
-    cooked_grams: 128
+    cooked_grams: 120
   - id: edamame
     name: Edamame, frozen, shelled
-    grams: 66.0
+    grams: 73.0
     state: as_purchased
   - id: cabbage
     name: Cabbage, white
-    grams: 17.0
+    grams: 23.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 12.5
+    grams: 14.0
     state: raw
   - id: carrot
     name: Carrot
@@ -252,14 +237,14 @@ ldl_smart:
     state: raw
   - id: basmati_rice
     name: Basmati rice
-    grams: 32.0
+    grams: 36.0
     state: dry
-    cooked_grams: 83
+    cooked_grams: 94
   - id: red_lentils
     name: Red lentils
-    grams: 14.0
+    grams: 15.5
     state: dry
-    cooked_grams: 34
+    cooked_grams: 37
   - id: canola_oil
     name: Canola oil
     grams: 14.0
@@ -270,7 +255,7 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 33.0
+    grams: 17.5
     state: as_purchased
   - id: sesame_seeds
     name: Sesame seeds
@@ -282,11 +267,7 @@ ldl_smart:
     state: as_purchased
   - id: sugar
     name: White sugar
-    grams: 0.6
-    state: as_purchased
-  - id: dijon
-    name: Dijon mustard
-    grams: 0.1
+    grams: 0.4
     state: as_purchased
   - id: salt
     name: Salt
@@ -294,27 +275,27 @@ ldl_smart:
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
-    grams: 13.5
+    grams: 8.0
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
-    grams: 4.8
+    grams: 9.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2667.7
-    protein_g: 54.0
-    fat_g: 22.5
-    sat_fat_g: 2.5
-    carbs_g: 48.4
-    sugars_g: 16.7
-    fibre_g: 9.1
-    sodium_mg: 1784.2
+    energy_kj: 2704.5
+    protein_g: 53.8
+    fat_g: 23.1
+    sat_fat_g: 2.6
+    carbs_g: 48.5
+    sugars_g: 11.7
+    fibre_g: 11.0
+    sodium_mg: 1778.7
   swaps:
   - from: basmati_rice
     to:
     - basmati_rice
     - red_lentils
-    grams: 46.0
+    grams: 51.0
     rule: basmati rice becomes 30% red lentils
     claim: pulses_ldl
   - from: soy_sauce
@@ -332,7 +313,7 @@ ldl_smart:
     - edamame
     grams: 50
     rule: add edamame (50 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   targets:
     protein_g_min: 45.0
     sat_fat_g_max: 5.0
@@ -352,9 +333,9 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut white cabbage, frozen, shelled edamame, brown
-    onion and carrot. Mix the sauce: white vinegar, canola oil, brown sugar, soy sauce, sesame seeds, sesame oil,
-    white sugar, dijon mustard and vegetable stock powder.'
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut frozen, shelled edamame, white cabbage, brown
+    onion and carrot. Mix the sauce: white vinegar, canola oil, brown sugar, soy sauce, sesame seeds, sesame oil
+    and white sugar.'
   equipment: bench
   minutes: 12
   passive: false
@@ -369,7 +350,7 @@ method:
   minutes: 8
   passive: false
   n: 3
-- text: Stir-fry white cabbage, frozen, shelled edamame, brown onion and carrot 2 to 3 min, add the sauce and chicken
+- text: Stir-fry frozen, shelled edamame, white cabbage, brown onion and carrot 2 to 3 min, add the sauce and chicken
     breast fillet, toss until glossy.
   equipment: stovetop
   minutes: 4

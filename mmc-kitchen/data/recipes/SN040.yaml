@@ -129,6 +129,9 @@ clone:
     sugars_g: 8.8
     fibre_g: 1.5
     sodium_mg: 214.6
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.34
@@ -160,7 +163,9 @@ clone:
     sodium_mg:
       label: 50
       estimate: 214.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: whey
@@ -227,7 +232,9 @@ ldl_smart:
     protein_g_min: 10.0
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
   - Use light coconut milk where the recipe says coconut cream.
 ldl_overrides: {}

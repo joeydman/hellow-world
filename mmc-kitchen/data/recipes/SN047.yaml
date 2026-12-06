@@ -101,6 +101,9 @@ clone:
     sugars_g: 12.5
     fibre_g: 1.4
     sodium_mg: 46.4
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: false
     ingoing_scale: 1.13
@@ -132,7 +135,9 @@ clone:
     sodium_mg:
       label: 83
       estimate: 46.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: whey
@@ -177,7 +182,9 @@ ldl_smart:
     protein_g_min: 16.6
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:

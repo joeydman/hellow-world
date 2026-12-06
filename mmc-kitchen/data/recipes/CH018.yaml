@@ -29,9 +29,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 241.0
+    grams: 236.0
     state: raw
-    cooked_grams: 181
+    cooked_grams: 177
     label_pct: 35.0
     pct_stated_on_label: true
     from_label:
@@ -39,9 +39,9 @@ clone:
     start_grams: 219.8
   - id: basmati_rice
     name: Basmati rice
-    grams: 51.0
+    grams: 46.0
     state: dry
-    cooked_grams: 133
+    cooked_grams: 120
     label_pct: 22.0
     pct_stated_on_label: true
     from_label:
@@ -49,7 +49,7 @@ clone:
     start_grams: 53.1
   - id: black_beans
     name: Black beans, canned
-    grams: 88.0
+    grams: 107.0
     state: as_purchased
     label_pct: 20.0
     pct_stated_on_label: true
@@ -58,7 +58,7 @@ clone:
     start_grams: 125.6
   - id: capsicum
     name: Capsicum, red
-    grams: 35.0
+    grams: 43.0
     state: raw
     label_pct: 8.0
     pct_stated_on_label: true
@@ -67,7 +67,7 @@ clone:
     start_grams: 50.3
   - id: cabbage
     name: Cabbage, white
-    grams: 17.5
+    grams: 21.0
     state: raw
     label_pct: 4.0
     pct_stated_on_label: true
@@ -76,7 +76,7 @@ clone:
     start_grams: 25.1
   - id: onion
     name: Onion, brown
-    grams: 17.5
+    grams: 21.0
     state: raw
     label_pct: 4.0
     pct_stated_on_label: true
@@ -85,7 +85,7 @@ clone:
     start_grams: 25.1
   - id: mayo
     name: Mayonnaise, whole egg
-    grams: 19.0
+    grams: 18.0
     state: as_purchased
     label_pct: 2.5
     pct_stated_on_label: true
@@ -94,7 +94,7 @@ clone:
     start_grams: 15.7
   - id: taco_seasoning
     name: Taco or fajita seasoning
-    grams: 6.5
+    grams: 8.0
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -103,7 +103,7 @@ clone:
     start_grams: 9.4
   - id: sour_cream_light
     name: Sour cream, light
-    grams: 3.5
+    grams: 3.7
     state: as_purchased
     label_pct: 0.56
     pct_stated_on_label: false
@@ -112,7 +112,7 @@ clone:
     start_grams: 3.5
   - id: evoo
     name: Extra virgin olive oil
-    grams: 3.2
+    grams: 3.8
     state: as_purchased
     label_pct: 0.47
     pct_stated_on_label: false
@@ -157,7 +157,7 @@ clone:
     start_grams: 1.5
   - id: salt
     name: Salt
-    grams: 1.7
+    grams: 1.3
     state: as_purchased
     label_pct: 0.21
     pct_stated_on_label: false
@@ -165,14 +165,15 @@ clone:
     - Salt
     start_grams: 1.3
   nutrition_per_serve:
-    energy_kj: 2982.8
+    energy_kj: 3009.8
     protein_g: 65.3
-    fat_g: 20.1
-    sat_fat_g: 3.5
-    carbs_g: 61.7
-    sugars_g: 10.2
-    fibre_g: 8.3
-    sodium_mg: 1597.5
+    fat_g: 20.2
+    sat_fat_g: 3.6
+    carbs_g: 62.1
+    sugars_g: 11.7
+    fibre_g: 9.8
+    sodium_mg: 1593.1
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.4
@@ -185,74 +186,76 @@ clone:
         ok: true
       energy_kj:
         target: 2950.0
-        got: 2982.8
-        err: 32.8
+        got: 3009.8
+        err: 59.8
         limit: 236.0
         ok: true
       fat_g:
         target: 20.5
-        got: 20.1
-        err: -0.4
+        got: 20.2
+        err: -0.3
         limit: 3.0
         ok: true
       carbs_g:
         target: 62.3
-        got: 61.7
-        err: -0.6
+        got: 62.1
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1600
-      estimate: 1597.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1593.1
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 241.0
+    grams: 236.0
     state: raw
-    cooked_grams: 181
+    cooked_grams: 177
   - id: basmati_rice
     name: Basmati rice
-    grams: 36.0
+    grams: 32.0
     state: dry
-    cooked_grams: 94
+    cooked_grams: 83
   - id: red_lentils
     name: Red lentils
-    grams: 15.5
+    grams: 14.0
     state: dry
-    cooked_grams: 37
+    cooked_grams: 34
   - id: black_beans
     name: Black beans, canned
-    grams: 88.0
+    grams: 107.0
     state: as_purchased
   - id: capsicum
     name: Capsicum, red
-    grams: 35.0
+    grams: 43.0
     state: raw
   - id: cabbage
     name: Cabbage, white
-    grams: 17.5
+    grams: 21.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 17.5
+    grams: 21.0
     state: raw
   - id: mayo_light
     name: Mayonnaise, light
-    grams: 19.0
+    grams: 18.0
     state: as_purchased
   - id: taco_seasoning
     name: Taco or fajita seasoning
-    grams: 6.5
+    grams: 8.0
     state: as_purchased
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 3.5
+    grams: 3.7
     state: as_purchased
   - id: evoo
     name: Extra virgin olive oil
-    grams: 3.2
+    grams: 3.8
     state: as_purchased
   - id: chipotle_adobo
     name: Chipotle in adobo
@@ -272,39 +275,39 @@ ldl_smart:
     state: dry
   - id: salt
     name: Salt
-    grams: 1.3
+    grams: 1.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2552.5
-    protein_g: 67.9
-    fat_g: 7.1
-    sat_fat_g: 1.5
-    carbs_g: 61.1
-    sugars_g: 12.9
-    fibre_g: 10.2
-    sodium_mg: 1483.2
+    energy_kj: 2593.4
+    protein_g: 67.7
+    fat_g: 7.8
+    sat_fat_g: 1.7
+    carbs_g: 61.4
+    sugars_g: 14.2
+    fibre_g: 11.6
+    sodium_mg: 1514.9
   swaps:
   - from: basmati_rice
     to:
     - basmati_rice
     - red_lentils
-    grams: 51.0
+    grams: 46.0
     rule: basmati rice becomes 30% red lentils
     claim: pulses_ldl
   - from: mayo
     to:
     - mayo_light
-    grams: 19.0
+    grams: 18.0
     rule: whole-egg mayonnaise to light mayonnaise
     claim: sfa_ldl
   - from: sour_cream_light
     to:
     - hp_yoghurt
-    grams: 3.5
+    grams: 3.7
     rule: light sour cream to high-protein yoghurt
     claim: sfa_ldl
   - from: salt
-    grams: 0.4
+    grams: 0.3
     rule: salt cut by a quarter
     claim: sodium_bp
   targets:
@@ -326,8 +329,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop canned black beans, red capsicum, white cabbage, brown onion and garlic. Rinse canned
-    beans.
+- text: Weigh everything. Finely chop brown onion and garlic. Chop canned black beans, red capsicum and white cabbage.
+    Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
@@ -343,15 +346,20 @@ method:
   minutes: 10
   passive: false
   n: 3
-- text: Warm the beans and canned black beans, red capsicum, white cabbage, brown onion and garlic with whole egg
-    mayonnaise, chipotle in adobo, light sour cream, extra virgin olive oil, cornflour and lemon juice, 5 min.
+- text: Soften brown onion and garlic in a little oil, 5 min.
   equipment: stovetop
   minutes: 5
   passive: false
   n: 4
+- text: Add the beans, canned black beans, red capsicum and white cabbage and whole egg mayonnaise, chipotle in
+    adobo, extra virgin olive oil, light sour cream, cornflour and lemon juice. Simmer 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 5
 - text: Portion basmati rice, beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false
-  n: 5
+  n: 6
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

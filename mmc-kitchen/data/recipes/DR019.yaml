@@ -56,6 +56,15 @@ clone:
     - 'override: industrial protein blend; home is skim milk, whey and frozen berries (raspberries stand in for
       strawberries)'
     start_grams: 24.2
+  - id: water
+    name: Water
+    grams: 190.0
+    state: as_purchased
+    label_pct: null
+    pct_stated_on_label: false
+    from_label:
+    - water (made up to the serve weight)
+    start_grams: 190.0
   nutrition_per_serve:
     energy_kj: 793.0
     protein_g: 35.5
@@ -65,6 +74,7 @@ clone:
     sugars_g: 8.6
     fibre_g: 1.6
     sodium_mg: 121.2
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.97
@@ -96,7 +106,9 @@ clone:
     sodium_mg:
       label: 423
       estimate: 121.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: milk_skim
@@ -110,6 +122,10 @@ ldl_smart:
   - id: raspberries
     name: Raspberries, frozen
     grams: 20.0
+    state: as_purchased
+  - id: water
+    name: Water
+    grams: 190.0
     state: as_purchased
   nutrition_per_serve:
     energy_kj: 793.0
@@ -137,10 +153,15 @@ fridge_days: 1
 freezer_months: 0
 freeze_note: Make fresh.
 method:
-- text: 'Blend: skim milk, unflavoured whey protein concentrate and frozen raspberries. Drink fresh, or refrigerate
-    up to 24 hours.'
+- text: Pour 190 mL cold water into the jug. Swap up to half of it for ice for a thicker, colder shake.
+  equipment: Nutribullet
+  minutes: 1
+  passive: false
+  n: 1
+- text: Add skim milk, unflavoured whey protein concentrate and frozen raspberries and blend 30 seconds. Drink fresh,
+    or refrigerate up to 24 hours.
   equipment: Nutribullet
   minutes: 2
   passive: false
-  n: 1
+  n: 2
 ldl_method_note: ''

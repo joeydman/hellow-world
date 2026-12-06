@@ -29,9 +29,9 @@ clone:
   ingredients:
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 39.0
+    grams: 41.0
     state: dry
-    cooked_grams: 90
+    cooked_grams: 94
     label_pct: 28.0
     pct_stated_on_label: true
     from_label:
@@ -39,9 +39,9 @@ clone:
     start_grams: 47.9
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 107.0
+    grams: 95.0
     state: raw
-    cooked_grams: 80
+    cooked_grams: 71
     label_pct: 21.0
     pct_stated_on_label: true
     from_label:
@@ -49,7 +49,7 @@ clone:
     start_grams: 82.7
   - id: mushroom
     name: Mushrooms, cup
-    grams: 35.0
+    grams: 54.0
     state: raw
     label_pct: 12.0
     pct_stated_on_label: true
@@ -58,7 +58,7 @@ clone:
     start_grams: 47.2
   - id: onion
     name: Onion, brown
-    grams: 11.5
+    grams: 9.5
     state: raw
     label_pct: 3.44
     pct_stated_on_label: false
@@ -67,7 +67,7 @@ clone:
     start_grams: 13.5
   - id: spinach
     name: Baby spinach
-    grams: 9.0
+    grams: 11.5
     state: raw
     label_pct: 2.5
     pct_stated_on_label: true
@@ -76,7 +76,7 @@ clone:
     start_grams: 9.8
   - id: garlic
     name: Garlic
-    grams: 5.5
+    grams: 10.5
     state: raw
     label_pct: 2.06
     pct_stated_on_label: false
@@ -103,7 +103,7 @@ clone:
     start_grams: 28.1
   - id: white_wine
     name: White wine (cooking)
-    grams: 5.5
+    grams: 6.5
     state: as_purchased
     label_pct: 2.0
     pct_stated_on_label: true
@@ -112,7 +112,7 @@ clone:
     start_grams: 7.9
   - id: parmesan
     name: Parmesan
-    grams: 4.0
+    grams: 4.1
     state: as_purchased
     label_pct: 0.79
     pct_stated_on_label: false
@@ -121,7 +121,7 @@ clone:
     start_grams: 3.1
   - id: canola_oil
     name: Canola oil
-    grams: 2.4
+    grams: 1.9
     state: as_purchased
     label_pct: 0.68
     pct_stated_on_label: false
@@ -139,7 +139,7 @@ clone:
     start_grams: 1.9
   - id: vinegar_white
     name: White vinegar
-    grams: 1.5
+    grams: 1.1
     state: as_purchased
     label_pct: 0.41
     pct_stated_on_label: false
@@ -148,7 +148,7 @@ clone:
     start_grams: 1.6
   - id: cornflour
     name: Cornflour
-    grams: 1.3
+    grams: 1.0
     state: dry
     label_pct: 0.35
     pct_stated_on_label: false
@@ -157,7 +157,7 @@ clone:
     start_grams: 1.4
   - id: parsley
     name: Parsley, fresh
-    grams: 1.1
+    grams: 1.5
     state: raw
     label_pct: 0.3
     pct_stated_on_label: false
@@ -166,7 +166,7 @@ clone:
     start_grams: 1.2
   - id: black_pepper
     name: Black pepper, ground
-    grams: 0.8
+    grams: 1.3
     state: as_purchased
     label_pct: 0.25
     pct_stated_on_label: false
@@ -174,73 +174,76 @@ clone:
     - Pepper
     start_grams: 1.0
   nutrition_per_serve:
-    energy_kj: 2283.7
-    protein_g: 34.4
-    fat_g: 29.6
+    energy_kj: 2296.0
+    protein_g: 32.9
+    fat_g: 29.4
     sat_fat_g: 17.1
-    carbs_g: 33.6
-    sugars_g: 4.6
-    fibre_g: 3.4
-    sodium_mg: 786.0
+    carbs_g: 35.7
+    sugars_g: 4.7
+    fibre_g: 4.8
+    sodium_mg: 785.8
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.23
     checks:
       protein_g:
         target: 34.5
-        got: 34.4
-        err: -0.1
+        got: 32.9
+        err: -1.6
         limit: 2.0
         ok: true
       energy_kj:
         target: 2270.0
-        got: 2283.7
-        err: 13.7
+        got: 2296.0
+        err: 26.0
         limit: 181.6
         ok: true
       fat_g:
         target: 29.6
-        got: 29.6
-        err: 0.0
+        got: 29.4
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 33.5
-        got: 33.6
-        err: 0.1
+        got: 35.7
+        err: 2.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 804
-      estimate: 786.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 785.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 39.0
+    grams: 41.0
     state: dry
-    cooked_grams: 90
+    cooked_grams: 94
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 107.0
+    grams: 95.0
     state: raw
-    cooked_grams: 80
+    cooked_grams: 71
   - id: mushroom
     name: Mushrooms, cup
-    grams: 35.0
+    grams: 54.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 11.5
+    grams: 9.5
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 9.0
+    grams: 11.5
     state: raw
   - id: garlic
     name: Garlic
-    grams: 5.5
+    grams: 10.5
     state: raw
   - id: evap_milk_light
     name: Evaporated milk, light
@@ -248,7 +251,7 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 3.2
+    grams: 2.9
     state: dry
   - id: milk
     name: Milk, full cream
@@ -256,15 +259,15 @@ ldl_smart:
     state: as_purchased
   - id: white_wine
     name: White wine (cooking)
-    grams: 5.5
+    grams: 6.5
     state: as_purchased
   - id: parmesan
     name: Parmesan
-    grams: 4.0
+    grams: 4.1
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 2.4
+    grams: 1.9
     state: as_purchased
   - id: salt
     name: Salt
@@ -272,15 +275,15 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 1.5
+    grams: 1.1
     state: as_purchased
   - id: parsley
     name: Parsley, fresh
-    grams: 1.1
+    grams: 1.5
     state: raw
   - id: black_pepper
     name: Black pepper, ground
-    grams: 0.8
+    grams: 1.3
     state: as_purchased
   - id: red_lentils
     name: Red lentils
@@ -288,19 +291,19 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 1906.7
-    protein_g: 42.6
-    fat_g: 8.6
+    energy_kj: 1917.9
+    protein_g: 41.0
+    fat_g: 8.4
     sat_fat_g: 3.2
-    carbs_g: 46.4
-    sugars_g: 10.3
-    fibre_g: 8.8
-    sodium_mg: 684.9
+    carbs_g: 48.3
+    sugars_g: 10.4
+    fibre_g: 10.2
+    sodium_mg: 684.8
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 39.0
+    grams: 41.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: cream
@@ -318,7 +321,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.0
@@ -336,42 +339,48 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice chicken breast fillet. Chop cup mushrooms, brown onion, baby spinach, garlic and
-    fresh parsley.
+- text: Weigh everything. Slice chicken breast fillet. Finely chop garlic and brown onion. Chop cup mushrooms, baby
+    spinach and fresh parsley.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften garlic and brown onion in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt and ground black pepper; thickened cream, full cream milk, white
-    wine, parmesan, canola oil, white vinegar and cornflour. Simmer 5 min.'
+- text: 'Add the sauce: salt and ground black pepper; thickened cream, full cream milk, white wine, parmesan, canola
+    oil, white vinegar and cornflour. Simmer 5 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add cup mushrooms, brown onion, baby spinach, garlic and fresh parsley, the chicken breast fillet and the
-    pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add cup mushrooms, baby spinach and fresh parsley for the last 3 min. Add the pasta and loosen with a splash
+    of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

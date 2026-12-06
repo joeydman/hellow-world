@@ -30,7 +30,7 @@ clone:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 85.0
+    grams: 75.0
     state: raw
     label_pct: 16.0
     pct_stated_on_label: true
@@ -66,7 +66,7 @@ clone:
     start_grams: 9.6
   - id: ginger
     name: Ginger, fresh
-    grams: 13.0
+    grams: 11.5
     state: raw
     label_pct: 2.41
     pct_stated_on_label: true
@@ -95,9 +95,9 @@ clone:
     start_grams: 45.5
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 113.0
+    grams: 115.0
     state: raw
-    cooked_grams: 85
+    cooked_grams: 86
     label_pct: 29.0
     pct_stated_on_label: true
     from_label:
@@ -167,14 +167,15 @@ clone:
     - Thickener
     start_grams: 0.7
   nutrition_per_serve:
-    energy_kj: 1509.1
+    energy_kj: 1502.0
     protein_g: 33.5
-    fat_g: 4.0
+    fat_g: 3.9
     sat_fat_g: 0.6
-    carbs_g: 43.8
-    sugars_g: 9.0
-    fibre_g: 6.2
-    sodium_mg: 323.2
+    carbs_g: 43.6
+    sugars_g: 8.8
+    fibre_g: 5.8
+    sodium_mg: 322.0
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.1
@@ -187,31 +188,33 @@ clone:
         ok: true
       energy_kj:
         target: 1580.0
-        got: 1509.1
-        err: -70.9
+        got: 1502.0
+        err: -78.0
         limit: 126.4
         ok: true
       fat_g:
         target: 5.7
-        got: 4.0
-        err: -1.7
+        got: 3.9
+        err: -1.8
         limit: 3.0
         ok: true
       carbs_g:
         target: 41.1
-        got: 43.8
-        err: 2.7
+        got: 43.6
+        err: 2.5
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1010
-      estimate: 323.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 322.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 85.0
+    grams: 75.0
     state: raw
   - id: carrot
     name: Carrot
@@ -227,7 +230,7 @@ ldl_smart:
     state: raw
   - id: ginger
     name: Ginger, fresh
-    grams: 13.0
+    grams: 11.5
     state: raw
   - id: garlic
     name: Garlic
@@ -245,9 +248,9 @@ ldl_smart:
     cooked_grams: 32
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 113.0
+    grams: 115.0
     state: raw
-    cooked_grams: 85
+    cooked_grams: 86
   - id: sugar
     name: White sugar
     grams: 3.7
@@ -281,14 +284,14 @@ ldl_smart:
     grams: 50.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1800.3
+    energy_kj: 1793.2
     protein_g: 42.3
     fat_g: 7.9
     sat_fat_g: 1.2
-    carbs_g: 40.3
-    sugars_g: 10.0
-    fibre_g: 11.5
-    sodium_mg: 256.6
+    carbs_g: 40.1
+    sugars_g: 9.9
+    fibre_g: 11.2
+    sodium_mg: 255.4
   swaps:
   - from: basmati_rice
     to:
@@ -310,7 +313,7 @@ ldl_smart:
     - edamame
     grams: 50
     rule: add edamame (50 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0
@@ -330,8 +333,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut broccoli, carrot, red capsicum, fresh ginger,
-    brown onion and garlic. Mix the sauce: white sugar, roasted unsalted peanuts, fish sauce, canola oil, white
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut broccoli, carrot, red capsicum, brown onion,
+    fresh ginger and garlic. Mix the sauce: white sugar, roasted unsalted peanuts, fish sauce, canola oil, white
     vinegar and cornflour.'
   equipment: bench
   minutes: 12
@@ -347,7 +350,7 @@ method:
   minutes: 8
   passive: false
   n: 3
-- text: Stir-fry broccoli, carrot, red capsicum, fresh ginger, brown onion and garlic 2 to 3 min, add the sauce
+- text: Stir-fry broccoli, carrot, red capsicum, brown onion, fresh ginger and garlic 2 to 3 min, add the sauce
     and chicken breast fillet, toss until glossy.
   equipment: stovetop
   minutes: 4

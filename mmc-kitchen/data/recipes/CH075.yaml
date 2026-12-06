@@ -48,7 +48,7 @@ clone:
     start_grams: 82.0
   - id: tomato_paste
     name: Tomato paste
-    grams: 42.0
+    grams: 28.0
     state: as_purchased
     label_pct: 8.0
     pct_stated_on_label: true
@@ -57,7 +57,7 @@ clone:
     start_grams: 32.8
   - id: garlic
     name: Garlic
-    grams: 2.9
+    grams: 3.5
     state: raw
     label_pct: 1.0
     pct_stated_on_label: true
@@ -66,9 +66,9 @@ clone:
     start_grams: 4.1
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 65.0
+    grams: 64.0
     state: raw
-    cooked_grams: 49
+    cooked_grams: 48
     label_pct: 17.0
     pct_stated_on_label: true
     from_label:
@@ -76,7 +76,7 @@ clone:
     start_grams: 69.7
   - id: cream
     name: Cream, thickened
-    grams: 26.0
+    grams: 31.0
     state: as_purchased
     label_pct: 9.0
     pct_stated_on_label: true
@@ -103,7 +103,7 @@ clone:
     start_grams: 12.7
   - id: parmesan
     name: Parmesan
-    grams: 5.5
+    grams: 7.0
     state: as_purchased
     label_pct: 2.0
     pct_stated_on_label: true
@@ -112,7 +112,7 @@ clone:
     start_grams: 8.2
   - id: white_wine
     name: White wine (cooking)
-    grams: 8.0
+    grams: 5.0
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -121,7 +121,7 @@ clone:
     start_grams: 6.2
   - id: salt
     name: Salt
-    grams: 2.8
+    grams: 3.0
     state: as_purchased
     label_pct: 0.61
     pct_stated_on_label: false
@@ -130,7 +130,7 @@ clone:
     start_grams: 2.5
   - id: parsley
     name: Parsley, fresh
-    grams: 1.8
+    grams: 1.5
     state: raw
     label_pct: 0.52
     pct_stated_on_label: false
@@ -139,7 +139,7 @@ clone:
     start_grams: 2.1
   - id: vinegar_white
     name: White vinegar
-    grams: 1.6
+    grams: 1.1
     state: as_purchased
     label_pct: 0.37
     pct_stated_on_label: false
@@ -148,7 +148,7 @@ clone:
     start_grams: 1.5
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.6
+    grams: 1.7
     state: as_purchased
     label_pct: 0.32
     pct_stated_on_label: false
@@ -166,7 +166,7 @@ clone:
     start_grams: 1.1
   - id: cornflour
     name: Cornflour
-    grams: 1.0
+    grams: 1.2
     state: dry
     label_pct: 0.23
     pct_stated_on_label: false
@@ -174,14 +174,15 @@ clone:
     - Thickener
     start_grams: 0.9
   nutrition_per_serve:
-    energy_kj: 2604.9
+    energy_kj: 2660.2
     protein_g: 44.4
-    fat_g: 22.1
-    sat_fat_g: 8.4
-    carbs_g: 56.7
-    sugars_g: 12.9
-    fibre_g: 7.3
-    sodium_mg: 1481.5
+    fat_g: 24.3
+    sat_fat_g: 9.8
+    carbs_g: 55.7
+    sugars_g: 11.7
+    fibre_g: 6.9
+    sodium_mg: 1485.0
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.17
@@ -194,26 +195,28 @@ clone:
         ok: true
       energy_kj:
         target: 2600.0
-        got: 2604.9
-        err: 4.9
+        got: 2660.2
+        err: 60.2
         limit: 208.0
         ok: true
       fat_g:
         target: 21.6
-        got: 22.1
-        err: 0.5
+        got: 24.3
+        err: 2.7
         limit: 3.0
         ok: true
       carbs_g:
         target: 56.4
-        got: 56.7
-        err: 0.3
+        got: 55.7
+        err: -0.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1500
-      estimate: 1481.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1485.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: pasta_wholemeal
@@ -227,24 +230,24 @@ ldl_smart:
     state: raw
   - id: tomato_paste
     name: Tomato paste
-    grams: 42.0
+    grams: 28.0
     state: as_purchased
   - id: garlic
     name: Garlic
-    grams: 2.9
+    grams: 3.5
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 65.0
+    grams: 64.0
     state: raw
-    cooked_grams: 49
+    cooked_grams: 48
   - id: evap_milk_light
     name: Evaporated milk, light
-    grams: 26.0
+    grams: 31.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 1.8
+    grams: 2.1
     state: dry
   - id: whey
     name: Whey protein concentrate, unflavoured
@@ -256,27 +259,27 @@ ldl_smart:
     state: as_purchased
   - id: parmesan
     name: Parmesan
-    grams: 5.5
+    grams: 7.0
     state: as_purchased
   - id: white_wine
     name: White wine (cooking)
-    grams: 8.0
+    grams: 5.0
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 2.1
+    grams: 2.2
     state: as_purchased
   - id: parsley
     name: Parsley, fresh
-    grams: 1.8
+    grams: 1.5
     state: raw
   - id: vinegar_white
     name: White vinegar
-    grams: 1.6
+    grams: 1.1
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.6
+    grams: 1.7
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
@@ -288,14 +291,14 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2584.9
-    protein_g: 50.4
-    fat_g: 14.1
-    sat_fat_g: 2.7
-    carbs_g: 63.8
-    sugars_g: 15.6
-    fibre_g: 14.2
-    sodium_mg: 1238.6
+    energy_kj: 2589.6
+    protein_g: 50.7
+    fat_g: 14.5
+    sat_fat_g: 3.1
+    carbs_g: 63.3
+    sugars_g: 14.8
+    fibre_g: 13.8
+    sodium_mg: 1207.8
   swaps:
   - from: pasta_white
     to:
@@ -307,18 +310,18 @@ ldl_smart:
     to:
     - evap_milk_light
     - cornflour
-    grams: 26.0
+    grams: 31.0
     rule: cream to light evaporated milk plus cornflour
     claim: sfa_ldl
   - from: salt
-    grams: 0.7
+    grams: 0.8
     rule: salt cut by a quarter
     claim: sodium_bp
   - from: null
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 44.4
@@ -336,41 +339,47 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice chicken breast fillet. Chop brown onion, garlic and fresh parsley.
+- text: Weigh everything. Slice chicken breast fillet. Finely chop brown onion and garlic. Chop fresh parsley.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften brown onion and garlic in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt and curry powder or garam masala; tomato paste, thickened cream,
-    unflavoured whey protein concentrate, canola oil, white wine, parmesan, white vinegar, brown sugar and cornflour.
-    Simmer 5 min.'
+- text: 'Add the sauce: salt and curry powder or garam masala; thickened cream, tomato paste, unflavoured whey protein
+    concentrate, canola oil, parmesan, white wine, brown sugar, cornflour and white vinegar. Simmer 5 min, stirring
+    now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add brown onion, garlic and fresh parsley, the chicken breast fillet and the pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add fresh parsley for the last 3 min. Add the pasta and loosen with a splash of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

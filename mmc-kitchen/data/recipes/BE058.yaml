@@ -245,6 +245,7 @@ clone:
     sugars_g: 12.3
     fibre_g: 11.3
     sodium_mg: 1158.7
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.01
@@ -276,7 +277,9 @@ clone:
     sodium_mg:
       label: 1170
       estimate: 1158.7
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: broccoli
@@ -420,7 +423,7 @@ ldl_smart:
     to:
     - black_beans
     grams: 60
-    rule: add black_beans (60 g) for fibre and LDL
+    rule: add black beans (60 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.5
@@ -444,8 +447,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop broccoli, brown onion, red capsicum, canned black beans, frozen corn kernels and
-    garlic. Rinse canned beans.
+- text: Weigh everything. Finely chop brown onion and garlic. Chop broccoli, red capsicum, canned black beans and
+    frozen corn kernels. Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
@@ -461,16 +464,21 @@ method:
   minutes: 10
   passive: false
   n: 3
-- text: Warm the beans and broccoli, brown onion, red capsicum, canned black beans, frozen corn kernels and garlic
-    with canned crushed tomatoes, thickened cream, chipotle in adobo, sour cream, canola oil, white vinegar, unflavoured
-    whey protein concentrate, lime juice, beef stock powder, tomato paste, brown sugar and cornflour, 5 min.
+- text: Soften brown onion and garlic in a little oil, 5 min.
   equipment: stovetop
   minutes: 5
   passive: false
   n: 4
+- text: Add the beans, broccoli, red capsicum, canned black beans and frozen corn kernels and canned crushed tomatoes,
+    thickened cream, chipotle in adobo, sour cream, canola oil, white vinegar, unflavoured whey protein concentrate,
+    lime juice, beef stock powder, tomato paste, brown sugar and cornflour. Simmer 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 5
 - text: Portion basmati rice, beans, lean diced beef and toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false
-  n: 5
+  n: 6
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

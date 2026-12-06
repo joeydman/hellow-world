@@ -60,6 +60,7 @@ clone:
     sugars_g: 0.0
     fibre_g: 0.7
     sodium_mg: 199.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 0.91
@@ -91,7 +92,9 @@ clone:
     sodium_mg:
       label: 32
       estimate: 199.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: popcorn_kernels
@@ -106,19 +109,19 @@ ldl_smart:
     name: Salt
     grams: 0.3
     state: as_purchased
-  - id: tofu_firm
-    name: Tofu, firm
-    grams: 2.3
+  - id: whey
+    name: Whey protein concentrate, unflavoured
+    grams: 0.4
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 184.9
+    energy_kj: 178.7
     protein_g: 1.0
-    fat_g: 2.7
+    fat_g: 2.5
     sat_fat_g: 1.2
     carbs_g: 3.7
-    sugars_g: 0.0
+    sugars_g: 0.1
     fibre_g: 0.7
-    sodium_mg: 162.0
+    sodium_mg: 162.3
   swaps:
   - from: coconut_oil
     to:
@@ -132,9 +135,9 @@ ldl_smart:
     claim: sodium_bp
   - from: null
     to:
-    - tofu_firm
-    grams: 2.3
-    rule: add 2 g tofu_firm to reach 1 g protein
+    - whey
+    grams: 0.4
+    rule: add 0.4 g whey to reach 1 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 1.0
@@ -144,7 +147,7 @@ ldl_smart:
   method_changes:
   - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
     herbs.
-  - Press the extra tofu, cube it and brown it with the rest.
+  - Mix the extra whey in with the dry ingredients.
 ldl_overrides: {}
 equipment:
 - air fryer or oven

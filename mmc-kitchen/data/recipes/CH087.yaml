@@ -193,6 +193,7 @@ clone:
     sugars_g: 8.2
     fibre_g: 11.5
     sodium_mg: 1162.9
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.12
@@ -224,7 +225,9 @@ clone:
     sodium_mg:
       label: 816
       estimate: 1162.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: basmati_rice
@@ -389,14 +392,14 @@ method:
   minutes: 3
   passive: false
   n: 4
-- text: Add brown onion, kale, garlic and fresh ginger and the liquids (canned crushed tomatoes, tomato paste, thickened
-    cream, full fat greek yoghurt, lemon juice, unflavoured whey protein concentrate, canola oil, brown sugar and
-    cornflour). Pressure cook 8 min, natural release 10 min.
+- text: Add brown onion, kale, garlic and fresh ginger and the liquids (canned crushed tomatoes, tomato paste, lemon
+    juice, unflavoured whey protein concentrate, canola oil, brown sugar and cornflour). Pressure cook 8 min, natural
+    release 10 min.
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 5
-- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+- text: Stir in thickened cream and full fat greek yoghurt off the boil and warm through gently. Season to taste.
   equipment: stovetop
   minutes: 3
   passive: false

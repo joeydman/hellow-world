@@ -29,7 +29,7 @@ clone:
   ingredients:
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 9.5
+    grams: 10.5
     state: as_purchased
     label_pct: 27.0
     pct_stated_on_label: true
@@ -38,7 +38,7 @@ clone:
     start_grams: 12.3
   - id: peanut_butter
     name: Peanut butter, no added sugar or salt
-    grams: 5.5
+    grams: 4.7
     state: as_purchased
     label_pct: 12.0
     pct_stated_on_label: true
@@ -65,7 +65,7 @@ clone:
     start_grams: 3.1
   - id: peanuts
     name: Peanuts, roasted unsalted
-    grams: 3.6
+    grams: 3.2
     state: as_purchased
     label_pct: 6.0
     pct_stated_on_label: true
@@ -74,7 +74,7 @@ clone:
     start_grams: 2.7
   - id: cocoa
     name: Cocoa powder
-    grams: 1.8
+    grams: 1.6
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -92,7 +92,7 @@ clone:
     start_grams: 1.1
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 0.6
+    grams: 1.2
     state: as_purchased
     label_pct: 2.02
     pct_stated_on_label: false
@@ -100,55 +100,60 @@ clone:
     - Sunflower Oil
     start_grams: 0.9
   nutrition_per_serve:
-    energy_kj: 638.3
-    protein_g: 11.7
-    fat_g: 8.8
-    sat_fat_g: 1.9
-    carbs_g: 6.1
-    sugars_g: 4.3
-    fibre_g: 1.9
-    sodium_mg: 23.0
+    energy_kj: 641.8
+    protein_g: 12.2
+    fat_g: 8.7
+    sat_fat_g: 1.8
+    carbs_g: 6.0
+    sugars_g: 4.2
+    fibre_g: 1.8
+    sodium_mg: 24.8
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.14
     checks:
       protein_g:
         target: 11.2
-        got: 11.7
-        err: 0.5
+        got: 12.2
+        err: 1.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 660.0
-        got: 638.3
-        err: -21.7
+        got: 641.8
+        err: -18.2
         limit: 52.8
         ok: true
       fat_g:
         target: 6.8
-        got: 8.8
-        err: 2.0
+        got: 8.7
+        err: 1.9
         limit: 3.0
         ok: true
       carbs_g:
         target: 6.5
-        got: 6.1
-        err: -0.4
+        got: 6.0
+        err: -0.5
         limit: 5.0
         ok: true
     sodium_mg:
       label: 67
-      estimate: 23.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 24.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 9.5
+    grams: 10.5
     state: as_purchased
   - id: peanut_butter
     name: Peanut butter, no added sugar or salt
-    grams: 5.5
+    grams: 4.7
     state: as_purchased
   - id: cashews
     name: Cashews
@@ -160,11 +165,11 @@ ldl_smart:
     state: as_purchased
   - id: peanuts
     name: Peanuts, roasted unsalted
-    grams: 3.6
+    grams: 3.2
     state: as_purchased
   - id: cocoa
     name: Cocoa powder
-    grams: 1.8
+    grams: 1.6
     state: as_purchased
   - id: dark_choc
     name: Dark chocolate, 70%
@@ -172,23 +177,25 @@ ldl_smart:
     state: as_purchased
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 0.6
+    grams: 1.2
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 638.3
-    protein_g: 11.7
-    fat_g: 8.8
-    sat_fat_g: 1.9
-    carbs_g: 6.1
-    sugars_g: 4.3
-    fibre_g: 1.9
-    sodium_mg: 23.0
+    energy_kj: 641.8
+    protein_g: 12.2
+    fat_g: 8.7
+    sat_fat_g: 1.8
+    carbs_g: 6.0
+    sugars_g: 4.2
+    fibre_g: 1.8
+    sodium_mg: 24.8
   swaps: []
   targets:
     protein_g_min: 11.2
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:
@@ -200,7 +207,7 @@ fridge_days: 14
 freezer_months: 3
 freeze_note: ''
 method:
-- text: 'Blend: unflavoured whey protein concentrate, no added sugar or salt peanut butter, cashews, dried dates,
+- text: 'Blend: unflavoured whey protein concentrate, cashews, no added sugar or salt peanut butter, dried dates,
     roasted unsalted peanuts, cocoa powder, 70% dark chocolate and sunflower oil.'
   equipment: Nutribullet
   minutes: 5

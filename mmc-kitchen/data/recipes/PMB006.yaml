@@ -79,7 +79,7 @@ clone:
     start_grams: 0.4
   - id: tomato
     name: Tomato
-    grams: 29.0
+    grams: 25.0
     state: raw
     label_pct: 7.92
     pct_stated_on_label: true
@@ -97,7 +97,7 @@ clone:
     start_grams: 20.8
   - id: cream
     name: Cream, thickened
-    grams: 16.5
+    grams: 15.5
     state: as_purchased
     label_pct: 5.28
     pct_stated_on_label: true
@@ -106,7 +106,7 @@ clone:
     start_grams: 14.7
   - id: butter
     name: Butter
-    grams: 2.3
+    grams: 2.7
     state: as_purchased
     label_pct: 1.16
     pct_stated_on_label: true
@@ -177,24 +177,16 @@ clone:
     from_label:
     - Butter Chicken Sauce > Brown Sugar
     start_grams: 0.1
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.01
-    pct_stated_on_label: false
-    from_label:
-    - Butter Chicken Sauce > Thickener
-    start_grams: 0.0
   nutrition_per_serve:
-    energy_kj: 1334.5
+    energy_kj: 1328.1
     protein_g: 41.6
     fat_g: 13.2
     sat_fat_g: 6.0
-    carbs_g: 6.1
-    sugars_g: 4.4
+    carbs_g: 5.9
+    sugars_g: 4.3
     fibre_g: 4.2
-    sodium_mg: 597.6
+    sodium_mg: 600.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.24
@@ -207,8 +199,8 @@ clone:
         ok: true
       energy_kj:
         target: 1350.0
-        got: 1334.5
-        err: -15.5
+        got: 1328.1
+        err: -21.9
         limit: 108.0
         ok: true
       fat_g:
@@ -219,14 +211,16 @@ clone:
         ok: true
       carbs_g:
         target: 8.1
-        got: 6.1
-        err: -2.0
+        got: 5.9
+        err: -2.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 587
-      estimate: 597.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 600.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -252,7 +246,7 @@ ldl_smart:
     state: as_purchased
   - id: tomato
     name: Tomato
-    grams: 29.0
+    grams: 25.0
     state: raw
   - id: onion
     name: Onion, brown
@@ -260,15 +254,15 @@ ldl_smart:
     state: raw
   - id: evap_milk_light
     name: Evaporated milk, light
-    grams: 16.5
+    grams: 15.5
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 0.6
+    grams: 0.5
     state: dry
   - id: evoo
     name: Extra virgin olive oil
-    grams: 1.8
+    grams: 2.2
     state: as_purchased
   - id: garlic
     name: Garlic
@@ -303,26 +297,26 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1450.1
-    protein_g: 46.4
-    fat_g: 8.7
-    sat_fat_g: 1.4
-    carbs_g: 15.9
-    sugars_g: 6.1
+    energy_kj: 1456.7
+    protein_g: 46.3
+    fat_g: 9.1
+    sat_fat_g: 1.5
+    carbs_g: 15.6
+    sugars_g: 5.9
     fibre_g: 7.6
-    sodium_mg: 666.2
+    sodium_mg: 665.0
   swaps:
   - from: cream
     to:
     - evap_milk_light
     - cornflour
-    grams: 16.5
+    grams: 15.5
     rule: cream to light evaporated milk plus cornflour
     claim: sfa_ldl
   - from: butter
     to:
     - evoo
-    grams: 2.3
+    grams: 2.7
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: salt
@@ -367,16 +361,21 @@ method:
   minutes: 6
   passive: false
   n: 2
-- text: 'Add the sauce parts: curry powder or garam masala, taco or fajita seasoning and salt; thickened cream,
-    tomato paste, canola oil, butter, lemon juice, white sugar, white vinegar, brown sugar and cornflour; tomato,
-    brown onion, garlic and fresh ginger. Pressure cook 8 min.'
+- text: 'Add the sauce parts: curry powder or garam masala, taco or fajita seasoning and salt; tomato paste, canola
+    oil, butter, lemon juice, white sugar, white vinegar and brown sugar; brown onion, tomato, garlic and fresh
+    ginger. Pressure cook 8 min.'
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 3
+- text: Release the pressure, then stir in thickened cream on saute and warm through gently. Do not boil hard.
+  equipment: pressure cooker
+  minutes: 3
+  passive: false
+  n: 4
 - text: Reduce until thick. Portion into 2 serves per batch as MMC does.
   equipment: bench
   minutes: 5
   passive: false
-  n: 4
+  n: 5
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

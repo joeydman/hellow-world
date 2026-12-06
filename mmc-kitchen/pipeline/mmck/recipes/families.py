@@ -31,7 +31,7 @@ fam("curry", ["pressure cooker", "stovetop", "digital scale"], 15, 35, 3, 3, [
     S("Brown {protein} in batches in a little oil on saute, 4 to 5 min.", "stovetop", 8),
     S("Fry the aromatics and paste or spices for 1 to 2 min until fragrant: {sauce_spices}.", "stovetop", 3),
     S("Add {veg} and the liquids ({sauce_liquids}). Pressure cook {pc}, natural release 10 min.", "pressure cooker", 25, True),
-    S("Stir in any cream, yoghurt or greens at the end. Season to taste.", "stovetop", 3),
+    S("Stir in {dairy} off the boil and warm through gently. Season to taste.", "stovetop", 3),
     S("Portion into containers with the {carb}. Cool, lid and refrigerate within 2 hours.", "bench", 5),
 ])
 fam("braise", ["pressure cooker", "slow cooker (alternative)", "digital scale"], 20, 60, 3, 3, [
@@ -42,12 +42,13 @@ fam("braise", ["pressure cooker", "slow cooker (alternative)", "digital scale"],
     S("Meanwhile cook the {carb}.", "stovetop", 20, True),
     S("Reduce the sauce on saute if thin. Portion with {carb} and {veg}. Cool and refrigerate within 2 hours.", "bench", 8),
 ])
-fam("pasta", ["stovetop", "digital scale"], 10, 20, 3, 3, [
-    S("Weigh everything. Slice {protein}. Chop {veg}.", "bench", 8),
-    S("Boil the {carb} in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.", "stovetop", 12, True),
-    S("Cook {protein} in a large pan, 6 to 8 min. Set aside.", "stovetop", 8),
-    S("Build the sauce in the same pan: {sauce_spices}; {sauce_liquids}. Simmer 5 min.", "stovetop", 7),
-    S("Add {veg}, the {protein} and the pasta. Loosen with pasta water.", "stovetop", 3),
+fam("pasta", ["stovetop", "digital scale"], 10, 30, 3, 3, [
+    S("Weigh everything. Slice {protein}. Finely chop {aromatics}. Chop {veg}.", "bench", 8),
+    S("Soften {aromatics} in a little oil over medium heat, 6 to 8 min.", "stovetop", 8),
+    S("Add {protein} and brown, 6 to 8 min. {break_up}", "stovetop", 8),
+    S("Add the sauce: {sauce_spices}; {sauce_liquids}. Simmer {simmer}, stirring now and then.", "stovetop", 15, True),
+    S("Meanwhile boil the {carb} in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.", "stovetop", 12, True),
+    S("Add {veg} for the last 3 min. Add the pasta and loosen with a splash of pasta water.", "stovetop", 4),
     S("Portion. Cool and refrigerate within 2 hours.", "bench", 5),
 ], "Freezes well. Add a splash of water when reheating.")
 fam("pasta_bake", ["oven", "stovetop", "digital scale"], 15, 40, 3, 3, [
@@ -92,15 +93,17 @@ fam("noodles", ["wok", "digital scale"], 15, 15, 3, 2, [
     S("Add the noodles and sauce, toss 2 min. Portion.", "stovetop", 3),
 ], "Noodles soften after freezing. Best from the fridge.")
 fam("mexican", ["pressure cooker", "stovetop", "digital scale"], 15, 30, 3, 3, [
-    S("Weigh everything. Chop {veg}. Rinse canned beans.", "bench", 10),
+    S("Weigh everything. Finely chop {aromatics}. Chop {veg}. Rinse canned beans.", "bench", 10),
     S("Cook the {carb} with a pinch of the spice mix.", "pressure cooker", 15, True),
     S("Season {protein} with {sauce_spices}. Cook in a hot pan 6 to 8 min (or pressure cook 10 min and shred).", "stovetop", 10),
-    S("Warm the beans and {veg} with {sauce_liquids}, 5 min.", "stovetop", 5),
+    S("Soften {aromatics} in a little oil, 5 min.", "stovetop", 5),
+    S("Add the beans, {veg} and {sauce_liquids}. Simmer 5 min.", "stovetop", 5),
     S("Portion {carb}, beans, {protein} and toppings. Keep sour cream or mayo in a small pot.", "bench", 6),
 ])
 fam("risotto", ["stovetop", "digital scale"], 10, 30, 3, 3, [
-    S("Weigh everything. Dice {protein} and {veg}.", "bench", 8),
+    S("Weigh everything. Dice {protein}. Chop {veg}. Finely chop {aromatics}.", "bench", 8),
     S("Cook {protein} in a pan 6 to 8 min. Set aside.", "stovetop", 8),
+    S("Soften {aromatics} in the same pan, 5 min.", "stovetop", 5),
     S("Toast the {carb} 1 min, then add hot stock a ladle at a time for 18 min (quinoa: simmer 12 min covered).", "stovetop", 18),
     S("Stir in {veg}, {sauce_spices}, {sauce_liquids} and the protein.", "stovetop", 4),
     S("Portion. Cool and refrigerate within 2 hours.", "bench", 5),
@@ -109,14 +112,14 @@ fam("tray_roast", ["oven", "air fryer (small batches)", "digital scale"], 15, 35
     S("Weigh everything. Heat the oven to 220 C (200 C fan). Cut {carb} and {veg} into even pieces.", "bench", 12),
     S("Toss {carb} and {veg} with the oil and seasoning. Roast 30 to 35 min, turning once.", "oven", 35, True),
     S("Season {protein} with {sauce_spices}. Pan-sear 3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.", "stovetop", 15),
-    S("Blend or mix any sauce: {sauce_liquids}.", "Nutribullet", 3),
+    S("{sauce_step}", "stovetop", 3),
     S("Slice {protein} and portion with the roast vegetables. Sauce in a small pot.", "bench", 6),
 ])
 fam("mash", ["stovetop", "pressure cooker (mash)", "digital scale"], 15, 30, 3, 3, [
     S("Weigh everything. Peel and cube {carb} or {veg} for the mash.", "bench", 10),
     S("Pressure cook the mash vegetables 8 min with 1 cup water (or boil 15 min). Drain and mash with the dairy.", "pressure cooker", 15, True),
     S("Season {protein} with {sauce_spices}. Pan-sear or grill, 5 to 6 min a side to 74 C for chicken.", "stovetop", 12),
-    S("Steam the green vegetables 4 min. Make the sauce: {sauce_liquids}.", "stovetop", 5),
+    S("Steam the green vegetables 4 min. {sauce_step}", "stovetop", 5),
     S("Portion. Cool and refrigerate within 2 hours.", "bench", 5),
 ])
 fam("crumbed", ["air fryer", "oven", "digital scale"], 20, 25, 3, 2, [
@@ -124,22 +127,23 @@ fam("crumbed", ["air fryer", "oven", "digital scale"], 20, 25, 3, 2, [
     S("Crumb the {protein}. Spray lightly with oil.", "bench", 8),
     S("Air fry at 200 C for 12 to 14 min, turning halfway, to 74 C inside.", "air fryer", 14, True),
     S("Roast or cook the {carb} and {veg} (oven 220 C, 30 min, or per the recipe).", "oven", 30, True),
-    S("Make the sauce: {sauce_liquids}. Portion with the sauce in a small pot to keep the crumb crisp.", "bench", 6),
+    S("{sauce_step} Portion with the sauce in a small pot to keep the crumb crisp.", "stovetop", 6),
 ], "Re-crisp in the air fryer at 180 C for 5 to 8 min.")
 fam("soup", ["pressure cooker", "digital scale"], 15, 25, 3, 3, [
     S("Weigh everything. Dice {protein} and {veg}.", "bench", 10),
     S("Saute onion, garlic and {sauce_spices} 3 min.", "pressure cooker", 4),
     S("Add {protein}, {veg}, stock and water. Pressure cook 10 min, quick release.", "pressure cooker", 20, True),
-    S("Shred the chicken, thicken with cornflour slurry if wanted, season and portion.", "bench", 6),
+    S("{shred}Thicken with a cornflour slurry if wanted, season and portion.", "bench", 6),
 ])
 fam("meal_base", ["pressure cooker", "digital scale"], 10, 25, 3, 3, [
     S("Weigh everything. Dice {protein}.", "bench", 6),
     S("Brown {protein} on saute, 5 min.", "pressure cooker", 6),
     S("Add the sauce parts: {sauce_spices}; {sauce_liquids}; {veg}. Pressure cook {pc}.", "pressure cooker", 25, True),
+    S("Release the pressure, then stir in {dairy} on saute and warm through gently. Do not boil hard.", "pressure cooker", 3),
     S("Reduce until thick. Portion into 2 serves per batch as MMC does.", "bench", 5),
 ])
 fam("pie", ["oven", "pressure cooker", "digital scale"], 25, 60, 3, 3, [
-    S("Make the filling: brown {protein}, add {veg}, {sauce_liquids} and {sauce_spices}. Pressure cook {pc}. Cool completely.", "pressure cooker", 35, True),
+    S("Make the filling: brown {protein}, add {veg}, {sauce_liquids} and {sauce_spices}. Pressure cook {pc}. Stir in {dairy} once released. Cool completely.", "pressure cooker", 35, True),
     S("Line pie tins with pastry, fill, and top with pastry. Brush with egg or milk.", "bench", 12),
     S("Bake at 200 C (180 C fan) 30 to 35 min until golden.", "oven", 35, True),
 ], "Freeze baked pies. Reheat from frozen in the air fryer at 180 C for 25 min.")
@@ -157,13 +161,13 @@ fam("jerky", ["air fryer or oven", "digital scale"], 15, 240, 14, 3, [
 fam("cookie", ["oven", "digital scale"], 15, 14, 7, 3, [
     S("Weigh everything. Heat the oven to 180 C (160 C fan). Line two trays.", "bench", 5),
     S("Mix the wet ingredients, then the dry: {all}.", "bench", 8),
-    S("Scoop into even balls on the scale and flatten slightly.", "bench", 6),
-    S("Bake 10 to 12 min. They firm as they cool.", "oven", 12, True),
+    S("Weigh the raw dough and divide it by the number of serves. Scoop even balls on the scale and flatten slightly.", "bench", 6),
+    S("Bake 10 to 12 min. They firm as they cool. Each cookie weighs about 10% less once baked because water bakes off; the nutrition is per cookie, not per baked gram.", "oven", 12, True),
 ])
 fam("muffin", ["oven", "digital scale"], 15, 22, 5, 3, [
     S("Weigh everything. Heat the oven to 180 C (160 C fan). Line a muffin tin.", "bench", 5),
     S("Whisk the wet ingredients, fold in the dry: {all}.", "bench", 8),
-    S("Divide evenly by weight and bake 20 to 22 min until a skewer comes out clean.", "oven", 22, True),
+    S("Divide the raw batter evenly by weight and bake 20 to 22 min until a skewer comes out clean. Baked muffins weigh about 10% less; the nutrition is per muffin.", "oven", 22, True),
 ])
 fam("ball", ["Nutribullet or food processor", "digital scale"], 15, 0, 14, 3, [
     S("Blend: {all}.", "Nutribullet", 5),
@@ -183,7 +187,8 @@ fam("yoghurt_pot", ["digital scale"], 5, 0, 3, 0, [
     S("Weigh the yoghurt into pots. Keep the muesli parts in a separate small container: {all}.", "bench", 5),
 ], "Do not freeze.")
 fam("shake", ["Nutribullet", "digital scale"], 3, 0, 1, 0, [
-    S("Blend: {all}. Drink fresh, or refrigerate up to 24 hours.", "Nutribullet", 2),
+    S("Pour {water_ml} mL cold water into the jug. Swap up to half of it for ice for a thicker, colder shake.", "Nutribullet", 1),
+    S("Add {all} and blend 30 seconds. Drink fresh, or refrigerate up to 24 hours.", "Nutribullet", 2),
 ], "Make fresh.")
 fam("snack", ["air fryer or oven", "digital scale"], 5, 15, 7, 0, [
     S("Prepare: {all}. Air fry or roast until crisp (popcorn: stovetop in a lidded pot).", "air fryer", 15, True),
@@ -232,23 +237,70 @@ def _join(xs):
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
+AROMATICS = {"onion", "garlic", "ginger", "carrot", "celery", "leek", "shallot"}
+DAIRY = {"cream", "evap_milk_light", "sour_cream", "sour_cream_light", "greek_yoghurt", "hp_yoghurt", "cream_cheese", "cream_cheese_light"}
+MINCE = {"chicken_mince", "beef_mince_regular", "beef_mince_5star", "pork_mince", "lamb_mince"}
+THICK = {"cornflour", "gravy_powder"}
+NOT_COOKED = {"water"}  # handled by its own step, never named in a list
+_NONE = re.compile(r"\bnone\b")
+
+
+def _clean(text: str) -> str:
+    """Drop sentences that name nothing ('Chop none.') and tidy what is left."""
+    parts = re.split(r"(?<=[.])\s+", text.strip())
+    keep = [p for p in parts if p and not _NONE.search(p)]
+    out = " ".join(keep).strip()
+    out = re.sub(r"\s*;\s*(?=[.;])", "", out)  # 'spices; .' after a dropped list
+    out = re.sub(r"\(\s*\)", "", out)
+    return re.sub(r"\s{2,}", " ", out).strip()
+
+
 def method(family: str, lines: list[dict], ingredients: dict) -> list[dict]:
-    ids = [l["id"] for l in sorted(lines, key=lambda l: -l["grams"])]
+    ids = [l["id"] for l in sorted(lines, key=lambda l: -l["grams"]) if l["id"] not in NOT_COOKED]
+    steps = F[family]["steps"]
+    uses = lambda key: any("{" + key + "}" in st["text"] for st in steps)
     protein = [i for i in ids if i in PROTEIN]
     carb = [i for i in ids if i in CARB]
+    if set(carb) - {"potato", "sweet_potato"} and set(carb) & {"potato", "sweet_potato"}:
+        carb = [i for i in carb if i not in ("potato", "sweet_potato")]  # potato with rice cooks in the sauce
+    aromatics = [i for i in ids if i in AROMATICS] if uses("aromatics") else []
+    dairy = [i for i in ids if i in DAIRY] if uses("dairy") else []
     veg_like = {"bamboo_shoots", "chickpeas", "black_beans", "kidney_beans", "edamame", "sundried_tomato", "pineapple"}
-    veg = [i for i in ids if (ingredients[i]["aisle"] in ("Fruit and veg", "Frozen") or i in veg_like) and i not in CARB
-           and i not in ("lemon_juice", "lime_juice")]
-    rest = [i for i in ids if i not in set(protein) | set(carb) | set(veg)]
+    veg = [i for i in ids if (ingredients[i]["aisle"] in ("Fruit and veg", "Frozen") or i in veg_like) and i not in carb
+           and i not in ("lemon_juice", "lime_juice") and i not in aromatics]
+    rest = [i for i in ids if i not in set(protein) | set(carb) | set(veg) | set(aromatics) | set(dairy)]
     spices = [i for i in rest if ingredients[i]["aisle"] in ("Herbs and spices",) or i in ("garlic", "ginger", "curry_paste")]
     liquids = [i for i in rest if i not in spices]
-    fill = {"protein": _join(_names(protein, ingredients)) if protein else "the protein",
-            "carb": _join(_names(carb, ingredients)) if carb else "the base",
-            "veg": _join(_names(veg, ingredients)) if veg else "the vegetables",
-            "sauce_spices": _join(_names(spices, ingredients)), "sauce_liquids": _join(_names(liquids, ingredients)),
-            "all": _join(_names(ids, ingredients)),
+    nm = lambda xs: _join(_names(xs, ingredients))
+    mince_only = bool(protein) and all(p in MINCE for p in protein)
+    water = sum(l["grams"] for l in lines if l["id"] == "water")
+    if uses("sauce_step"):  # the oil goes on the roast or the pan, not in the sauce
+        liquids = [i for i in liquids if not (i.endswith("_oil") or i == "evoo")]
+    if set(liquids) & THICK or any(i.startswith("stock_") for i in liquids):
+        sauce_step = (f"Make the sauce in a small pan: whisk {nm(liquids)} into about 150 mL cold water, "
+                      "bring to a simmer and stir 2 min until thick.")
+    else:
+        sauce_step = f"Mix the sauce: {nm(liquids)}."
+    fill = {"protein": nm(protein), "carb": nm(carb), "veg": nm(veg),
+            "aromatics": nm(aromatics), "dairy": nm(dairy),
+            "sauce_spices": nm(spices), "sauce_liquids": nm(liquids), "sauce_step": sauce_step,
+            "all": nm(ids),
+            "break_up": "Break up the mince with a spoon." if mince_only else "",
+            "simmer": "15 min" if mince_only else "5 min",
+            "shred": "Shred the chicken. " if set(protein) & {"chicken_breast", "chicken_thigh"} else "",
+            "water_ml": str(int(round(water / 10) * 10)) if water >= 20 else "none",
             "pc": "25 min" if set(protein) & {"beef_diced_lean", "beef_chuck", "beef_strips", "beef_rump", "lamb_diced"} else "8 min"}
     out = []
-    for i, st in enumerate(F[family]["steps"], 1):
-        out.append({**st, "n": i, "text": st["text"].format(**fill)})
+    for st in steps:
+        text = st["text"]
+        if mince_only:  # mince is not sliced, diced or trimmed
+            text = re.sub(r"(Slice|Dice|Trim) \{protein\}[^.]*\.\s*", "", text)
+            text = text.replace("Dice {protein} and {veg}", "Dice {veg}")
+        for key in ("protein", "carb", "veg", "aromatics", "dairy"):
+            if fill[key] == "none":  # take an empty list out of a longer list before the sentence is judged
+                text = re.sub(r"(the )?\{" + key + r"\}(, | and )", "", text)
+                text = re.sub(r"(,| and) (the )?\{" + key + r"\}", "", text)
+        text = _clean(text.format(**fill))
+        if text:
+            out.append({**st, "n": len(out) + 1, "text": text})
     return out

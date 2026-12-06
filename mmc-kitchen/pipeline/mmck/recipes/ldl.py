@@ -43,6 +43,8 @@ SWAPS = {
     "mayo": ([("mayo_light", 1.0)], "sfa_ldl", "whole-egg mayonnaise to light mayonnaise"),
 }
 # Legume added where it fits the dish (dry or drained grams per serve)
+SWEET = {"shake", "cookie", "muffin", "ball", "bar", "oat_slice", "snack"}
+BAKED = {"cookie", "muffin", "bar", "oat_slice", "ball"}
 ADD_LEGUME = {"curry": ("chickpeas", 70), "braise": ("red_lentils", 20), "mexican": ("black_beans", 60),
               "soup": ("red_lentils", 20), "stroganoff": ("chickpeas", 60), "stir_fry": ("edamame", 50),
               "meal_base": ("chickpeas", 60), "risotto": ("chickpeas", 60), "tray_roast": ("chickpeas", 60),
@@ -73,12 +75,16 @@ HOW = {
 }
 
 
-def how_to(swaps: list[dict], lines: list[dict]) -> list[str]:
+def how_to(swaps: list[dict], lines: list[dict], family: str = "") -> list[str]:
     ids = {l["id"] for l in lines}
     seen: list[str] = []
     for sw in swaps:
         for t in sw.get("to") or []:
             txt = HOW.get(t)
+            if t == "evoo" and family in BAKED:
+                txt = "Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix)."
+            if t == "whey" and family == "shake":
+                txt = "Add the extra whey with the other powders before blending."
             if t == "red_lentils" and sw.get("from") != "basmati_rice":
                 txt = ("Rinse the red lentils and simmer them in the sauce with 3 times their weight of water "
                        "for 15 min. They break down and thicken it.")
@@ -166,7 +172,8 @@ def make(product: dict, family: str, clone_lines: list[dict], label: dict, overr
     if main and family in ADD_LEGUME and legume_cooked < LEGUME_SERVE_COOKED_G:
         leg, g = ADD_LEGUME[family]
         lines = _merge(lines + [{"id": leg, "grams": g}])
-        swaps_done.append({"from": None, "to": [leg], "grams": g, "rule": f"add {leg} ({g} g) for fibre and LDL", "claim": "pulses_ldl"})
+        swaps_done.append({"from": None, "to": [leg], "grams": g, "rule": f"add {leg.replace('_', ' ')} ({g} g) for fibre and LDL",
+                           "claim": "soy_ldl" if leg == "edamame" else "pulses_ldl"})
 
     tab = table()
     notes = []
@@ -174,22 +181,45 @@ def make(product: dict, family: str, clone_lines: list[dict], label: dict, overr
     if main:
         _trim_sat(lines, swaps_done, tab)
 
-    # Protein: at least MMC, and at least 40 g for mains
+    # Protein: at least MMC, and at least 40 g for mains. Sweet and snack items get whey, never meat.
     p_target = max(float(label["protein_g"]), MAIN_PROTEIN_MIN if main else 0.0)
     t = totals(lines)
+    boost = None
     if t["protein_g"] < p_target - 0.05:
-        booster = lean if any(l["id"] in PROTEIN for l in lines) else ("hp_yoghurt" if family in ("yoghurt_pot",) else "whey" if family in ("shake", "cookie", "muffin", "ball", "bar", "oat_slice") else "tofu_firm")
+        if family in SWEET:
+            booster = "whey"
+        elif family == "yoghurt_pot":
+            booster = "hp_yoghurt"
+        elif any(l["id"] in PROTEIN for l in lines):
+            booster = lean
+        else:
+            booster = "tofu_firm"
         per_g = tab[booster][1]
         need = (p_target - t["protein_g"]) / per_g
         cur = next((l["grams"] for l in lines if l["id"] == booster), 0.0)
         cap = max(cur * 0.6, (180.0 if booster == "tofu_firm" else 120.0) if main else 15.0)
         add = min(need, cap)
         lines = _merge(lines + [{"id": booster, "grams": add}])
-        swaps_done.append({"from": None, "to": [booster], "grams": round(add, 1), "rule": f"add {round(add)} g {booster} to reach {p_target:.0f} g protein", "claim": "protein_muscle"})
+        boost = {"from": None, "to": [booster], "grams": 0.0, "rule": "", "claim": "soy_ldl" if booster == "tofu_firm" else "protein_muscle",
+                 "_id": booster, "_cur": cur, "_max": cur + cap}
+        swaps_done.append(boost)
 
     if main:
         _trim_sat(lines, swaps_done, tab)  # again, in case the protein top-up added saturated fat
     lines = [{"id": l["id"], "grams": _round(l["grams"])} for l in lines]
+    lines = [l for l in lines if l["grams"] >= 0.2]
+    if boost:
+        # Rounding can undo a small top-up; step the booster up in its rounding unit until the target is met
+        bl = next(l for l in lines if l["id"] == boost["_id"])
+        for _ in range(400):
+            if totals(lines)["protein_g"] >= p_target - 0.05 or bl["grams"] >= boost["_max"]:
+                break
+            g = bl["grams"]
+            bl["grams"] = _round(g + (1.0 if g >= 20 else 0.5 if g >= 5 else 0.1))
+        added = round(bl["grams"] - boost.pop("_cur"), 1)
+        boost.pop("_max"); bid = boost.pop("_id")
+        boost["grams"] = added
+        boost["rule"] = f"add {added:g} g {bid.replace('_', ' ')} to reach {p_target:.0f} g protein"
     t = totals(lines)
     if main and t["sat_fat_g"] > SAT_MAX:
         notes.append(f"Saturated fat {t['sat_fat_g']} g is above the 5 g target after all swaps.")
@@ -202,7 +232,7 @@ def make(product: dict, family: str, clone_lines: list[dict], label: dict, overr
     assert not any(f in n for n in names for f in FORBIDDEN)
     return {"ingredients": [{"id": l["id"], "grams": _round(l["grams"])} for l in lines], "swaps": swaps_done,
             "totals": totals([{"id": l["id"], "grams": _round(l["grams"])} for l in lines]), "notes": notes,
-            "method_changes": how_to(swaps_done, lines),
+            "method_changes": how_to(swaps_done, lines, family),
             "targets": {"protein_g_min": p_target, "sat_fat_g_max": SAT_MAX if main else None,
                         "fibre_g_min": FIBRE_MIN if main else None}, "main": main}
 

@@ -40,7 +40,7 @@ clone:
     start_grams: 26.2
   - id: dark_choc
     name: Dark chocolate, 70%
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
     label_pct: 13.9
     pct_stated_on_label: true
@@ -58,15 +58,6 @@ clone:
     - Marshmallow > Glucose Syrup
     - Marshmallow > Sugar
     start_grams: 1.7
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.1
-    pct_stated_on_label: false
-    from_label:
-    - Marshmallow > Corn Starch
-    start_grams: 0.1
   - id: brown_sugar
     name: Brown sugar
     grams: 1.5
@@ -96,7 +87,7 @@ clone:
     start_grams: 0.6
   - id: peanuts
     name: Peanuts, roasted unsalted
-    grams: 0.7
+    grams: 0.6
     state: as_purchased
     label_pct: 1.0
     pct_stated_on_label: true
@@ -122,46 +113,51 @@ clone:
     - Cashew
     start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 719.2
-    protein_g: 21.2
-    fat_g: 5.0
-    sat_fat_g: 2.8
-    carbs_g: 10.3
-    sugars_g: 9.0
+    energy_kj: 692.9
+    protein_g: 21.1
+    fat_g: 4.6
+    sat_fat_g: 2.6
+    carbs_g: 9.6
+    sugars_g: 8.5
     fibre_g: 0.8
-    sodium_mg: 62.8
+    sodium_mg: 62.2
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.05
     checks:
       protein_g:
         target: 20.2
-        got: 21.2
-        err: 1.0
+        got: 21.1
+        err: 0.9
         limit: 2.0
         ok: true
       energy_kj:
         target: 750.0
-        got: 719.2
-        err: -30.8
+        got: 692.9
+        err: -57.1
         limit: 60.0
         ok: true
       fat_g:
         target: 4.5
-        got: 5.0
-        err: 0.5
+        got: 4.6
+        err: 0.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 8.9
-        got: 10.3
-        err: 1.4
+        got: 9.6
+        err: 0.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 258
-      estimate: 62.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 62.2
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -170,16 +166,12 @@ ldl_smart:
     state: as_purchased
   - id: dark_choc
     name: Dark chocolate, 70%
-    grams: 9.5
+    grams: 8.5
     state: as_purchased
   - id: sugar
     name: White sugar
     grams: 2.2
     state: as_purchased
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
   - id: brown_sugar
     name: Brown sugar
     grams: 1.5
@@ -194,7 +186,7 @@ ldl_smart:
     state: as_purchased
   - id: peanuts
     name: Peanuts, roasted unsalted
-    grams: 0.7
+    grams: 0.6
     state: as_purchased
   - id: almonds
     name: Almonds
@@ -205,14 +197,14 @@ ldl_smart:
     grams: 0.2
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 718.7
-    protein_g: 21.2
-    fat_g: 5.0
-    sat_fat_g: 2.3
-    carbs_g: 10.3
-    sugars_g: 9.0
+    energy_kj: 692.4
+    protein_g: 21.1
+    fat_g: 4.6
+    sat_fat_g: 2.1
+    carbs_g: 9.6
+    sugars_g: 8.4
     fibre_g: 0.8
-    sodium_mg: 54.2
+    sodium_mg: 53.7
   swaps:
   - from: butter
     to:
@@ -224,10 +216,11 @@ ldl_smart:
     protein_g_min: 20.2
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
 ldl_overrides: {}
 equipment:
 - oven or fridge set
@@ -244,7 +237,7 @@ method:
   passive: false
   n: 1
 - text: 'Mix: unflavoured whey protein concentrate, 70% dark chocolate, white sugar, brown sugar, butter, cocoa
-    powder, roasted unsalted peanuts, almonds, cashews and cornflour. Press firmly into the tin.'
+    powder, roasted unsalted peanuts, almonds and cashews. Press firmly into the tin.'
   equipment: bench
   minutes: 8
   passive: false

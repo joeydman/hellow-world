@@ -29,7 +29,7 @@ clone:
   ingredients:
   - id: capsicum
     name: Capsicum, red
-    grams: 73.0
+    grams: 81.0
     state: raw
     label_pct: 16.0
     pct_stated_on_label: true
@@ -39,7 +39,7 @@ clone:
     start_grams: 70.4
   - id: onion
     name: Onion, brown
-    grams: 44.0
+    grams: 51.0
     state: raw
     label_pct: 10.41
     pct_stated_on_label: false
@@ -48,7 +48,7 @@ clone:
     start_grams: 45.8
   - id: pumpkin
     name: Pumpkin, kent
-    grams: 27.0
+    grams: 29.0
     state: raw
     label_pct: 6.25
     pct_stated_on_label: false
@@ -57,7 +57,7 @@ clone:
     start_grams: 27.5
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 10.5
+    grams: 13.5
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -103,9 +103,9 @@ clone:
     start_grams: 136.5
   - id: quinoa
     name: Quinoa
-    grams: 44.0
+    grams: 41.0
     state: dry
-    cooked_grams: 119
+    cooked_grams: 111
     label_pct: 8.0
     pct_stated_on_label: true
     from_label:
@@ -131,7 +131,7 @@ clone:
     start_grams: 6.8
   - id: vinegar_white
     name: White vinegar
-    grams: 10.5
+    grams: 9.5
     state: as_purchased
     label_pct: 3.03
     pct_stated_on_label: false
@@ -142,7 +142,7 @@ clone:
     start_grams: 13.3
   - id: oregano
     name: Oregano, dried
-    grams: 3.0
+    grams: 2.9
     state: as_purchased
     label_pct: 0.95
     pct_stated_on_label: false
@@ -151,7 +151,7 @@ clone:
     start_grams: 4.2
   - id: stock_chicken
     name: Stock powder, chicken
-    grams: 4.5
+    grams: 4.6
     state: as_purchased
     label_pct: 0.81
     pct_stated_on_label: false
@@ -160,7 +160,7 @@ clone:
     start_grams: 3.6
   - id: dijon
     name: Dijon mustard
-    grams: 3.0
+    grams: 3.1
     state: as_purchased
     label_pct: 0.69
     pct_stated_on_label: false
@@ -196,7 +196,7 @@ clone:
     start_grams: 1.6
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.5
+    grams: 1.6
     state: as_purchased
     label_pct: 0.31
     pct_stated_on_label: false
@@ -214,7 +214,7 @@ clone:
     start_grams: 1.1
   - id: cornflour
     name: Cornflour
-    grams: 1.0
+    grams: 1.1
     state: dry
     label_pct: 0.22
     pct_stated_on_label: false
@@ -222,28 +222,29 @@ clone:
     - Thickener
     start_grams: 1.0
   nutrition_per_serve:
-    energy_kj: 2199.0
-    protein_g: 40.0
+    energy_kj: 2209.1
+    protein_g: 40.2
     fat_g: 18.2
     sat_fat_g: 4.2
-    carbs_g: 43.1
-    sugars_g: 15.7
-    fibre_g: 13.5
-    sodium_mg: 1512.0
+    carbs_g: 43.4
+    sugars_g: 17.5
+    fibre_g: 13.8
+    sodium_mg: 1534.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.06
     checks:
       protein_g:
         target: 40.0
-        got: 40.0
-        err: 0.0
+        got: 40.2
+        err: 0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 2190.0
-        got: 2199.0
-        err: 9.0
+        got: 2209.1
+        err: 19.1
         limit: 175.2
         ok: true
       fat_g:
@@ -254,31 +255,33 @@ clone:
         ok: true
       carbs_g:
         target: 43.1
-        got: 43.1
-        err: 0.0
+        got: 43.4
+        err: 0.3
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1530
-      estimate: 1512.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1534.6
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: capsicum
     name: Capsicum, red
-    grams: 73.0
+    grams: 81.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 44.0
+    grams: 51.0
     state: raw
   - id: pumpkin
     name: Pumpkin, kent
-    grams: 27.0
+    grams: 29.0
     state: raw
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 10.5
+    grams: 13.5
     state: as_purchased
   - id: garlic
     name: Garlic
@@ -299,16 +302,16 @@ ldl_smart:
     cooked_grams: 95
   - id: quinoa
     name: Quinoa
-    grams: 44.0
+    grams: 41.0
     state: dry
-    cooked_grams: 119
+    cooked_grams: 111
   - id: evap_milk_light
     name: Evaporated milk, light
     grams: 9.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 1.3
+    grams: 1.4
     state: dry
   - id: canola_oil
     name: Canola oil
@@ -316,11 +319,11 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 10.5
+    grams: 9.5
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 3.0
+    grams: 2.9
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
@@ -328,7 +331,7 @@ ldl_smart:
     state: as_purchased
   - id: dijon
     name: Dijon mustard
-    grams: 3.0
+    grams: 3.1
     state: as_purchased
   - id: lemon_juice
     name: Lemon juice
@@ -344,7 +347,7 @@ ldl_smart:
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.5
+    grams: 1.6
     state: as_purchased
   - id: salt
     name: Salt
@@ -355,14 +358,14 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2384.1
-    protein_g: 44.2
-    fat_g: 16.3
+    energy_kj: 2393.3
+    protein_g: 44.3
+    fat_g: 16.2
     sat_fat_g: 2.2
-    carbs_g: 51.8
-    sugars_g: 16.7
-    fibre_g: 16.9
-    sodium_mg: 1352.1
+    carbs_g: 52.1
+    sugars_g: 18.5
+    fibre_g: 17.3
+    sodium_mg: 1356.3
   swaps:
   - from: cream
     to:
@@ -404,8 +407,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Dice chicken breast fillet and red capsicum, brown onion, kent pumpkin, garlic and sundried
-    tomatoes.
+- text: Weigh everything. Dice chicken breast fillet. Chop red capsicum, kent pumpkin and sundried tomatoes. Finely
+    chop brown onion and garlic.
   equipment: bench
   minutes: 8
   passive: false
@@ -415,21 +418,26 @@ method:
   minutes: 8
   passive: false
   n: 2
+- text: Soften brown onion and garlic in the same pan, 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 3
 - text: 'Toast the quinoa 1 min, then add hot stock a ladle at a time for 18 min (quinoa: simmer 12 min covered).'
   equipment: stovetop
   minutes: 18
   passive: false
-  n: 3
-- text: Stir in red capsicum, brown onion, kent pumpkin, garlic and sundried tomatoes, dried oregano, curry powder
-    or garam masala and salt, white vinegar, canned crushed tomatoes, thickened cream, canola oil, tomato paste,
-    chicken stock powder, dijon mustard, lemon juice, parmesan, brown sugar and cornflour and the protein.
+  n: 4
+- text: Stir in red capsicum, kent pumpkin and sundried tomatoes, dried oregano, curry powder or garam masala and
+    salt, canned crushed tomatoes, white vinegar, thickened cream, canola oil, tomato paste, chicken stock powder,
+    dijon mustard, lemon juice, parmesan, brown sugar and cornflour and the protein.
   equipment: stovetop
   minutes: 4
   passive: false
-  n: 4
+  n: 5
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 5
+  n: 6
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -104,24 +104,16 @@ clone:
     from_label:
     - Massaman Sauce > Vinegar
     start_grams: 0.3
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.04
-    pct_stated_on_label: false
-    from_label:
-    - Massaman Sauce > Thickener
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 1590.2
+    energy_kj: 1588.7
     protein_g: 41.3
     fat_g: 19.7
     sat_fat_g: 8.2
-    carbs_g: 9.7
+    carbs_g: 9.6
     sugars_g: 9.6
     fibre_g: 0.7
     sodium_mg: 63.9
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.01
@@ -134,8 +126,8 @@ clone:
         ok: true
       energy_kj:
         target: 1780.0
-        got: 1590.2
-        err: -189.8
+        got: 1588.7
+        err: -191.3
         limit: 142.4
         ok: false
       fat_g:
@@ -146,14 +138,16 @@ clone:
         ok: true
       carbs_g:
         target: 16.2
-        got: 9.7
-        err: -6.5
+        got: 9.6
+        err: -6.6
         limit: 5.0
         ok: false
     sodium_mg:
       label: 980
       estimate: 63.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: beef_diced_lean
@@ -189,16 +183,12 @@ ldl_smart:
     name: White vinegar
     grams: 0.4
     state: as_purchased
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1670.0
+    energy_kj: 1668.5
     protein_g: 44.7
     fat_g: 15.6
     sat_fat_g: 4.2
@@ -248,15 +238,20 @@ method:
   minutes: 6
   passive: false
   n: 2
-- text: 'Add the sauce parts: curry powder or garam masala; coconut cream, brown sugar, canola oil, white vinegar
-    and cornflour; brown onion and fresh ginger. Pressure cook 25 min.'
+- text: 'Add the sauce parts: curry powder or garam masala; coconut cream, brown sugar, canola oil and white vinegar;
+    brown onion and fresh ginger. Pressure cook 25 min.'
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 3
+- text: Do not boil hard.
+  equipment: pressure cooker
+  minutes: 3
+  passive: false
+  n: 4
 - text: Reduce until thick. Portion into 2 serves per batch as MMC does.
   equipment: bench
   minutes: 5
   passive: false
-  n: 4
+  n: 5
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

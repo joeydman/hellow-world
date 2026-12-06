@@ -228,6 +228,7 @@ clone:
     sugars_g: 17.9
     fibre_g: 13.6
     sodium_mg: 1182.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.4
@@ -259,7 +260,9 @@ clone:
     sodium_mg:
       label: 1310
       estimate: 1182.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: crushed_tomatoes
@@ -375,7 +378,7 @@ ldl_smart:
     to:
     - black_beans
     grams: 60
-    rule: add black_beans (60 g) for fibre and LDL
+    rule: add black beans (60 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.8
@@ -395,31 +398,31 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop brown onion, frozen corn kernels, fresh red chilli, garlic and red capsicum. Rinse
-    canned beans.
+- text: Weigh everything. Finely chop brown onion and garlic. Chop frozen corn kernels, fresh red chilli and red
+    capsicum. Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
   n: 1
-- text: Cook the the base with a pinch of the spice mix.
-  equipment: pressure cooker
-  minutes: 15
-  passive: true
-  n: 2
 - text: Season chicken breast fillet with curry powder or garam masala, dried oregano and salt. Cook in a hot pan
     6 to 8 min (or pressure cook 10 min and shred).
   equipment: stovetop
   minutes: 10
   passive: false
+  n: 2
+- text: Soften brown onion and garlic in a little oil, 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
   n: 3
-- text: Warm the beans and brown onion, frozen corn kernels, fresh red chilli, garlic and red capsicum with canned
-    crushed tomatoes, chipotle in adobo, plain flour, cheddar, lime juice, canola oil, unflavoured whey protein
-    concentrate, white sugar, white vinegar, baking powder, brown sugar and cornflour, 5 min.
+- text: Add the beans, frozen corn kernels, fresh red chilli and red capsicum and canned crushed tomatoes, chipotle
+    in adobo, plain flour, cheddar, lime juice, canola oil, unflavoured whey protein concentrate, white sugar, white
+    vinegar, baking powder, brown sugar and cornflour. Simmer 5 min.
   equipment: stovetop
   minutes: 5
   passive: false
   n: 4
-- text: Portion the base, beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
+- text: Portion beans, chicken breast fillet and toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false

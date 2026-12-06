@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 120.0
+    grams: 123.0
     state: raw
     label_pct: 28.0
     pct_stated_on_label: true
@@ -37,7 +37,7 @@ clone:
     start_grams: 145.0
   - id: carrot
     name: Carrot
-    grams: 81.0
+    grams: 84.0
     state: raw
     label_pct: 19.0
     pct_stated_on_label: true
@@ -46,22 +46,13 @@ clone:
     start_grams: 98.4
   - id: broccoli
     name: Broccoli
-    grams: 56.0
+    grams: 57.0
     state: raw
     label_pct: 13.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 67.3
-  - id: garlic
-    name: Garlic
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Garlic
-    start_grams: 0.0
   - id: chicken_breast
     name: Chicken breast fillet
     grams: 196.0
@@ -74,7 +65,7 @@ clone:
     start_grams: 181.3
   - id: butter
     name: Butter
-    grams: 15.5
+    grams: 15.0
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -83,7 +74,7 @@ clone:
     start_grams: 15.5
   - id: canola_oil
     name: Canola oil
-    grams: 2.8
+    grams: 3.2
     state: as_purchased
     label_pct: 0.54
     pct_stated_on_label: false
@@ -92,7 +83,7 @@ clone:
     start_grams: 2.8
   - id: vinegar_white
     name: White vinegar
-    grams: 2.3
+    grams: 2.1
     state: as_purchased
     label_pct: 0.46
     pct_stated_on_label: false
@@ -101,7 +92,7 @@ clone:
     start_grams: 2.4
   - id: black_pepper
     name: Black pepper, ground
-    grams: 2.0
+    grams: 1.4
     state: as_purchased
     label_pct: 0.39
     pct_stated_on_label: false
@@ -118,28 +109,29 @@ clone:
     - Salt
     start_grams: 1.7
   nutrition_per_serve:
-    energy_kj: 1967.5
-    protein_g: 50.2
+    energy_kj: 1974.7
+    protein_g: 50.3
     fat_g: 17.6
-    sat_fat_g: 9.5
-    carbs_g: 23.4
-    sugars_g: 6.3
+    sat_fat_g: 9.3
+    carbs_g: 23.8
+    sugars_g: 6.5
     fibre_g: 7.7
-    sodium_mg: 844.7
+    sodium_mg: 842.5
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.4
     checks:
       protein_g:
         target: 50.2
-        got: 50.2
-        err: 0.0
+        got: 50.3
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1970.0
-        got: 1967.5
-        err: -2.5
+        got: 1974.7
+        err: 4.7
         limit: 157.6
         ok: true
       fat_g:
@@ -150,27 +142,29 @@ clone:
         ok: true
       carbs_g:
         target: 23.5
-        got: 23.4
-        err: -0.1
+        got: 23.8
+        err: 0.3
         limit: 5.0
         ok: true
     sodium_mg:
       label: 852
-      estimate: 844.7
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 842.5
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 120.0
+    grams: 123.0
     state: raw
   - id: carrot
     name: Carrot
-    grams: 81.0
+    grams: 84.0
     state: raw
   - id: broccoli
     name: Broccoli
-    grams: 56.0
+    grams: 57.0
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
@@ -179,19 +173,19 @@ ldl_smart:
     cooked_grams: 147
   - id: evoo
     name: Extra virgin olive oil
-    grams: 12.5
+    grams: 12.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 2.8
+    grams: 3.2
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 2.3
+    grams: 2.1
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
-    grams: 2.0
+    grams: 1.4
     state: as_purchased
   - id: salt
     name: Salt
@@ -202,19 +196,19 @@ ldl_smart:
     grams: 70.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2285.5
-    protein_g: 54.4
-    fat_g: 18.9
+    energy_kj: 2289.5
+    protein_g: 54.5
+    fat_g: 18.7
     sat_fat_g: 2.8
-    carbs_g: 32.7
-    sugars_g: 6.6
+    carbs_g: 33.1
+    sugars_g: 6.8
     fibre_g: 11.7
-    sodium_mg: 746.8
+    sodium_mg: 748.5
   swaps:
   - from: butter
     to:
     - evoo
-    grams: 15.5
+    grams: 15.0
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: salt
@@ -247,7 +241,7 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop carrot, broccoli and garlic.
+- text: Weigh everything. Dice chicken breast fillet into 3 cm pieces. Chop carrot and broccoli.
   equipment: bench
   minutes: 10
   passive: false
@@ -262,18 +256,18 @@ method:
   minutes: 8
   passive: false
   n: 3
-- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: ground black pepper and salt.'
+- text: 'Fry the aromatics and paste or spices for 1 to 2 min until fragrant: salt and ground black pepper.'
   equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Add carrot, broccoli and garlic and the liquids (butter, canola oil and white vinegar). Pressure cook 8
-    min, natural release 10 min.
+- text: Add carrot and broccoli and the liquids (butter, canola oil and white vinegar). Pressure cook 8 min, natural
+    release 10 min.
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 5
-- text: Stir in any cream, yoghurt or greens at the end. Season to taste.
+- text: Season to taste.
   equipment: stovetop
   minutes: 3
   passive: false

@@ -28,68 +28,68 @@ clone:
   ingredients:
   - id: carrot
     name: Carrot
-    grams: 112.0
+    grams: 84.0
     state: raw
     label_pct: 22.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
-    start_grams: 112.2
+    start_grams: 120.1
   - id: potato
     name: Potato, washed
-    grams: 146.0
+    grams: 117.0
     state: raw
     label_pct: 22.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Potato
-    start_grams: 112.2
+    start_grams: 120.1
   - id: onion
     name: Onion, brown
-    grams: 6.5
+    grams: 9.5
     state: raw
     label_pct: 1.87
     pct_stated_on_label: false
     from_label:
     - Vegetables > Onion
-    start_grams: 9.6
+    start_grams: 10.2
   - id: garlic
     name: Garlic
-    grams: 7.5
+    grams: 4.3
     state: raw
     label_pct: 1.13
     pct_stated_on_label: false
     from_label:
     - Vegetables > Garlic
-    start_grams: 5.7
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 163.0
+    start_grams: 6.1
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 227.0
     state: raw
-    cooked_grams: 122
+    cooked_grams: 170
     label_pct: 33.0
     pct_stated_on_label: true
     from_label:
     - Beef
-    start_grams: 168.3
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 9.0
-    state: as_purchased
+    start_grams: 180.2
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 15.0
+    state: dry
     label_pct: 2.5
     pct_stated_on_label: true
     from_label:
     - Gravy Powder
-    start_grams: 12.7
+    start_grams: 13.6
   - id: black_pepper
     name: Black pepper, ground
-    grams: 3.3
+    grams: 1.9
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: true
     from_label:
     - Green Peppercorns
-    start_grams: 2.5
+    start_grams: 2.7
   - id: canola_oil
     name: Canola oil
     grams: 1.6
@@ -98,46 +98,46 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Vegetable Oil
-    start_grams: 1.2
+    start_grams: 1.3
   - id: vinegar_white
     name: White vinegar
-    grams: 1.3
+    grams: 1.0
     state: as_purchased
     label_pct: 0.2
     pct_stated_on_label: false
     from_label:
     - Vinegar
-    start_grams: 1.0
+    start_grams: 1.1
   - id: oregano
     name: Oregano, dried
-    grams: 3.3
+    grams: 1.9
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: true
     from_label:
     - Herbs
-    start_grams: 2.5
+    start_grams: 2.7
   - id: salt
     name: Salt
-    grams: 0.8
+    grams: 0.9
     state: as_purchased
     label_pct: 0.23
     pct_stated_on_label: false
     from_label:
     - Salt
-    start_grams: 1.2
+    start_grams: 1.3
   - id: lemon_juice
     name: Lemon juice
-    grams: 1.3
+    grams: 1.0
     state: as_purchased
     label_pct: 0.2
     pct_stated_on_label: false
     from_label:
     - Lemon Juice
-    start_grams: 1.0
+    start_grams: 1.1
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.1
+    grams: 0.6
     state: as_purchased
     label_pct: 0.17
     pct_stated_on_label: false
@@ -145,76 +145,79 @@ clone:
     - Spices
     start_grams: 0.9
   nutrition_per_serve:
-    energy_kj: 1818.7
-    protein_g: 52.2
-    fat_g: 7.7
-    sat_fat_g: 2.2
-    carbs_g: 32.9
-    sugars_g: 8.6
-    fibre_g: 11.1
-    sodium_mg: 2089.5
+    energy_kj: 1841.0
+    protein_g: 51.9
+    fat_g: 9.5
+    sat_fat_g: 2.9
+    carbs_g: 32.2
+    sugars_g: 6.5
+    fibre_g: 7.8
+    sodium_mg: 1409.9
+  notes: []
   calibration:
     pass: true
-    ingoing_scale: 1.31
+    ingoing_scale: 1.4
     checks:
       protein_g:
         target: 51.9
-        got: 52.2
-        err: 0.3
+        got: 51.9
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1840.0
-        got: 1818.7
-        err: -21.3
+        got: 1841.0
+        err: 1.0
         limit: 147.2
         ok: true
       fat_g:
         target: 9.6
-        got: 7.7
-        err: -1.9
+        got: 9.5
+        err: -0.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 32.4
-        got: 32.9
-        err: 0.5
+        got: 32.2
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1410
-      estimate: 2089.5
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1409.9
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: carrot
     name: Carrot
-    grams: 112.0
+    grams: 84.0
     state: raw
   - id: potato
     name: Potato, washed
-    grams: 146.0
+    grams: 117.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 6.5
+    grams: 9.5
     state: raw
   - id: garlic
     name: Garlic
-    grams: 7.5
+    grams: 4.3
     state: raw
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 163.0
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 227.0
     state: raw
-    cooked_grams: 122
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 7.0
-    state: as_purchased
+    cooked_grams: 170
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 15.0
+    state: dry
   - id: black_pepper
     name: Black pepper, ground
-    grams: 3.3
+    grams: 1.9
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -222,42 +225,38 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 1.3
+    grams: 1.0
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 3.3
+    grams: 1.9
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 0.6
+    grams: 0.7
     state: as_purchased
   - id: lemon_juice
     name: Lemon juice
-    grams: 1.3
+    grams: 1.0
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.1
+    grams: 0.6
     state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2085.1
+    energy_kj: 2125.4
     protein_g: 55.7
-    fat_g: 8.8
-    sat_fat_g: 2.3
-    carbs_g: 40.4
-    sugars_g: 8.9
-    fibre_g: 14.5
-    sodium_mg: 1795.2
+    fat_g: 10.7
+    sat_fat_g: 3.0
+    carbs_g: 40.1
+    sugars_g: 6.9
+    fibre_g: 11.3
+    sodium_mg: 1483.5
   swaps:
-  - from: stock_beef
-    grams: 2.2
-    rule: stock beef cut by a quarter
-    claim: sodium_bp
   - from: salt
     grams: 0.2
     rule: salt cut by a quarter
@@ -286,30 +285,31 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot, garlic and brown onion
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot, brown onion and garlic
     into even pieces.
   equipment: bench
   minutes: 12
   passive: false
   n: 1
-- text: Toss washed potato and carrot, garlic and brown onion with the oil and seasoning. Roast 30 to 35 min, turning
+- text: Toss washed potato and carrot, brown onion and garlic with the oil and seasoning. Roast 30 to 35 min, turning
     once.
   equipment: oven
   minutes: 35
   passive: true
   n: 2
-- text: Season lean diced beef with ground black pepper, dried oregano, curry powder or garam masala and salt. Pan-sear
+- text: Season beef rump steak with ground black pepper, dried oregano, salt and curry powder or garam masala. Pan-sear
     3 min a side, then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
   equipment: stovetop
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: beef stock powder, canola oil, white vinegar and lemon juice.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk gravy powder, white vinegar and lemon juice into about 150 mL cold
+    water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+- text: Slice beef rump steak and portion with the roast vegetables. Sauce in a small pot.
   equipment: bench
   minutes: 6
   passive: false

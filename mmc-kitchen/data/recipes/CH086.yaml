@@ -30,7 +30,7 @@ clone:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 62.0
+    grams: 75.0
     state: as_purchased
     label_pct: 18.0
     pct_stated_on_label: true
@@ -48,7 +48,7 @@ clone:
     start_grams: 22.9
   - id: spinach
     name: Baby spinach
-    grams: 15.5
+    grams: 18.5
     state: raw
     label_pct: 4.5
     pct_stated_on_label: true
@@ -57,7 +57,7 @@ clone:
     start_grams: 22.0
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 7.0
+    grams: 8.5
     state: as_purchased
     label_pct: 2.0
     pct_stated_on_label: true
@@ -75,9 +75,9 @@ clone:
     start_grams: 13.8
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 109.0
+    grams: 107.0
     state: raw
-    cooked_grams: 82
+    cooked_grams: 80
     label_pct: 21.0
     pct_stated_on_label: true
     from_label:
@@ -85,9 +85,9 @@ clone:
     start_grams: 102.8
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 52.0
+    grams: 51.0
     state: dry
-    cooked_grams: 120
+    cooked_grams: 117
     label_pct: 21.0
     pct_stated_on_label: true
     from_label:
@@ -95,7 +95,7 @@ clone:
     start_grams: 44.7
   - id: cream
     name: Cream, thickened
-    grams: 36.0
+    grams: 35.0
     state: as_purchased
     label_pct: 7.33
     pct_stated_on_label: false
@@ -104,7 +104,7 @@ clone:
     start_grams: 35.9
   - id: fetta
     name: Fetta
-    grams: 10.5
+    grams: 12.5
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -113,7 +113,7 @@ clone:
     start_grams: 14.7
   - id: mozzarella
     name: Mozzarella
-    grams: 4.3
+    grams: 4.2
     state: as_purchased
     label_pct: 1.23
     pct_stated_on_label: false
@@ -122,7 +122,7 @@ clone:
     start_grams: 6.0
   - id: butter
     name: Butter
-    grams: 4.7
+    grams: 4.5
     state: as_purchased
     label_pct: 1.05
     pct_stated_on_label: false
@@ -149,7 +149,7 @@ clone:
     start_grams: 3.7
   - id: canola_oil
     name: Canola oil
-    grams: 2.9
+    grams: 2.8
     state: as_purchased
     label_pct: 0.64
     pct_stated_on_label: false
@@ -158,7 +158,7 @@ clone:
     start_grams: 3.1
   - id: stock_chicken
     name: Stock powder, chicken
-    grams: 3.3
+    grams: 3.2
     state: as_purchased
     label_pct: 0.55
     pct_stated_on_label: false
@@ -185,7 +185,7 @@ clone:
     start_grams: 1.9
   - id: salt
     name: Salt
-    grams: 2.0
+    grams: 1.9
     state: as_purchased
     label_pct: 0.34
     pct_stated_on_label: false
@@ -220,51 +220,54 @@ clone:
     - Thickener
     start_grams: 1.0
   nutrition_per_serve:
-    energy_kj: 2557.6
-    protein_g: 40.0
-    fat_g: 25.8
-    sat_fat_g: 14.1
-    carbs_g: 50.8
-    sugars_g: 9.0
-    fibre_g: 6.7
-    sodium_mg: 1668.2
+    energy_kj: 2558.9
+    protein_g: 40.1
+    fat_g: 25.6
+    sat_fat_g: 13.9
+    carbs_g: 51.0
+    sugars_g: 9.9
+    fibre_g: 7.1
+    sodium_mg: 1640.8
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.32
     checks:
       protein_g:
         target: 40.1
-        got: 40.0
-        err: -0.1
+        got: 40.1
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 2530.0
-        got: 2557.6
-        err: 27.6
+        got: 2558.9
+        err: 28.9
         limit: 202.4
         ok: true
       fat_g:
         target: 25.9
-        got: 25.8
-        err: -0.1
+        got: 25.6
+        err: -0.3
         limit: 3.0
         ok: true
       carbs_g:
         target: 51.2
-        got: 50.8
-        err: -0.4
+        got: 51.0
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1650
-      estimate: 1668.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1640.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 62.0
+    grams: 75.0
     state: as_purchased
   - id: onion
     name: Onion, brown
@@ -272,11 +275,11 @@ ldl_smart:
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 15.5
+    grams: 18.5
     state: raw
   - id: sundried_tomato
     name: Sundried tomatoes
-    grams: 7.0
+    grams: 8.5
     state: as_purchased
   - id: garlic
     name: Garlic
@@ -284,17 +287,17 @@ ldl_smart:
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 109.0
+    grams: 107.0
     state: raw
-    cooked_grams: 82
+    cooked_grams: 80
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 52.0
+    grams: 51.0
     state: dry
-    cooked_grams: 120
+    cooked_grams: 117
   - id: evap_milk_light
     name: Evaporated milk, light
-    grams: 36.0
+    grams: 35.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -302,7 +305,7 @@ ldl_smart:
     state: dry
   - id: fetta
     name: Fetta
-    grams: 5.0
+    grams: 6.0
     state: as_purchased
   - id: parmesan
     name: Parmesan
@@ -310,7 +313,7 @@ ldl_smart:
     state: as_purchased
   - id: evoo
     name: Extra virgin olive oil
-    grams: 3.8
+    grams: 3.6
     state: as_purchased
   - id: flour_plain
     name: Plain flour
@@ -322,11 +325,11 @@ ldl_smart:
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 2.9
+    grams: 2.8
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
-    grams: 2.5
+    grams: 2.4
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
@@ -338,7 +341,7 @@ ldl_smart:
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 1.5
+    grams: 1.4
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
@@ -354,44 +357,44 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2347.7
-    protein_g: 45.2
+    energy_kj: 2349.2
+    protein_g: 45.0
     fat_g: 12.4
-    sat_fat_g: 3.0
-    carbs_g: 59.5
-    sugars_g: 12.4
-    fibre_g: 12.9
-    sodium_mg: 1259.2
+    sat_fat_g: 3.1
+    carbs_g: 59.7
+    sugars_g: 13.2
+    fibre_g: 13.2
+    sodium_mg: 1222.0
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 52.0
+    grams: 51.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: cream
     to:
     - evap_milk_light
     - cornflour
-    grams: 36.0
+    grams: 35.0
     rule: cream to light evaporated milk plus cornflour
     claim: sfa_ldl
   - from: fetta
     to:
     - fetta
-    grams: 10.5
+    grams: 12.5
     rule: fetta halved
     claim: sfa_ldl
   - from: mozzarella
     to:
     - parmesan
-    grams: 4.3
+    grams: 4.2
     rule: mozzarella halved and swapped to parmesan
     claim: sfa_ldl
   - from: butter
     to:
     - evoo
-    grams: 4.7
+    grams: 4.5
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: stock_chicken
@@ -406,7 +409,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.1
@@ -442,7 +445,7 @@ method:
   minutes: 10
   passive: true
   n: 2
-- text: Cook chicken breast fillet and brown onion, baby spinach, garlic and sundried tomatoes in a pan, 8 min.
+- text: Cook chicken breast fillet and baby spinach, brown onion, garlic and sundried tomatoes in a pan, 8 min.
   equipment: stovetop
   minutes: 8
   passive: false

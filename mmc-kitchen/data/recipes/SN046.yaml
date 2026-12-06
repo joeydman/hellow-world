@@ -41,7 +41,7 @@ clone:
     start_grams: 18.3
   - id: milk_choc_chips
     name: Milk chocolate chips
-    grams: 11.5
+    grams: 12.0
     state: as_purchased
     label_pct: 24.0
     pct_stated_on_label: true
@@ -66,24 +66,18 @@ clone:
     from_label:
     - Sunflower Oil
     start_grams: 4.0
-  - id: salt
-    name: Salt
-    grams: 0.2
-    state: as_purchased
-    label_pct: 0.2
-    pct_stated_on_label: true
-    from_label:
-    - Salt
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 792.6
+    energy_kj: 803.5
     protein_g: 17.5
-    fat_g: 8.9
-    sat_fat_g: 2.9
-    carbs_g: 9.9
-    sugars_g: 9.7
+    fat_g: 9.1
+    sat_fat_g: 3.0
+    carbs_g: 10.2
+    sugars_g: 10.0
     fibre_g: 0.6
-    sodium_mg: 123.8
+    sodium_mg: 47.9
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.07
@@ -96,26 +90,28 @@ clone:
         ok: true
       energy_kj:
         target: 833.0
-        got: 792.6
-        err: -40.4
+        got: 803.5
+        err: -29.5
         limit: 66.6
         ok: true
       fat_g:
         target: 7.2
-        got: 8.9
-        err: 1.7
+        got: 9.1
+        err: 1.9
         limit: 3.0
         ok: true
       carbs_g:
         target: 6.3
-        got: 9.9
-        err: 3.6
+        got: 10.2
+        err: 3.9
         limit: 5.0
         ok: true
     sodium_mg:
       label: 128
-      estimate: 123.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 47.9
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -124,7 +120,7 @@ ldl_smart:
     state: as_purchased
   - id: milk_choc_chips
     name: Milk chocolate chips
-    grams: 11.5
+    grams: 12.0
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
@@ -134,29 +130,23 @@ ldl_smart:
     name: Sunflower oil
     grams: 5.0
     state: as_purchased
-  - id: salt
-    name: Salt
-    grams: 0.2
-    state: as_purchased
   nutrition_per_serve:
-    energy_kj: 792.6
+    energy_kj: 803.5
     protein_g: 17.5
-    fat_g: 8.9
-    sat_fat_g: 2.9
-    carbs_g: 9.9
-    sugars_g: 9.7
+    fat_g: 9.1
+    sat_fat_g: 3.0
+    carbs_g: 10.2
+    sugars_g: 10.0
     fibre_g: 0.6
-    sodium_mg: 123.8
-  swaps:
-  - from: salt
-    grams: 0.1
-    rule: salt cut by a quarter
-    claim: sodium_bp
+    sodium_mg: 47.9
+  swaps: []
   targets:
     protein_g_min: 17.0
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:
@@ -173,8 +163,8 @@ method:
   minutes: 4
   passive: false
   n: 1
-- text: 'Mix: unflavoured whey protein concentrate, milk chocolate chips, sunflower oil, brown sugar and salt. Press
-    firmly into the tin.'
+- text: 'Mix: unflavoured whey protein concentrate, milk chocolate chips, sunflower oil and brown sugar. Press firmly
+    into the tin.'
   equipment: bench
   minutes: 8
   passive: false
@@ -184,4 +174,4 @@ method:
   minutes: 20
   passive: true
   n: 3
-ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.
+ldl_method_note: ''

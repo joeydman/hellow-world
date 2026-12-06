@@ -83,6 +83,9 @@ clone:
     sugars_g: 9.5
     fibre_g: 1.4
     sodium_mg: 50.8
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.09
@@ -114,7 +117,9 @@ clone:
     sodium_mg:
       label: 84
       estimate: 50.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -151,7 +156,9 @@ ldl_smart:
     protein_g_min: 17.4
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:
@@ -174,12 +181,13 @@ method:
   minutes: 8
   passive: false
   n: 2
-- text: Scoop into even balls on the scale and flatten slightly.
+- text: Weigh the raw dough and divide it by the number of serves. Scoop even balls on the scale and flatten slightly.
   equipment: bench
   minutes: 6
   passive: false
   n: 3
-- text: Bake 10 to 12 min. They firm as they cool.
+- text: Bake 10 to 12 min. They firm as they cool. Each cookie weighs about 10% less once baked because water bakes
+    off; the nutrition is per cookie, not per baked gram.
   equipment: oven
   minutes: 12
   passive: true

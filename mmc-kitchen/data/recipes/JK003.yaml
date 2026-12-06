@@ -90,6 +90,9 @@ clone:
     sugars_g: 8.1
     fibre_g: 0.7
     sodium_mg: 492.4
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 1.02
@@ -121,7 +124,9 @@ clone:
     sodium_mg:
       label: 892
       estimate: 492.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: beef_rump
@@ -169,7 +174,9 @@ ldl_smart:
     protein_g_min: 21.4
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:

@@ -30,22 +30,31 @@ clone:
   ingredients:
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 23.0
+    grams: 22.0
     state: as_purchased
     label_pct: 25.0
     pct_stated_on_label: true
     from_label:
     - Protein Blend
-    start_grams: 27.3
+    start_grams: 26.6
   - id: flour_plain
     name: Plain flour
-    grams: 18.0
+    grams: 17.5
     state: dry
     label_pct: 12.73
     pct_stated_on_label: false
     from_label:
     - Wheat Flour
-    start_grams: 13.9
+    start_grams: 13.6
+  - id: psyllium
+    name: Psyllium husk
+    grams: 15.0
+    state: dry
+    label_pct: 10.82
+    pct_stated_on_label: false
+    from_label:
+    - Dietary Fibre
+    start_grams: 11.5
   - id: sugar
     name: White sugar
     grams: 7.0
@@ -54,7 +63,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Fructose
-    start_grams: 10.0
+    start_grams: 9.8
   - id: white_choc_chips
     name: White chocolate chips
     grams: 11.0
@@ -63,44 +72,44 @@ clone:
     pct_stated_on_label: false
     from_label:
     - White Chocolate Chips
-    start_grams: 8.5
+    start_grams: 8.3
   - id: cornflour
     name: Cornflour
-    grams: 9.5
+    grams: 9.0
     state: dry
     label_pct: 6.65
     pct_stated_on_label: false
     from_label:
     - Tapioca Blend
-    start_grams: 7.2
+    start_grams: 7.1
   - id: brown_sugar
     name: Brown sugar
-    grams: 6.0
+    grams: 5.5
     state: as_purchased
     label_pct: 7.65
     pct_stated_on_label: true
     from_label:
     - Brown Sugar
     - Caramel Fudge Pieces
-    start_grams: 8.3
+    start_grams: 8.1
   - id: eggs
     name: Eggs, whole
-    grams: 7.0
+    grams: 6.5
     state: raw
     label_pct: 4.8
     pct_stated_on_label: false
     from_label:
     - Egg
-    start_grams: 5.2
+    start_grams: 5.1
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 4.9
+    grams: 4.8
     state: as_purchased
     label_pct: 3.47
     pct_stated_on_label: false
     from_label:
     - Sunflower Oil
-    start_grams: 3.8
+    start_grams: 3.7
   - id: walnuts
     name: Walnuts
     grams: 2.8
@@ -109,7 +118,7 @@ clone:
     pct_stated_on_label: true
     from_label:
     - Macadamia
-    start_grams: 2.2
+    start_grams: 2.1
   - id: salt
     name: Salt
     grams: 0.7
@@ -129,28 +138,31 @@ clone:
     - Raising Agents
     start_grams: 0.3
   nutrition_per_serve:
-    energy_kj: 1521.9
-    protein_g: 23.5
+    energy_kj: 1601.3
+    protein_g: 23.0
     fat_g: 12.0
     sat_fat_g: 3.5
-    carbs_g: 40.5
-    sugars_g: 19.6
-    fibre_g: 1.0
-    sodium_mg: 363.1
+    carbs_g: 39.4
+    sugars_g: 19.0
+    fibre_g: 14.3
+    sodium_mg: 368.4
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: false
-    ingoing_scale: 1.19
+    ingoing_scale: 1.16
     checks:
       protein_g:
         target: 22.0
-        got: 23.5
-        err: 1.5
+        got: 23.0
+        err: 1.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1780.0
-        got: 1521.9
-        err: -258.1
+        got: 1601.3
+        err: -178.7
         limit: 142.4
         ok: false
       fat_g:
@@ -161,23 +173,29 @@ clone:
         ok: false
       carbs_g:
         target: 35.1
-        got: 40.5
-        err: 5.4
+        got: 39.4
+        err: 4.3
         limit: 5.0
-        ok: false
+        ok: true
     sodium_mg:
       label: 388
-      estimate: 363.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 368.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 23.0
+    grams: 22.0
     state: as_purchased
   - id: flour_plain
     name: Plain flour
-    grams: 18.0
+    grams: 17.5
+    state: dry
+  - id: psyllium
+    name: Psyllium husk
+    grams: 15.0
     state: dry
   - id: sugar
     name: White sugar
@@ -189,19 +207,19 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 9.5
+    grams: 9.0
     state: dry
   - id: brown_sugar
     name: Brown sugar
-    grams: 6.0
+    grams: 5.5
     state: as_purchased
   - id: eggs
     name: Eggs, whole
-    grams: 7.0
+    grams: 6.5
     state: raw
   - id: sunflower_oil
     name: Sunflower oil
-    grams: 4.9
+    grams: 4.8
     state: as_purchased
   - id: walnuts
     name: Walnuts
@@ -216,14 +234,14 @@ ldl_smart:
     grams: 0.4
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1521.9
-    protein_g: 23.5
+    energy_kj: 1601.3
+    protein_g: 23.0
     fat_g: 12.0
     sat_fat_g: 3.5
-    carbs_g: 40.5
-    sugars_g: 19.6
-    fibre_g: 1.0
-    sodium_mg: 286.8
+    carbs_g: 39.4
+    sugars_g: 19.0
+    fibre_g: 14.3
+    sodium_mg: 292.1
   swaps:
   - from: salt
     grams: 0.2
@@ -233,7 +251,9 @@ ldl_smart:
     protein_g_min: 22.0
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes: []
 ldl_overrides: {}
 equipment:
@@ -250,18 +270,20 @@ method:
   minutes: 5
   passive: false
   n: 1
-- text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, plain flour, white chocolate
-    chips, cornflour, white sugar, whole eggs, brown sugar, sunflower oil, walnuts, salt and baking powder.'
+- text: 'Mix the wet ingredients, then the dry: unflavoured whey protein concentrate, plain flour, psyllium husk,
+    white chocolate chips, cornflour, white sugar, whole eggs, brown sugar, sunflower oil, walnuts, salt and baking
+    powder.'
   equipment: bench
   minutes: 8
   passive: false
   n: 2
-- text: Scoop into even balls on the scale and flatten slightly.
+- text: Weigh the raw dough and divide it by the number of serves. Scoop even balls on the scale and flatten slightly.
   equipment: bench
   minutes: 6
   passive: false
   n: 3
-- text: Bake 10 to 12 min. They firm as they cool.
+- text: Bake 10 to 12 min. They firm as they cool. Each cookie weighs about 10% less once baked because water bakes
+    off; the nutrition is per cookie, not per baked gram.
   equipment: oven
   minutes: 12
   passive: true

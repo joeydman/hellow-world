@@ -28,34 +28,34 @@ clone:
   ingredients:
   - id: sweet_potato
     name: Sweet potato
-    grams: 106.0
+    grams: 116.0
     state: raw
     label_pct: 16.74
     pct_stated_on_label: true
     from_label:
     - Vegetables > Sweet Potato
-    start_grams: 81.3
+    start_grams: 89.1
   - id: kale
     name: Kale
-    grams: 31.0
+    grams: 34.0
     state: raw
     label_pct: 4.86
     pct_stated_on_label: true
     from_label:
     - Vegetables > Kale
-    start_grams: 23.6
+    start_grams: 25.9
   - id: spinach
     name: Baby spinach
-    grams: 16.5
+    grams: 18.0
     state: raw
     label_pct: 4.86
     pct_stated_on_label: true
     from_label:
     - Vegetables > Spinach
-    start_grams: 23.6
+    start_grams: 25.9
   - id: onion
     name: Onion, brown
-    grams: 24.0
+    grams: 26.0
     state: raw
     label_pct: 3.77
     pct_stated_on_label: true
@@ -63,83 +63,83 @@ clone:
     - Vegetables > Onion
     - Fried Onion
     - Onion Powder
-    start_grams: 18.3
+    start_grams: 20.0
   - id: garlic
     name: Garlic
-    grams: 1.7
+    grams: 1.9
     state: raw
     label_pct: 0.27
     pct_stated_on_label: true
     from_label:
     - Vegetables > Garlic
-    start_grams: 1.3
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 145.0
+    start_grams: 1.4
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 195.0
     state: raw
-    cooked_grams: 109
+    cooked_grams: 146
     label_pct: 32.0
     pct_stated_on_label: true
     from_label:
     - Beef
-    start_grams: 155.3
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 9.5
-    state: as_purchased
+    start_grams: 170.2
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 10.5
+    state: dry
     label_pct: 1.5
     pct_stated_on_label: true
     from_label:
     - Gravy Powder
-    start_grams: 7.3
+    start_grams: 8.0
   - id: canola_oil
     name: Canola oil
-    grams: 3.0
+    grams: 3.2
     state: as_purchased
     label_pct: 0.47
     pct_stated_on_label: false
     from_label:
     - Vegetable Oil
-    start_grams: 2.3
+    start_grams: 2.5
   - id: brown_sugar
     name: Brown sugar
-    grams: 2.1
+    grams: 2.3
     state: as_purchased
     label_pct: 0.34
     pct_stated_on_label: false
     from_label:
     - Caramel Sauce
-    start_grams: 1.6
+    start_grams: 1.8
   - id: worcestershire
     name: Worcestershire sauce
-    grams: 1.8
+    grams: 2.0
     state: as_purchased
     label_pct: 0.29
     pct_stated_on_label: false
     from_label:
     - Worcestershire Sauce
-    start_grams: 1.4
+    start_grams: 1.5
   - id: salt
     name: Salt
-    grams: 0.8
+    grams: 1.3
     state: as_purchased
     label_pct: 0.24
     pct_stated_on_label: false
     from_label:
     - Salt
-    start_grams: 1.2
+    start_grams: 1.3
   - id: vinegar_white
     name: White vinegar
-    grams: 1.3
+    grams: 1.4
     state: as_purchased
     label_pct: 0.21
     pct_stated_on_label: false
     from_label:
     - Vinegar
-    start_grams: 1.0
+    start_grams: 1.1
   - id: dijon
     name: Dijon mustard
-    grams: 1.1
+    grams: 1.2
     state: as_purchased
     label_pct: 0.18
     pct_stated_on_label: false
@@ -148,146 +148,145 @@ clone:
     start_grams: 0.9
   - id: oregano
     name: Oregano, dried
-    grams: 0.9
+    grams: 1.0
     state: as_purchased
     label_pct: 0.15
     pct_stated_on_label: false
     from_label:
     - Herbs
-    start_grams: 0.7
+    start_grams: 0.8
   - id: cornflour
     name: Cornflour
-    grams: 0.7
+    grams: 0.8
     state: dry
     label_pct: 0.11
     pct_stated_on_label: false
     from_label:
     - Thickener
-    start_grams: 0.5
+    start_grams: 0.6
   nutrition_per_serve:
-    energy_kj: 1467.0
-    protein_g: 45.1
-    fat_g: 8.1
-    sat_fat_g: 2.1
-    carbs_g: 21.0
-    sugars_g: 10.5
-    fibre_g: 6.0
-    sodium_mg: 2193.3
+    energy_kj: 1613.8
+    protein_g: 44.6
+    fat_g: 9.7
+    sat_fat_g: 2.5
+    carbs_g: 26.4
+    sugars_g: 11.1
+    fibre_g: 6.6
+    sodium_mg: 1318.9
+  notes: []
   calibration:
     pass: false
-    ingoing_scale: 1.28
+    ingoing_scale: 1.4
     checks:
       protein_g:
         target: 43.1
-        got: 45.1
-        err: 2.0
+        got: 44.6
+        err: 1.5
         limit: 2.0
         ok: true
       energy_kj:
         target: 1890.0
-        got: 1467.0
-        err: -423.0
+        got: 1613.8
+        err: -276.2
         limit: 151.2
         ok: false
       fat_g:
         target: 14.9
-        got: 8.1
-        err: -6.8
+        got: 9.7
+        err: -5.2
         limit: 3.0
         ok: false
       carbs_g:
         target: 32.9
-        got: 21.0
-        err: -11.9
+        got: 26.4
+        err: -6.5
         limit: 5.0
         ok: false
     sodium_mg:
       label: 1310
-      estimate: 2193.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1318.9
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: sweet_potato
     name: Sweet potato
-    grams: 106.0
+    grams: 116.0
     state: raw
   - id: kale
     name: Kale
-    grams: 31.0
+    grams: 34.0
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 16.5
+    grams: 18.0
     state: raw
   - id: onion
     name: Onion, brown
-    grams: 24.0
+    grams: 26.0
     state: raw
   - id: garlic
     name: Garlic
-    grams: 1.7
+    grams: 1.9
     state: raw
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 145.0
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 195.0
     state: raw
-    cooked_grams: 109
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 7.0
-    state: as_purchased
+    cooked_grams: 146
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 10.5
+    state: dry
   - id: canola_oil
     name: Canola oil
-    grams: 3.0
+    grams: 3.2
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
-    grams: 2.1
+    grams: 2.3
     state: as_purchased
   - id: worcestershire
     name: Worcestershire sauce
-    grams: 1.8
+    grams: 2.0
     state: as_purchased
   - id: salt
     name: Salt
-    grams: 0.6
+    grams: 1.0
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 1.3
+    grams: 1.4
     state: as_purchased
   - id: dijon
     name: Dijon mustard
-    grams: 1.1
+    grams: 1.2
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 0.9
+    grams: 1.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 0.7
+    grams: 0.8
     state: dry
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1728.9
-    protein_g: 48.6
-    fat_g: 9.1
-    sat_fat_g: 2.1
-    carbs_g: 28.4
-    sugars_g: 10.7
-    fibre_g: 9.5
-    sodium_mg: 1806.9
+    energy_kj: 1898.2
+    protein_g: 48.4
+    fat_g: 10.9
+    sat_fat_g: 2.6
+    carbs_g: 34.4
+    sugars_g: 11.4
+    fibre_g: 10.1
+    sodium_mg: 1354.4
   swaps:
-  - from: stock_beef
-    grams: 2.4
-    rule: stock beef cut by a quarter
-    claim: sodium_bp
   - from: salt
-    grams: 0.2
+    grams: 0.3
     rule: salt cut by a quarter
     claim: sodium_bp
   - from: null
@@ -326,19 +325,19 @@ method:
   minutes: 35
   passive: true
   n: 2
-- text: Season lean diced beef with dried oregano and salt. Pan-sear 3 min a side, then finish in the oven 8 to
+- text: Season beef rump steak with salt and dried oregano. Pan-sear 3 min a side, then finish in the oven 8 to
     12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
   equipment: stovetop
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: beef stock powder, canola oil, brown sugar, worcestershire sauce, white vinegar,
-    dijon mustard and cornflour.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk gravy powder, brown sugar, worcestershire sauce, white vinegar, dijon
+    mustard and cornflour into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4
-- text: Slice lean diced beef and portion with the roast vegetables. Sauce in a small pot.
+- text: Slice beef rump steak and portion with the roast vegetables. Sauce in a small pot.
   equipment: bench
   minutes: 6
   passive: false

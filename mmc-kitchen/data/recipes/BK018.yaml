@@ -162,6 +162,7 @@ clone:
     sugars_g: 6.1
     fibre_g: 4.1
     sodium_mg: 1334.0
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 0.91
@@ -193,7 +194,9 @@ clone:
     sodium_mg:
       label: 1470
       estimate: 1334.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: potato
@@ -233,10 +236,6 @@ ldl_smart:
     name: Smoked paprika
     grams: 0.5
     state: as_purchased
-  - id: fennel_seed
-    name: Fennel seeds
-    grams: 0.1
-    state: as_purchased
   - id: parmesan
     name: Parmesan
     grams: 5.0
@@ -262,7 +261,7 @@ ldl_smart:
     grams: 1.5
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1573.0
+    energy_kj: 1572.9
     protein_g: 41.6
     fat_g: 14.0
     sat_fat_g: 5.0

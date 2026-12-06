@@ -29,9 +29,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 136.0
+    grams: 137.0
     state: raw
-    cooked_grams: 102
+    cooked_grams: 103
     label_pct: 37.0
     pct_stated_on_label: true
     from_label:
@@ -39,7 +39,7 @@ clone:
     start_grams: 132.2
   - id: broccoli
     name: Broccoli
-    grams: 72.0
+    grams: 73.0
     state: raw
     label_pct: 20.0
     pct_stated_on_label: true
@@ -121,7 +121,7 @@ clone:
     start_grams: 7.4
   - id: parmesan
     name: Parmesan
-    grams: 4.6
+    grams: 4.1
     state: as_purchased
     label_pct: 1.0
     pct_stated_on_label: true
@@ -183,34 +183,35 @@ clone:
     - Basil
     start_grams: 0.6
   nutrition_per_serve:
-    energy_kj: 2053.4
-    protein_g: 41.9
-    fat_g: 21.8
-    sat_fat_g: 8.7
+    energy_kj: 2051.1
+    protein_g: 42.0
+    fat_g: 21.7
+    sat_fat_g: 8.6
     carbs_g: 28.6
     sugars_g: 2.9
     fibre_g: 5.6
-    sodium_mg: 797.7
+    sodium_mg: 793.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.08
     checks:
       protein_g:
         target: 41.9
-        got: 41.9
-        err: 0.0
+        got: 42.0
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 2040.0
-        got: 2053.4
-        err: 13.4
+        got: 2051.1
+        err: 11.1
         limit: 163.2
         ok: true
       fat_g:
         target: 21.6
-        got: 21.8
-        err: 0.2
+        got: 21.7
+        err: 0.1
         limit: 3.0
         ok: true
       carbs_g:
@@ -221,18 +222,20 @@ clone:
         ok: true
     sodium_mg:
       label: 1000
-      estimate: 797.7
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 793.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 136.0
+    grams: 137.0
     state: raw
-    cooked_grams: 102
+    cooked_grams: 103
   - id: broccoli
     name: Broccoli
-    grams: 72.0
+    grams: 73.0
     state: raw
   - id: peas
     name: Green peas, frozen
@@ -273,7 +276,7 @@ ldl_smart:
     state: as_purchased
   - id: parmesan
     name: Parmesan
-    grams: 4.6
+    grams: 4.1
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
@@ -301,14 +304,14 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2036.6
-    protein_g: 48.0
-    fat_g: 13.1
-    sat_fat_g: 2.8
+    energy_kj: 2034.2
+    protein_g: 48.1
+    fat_g: 13.0
+    sat_fat_g: 2.7
     carbs_g: 38.0
     sugars_g: 5.7
     fibre_g: 10.5
-    sodium_mg: 651.2
+    sodium_mg: 646.9
   swaps:
   - from: pasta_white
     to:
@@ -335,7 +338,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 41.9
@@ -353,42 +356,48 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice chicken breast fillet. Chop broccoli, frozen green peas, brown onion, garlic and
-    fresh basil.
+- text: Weigh everything. Slice chicken breast fillet. Finely chop brown onion and garlic. Chop broccoli, frozen
+    green peas and fresh basil.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften brown onion and garlic in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook chicken breast fillet in a large pan, 6 to 8 min. Set aside.
+- text: Add chicken breast fillet and brown, 6 to 8 min.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt and ground black pepper; thickened cream, cashews, canola oil, full
-    cream milk, parmesan, cornflour, chicken stock powder and white vinegar. Simmer 5 min.'
+- text: 'Add the sauce: salt and ground black pepper; thickened cream, cashews, canola oil, full cream milk, parmesan,
+    cornflour, chicken stock powder and white vinegar. Simmer 5 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add broccoli, frozen green peas, brown onion, garlic and fresh basil, the chicken breast fillet and the
-    pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add broccoli, frozen green peas and fresh basil for the last 3 min. Add the pasta and loosen with a splash
+    of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

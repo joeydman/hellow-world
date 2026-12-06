@@ -32,7 +32,7 @@ clone:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 138.0
+    grams: 122.0
     state: raw
     label_pct: 26.0
     pct_stated_on_label: true
@@ -41,7 +41,7 @@ clone:
     start_grams: 106.5
   - id: cauliflower
     name: Cauliflower
-    grams: 138.0
+    grams: 122.0
     state: raw
     label_pct: 26.0
     pct_stated_on_label: true
@@ -77,9 +77,9 @@ clone:
     start_grams: 0.8
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 122.0
+    grams: 127.0
     state: raw
-    cooked_grams: 92
+    cooked_grams: 95
     label_pct: 29.0
     pct_stated_on_label: true
     from_label:
@@ -87,7 +87,7 @@ clone:
     start_grams: 118.8
   - id: greek_yoghurt
     name: Greek yoghurt, full fat
-    grams: 41.0
+    grams: 38.0
     state: as_purchased
     label_pct: 8.0
     pct_stated_on_label: true
@@ -114,7 +114,7 @@ clone:
     start_grams: 14.5
   - id: curry_paste
     name: Curry paste (green, red, yellow, massaman)
-    grams: 3.2
+    grams: 2.8
     state: as_purchased
     label_pct: 0.6
     pct_stated_on_label: true
@@ -123,7 +123,7 @@ clone:
     start_grams: 2.5
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 2.6
+    grams: 4.3
     state: as_purchased
     label_pct: 0.91
     pct_stated_on_label: true
@@ -160,7 +160,7 @@ clone:
     start_grams: 0.8
   - id: mint
     name: Mint, fresh
-    grams: 0.4
+    grams: 0.5
     state: raw
     label_pct: 0.1
     pct_stated_on_label: true
@@ -168,55 +168,58 @@ clone:
     - Mint
     start_grams: 0.4
   nutrition_per_serve:
-    energy_kj: 1602.9
-    protein_g: 38.9
-    fat_g: 18.1
+    energy_kj: 1594.6
+    protein_g: 39.1
+    fat_g: 18.2
     sat_fat_g: 4.8
-    carbs_g: 11.7
-    sugars_g: 9.3
-    fibre_g: 8.6
-    sodium_mg: 831.9
+    carbs_g: 10.8
+    sugars_g: 8.5
+    fibre_g: 8.8
+    sodium_mg: 808.7
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.36
     checks:
       protein_g:
         target: 39.1
-        got: 38.9
-        err: -0.2
+        got: 39.1
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1600.0
-        got: 1602.9
-        err: 2.9
+        got: 1594.6
+        err: -5.4
         limit: 128.0
         ok: true
       fat_g:
         target: 18.1
-        got: 18.1
-        err: 0.0
+        got: 18.2
+        err: 0.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 12.7
-        got: 11.7
-        err: -1.0
+        got: 10.8
+        err: -1.9
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1040
-      estimate: 831.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 808.7
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 138.0
+    grams: 122.0
     state: raw
   - id: cauliflower
     name: Cauliflower
-    grams: 138.0
+    grams: 122.0
     state: raw
   - id: garlic
     name: Garlic
@@ -232,12 +235,12 @@ ldl_smart:
     state: as_purchased
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 122.0
+    grams: 127.0
     state: raw
-    cooked_grams: 92
+    cooked_grams: 95
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 53.0
+    grams: 50.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -245,11 +248,11 @@ ldl_smart:
     state: as_purchased
   - id: curry_paste
     name: Curry paste (green, red, yellow, massaman)
-    grams: 3.2
+    grams: 2.8
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 2.6
+    grams: 4.3
     state: as_purchased
   - id: salt
     name: Salt
@@ -265,26 +268,26 @@ ldl_smart:
     state: as_purchased
   - id: mint
     name: Mint, fresh
-    grams: 0.4
+    grams: 0.5
     state: raw
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1712.4
-    protein_g: 45.5
-    fat_g: 13.8
+    energy_kj: 1706.6
+    protein_g: 45.6
+    fat_g: 14.0
     sat_fat_g: 1.4
-    carbs_g: 18.6
-    sugars_g: 8.3
-    fibre_g: 12.2
-    sodium_mg: 821.7
+    carbs_g: 17.7
+    sugars_g: 7.6
+    fibre_g: 12.3
+    sodium_mg: 799.2
   swaps:
   - from: greek_yoghurt
     to:
     - hp_yoghurt
-    grams: 41.0
+    grams: 38.0
     rule: full-fat Greek yoghurt to high-protein yoghurt
     claim: sfa_ldl
   - from: sour_cream
@@ -322,27 +325,27 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut the base and broccoli, cauliflower, garlic, fresh
-    ginger and fresh mint into even pieces.
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut broccoli, cauliflower, garlic, fresh ginger and
+    fresh mint into even pieces.
   equipment: bench
   minutes: 12
   passive: false
   n: 1
-- text: Toss the base and broccoli, cauliflower, garlic, fresh ginger and fresh mint with the oil and seasoning.
-    Roast 30 to 35 min, turning once.
+- text: Toss broccoli, cauliflower, garlic, fresh ginger and fresh mint with the oil and seasoning. Roast 30 to
+    35 min, turning once.
   equipment: oven
   minutes: 35
   passive: true
   n: 2
-- text: Season chicken breast fillet with curry paste, curry powder or garam masala and salt. Pan-sear 3 min a side,
+- text: Season chicken breast fillet with curry powder or garam masala, curry paste and salt. Pan-sear 3 min a side,
     then finish in the oven 8 to 12 min to 74 C (chicken) or to your liking (beef). Rest 5 min.
   equipment: stovetop
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: full fat greek yoghurt, sour cream, canola oil, cornflour, tomato paste and brown
-    sugar.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk full fat greek yoghurt, sour cream, cornflour, tomato paste and brown
+    sugar into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

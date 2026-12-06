@@ -138,6 +138,7 @@ clone:
     sugars_g: 2.7
     fibre_g: 4.8
     sodium_mg: 1020.3
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 0.87
@@ -169,7 +170,9 @@ clone:
     sodium_mg:
       label: 876
       estimate: 1020.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -244,8 +247,8 @@ ldl_smart:
   - from: null
     to:
     - chicken_breast
-    grams: 19.6
-    rule: add 20 g chicken_breast to reach 40 g protein
+    grams: 20.0
+    rule: add 20 g chicken breast to reach 40 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 40.0
@@ -267,9 +270,9 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: Freeze baked pies. Reheat from frozen in the air fryer at 180 C for 25 min.
 method:
-- text: 'Make the filling: brown chicken breast fillet, add the vegetables, unflavoured whey protein concentrate,
-    plain flour, butter, cornflour, chicken stock powder, white sugar and baking powder and curry powder or garam
-    masala, salt and ground turmeric. Pressure cook 8 min. Cool completely.'
+- text: 'Make the filling: brown chicken breast fillet, add unflavoured whey protein concentrate, plain flour, butter,
+    cornflour, chicken stock powder, white sugar and baking powder and curry powder or garam masala, salt and ground
+    turmeric. Pressure cook 8 min. Cool completely.'
   equipment: pressure cooker
   minutes: 35
   passive: true

@@ -28,9 +28,9 @@ clone:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 185.0
+    grams: 181.0
     state: raw
-    cooked_grams: 139
+    cooked_grams: 136
     label_pct: 35.0
     pct_stated_on_label: true
     from_label:
@@ -38,31 +38,13 @@ clone:
     start_grams: 176.2
   - id: broccoli
     name: Broccoli
-    grams: 95.0
+    grams: 116.0
     state: raw
     label_pct: 27.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 136.0
-  - id: garlic
-    name: Garlic
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Garlic
-    start_grams: 0.0
-  - id: ginger
-    name: Ginger, fresh
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Ginger
-    start_grams: 0.0
   - id: brown_rice
     name: Brown rice
     grams: 46.0
@@ -75,7 +57,7 @@ clone:
     start_grams: 46.5
   - id: soy_sauce
     name: Soy sauce
-    grams: 12.5
+    grams: 15.0
     state: as_purchased
     label_pct: 3.5
     pct_stated_on_label: true
@@ -147,56 +129,59 @@ clone:
     - Pepper
     start_grams: 2.8
   nutrition_per_serve:
-    energy_kj: 1972.4
-    protein_g: 50.1
-    fat_g: 5.7
+    energy_kj: 1989.3
+    protein_g: 50.2
+    fat_g: 5.8
     sat_fat_g: 0.9
-    carbs_g: 50.1
-    sugars_g: 11.2
-    fibre_g: 5.4
-    sodium_mg: 1843.8
+    carbs_g: 50.4
+    sugars_g: 11.5
+    fibre_g: 6.2
+    sodium_mg: 1986.0
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.34
     checks:
       protein_g:
         target: 50.2
-        got: 50.1
-        err: -0.1
+        got: 50.2
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 1950.0
-        got: 1972.4
-        err: 22.4
+        got: 1989.3
+        err: 39.3
         limit: 156.0
         ok: true
       fat_g:
         target: 4.7
-        got: 5.7
-        err: 1.0
+        got: 5.8
+        err: 1.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 51.5
-        got: 50.1
-        err: -1.4
+        got: 50.4
+        err: -1.1
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1820
-      estimate: 1843.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1986.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 185.0
+    grams: 181.0
     state: raw
-    cooked_grams: 139
+    cooked_grams: 136
   - id: broccoli
     name: Broccoli
-    grams: 95.0
+    grams: 116.0
     state: raw
   - id: brown_rice
     name: Brown rice
@@ -205,7 +190,7 @@ ldl_smart:
     cooked_grams: 120
   - id: soy_sauce_rs
     name: Soy sauce, salt reduced
-    grams: 12.5
+    grams: 15.0
     state: as_purchased
   - id: white_wine
     name: White wine (cooking)
@@ -240,19 +225,19 @@ ldl_smart:
     grams: 50.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2279.4
-    protein_g: 56.8
-    fat_g: 9.5
+    energy_kj: 2296.3
+    protein_g: 56.9
+    fat_g: 9.6
     sat_fat_g: 1.5
-    carbs_g: 50.8
-    sugars_g: 11.9
-    fibre_g: 9.0
-    sodium_mg: 1372.8
+    carbs_g: 51.1
+    sugars_g: 12.2
+    fibre_g: 9.8
+    sodium_mg: 1473.5
   swaps:
   - from: soy_sauce
     to:
     - soy_sauce_rs
-    grams: 12.5
+    grams: 15.0
     rule: salt-reduced soy sauce
     claim: sodium_bp
   - from: salt
@@ -264,7 +249,7 @@ ldl_smart:
     - edamame
     grams: 50
     rule: add edamame (50 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   targets:
     protein_g_min: 50.2
     sat_fat_g_max: 5.0
@@ -283,8 +268,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut broccoli, garlic and fresh ginger. Mix the sauce:
-    white wine, soy sauce, brown sugar, cornflour, white vinegar and canola oil.'
+- text: 'Weigh everything. Slice chicken breast fillet thinly. Cut broccoli. Mix the sauce: soy sauce, white wine,
+    brown sugar, cornflour, white vinegar and canola oil.'
   equipment: bench
   minutes: 12
   passive: false
@@ -299,8 +284,7 @@ method:
   minutes: 8
   passive: false
   n: 3
-- text: Stir-fry broccoli, garlic and fresh ginger 2 to 3 min, add the sauce and chicken breast fillet, toss until
-    glossy.
+- text: Stir-fry broccoli 2 to 3 min, add the sauce and chicken breast fillet, toss until glossy.
   equipment: stovetop
   minutes: 4
   passive: false

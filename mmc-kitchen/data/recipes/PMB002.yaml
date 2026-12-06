@@ -140,33 +140,16 @@ clone:
     from_label:
     - Peri Peri Sauce > Ginger
     start_grams: 0.2
-  - id: curry_powder
-    name: Curry powder or garam masala
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.01
-    pct_stated_on_label: false
-    from_label:
-    - Peri Peri Sauce > Spices
-    start_grams: 0.0
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.01
-    pct_stated_on_label: false
-    from_label:
-    - Peri Peri Sauce > Thickener
-    start_grams: 0.0
   nutrition_per_serve:
-    energy_kj: 1235.5
+    energy_kj: 1232.8
     protein_g: 42.0
     fat_g: 10.9
     sat_fat_g: 1.1
-    carbs_g: 6.4
+    carbs_g: 6.3
     sugars_g: 5.8
-    fibre_g: 1.5
+    fibre_g: 1.4
     sodium_mg: 521.4
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.34
@@ -179,8 +162,8 @@ clone:
         ok: true
       energy_kj:
         target: 1420.0
-        got: 1235.5
-        err: -184.5
+        got: 1232.8
+        err: -187.2
         limit: 113.6
         ok: false
       fat_g:
@@ -191,14 +174,16 @@ clone:
         ok: true
       carbs_g:
         target: 11.0
-        got: 6.4
-        err: -4.6
+        got: 6.3
+        err: -4.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 531
       estimate: 521.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -250,27 +235,19 @@ ldl_smart:
     name: Ginger, fresh
     grams: 0.2
     state: raw
-  - id: curry_powder
-    name: Curry powder or garam masala
-    grams: 0.1
-    state: as_purchased
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1519.9
-    protein_g: 45.8
+    energy_kj: 1517.2
+    protein_g: 45.7
     fat_g: 12.2
     sat_fat_g: 1.3
-    carbs_g: 14.4
+    carbs_g: 14.3
     sugars_g: 6.2
-    fibre_g: 4.9
-    sodium_mg: 595.1
+    fibre_g: 4.8
+    sodium_mg: 595.0
   swaps:
   - from: salt
     grams: 0.2
@@ -287,7 +264,7 @@ ldl_smart:
     sat_fat_g_max: 5.0
     fibre_g_min: 8.0
   notes:
-  - Fibre 4.9 g is under the 8 g target. Add a side salad or extra vegetables.
+  - Fibre 4.8 g is under the 8 g target. Add a side salad or extra vegetables.
   method_changes:
   - Drain and rinse the chickpeas and stir them in with the vegetables.
 ldl_overrides: {}
@@ -310,16 +287,20 @@ method:
   minutes: 6
   passive: false
   n: 2
-- text: 'Add the sauce parts: taco or fajita seasoning, salt and curry powder or garam masala; canola oil, white
-    vinegar, white sugar, brown sugar and cornflour; red capsicum, brown onion, tomato, garlic and fresh ginger.
-    Pressure cook 8 min.'
+- text: 'Add the sauce parts: taco or fajita seasoning and salt; canola oil, white vinegar, white sugar and brown
+    sugar; red capsicum, brown onion, tomato, garlic and fresh ginger. Pressure cook 8 min.'
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 3
+- text: Do not boil hard.
+  equipment: pressure cooker
+  minutes: 3
+  passive: false
+  n: 4
 - text: Reduce until thick. Portion into 2 serves per batch as MMC does.
   equipment: bench
   minutes: 5
   passive: false
-  n: 4
+  n: 5
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -90,6 +90,7 @@ clone:
     sugars_g: 20.6
     fibre_g: 4.5
     sodium_mg: 63.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.24
@@ -121,7 +122,9 @@ clone:
     sodium_mg:
       label: 74
       estimate: 63.6
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: hp_yoghurt

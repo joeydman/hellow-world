@@ -29,13 +29,13 @@ clone:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 137.0
+    grams: 121.0
     state: raw
     label_pct: 27.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
-    start_grams: 105.0
+    start_grams: 104.9
   - id: capsicum
     name: Capsicum, red
     grams: 30.0
@@ -74,19 +74,19 @@ clone:
     start_grams: 5.0
   - id: basmati_rice
     name: Basmati rice
-    grams: 47.0
+    grams: 48.0
     state: dry
-    cooked_grams: 122
+    cooked_grams: 125
     label_pct: 31.0
     pct_stated_on_label: true
     from_label:
     - Basmati Rice
-    start_grams: 46.4
+    start_grams: 46.3
   - id: beef_strips
     name: Beef stir-fry strips, lean
-    grams: 79.0
+    grams: 81.0
     state: raw
-    cooked_grams: 59
+    cooked_grams: 61
     label_pct: 23.0
     pct_stated_on_label: true
     from_label:
@@ -103,7 +103,7 @@ clone:
     start_grams: 10.4
   - id: soy_sauce
     name: Soy sauce
-    grams: 7.5
+    grams: 6.5
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -112,7 +112,7 @@ clone:
     start_grams: 5.8
   - id: hoisin
     name: Hoisin sauce
-    grams: 5.0
+    grams: 4.5
     state: as_purchased
     label_pct: 1.0
     pct_stated_on_label: true
@@ -146,10 +146,10 @@ clone:
     from_label:
     - Vinegar
     start_grams: 0.3
-  - id: stock_beef
-    name: Stock powder, beef
+  - id: gravy_powder
+    name: Gravy powder
     grams: 0.4
-    state: as_purchased
+    state: dry
     label_pct: 0.07
     pct_stated_on_label: false
     from_label:
@@ -166,7 +166,7 @@ clone:
     start_grams: 0.2
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.5
+    grams: 1.3
     state: as_purchased
     label_pct: 0.3
     pct_stated_on_label: true
@@ -193,28 +193,29 @@ clone:
     - Nutritional Yeast
     start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 1517.1
-    protein_g: 32.5
+    energy_kj: 1515.3
+    protein_g: 32.4
     fat_g: 4.1
     sat_fat_g: 0.9
-    carbs_g: 42.2
-    sugars_g: 5.6
-    fibre_g: 8.8
-    sodium_mg: 783.3
+    carbs_g: 42.7
+    sugars_g: 5.3
+    fibre_g: 8.1
+    sodium_mg: 656.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.08
     checks:
       protein_g:
         target: 32.0
-        got: 32.5
-        err: 0.5
+        got: 32.4
+        err: 0.4
         limit: 2.0
         ok: true
       energy_kj:
         target: 1590.0
-        got: 1517.1
-        err: -72.9
+        got: 1515.3
+        err: -74.7
         limit: 127.2
         ok: true
       fat_g:
@@ -225,19 +226,21 @@ clone:
         ok: true
       carbs_g:
         target: 40.5
-        got: 42.2
-        err: 1.7
+        got: 42.7
+        err: 2.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 964
-      estimate: 783.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 656.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: broccoli
     name: Broccoli
-    grams: 137.0
+    grams: 121.0
     state: raw
   - id: capsicum
     name: Capsicum, red
@@ -257,30 +260,30 @@ ldl_smart:
     state: raw
   - id: basmati_rice
     name: Basmati rice
-    grams: 33.0
+    grams: 34.0
     state: dry
-    cooked_grams: 86
+    cooked_grams: 88
   - id: red_lentils
     name: Red lentils
-    grams: 14.0
+    grams: 14.5
     state: dry
-    cooked_grams: 34
+    cooked_grams: 35
   - id: beef_strips
     name: Beef stir-fry strips, lean
-    grams: 79.0
+    grams: 81.0
     state: raw
-    cooked_grams: 59
+    cooked_grams: 61
   - id: red_wine
     name: Red wine (cooking)
     grams: 13.5
     state: as_purchased
   - id: soy_sauce_rs
     name: Soy sauce, salt reduced
-    grams: 7.5
+    grams: 6.5
     state: as_purchased
   - id: hoisin
     name: Hoisin sauce
-    grams: 5.0
+    grams: 4.5
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
@@ -294,17 +297,17 @@ ldl_smart:
     name: White vinegar
     grams: 0.4
     state: as_purchased
-  - id: stock_beef
-    name: Stock powder, beef
-    grams: 0.3
-    state: as_purchased
+  - id: gravy_powder
+    name: Gravy powder
+    grams: 0.4
+    state: dry
   - id: sesame_oil
     name: Sesame oil
     grams: 0.3
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.5
+    grams: 1.3
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -319,31 +322,27 @@ ldl_smart:
     grams: 50.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1815.0
+    energy_kj: 1821.0
     protein_g: 41.5
     fat_g: 8.1
     sat_fat_g: 1.4
-    carbs_g: 38.9
-    sugars_g: 6.7
-    fibre_g: 14.2
-    sodium_mg: 644.6
+    carbs_g: 39.7
+    sugars_g: 6.4
+    fibre_g: 13.6
+    sodium_mg: 552.7
   swaps:
   - from: basmati_rice
     to:
     - basmati_rice
     - red_lentils
-    grams: 47.0
+    grams: 48.0
     rule: basmati rice becomes 30% red lentils
     claim: pulses_ldl
   - from: soy_sauce
     to:
     - soy_sauce_rs
-    grams: 7.5
+    grams: 6.5
     rule: salt-reduced soy sauce
-    claim: sodium_bp
-  - from: stock_beef
-    grams: 0.1
-    rule: stock beef cut by a quarter
     claim: sodium_bp
   - from: stock_veg
     grams: 0.1
@@ -354,7 +353,7 @@ ldl_smart:
     - edamame
     grams: 50
     rule: add edamame (50 g) for fibre and LDL
-    claim: pulses_ldl
+    claim: soy_ldl
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0
@@ -375,7 +374,7 @@ freezer_months: 3
 freeze_note: ''
 method:
 - text: 'Weigh everything. Slice lean beef stir-fry strips thinly. Cut broccoli, red capsicum, brown onion, garlic
-    and fresh ginger. Mix the sauce: red wine, soy sauce, hoisin sauce, canola oil, white vinegar, beef stock powder,
+    and fresh ginger. Mix the sauce: red wine, soy sauce, hoisin sauce, canola oil, white vinegar, gravy powder,
     brown sugar, sesame oil, cornflour and vegetable stock powder.'
   equipment: bench
   minutes: 12

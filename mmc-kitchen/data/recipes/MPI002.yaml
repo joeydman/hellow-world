@@ -27,43 +27,43 @@ mmc:
 override: null
 clone:
   ingredients:
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 65.0
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 79.0
     state: raw
-    cooked_grams: 49
+    cooked_grams: 59
     label_pct: 34.0
     pct_stated_on_label: true
     from_label:
     - Australian Beef
-    start_grams: 66.5
+    start_grams: 69.0
   - id: flour_plain
     name: Plain flour
-    grams: 31.0
+    grams: 32.0
     state: dry
     label_pct: 12.3
     pct_stated_on_label: false
     from_label:
     - Wheat Flour
-    start_grams: 24.0
+    start_grams: 25.0
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 14.5
+    grams: 16.5
     state: as_purchased
     label_pct: 10.45
     pct_stated_on_label: false
     from_label:
     - Wheat Protein Concentrate
-    start_grams: 20.4
+    start_grams: 21.2
   - id: butter
     name: Butter
-    grams: 18.5
+    grams: 18.0
     state: as_purchased
     label_pct: 8.88
     pct_stated_on_label: false
     from_label:
     - Margarine
-    start_grams: 17.4
+    start_grams: 18.0
   - id: stock_beef
     name: Stock powder, beef
     grams: 10.5
@@ -72,28 +72,28 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Natural Beef Flavour
-    start_grams: 14.8
+    start_grams: 15.3
   - id: cornflour
     name: Cornflour
-    grams: 16.5
+    grams: 16.0
     state: dry
     label_pct: 6.42
     pct_stated_on_label: false
     from_label:
     - Thickener
-    start_grams: 12.5
+    start_grams: 13.0
   - id: salt
     name: Salt
-    grams: 7.5
+    grams: 8.0
     state: as_purchased
     label_pct: 5.46
     pct_stated_on_label: false
     from_label:
     - Salt
-    start_grams: 10.7
+    start_grams: 11.1
   - id: black_pepper
     name: Black pepper, ground
-    grams: 0.5
+    grams: 0.4
     state: as_purchased
     label_pct: 0.2
     pct_stated_on_label: true
@@ -109,83 +109,68 @@ clone:
     from_label:
     - Sugar
     start_grams: 0.2
-  - id: baking_powder
-    name: Baking powder
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.06
-    pct_stated_on_label: false
-    from_label:
-    - Baking Powder
-    start_grams: 0.1
-  - id: turmeric
-    name: Turmeric, ground
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.05
-    pct_stated_on_label: false
-    from_label:
-    - Turmeric
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 1972.3
-    protein_g: 35.1
-    fat_g: 18.7
-    sat_fat_g: 11.9
-    carbs_g: 39.7
-    sugars_g: 1.5
+    energy_kj: 1975.5
+    protein_g: 34.8
+    fat_g: 18.8
+    sat_fat_g: 11.8
+    carbs_g: 40.0
+    sugars_g: 1.6
     fibre_g: 1.1
-    sodium_mg: 5002.4
+    sodium_mg: 5201.2
+  notes: []
   calibration:
     pass: true
-    ingoing_scale: 0.85
+    ingoing_scale: 0.88
     checks:
       protein_g:
         target: 35.0
-        got: 35.1
-        err: 0.1
+        got: 34.8
+        err: -0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 1971.0
-        got: 1972.3
-        err: 1.3
+        got: 1975.5
+        err: 4.5
         limit: 157.7
         ok: true
       fat_g:
         target: 19.0
-        got: 18.7
-        err: -0.3
+        got: 18.8
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 40.7
-        got: 39.7
-        err: -1.0
+        got: 40.0
+        err: -0.7
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1110
-      estimate: 5002.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 5201.2
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
-  - id: beef_diced_lean
-    name: Beef, lean diced (topside or round)
-    grams: 84.0
+  - id: beef_rump
+    name: Beef rump steak
+    grams: 79.0
     state: raw
-    cooked_grams: 63
+    cooked_grams: 59
   - id: flour_plain
     name: Plain flour
-    grams: 31.0
+    grams: 32.0
     state: dry
   - id: whey
     name: Whey protein concentrate, unflavoured
-    grams: 14.5
+    grams: 16.5
     state: as_purchased
   - id: evoo
     name: Extra virgin olive oil
-    grams: 15.0
+    grams: 14.5
     state: as_purchased
   - id: stock_beef
     name: Stock powder, beef
@@ -193,42 +178,39 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 16.5
+    grams: 16.0
     state: dry
   - id: salt
     name: Salt
-    grams: 5.5
+    grams: 6.0
     state: as_purchased
   - id: black_pepper
     name: Black pepper, ground
-    grams: 0.5
+    grams: 0.4
     state: as_purchased
   - id: sugar
     name: White sugar
     grams: 0.2
     state: as_purchased
-  - id: baking_powder
-    name: Baking powder
-    grams: 0.1
-    state: as_purchased
-  - id: turmeric
-    name: Turmeric, ground
-    grams: 0.1
-    state: as_purchased
+  - id: beef_diced_lean
+    name: Beef, lean diced (topside or round)
+    grams: 21.0
+    state: raw
+    cooked_grams: 16
   nutrition_per_serve:
-    energy_kj: 2045.4
-    protein_g: 39.9
-    fat_g: 18.8
-    sat_fat_g: 3.7
-    carbs_g: 39.1
-    sugars_g: 1.3
+    energy_kj: 2056.9
+    protein_g: 40.2
+    fat_g: 18.9
+    sat_fat_g: 3.9
+    carbs_g: 39.3
+    sugars_g: 1.4
     fibre_g: 1.1
-    sodium_mg: 3642.7
+    sodium_mg: 3846.2
   swaps:
   - from: butter
     to:
     - evoo
-    grams: 18.5
+    grams: 18.0
     rule: butter to extra virgin olive oil at 80% of the weight
     claim: butter_vs_olive
   - from: stock_beef
@@ -236,14 +218,14 @@ ldl_smart:
     rule: stock beef cut by a quarter
     claim: sodium_bp
   - from: salt
-    grams: 1.9
+    grams: 2.0
     rule: salt cut by a quarter
     claim: sodium_bp
   - from: null
     to:
     - beef_diced_lean
-    grams: 19.4
-    rule: add 19 g beef_diced_lean to reach 40 g protein
+    grams: 21.0
+    rule: add 21 g beef diced lean to reach 40 g protein
     claim: protein_muscle
   targets:
     protein_g_min: 40.0
@@ -265,9 +247,8 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: Freeze baked pies. Reheat from frozen in the air fryer at 180 C for 25 min.
 method:
-- text: 'Make the filling: brown lean diced beef, add the vegetables, plain flour, butter, cornflour, unflavoured
-    whey protein concentrate, beef stock powder, white sugar and baking powder and salt, ground black pepper and
-    ground turmeric. Pressure cook 25 min. Cool completely.'
+- text: 'Make the filling: brown beef rump steak, add plain flour, butter, unflavoured whey protein concentrate,
+    cornflour, beef stock powder and white sugar and salt and ground black pepper. Pressure cook 25 min. Cool completely.'
   equipment: pressure cooker
   minutes: 35
   passive: true

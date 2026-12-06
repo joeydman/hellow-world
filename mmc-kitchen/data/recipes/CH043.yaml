@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: pumpkin
     name: Pumpkin, kent
-    grams: 65.0
+    grams: 79.0
     state: raw
     label_pct: 21.0
     pct_stated_on_label: true
@@ -37,7 +37,7 @@ clone:
     start_grams: 92.6
   - id: green_beans
     name: Green beans
-    grams: 46.0
+    grams: 56.0
     state: raw
     label_pct: 15.0
     pct_stated_on_label: true
@@ -55,9 +55,9 @@ clone:
     start_grams: 52.9
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 197.0
+    grams: 194.0
     state: raw
-    cooked_grams: 148
+    cooked_grams: 146
     label_pct: 42.0
     pct_stated_on_label: true
     from_label:
@@ -65,7 +65,7 @@ clone:
     start_grams: 185.2
   - id: oregano
     name: Oregano, dried
-    grams: 13.0
+    grams: 15.5
     state: as_purchased
     label_pct: 4.14
     pct_stated_on_label: true
@@ -75,7 +75,7 @@ clone:
     start_grams: 18.3
   - id: mayo
     name: Mayonnaise, whole egg
-    grams: 15.0
+    grams: 14.0
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -148,55 +148,58 @@ clone:
     - Vegetable Oil
     start_grams: 1.0
   nutrition_per_serve:
-    energy_kj: 1664.8
-    protein_g: 48.3
-    fat_g: 14.0
-    sat_fat_g: 2.1
-    carbs_g: 14.5
-    sugars_g: 5.8
-    fibre_g: 9.9
-    sodium_mg: 515.9
+    energy_kj: 1679.8
+    protein_g: 48.2
+    fat_g: 13.5
+    sat_fat_g: 2.0
+    carbs_g: 16.0
+    sugars_g: 6.6
+    fibre_g: 11.5
+    sodium_mg: 510.3
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.34
     checks:
       protein_g:
         target: 48.3
-        got: 48.3
-        err: 0.0
+        got: 48.2
+        err: -0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1640.0
-        got: 1664.8
-        err: 24.8
+        got: 1679.8
+        err: 39.8
         limit: 131.2
         ok: true
       fat_g:
         target: 14.4
-        got: 14.0
-        err: -0.4
+        got: 13.5
+        err: -0.9
         limit: 3.0
         ok: true
       carbs_g:
         target: 14.0
-        got: 14.5
-        err: 0.5
+        got: 16.0
+        err: 2.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 411
-      estimate: 515.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 510.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: pumpkin
     name: Pumpkin, kent
-    grams: 65.0
+    grams: 79.0
     state: raw
   - id: green_beans
     name: Green beans
-    grams: 46.0
+    grams: 56.0
     state: raw
   - id: potato
     name: Potato, washed
@@ -204,16 +207,16 @@ ldl_smart:
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 197.0
+    grams: 194.0
     state: raw
-    cooked_grams: 148
+    cooked_grams: 146
   - id: oregano
     name: Oregano, dried
-    grams: 13.0
+    grams: 15.5
     state: as_purchased
   - id: mayo_light
     name: Mayonnaise, light
-    grams: 15.0
+    grams: 14.0
     state: as_purchased
   - id: chilli
     name: Chilli, fresh red
@@ -248,19 +251,19 @@ ldl_smart:
     grams: 50.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1581.2
-    protein_g: 51.4
-    fat_g: 5.3
+    energy_kj: 1617.7
+    protein_g: 51.3
+    fat_g: 5.4
     sat_fat_g: 1.0
-    carbs_g: 23.9
-    sugars_g: 7.9
-    fibre_g: 12.7
-    sodium_mg: 594.3
+    carbs_g: 25.3
+    sugars_g: 8.6
+    fibre_g: 14.3
+    sodium_mg: 586.7
   swaps:
   - from: mayo
     to:
     - mayo_light
-    grams: 15.0
+    grams: 14.0
     rule: whole-egg mayonnaise to light mayonnaise
     claim: sfa_ldl
   - from: salt
@@ -308,8 +311,7 @@ method:
   minutes: 12
   passive: false
   n: 3
-- text: 'Steam the green vegetables 4 min. Make the sauce: whole egg mayonnaise, canola oil, white vinegar and full
-    cream milk.'
+- text: 'Steam the green vegetables 4 min. Mix the sauce: whole egg mayonnaise, white vinegar and full cream milk.'
   equipment: stovetop
   minutes: 5
   passive: false

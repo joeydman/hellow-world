@@ -39,29 +39,29 @@ clone:
     pct_stated_on_label: true
     from_label:
     - Whey Protein Concentrate
-    start_grams: 18.9
+    start_grams: 18.5
   - id: flour_plain
     name: Plain flour
-    grams: 9.0
+    grams: 8.5
     state: dry
     label_pct: 6.82
     pct_stated_on_label: false
     from_label:
     - Cake Mix > Wheat Flour
-    start_grams: 6.8
+    start_grams: 6.7
   - id: sugar
     name: White sugar
-    grams: 11.5
+    grams: 12.0
     state: as_purchased
     label_pct: 9.42
     pct_stated_on_label: false
     from_label:
     - Cake Mix > Sugar
     - Glucose Syrup
-    start_grams: 9.4
+    start_grams: 9.2
   - id: milk
     name: Milk, full cream
-    grams: 2.6
+    grams: 2.5
     state: as_purchased
     label_pct: 2.46
     pct_stated_on_label: false
@@ -70,14 +70,14 @@ clone:
     start_grams: 2.4
   - id: baking_powder
     name: Baking powder
-    grams: 2.0
+    grams: 1.9
     state: as_purchased
     label_pct: 2.81
     pct_stated_on_label: false
     from_label:
     - Cake Mix > Raising Agents
     - Baking Powder
-    start_grams: 2.8
+    start_grams: 2.7
   - id: canola_oil
     name: Canola oil
     grams: 3.5
@@ -96,7 +96,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Brown Sugar
-    start_grams: 8.6
+    start_grams: 8.5
   - id: butter
     name: Butter
     grams: 6.0
@@ -105,7 +105,7 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Butter
-    start_grams: 7.3
+    start_grams: 7.2
   - id: sour_cream
     name: Sour cream
     grams: 8.0
@@ -114,25 +114,34 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Sour Cream
-    start_grams: 6.2
+    start_grams: 6.1
+  - id: psyllium
+    name: Psyllium husk
+    grams: 3.1
+    state: dry
+    label_pct: 4.53
+    pct_stated_on_label: false
+    from_label:
+    - Polydextrose
+    start_grams: 4.4
   - id: white_choc_chips
     name: White chocolate chips
-    grams: 6.5
+    grams: 5.5
     state: as_purchased
     label_pct: 5.0
     pct_stated_on_label: true
     from_label:
     - White Choc Chips
-    start_grams: 5.0
+    start_grams: 4.9
   - id: eggs
     name: Eggs, whole
-    grams: 2.1
+    grams: 2.0
     state: raw
     label_pct: 3.0
     pct_stated_on_label: false
     from_label:
     - Whole Egg Powder
-    start_grams: 3.0
+    start_grams: 2.9
   - id: salt
     name: Salt
     grams: 1.1
@@ -141,48 +150,53 @@ clone:
     pct_stated_on_label: false
     from_label:
     - Salt
-    start_grams: 1.6
+    start_grams: 1.5
   nutrition_per_serve:
-    energy_kj: 1268.9
-    protein_g: 16.0
-    fat_g: 14.3
-    sat_fat_g: 7.3
-    carbs_g: 28.4
-    sugars_g: 21.6
-    fibre_g: 0.5
-    sodium_mg: 648.9
+    energy_kj: 1271.3
+    protein_g: 15.9
+    fat_g: 14.0
+    sat_fat_g: 7.1
+    carbs_g: 28.0
+    sugars_g: 21.5
+    fibre_g: 3.3
+    sodium_mg: 642.8
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
-    ingoing_scale: 1.1
+    ingoing_scale: 1.08
     checks:
       protein_g:
         target: 16.1
-        got: 16.0
-        err: -0.1
+        got: 15.9
+        err: -0.2
         limit: 2.0
         ok: true
       energy_kj:
         target: 1277.0
-        got: 1268.9
-        err: -8.1
+        got: 1271.3
+        err: -5.7
         limit: 102.2
         ok: true
       fat_g:
         target: 14.2
-        got: 14.3
-        err: 0.1
+        got: 14.0
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 28.3
-        got: 28.4
-        err: 0.1
+        got: 28.0
+        err: -0.3
         limit: 5.0
         ok: true
     sodium_mg:
       label: 358
-      estimate: 648.9
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 642.8
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -191,19 +205,19 @@ ldl_smart:
     state: as_purchased
   - id: flour_plain
     name: Plain flour
-    grams: 9.0
+    grams: 8.5
     state: dry
   - id: sugar
     name: White sugar
-    grams: 11.5
+    grams: 12.0
     state: as_purchased
   - id: milk
     name: Milk, full cream
-    grams: 2.6
+    grams: 2.5
     state: as_purchased
   - id: baking_powder
     name: Baking powder
-    grams: 2.0
+    grams: 1.9
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -221,27 +235,31 @@ ldl_smart:
     name: High-protein yoghurt, plain
     grams: 8.0
     state: as_purchased
+  - id: psyllium
+    name: Psyllium husk
+    grams: 3.1
+    state: dry
   - id: white_choc_chips
     name: White chocolate chips
-    grams: 6.5
+    grams: 5.5
     state: as_purchased
   - id: eggs
     name: Eggs, whole
-    grams: 2.1
+    grams: 2.0
     state: raw
   - id: salt
     name: Salt
     grams: 0.8
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1167.2
+    energy_kj: 1169.5
     protein_g: 16.5
-    fat_g: 11.3
-    sat_fat_g: 2.7
-    carbs_g: 28.4
+    fat_g: 11.0
+    sat_fat_g: 2.5
+    carbs_g: 28.0
     sugars_g: 21.5
-    fibre_g: 0.5
-    sodium_mg: 489.2
+    fibre_g: 3.3
+    sodium_mg: 483.0
   swaps:
   - from: butter
     to:
@@ -263,10 +281,11 @@ ldl_smart:
     protein_g_min: 16.1
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
   - Stir the high-protein yoghurt in off the heat so it does not split.
 ldl_overrides: {}
 equipment:
@@ -284,13 +303,14 @@ method:
   passive: false
   n: 1
 - text: 'Whisk the wet ingredients, fold in the dry: unflavoured whey protein concentrate, white sugar, plain flour,
-    sour cream, white chocolate chips, brown sugar, butter, canola oil, full cream milk, whole eggs, baking powder
-    and salt.'
+    sour cream, brown sugar, butter, white chocolate chips, canola oil, psyllium husk, full cream milk, whole eggs,
+    baking powder and salt.'
   equipment: bench
   minutes: 8
   passive: false
   n: 2
-- text: Divide evenly by weight and bake 20 to 22 min until a skewer comes out clean.
+- text: Divide the raw batter evenly by weight and bake 20 to 22 min until a skewer comes out clean. Baked muffins
+    weigh about 10% less; the nutrition is per muffin.
   equipment: oven
   minutes: 22
   passive: true

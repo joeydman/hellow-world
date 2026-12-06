@@ -228,6 +228,7 @@ clone:
     sugars_g: 15.6
     fibre_g: 23.2
     sodium_mg: 3537.8
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.3
@@ -259,7 +260,9 @@ clone:
     sodium_mg:
       label: 1670
       estimate: 3537.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: kidney_beans
@@ -372,9 +375,9 @@ ldl_smart:
   - from: null
     to:
     - tofu_firm
-    grams: 157.8
-    rule: add 158 g tofu_firm to reach 40 g protein
-    claim: protein_muscle
+    grams: 158.0
+    rule: add 158 g tofu firm to reach 40 g protein
+    claim: soy_ldl
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0
@@ -393,34 +396,37 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop canned red kidney beans, frozen corn kernels, canned black beans, avocado, brown
-    onion, kale, garlic, fresh coriander and fresh red chilli. Rinse canned beans.
+- text: Weigh everything. Finely chop brown onion and garlic. Chop canned red kidney beans, frozen corn kernels,
+    canned black beans, sweet potato, avocado, kale, fresh coriander and fresh red chilli. Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
   n: 1
-- text: Cook the brown rice and sweet potato with a pinch of the spice mix.
+- text: Cook the brown rice with a pinch of the spice mix.
   equipment: pressure cooker
   minutes: 15
   passive: true
   n: 2
-- text: Season the protein with curry powder or garam masala, salt and taco or fajita seasoning. Cook in a hot pan
-    6 to 8 min (or pressure cook 10 min and shred).
+- text: Cook in a hot pan 6 to 8 min (or pressure cook 10 min and shred).
   equipment: stovetop
   minutes: 10
   passive: false
   n: 3
-- text: Warm the beans and canned red kidney beans, frozen corn kernels, canned black beans, avocado, brown onion,
-    kale, garlic, fresh coriander and fresh red chilli with canned crushed tomatoes, vegetable stock powder, canola
-    oil, brown sugar, cornflour, lemon juice and white vinegar, 5 min.
+- text: Soften brown onion and garlic in a little oil, 5 min.
   equipment: stovetop
   minutes: 5
   passive: false
   n: 4
-- text: Portion brown rice and sweet potato, beans, the protein and toppings. Keep sour cream or mayo in a small
-    pot.
+- text: Add the beans, canned red kidney beans, frozen corn kernels, canned black beans, sweet potato, avocado,
+    kale, fresh coriander and fresh red chilli and canned crushed tomatoes, vegetable stock powder, canola oil,
+    brown sugar, cornflour, lemon juice and white vinegar. Simmer 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
+  n: 5
+- text: Portion brown rice, beans, toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false
-  n: 5
+  n: 6
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

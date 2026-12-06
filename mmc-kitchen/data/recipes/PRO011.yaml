@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 115.0
+    grams: 124.0
     state: raw
     label_pct: 31.0
     pct_stated_on_label: true
@@ -37,25 +37,16 @@ clone:
     start_grams: 146.4
   - id: carrot
     name: Carrot
-    grams: 69.0
+    grams: 84.0
     state: raw
     label_pct: 21.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Carrot
     start_grams: 99.2
-  - id: garlic
-    name: Garlic
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Garlic
-    start_grams: 0.0
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 163.0
+    grams: 162.0
     state: raw
     cooked_grams: 122
     label_pct: 32.0
@@ -65,7 +56,7 @@ clone:
     start_grams: 151.1
   - id: lemon_juice
     name: Lemon juice
-    grams: 15.5
+    grams: 16.0
     state: as_purchased
     label_pct: 4.0
     pct_stated_on_label: true
@@ -83,7 +74,7 @@ clone:
     start_grams: 12.3
   - id: honey
     name: Honey
-    grams: 12.5
+    grams: 10.0
     state: as_purchased
     label_pct: 2.5
     pct_stated_on_label: true
@@ -92,7 +83,7 @@ clone:
     start_grams: 11.8
   - id: vinegar_white
     name: White vinegar
-    grams: 6.0
+    grams: 4.6
     state: as_purchased
     label_pct: 1.38
     pct_stated_on_label: false
@@ -110,7 +101,7 @@ clone:
     start_grams: 5.6
   - id: oregano
     name: Oregano, dried
-    grams: 2.1
+    grams: 2.0
     state: as_purchased
     label_pct: 0.5
     pct_stated_on_label: true
@@ -119,7 +110,7 @@ clone:
     start_grams: 2.4
   - id: cornflour
     name: Cornflour
-    grams: 2.3
+    grams: 1.8
     state: dry
     label_pct: 0.5
     pct_stated_on_label: false
@@ -129,7 +120,7 @@ clone:
     start_grams: 2.3
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.3
+    grams: 1.2
     state: as_purchased
     label_pct: 0.28
     pct_stated_on_label: false
@@ -138,7 +129,7 @@ clone:
     start_grams: 1.3
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.0
+    grams: 0.8
     state: as_purchased
     label_pct: 0.24
     pct_stated_on_label: false
@@ -155,64 +146,67 @@ clone:
     - Chicken Stock Powder
     start_grams: 0.9
   nutrition_per_serve:
-    energy_kj: 1844.3
-    protein_g: 40.5
-    fat_g: 14.4
+    energy_kj: 1847.3
+    protein_g: 40.6
+    fat_g: 14.3
     sat_fat_g: 1.4
-    carbs_g: 33.7
-    sugars_g: 15.5
-    fibre_g: 6.5
-    sodium_mg: 1738.8
+    carbs_g: 33.6
+    sugars_g: 14.5
+    fibre_g: 7.0
+    sodium_mg: 1745.9
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.35
     checks:
       protein_g:
         target: 40.5
-        got: 40.5
-        err: 0.0
+        got: 40.6
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1850.0
-        got: 1844.3
-        err: -5.7
+        got: 1847.3
+        err: -2.7
         limit: 148.0
         ok: true
       fat_g:
         target: 14.5
-        got: 14.4
-        err: -0.1
+        got: 14.3
+        err: -0.2
         limit: 3.0
         ok: true
       carbs_g:
         target: 33.8
-        got: 33.7
-        err: -0.1
+        got: 33.6
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1280
-      estimate: 1738.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1745.9
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 115.0
+    grams: 124.0
     state: raw
   - id: carrot
     name: Carrot
-    grams: 69.0
+    grams: 84.0
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 163.0
+    grams: 162.0
     state: raw
     cooked_grams: 122
   - id: lemon_juice
     name: Lemon juice
-    grams: 15.5
+    grams: 16.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
@@ -220,11 +214,11 @@ ldl_smart:
     state: as_purchased
   - id: honey
     name: Honey
-    grams: 12.5
+    grams: 10.0
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 6.0
+    grams: 4.6
     state: as_purchased
   - id: salt
     name: Salt
@@ -232,19 +226,19 @@ ldl_smart:
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 2.1
+    grams: 2.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 2.3
+    grams: 1.8
     state: dry
   - id: brown_sugar
     name: Brown sugar
-    grams: 1.3
+    grams: 1.2
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 1.0
+    grams: 0.8
     state: as_purchased
   - id: stock_chicken
     name: Stock powder, chicken
@@ -255,14 +249,14 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2126.9
+    energy_kj: 2129.9
     protein_g: 44.3
     fat_g: 15.6
     sat_fat_g: 1.5
-    carbs_g: 41.6
-    sugars_g: 15.8
-    fibre_g: 9.9
-    sodium_mg: 1470.4
+    carbs_g: 41.5
+    sugars_g: 14.9
+    fibre_g: 10.4
+    sodium_mg: 1477.4
   swaps:
   - from: salt
     grams: 1.0
@@ -296,13 +290,12 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot and garlic into even
-    pieces.
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and carrot into even pieces.
   equipment: bench
   minutes: 12
   passive: false
   n: 1
-- text: Toss washed potato and carrot and garlic with the oil and seasoning. Roast 30 to 35 min, turning once.
+- text: Toss washed potato and carrot with the oil and seasoning. Roast 30 to 35 min, turning once.
   equipment: oven
   minutes: 35
   passive: true
@@ -313,9 +306,9 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: lemon juice, canola oil, honey, white vinegar, cornflour, brown sugar and chicken
-    stock powder.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk lemon juice, honey, white vinegar, cornflour, brown sugar and chicken
+    stock powder into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

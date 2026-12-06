@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: capsicum
     name: Capsicum, red
-    grams: 40.0
+    grams: 49.0
     state: raw
     label_pct: 16.0
     pct_stated_on_label: true
@@ -37,7 +37,7 @@ clone:
     start_grams: 57.7
   - id: cabbage
     name: Cabbage, white
-    grams: 30.0
+    grams: 34.0
     state: raw
     label_pct: 11.0
     pct_stated_on_label: true
@@ -46,7 +46,7 @@ clone:
     start_grams: 39.7
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 32.0
+    grams: 33.0
     state: as_purchased
     label_pct: 8.0
     pct_stated_on_label: true
@@ -55,7 +55,7 @@ clone:
     start_grams: 28.9
   - id: onion
     name: Onion, brown
-    grams: 17.0
+    grams: 16.5
     state: raw
     label_pct: 6.43
     pct_stated_on_label: false
@@ -73,7 +73,7 @@ clone:
     start_grams: 13.9
   - id: garlic
     name: Garlic
-    grams: 6.5
+    grams: 6.0
     state: raw
     label_pct: 2.32
     pct_stated_on_label: false
@@ -82,7 +82,7 @@ clone:
     start_grams: 8.4
   - id: ginger
     name: Ginger, fresh
-    grams: 4.8
+    grams: 4.7
     state: raw
     label_pct: 1.39
     pct_stated_on_label: false
@@ -101,7 +101,7 @@ clone:
     start_grams: 166.0
   - id: taco_seasoning
     name: Taco or fajita seasoning
-    grams: 7.0
+    grams: 6.0
     state: as_purchased
     label_pct: 1.5
     pct_stated_on_label: true
@@ -154,28 +154,29 @@ clone:
     - Brown Sugar
     start_grams: 1.8
   nutrition_per_serve:
-    energy_kj: 1459.6
-    protein_g: 50.0
+    energy_kj: 1458.0
+    protein_g: 50.1
     fat_g: 8.2
     sat_fat_g: 2.1
-    carbs_g: 16.1
-    sugars_g: 10.6
+    carbs_g: 16.0
+    sugars_g: 10.8
     fibre_g: 4.3
-    sodium_mg: 1257.0
+    sodium_mg: 1196.0
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.06
     checks:
       protein_g:
         target: 50.0
-        got: 50.0
-        err: 0.0
+        got: 50.1
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1460.0
-        got: 1459.6
-        err: -0.4
+        got: 1458.0
+        err: -2.0
         limit: 116.8
         ok: true
       fat_g:
@@ -186,31 +187,33 @@ clone:
         ok: true
       carbs_g:
         target: 16.1
-        got: 16.1
-        err: 0.0
+        got: 16.0
+        err: -0.1
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1450
-      estimate: 1257.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1196.0
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: capsicum
     name: Capsicum, red
-    grams: 40.0
+    grams: 49.0
     state: raw
   - id: cabbage
     name: Cabbage, white
-    grams: 30.0
+    grams: 34.0
     state: raw
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 32.0
+    grams: 33.0
     state: as_purchased
   - id: onion
     name: Onion, brown
-    grams: 17.0
+    grams: 16.5
     state: raw
   - id: tomato_paste
     name: Tomato paste
@@ -218,11 +221,11 @@ ldl_smart:
     state: as_purchased
   - id: garlic
     name: Garlic
-    grams: 6.5
+    grams: 6.0
     state: raw
   - id: ginger
     name: Ginger, fresh
-    grams: 4.8
+    grams: 4.7
     state: raw
   - id: beef_diced_lean
     name: Beef, lean diced (topside or round)
@@ -231,7 +234,7 @@ ldl_smart:
     cooked_grams: 126
   - id: taco_seasoning
     name: Taco or fajita seasoning
-    grams: 7.0
+    grams: 6.0
     state: as_purchased
   - id: cornflour
     name: Cornflour
@@ -258,14 +261,14 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1717.0
+    energy_kj: 1715.4
     protein_g: 53.9
     fat_g: 8.5
     sat_fat_g: 2.2
-    carbs_g: 24.3
-    sugars_g: 12.0
+    carbs_g: 24.2
+    sugars_g: 12.2
     fibre_g: 8.2
-    sodium_mg: 1301.8
+    sodium_mg: 1240.8
   swaps:
   - from: stock_beef
     grams: 0.8
@@ -275,7 +278,7 @@ ldl_smart:
     to:
     - black_beans
     grams: 60
-    rule: add black_beans (60 g) for fibre and LDL
+    rule: add black beans (60 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 50.0
@@ -295,29 +298,30 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Chop red capsicum, white cabbage, brown onion, garlic and fresh ginger. Rinse canned beans.
+- text: Weigh everything. Finely chop brown onion, garlic and fresh ginger. Chop red capsicum and white cabbage.
+    Rinse canned beans.
   equipment: bench
   minutes: 10
   passive: false
   n: 1
-- text: Cook the the base with a pinch of the spice mix.
-  equipment: pressure cooker
-  minutes: 15
-  passive: true
-  n: 2
 - text: Season lean diced beef with taco or fajita seasoning. Cook in a hot pan 6 to 8 min (or pressure cook 10
     min and shred).
   equipment: stovetop
   minutes: 10
   passive: false
+  n: 2
+- text: Soften brown onion, garlic and fresh ginger in a little oil, 5 min.
+  equipment: stovetop
+  minutes: 5
+  passive: false
   n: 3
-- text: Warm the beans and red capsicum, white cabbage, brown onion, garlic and fresh ginger with canned crushed
-    tomatoes, tomato paste, beef stock powder, worcestershire sauce, canola oil, cornflour and brown sugar, 5 min.
+- text: Add the beans, red capsicum and white cabbage and canned crushed tomatoes, tomato paste, beef stock powder,
+    worcestershire sauce, canola oil, cornflour and brown sugar. Simmer 5 min.
   equipment: stovetop
   minutes: 5
   passive: false
   n: 4
-- text: Portion the base, beans, lean diced beef and toppings. Keep sour cream or mayo in a small pot.
+- text: Portion beans, lean diced beef and toppings. Keep sour cream or mayo in a small pot.
   equipment: bench
   minutes: 6
   passive: false

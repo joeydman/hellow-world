@@ -39,7 +39,7 @@ clone:
     start_grams: 25.9
   - id: white_choc_chips
     name: White chocolate chips
-    grams: 8.5
+    grams: 7.5
     state: as_purchased
     label_pct: 13.0
     pct_stated_on_label: true
@@ -82,74 +82,52 @@ clone:
     from_label:
     - Raspberry Powder
     start_grams: 0.5
-  - id: peanuts
-    name: Peanuts, roasted unsalted
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.17
-    pct_stated_on_label: false
-    from_label:
-    - Peanut
-    start_grams: 0.1
-  - id: almonds
-    name: Almonds
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.15
-    pct_stated_on_label: false
-    from_label:
-    - Almond
-    start_grams: 0.1
-  - id: cashews
-    name: Cashews
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.13
-    pct_stated_on_label: false
-    from_label:
-    - Cashew
-    start_grams: 0.1
   nutrition_per_serve:
-    energy_kj: 724.4
-    protein_g: 21.1
-    fat_g: 5.5
-    sat_fat_g: 3.4
-    carbs_g: 9.8
-    sugars_g: 9.7
+    energy_kj: 694.0
+    protein_g: 21.0
+    fat_g: 5.0
+    sat_fat_g: 3.2
+    carbs_g: 9.2
+    sugars_g: 9.2
     fibre_g: 0.5
-    sodium_mg: 73.1
+    sodium_mg: 72.3
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   calibration:
     pass: true
     ingoing_scale: 0.98
     checks:
       protein_g:
         target: 20.4
-        got: 21.1
-        err: 0.7
+        got: 21.0
+        err: 0.6
         limit: 2.0
         ok: true
       energy_kj:
         target: 732.0
-        got: 724.4
-        err: -7.6
+        got: 694.0
+        err: -38.0
         limit: 58.6
         ok: true
       fat_g:
         target: 3.7
-        got: 5.5
-        err: 1.8
+        got: 5.0
+        err: 1.3
         limit: 3.0
         ok: true
       carbs_g:
         target: 9.4
-        got: 9.8
-        err: 0.4
+        got: 9.2
+        err: -0.2
         limit: 5.0
         ok: true
     sodium_mg:
       label: 254
-      estimate: 73.1
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 72.3
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: whey
@@ -158,7 +136,7 @@ ldl_smart:
     state: as_purchased
   - id: white_choc_chips
     name: White chocolate chips
-    grams: 8.5
+    grams: 7.5
     state: as_purchased
   - id: brown_sugar
     name: Brown sugar
@@ -176,27 +154,15 @@ ldl_smart:
     name: Raspberries, frozen
     grams: 0.6
     state: as_purchased
-  - id: peanuts
-    name: Peanuts, roasted unsalted
-    grams: 0.1
-    state: as_purchased
-  - id: almonds
-    name: Almonds
-    grams: 0.1
-    state: as_purchased
-  - id: cashews
-    name: Cashews
-    grams: 0.1
-    state: as_purchased
   nutrition_per_serve:
-    energy_kj: 720.3
-    protein_g: 21.1
-    fat_g: 5.4
-    sat_fat_g: 2.4
-    carbs_g: 9.8
-    sugars_g: 9.7
+    energy_kj: 690.0
+    protein_g: 20.9
+    fat_g: 4.9
+    sat_fat_g: 2.2
+    carbs_g: 9.2
+    sugars_g: 9.2
     fibre_g: 0.5
-    sodium_mg: 55.2
+    sodium_mg: 54.4
   swaps:
   - from: butter
     to:
@@ -208,10 +174,11 @@ ldl_smart:
     protein_g_min: 20.4
     sat_fat_g_max: null
     fibre_g_min: null
-  notes: []
+  notes:
+  - MMC uses glycerine to keep this soft and moist. There is no home equivalent, so it is left out; expect a slightly
+    firmer, drier texture. Eat within the fridge life. The calibration absorbs its energy.
   method_changes:
-  - Use the olive oil wherever the recipe says butter. For a butter sauce, warm the oil gently with the garlic and
-    herbs.
+  - Use the olive oil in place of the butter, stirred into the wet ingredients (melt and mix).
 ldl_overrides: {}
 equipment:
 - oven or fridge set
@@ -227,8 +194,8 @@ method:
   minutes: 4
   passive: false
   n: 1
-- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, butter, white sugar, frozen
-    raspberries, roasted unsalted peanuts, almonds and cashews. Press firmly into the tin.'
+- text: 'Mix: unflavoured whey protein concentrate, white chocolate chips, brown sugar, butter, white sugar and
+    frozen raspberries. Press firmly into the tin.'
   equipment: bench
   minutes: 8
   passive: false

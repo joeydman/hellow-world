@@ -33,7 +33,7 @@ clone:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 94.0
+    grams: 155.0
     state: as_purchased
     label_pct: 29.0
     pct_stated_on_label: true
@@ -42,7 +42,7 @@ clone:
     start_grams: 134.8
   - id: onion
     name: Onion, brown
-    grams: 14.0
+    grams: 23.0
     state: raw
     label_pct: 3.75
     pct_stated_on_label: false
@@ -51,7 +51,7 @@ clone:
     start_grams: 17.4
   - id: garlic
     name: Garlic
-    grams: 7.5
+    grams: 13.5
     state: raw
     label_pct: 2.25
     pct_stated_on_label: false
@@ -60,9 +60,9 @@ clone:
     start_grams: 10.5
   - id: pasta_white
     name: Pasta, white (penne, spirals, shells)
-    grams: 83.0
+    grams: 77.0
     state: dry
-    cooked_grams: 191
+    cooked_grams: 177
     label_pct: 33.0
     pct_stated_on_label: true
     from_label:
@@ -80,7 +80,7 @@ clone:
     start_grams: 79.0
   - id: pepperoni
     name: Pepperoni
-    grams: 11.5
+    grams: 14.0
     state: as_purchased
     label_pct: 3.5
     pct_stated_on_label: true
@@ -89,7 +89,7 @@ clone:
     start_grams: 16.3
   - id: chorizo
     name: Chorizo
-    grams: 18.0
+    grams: 12.5
     state: raw
     label_pct: 3.0
     pct_stated_on_label: true
@@ -107,7 +107,7 @@ clone:
     start_grams: 6.8
   - id: bacon
     name: Bacon, middle rasher
-    grams: 7.5
+    grams: 8.0
     state: raw
     label_pct: 2.0
     pct_stated_on_label: true
@@ -125,7 +125,7 @@ clone:
     start_grams: 4.6
   - id: vinegar_white
     name: White vinegar
-    grams: 2.5
+    grams: 2.3
     state: as_purchased
     label_pct: 0.71
     pct_stated_on_label: false
@@ -152,7 +152,7 @@ clone:
     start_grams: 2.4
   - id: oregano
     name: Oregano, dried
-    grams: 1.4
+    grams: 2.6
     state: as_purchased
     label_pct: 0.44
     pct_stated_on_label: false
@@ -161,7 +161,7 @@ clone:
     start_grams: 2.0
   - id: cornflour
     name: Cornflour
-    grams: 1.7
+    grams: 2.2
     state: dry
     label_pct: 0.37
     pct_stated_on_label: false
@@ -179,7 +179,7 @@ clone:
     start_grams: 1.5
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 1.4
+    grams: 1.6
     state: as_purchased
     label_pct: 0.27
     pct_stated_on_label: false
@@ -187,28 +187,29 @@ clone:
     - Smokey Bbq Marinade
     start_grams: 1.2
   nutrition_per_serve:
-    energy_kj: 2697.6
-    protein_g: 40.3
+    energy_kj: 2709.5
+    protein_g: 40.2
     fat_g: 23.2
     sat_fat_g: 8.2
-    carbs_g: 64.2
-    sugars_g: 4.7
-    fibre_g: 6.9
-    sodium_mg: 1335.2
+    carbs_g: 63.8
+    sugars_g: 7.2
+    fibre_g: 9.0
+    sodium_mg: 1350.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.19
     checks:
       protein_g:
         target: 40.2
-        got: 40.3
-        err: 0.1
+        got: 40.2
+        err: 0.0
         limit: 2.0
         ok: true
       energy_kj:
         target: 2680.0
-        got: 2697.6
-        err: 17.6
+        got: 2709.5
+        err: 29.5
         limit: 214.4
         ok: true
       fat_g:
@@ -219,38 +220,40 @@ clone:
         ok: true
       carbs_g:
         target: 64.3
-        got: 64.2
-        err: -0.1
+        got: 63.8
+        err: -0.5
         limit: 5.0
         ok: true
     sodium_mg:
       label: 1490
-      estimate: 1335.2
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1350.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: crushed_tomatoes
     name: Crushed tomatoes, canned
-    grams: 94.0
+    grams: 155.0
     state: as_purchased
   - id: onion
     name: Onion, brown
-    grams: 14.0
+    grams: 23.0
     state: raw
   - id: garlic
     name: Garlic
-    grams: 7.5
+    grams: 13.5
     state: raw
   - id: pasta_wholemeal
     name: Pasta, wholemeal
-    grams: 83.0
+    grams: 77.0
     state: dry
-    cooked_grams: 191
+    cooked_grams: 177
   - id: beef_mince_5star
     name: Beef mince, 5 star (lean)
-    grams: 109.0
+    grams: 106.0
     state: raw
-    cooked_grams: 82
+    cooked_grams: 80
   - id: paprika
     name: Smoked paprika
     grams: 0.7
@@ -269,7 +272,7 @@ ldl_smart:
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 2.5
+    grams: 2.3
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
@@ -281,11 +284,11 @@ ldl_smart:
     state: as_purchased
   - id: oregano
     name: Oregano, dried
-    grams: 1.4
+    grams: 2.6
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 1.7
+    grams: 2.2
     state: dry
   - id: salt
     name: Salt
@@ -293,7 +296,7 @@ ldl_smart:
     state: as_purchased
   - id: bbq_sauce
     name: Barbecue sauce
-    grams: 1.4
+    grams: 1.6
     state: as_purchased
   - id: red_lentils
     name: Red lentils
@@ -301,19 +304,19 @@ ldl_smart:
     state: dry
     cooked_grams: 48
   nutrition_per_serve:
-    energy_kj: 2447.1
-    protein_g: 45.6
-    fat_g: 11.1
+    energy_kj: 2460.2
+    protein_g: 45.3
+    fat_g: 11.0
     sat_fat_g: 3.0
-    carbs_g: 66.5
-    sugars_g: 5.1
-    fibre_g: 15.3
-    sodium_mg: 707.0
+    carbs_g: 66.6
+    sugars_g: 7.6
+    fibre_g: 17.1
+    sodium_mg: 739.0
   swaps:
   - from: pasta_white
     to:
     - pasta_wholemeal
-    grams: 83.0
+    grams: 77.0
     rule: white pasta to wholemeal pasta
     claim: wholegrain_ldl
   - from: beef_mince_regular
@@ -327,7 +330,7 @@ ldl_smart:
     - beef_mince_5star
     - paprika
     - fennel_seed
-    grams: 11.5
+    grams: 14.0
     rule: pepperoni to lean meat with smoked paprika and fennel
     claim: processed_meat
   - from: chorizo
@@ -335,7 +338,7 @@ ldl_smart:
     - beef_mince_5star
     - paprika
     - fennel_seed
-    grams: 18.0
+    grams: 12.5
     rule: chorizo to lean meat with smoked paprika and fennel
     claim: processed_meat
   - from: cheddar
@@ -349,7 +352,7 @@ ldl_smart:
     - beef_mince_5star
     - paprika
     - fennel_seed
-    grams: 7.5
+    grams: 8.0
     rule: bacon to lean meat with smoked paprika
     claim: processed_meat
   - from: salt
@@ -360,7 +363,7 @@ ldl_smart:
     to:
     - red_lentils
     grams: 20
-    rule: add red_lentils (20 g) for fibre and LDL
+    rule: add red lentils (20 g) for fibre and LDL
     claim: pulses_ldl
   targets:
     protein_g_min: 40.2
@@ -377,41 +380,47 @@ equipment:
 - stovetop
 - digital scale
 prep_min: 10
-cook_min: 20
+cook_min: 30
 fridge_days: 3
 freezer_months: 3
 freeze_note: Freezes well. Add a splash of water when reheating.
 method:
-- text: Weigh everything. Slice regular beef mince. Chop brown onion and garlic.
+- text: Weigh everything. Finely chop brown onion and garlic.
   equipment: bench
   minutes: 8
   passive: false
   n: 1
-- text: Boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta water.
+- text: Soften brown onion and garlic in a little oil over medium heat, 6 to 8 min.
   equipment: stovetop
-  minutes: 12
-  passive: true
+  minutes: 8
+  passive: false
   n: 2
-- text: Cook regular beef mince in a large pan, 6 to 8 min. Set aside.
+- text: Add regular beef mince and brown, 6 to 8 min. Break up the mince with a spoon.
   equipment: stovetop
   minutes: 8
   passive: false
   n: 3
-- text: 'Build the sauce in the same pan: salt, curry powder or garam masala and dried oregano; canned crushed tomatoes,
-    chorizo, pepperoni, middle rasher bacon, cheddar, unflavoured whey protein concentrate, canola oil, white vinegar,
-    cornflour and barbecue sauce. Simmer 5 min.'
+- text: 'Add the sauce: dried oregano, salt and curry powder or garam masala; canned crushed tomatoes, pepperoni,
+    chorizo, middle rasher bacon, cheddar, unflavoured whey protein concentrate, canola oil, white vinegar, cornflour
+    and barbecue sauce. Simmer 15 min, stirring now and then.'
   equipment: stovetop
-  minutes: 7
-  passive: false
+  minutes: 15
+  passive: true
   n: 4
-- text: Add brown onion and garlic, the regular beef mince and the pasta. Loosen with pasta water.
+- text: Meanwhile boil the white pasta in salted water 1 min less than the packet time. Drain, keep a cup of pasta
+    water.
   equipment: stovetop
-  minutes: 3
-  passive: false
+  minutes: 12
+  passive: true
   n: 5
+- text: Add the pasta and loosen with a splash of pasta water.
+  equipment: stovetop
+  minutes: 4
+  passive: false
+  n: 6
 - text: Portion. Cool and refrigerate within 2 hours.
   equipment: bench
   minutes: 5
   passive: false
-  n: 6
+  n: 7
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

@@ -200,6 +200,7 @@ clone:
     sugars_g: 3.1
     fibre_g: 6.3
     sodium_mg: 3261.4
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 0.85
@@ -231,7 +232,9 @@ clone:
     sodium_mg:
       label: 2220
       estimate: 3261.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: pasta_wholemeal
@@ -354,9 +357,9 @@ ldl_smart:
   - from: null
     to:
     - tofu_firm
-    grams: 115.6
-    rule: add 116 g tofu_firm to reach 40 g protein
-    claim: protein_muscle
+    grams: 116.0
+    rule: add 116 g tofu firm to reach 40 g protein
+    claim: soy_ldl
   targets:
     protein_g_min: 40.0
     sat_fat_g_max: 5.0

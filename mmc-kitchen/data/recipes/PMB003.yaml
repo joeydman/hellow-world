@@ -88,7 +88,7 @@ clone:
     start_grams: 28.6
   - id: mushroom
     name: Mushrooms, cup
-    grams: 29.0
+    grams: 25.0
     state: raw
     label_pct: 7.92
     pct_stated_on_label: true
@@ -115,7 +115,7 @@ clone:
     start_grams: 7.9
   - id: spinach
     name: Baby spinach
-    grams: 6.0
+    grams: 5.5
     state: raw
     label_pct: 1.65
     pct_stated_on_label: true
@@ -124,7 +124,7 @@ clone:
     start_grams: 4.6
   - id: white_wine
     name: White wine (cooking)
-    grams: 5.5
+    grams: 4.7
     state: as_purchased
     label_pct: 1.45
     pct_stated_on_label: true
@@ -158,65 +158,50 @@ clone:
     from_label:
     - Mushroom Sauce > Parsley
     start_grams: 0.1
-  - id: black_pepper
-    name: Black pepper, ground
-    grams: 0.1
-    state: as_purchased
-    label_pct: 0.03
-    pct_stated_on_label: false
-    from_label:
-    - Mushroom Sauce > Pepper
-    start_grams: 0.1
-  - id: cornflour
-    name: Cornflour
-    grams: 0.1
-    state: dry
-    label_pct: 0.02
-    pct_stated_on_label: false
-    from_label:
-    - Mushroom Sauce > Thickener
-    start_grams: 0.0
   nutrition_per_serve:
-    energy_kj: 1494.2
-    protein_g: 43.2
-    fat_g: 18.1
+    energy_kj: 1485.8
+    protein_g: 43.1
+    fat_g: 18.0
     sat_fat_g: 9.1
-    carbs_g: 4.5
+    carbs_g: 4.3
     sugars_g: 3.4
-    fibre_g: 1.3
-    sodium_mg: 718.4
+    fibre_g: 1.2
+    sodium_mg: 717.6
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.24
     checks:
       protein_g:
         target: 43.0
-        got: 43.2
-        err: 0.2
+        got: 43.1
+        err: 0.1
         limit: 2.0
         ok: true
       energy_kj:
         target: 1530.0
-        got: 1494.2
-        err: -35.8
+        got: 1485.8
+        err: -44.2
         limit: 122.4
         ok: true
       fat_g:
         target: 16.9
-        got: 18.1
-        err: 1.2
+        got: 18.0
+        err: 1.1
         limit: 3.0
         ok: true
       carbs_g:
         target: 6.3
-        got: 4.5
-        err: -1.8
+        got: 4.3
+        err: -2.0
         limit: 5.0
         ok: true
     sodium_mg:
       label: 716
-      estimate: 718.4
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 717.6
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -246,11 +231,11 @@ ldl_smart:
     state: as_purchased
   - id: cornflour
     name: Cornflour
-    grams: 1.0
+    grams: 0.9
     state: dry
   - id: mushroom
     name: Mushrooms, cup
-    grams: 29.0
+    grams: 25.0
     state: raw
   - id: milk
     name: Milk, full cream
@@ -262,11 +247,11 @@ ldl_smart:
     state: raw
   - id: spinach
     name: Baby spinach
-    grams: 6.0
+    grams: 5.5
     state: raw
   - id: white_wine
     name: White wine (cooking)
-    grams: 5.5
+    grams: 4.7
     state: as_purchased
   - id: parmesan
     name: Parmesan
@@ -280,23 +265,19 @@ ldl_smart:
     name: Parsley, fresh
     grams: 0.2
     state: raw
-  - id: black_pepper
-    name: Black pepper, ground
-    grams: 0.1
-    state: as_purchased
   - id: chickpeas
     name: Chickpeas, canned
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1468.7
-    protein_g: 48.8
-    fat_g: 8.7
+    energy_kj: 1460.3
+    protein_g: 48.7
+    fat_g: 8.6
     sat_fat_g: 2.3
-    carbs_g: 15.8
+    carbs_g: 15.5
     sugars_g: 6.3
-    fibre_g: 4.7
-    sodium_mg: 777.9
+    fibre_g: 4.6
+    sodium_mg: 777.1
   swaps:
   - from: cream
     to:
@@ -320,7 +301,7 @@ ldl_smart:
     sat_fat_g_max: 5.0
     fibre_g_min: 8.0
   notes:
-  - Fibre 4.7 g is under the 8 g target. Add a side salad or extra vegetables.
+  - Fibre 4.6 g is under the 8 g target. Add a side salad or extra vegetables.
   method_changes:
   - Whisk the cornflour into the cold evaporated milk, add it off the boil and simmer gently 2 min. Do not boil
     hard.
@@ -345,16 +326,20 @@ method:
   minutes: 6
   passive: false
   n: 2
-- text: 'Add the sauce parts: taco or fajita seasoning, salt and ground black pepper; thickened cream, full cream
-    milk, white wine, canola oil, parmesan, white sugar and cornflour; cup mushrooms, brown onion, baby spinach,
-    garlic and fresh parsley. Pressure cook 8 min.'
+- text: 'Add the sauce parts: taco or fajita seasoning and salt; full cream milk, white wine, canola oil, parmesan
+    and white sugar; cup mushrooms, brown onion, baby spinach, garlic and fresh parsley. Pressure cook 8 min.'
   equipment: pressure cooker
   minutes: 25
   passive: true
   n: 3
+- text: Release the pressure, then stir in thickened cream on saute and warm through gently. Do not boil hard.
+  equipment: pressure cooker
+  minutes: 3
+  passive: false
+  n: 4
 - text: Reduce until thick. Portion into 2 serves per batch as MMC does.
   equipment: bench
   minutes: 5
   passive: false
-  n: 4
+  n: 5
 ldl_method_note: Same method with the LDL-smart ingredient list, plus the changes listed.

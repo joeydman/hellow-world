@@ -173,6 +173,7 @@ clone:
     sugars_g: 10.7
     fibre_g: 13.5
     sodium_mg: 401.8
+  notes: []
   calibration:
     pass: false
     ingoing_scale: 1.39
@@ -204,7 +205,9 @@ clone:
     sodium_mg:
       label: 1080
       estimate: 401.8
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.3
 ldl_smart:
   ingredients:
   - id: chicken_breast
@@ -331,8 +334,7 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Peel and cube the base or frozen green peas, red capsicum, sundried tomatoes, brown onion,
-    garlic and fresh basil for the mash.
+- text: Weigh everything.
   equipment: bench
   minutes: 10
   passive: false
@@ -348,8 +350,9 @@ method:
   minutes: 12
   passive: false
   n: 3
-- text: 'Steam the green vegetables 4 min. Make the sauce: thickened cream, extra virgin olive oil, white vinegar,
-    chicken stock powder, butter and parmesan.'
+- text: 'Steam the green vegetables 4 min. Make the sauce in a small pan: whisk thickened cream, white vinegar,
+    chicken stock powder, butter and parmesan into about 150 mL cold water, bring to a simmer and stir 2 min until
+    thick.'
   equipment: stovetop
   minutes: 5
   passive: false

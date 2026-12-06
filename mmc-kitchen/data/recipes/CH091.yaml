@@ -92,7 +92,7 @@ clone:
     start_grams: 49.5
   - id: haloumi
     name: Haloumi
-    grams: 12.5
+    grams: 13.0
     state: as_purchased
     label_pct: 3.5
     pct_stated_on_label: true
@@ -119,7 +119,7 @@ clone:
     start_grams: 5.7
   - id: cheddar
     name: Cheddar
-    grams: 5.5
+    grams: 5.0
     state: as_purchased
     label_pct: 1.1
     pct_stated_on_label: false
@@ -208,14 +208,15 @@ clone:
     - Thickener
     start_grams: 1.1
   nutrition_per_serve:
-    energy_kj: 1982.4
+    energy_kj: 1980.4
     protein_g: 40.1
     fat_g: 19.9
     sat_fat_g: 10.5
     carbs_g: 30.2
     sugars_g: 6.6
     fibre_g: 6.1
-    sodium_mg: 1250.3
+    sodium_mg: 1252.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.24
@@ -228,8 +229,8 @@ clone:
         ok: true
       energy_kj:
         target: 1980.0
-        got: 1982.4
-        err: 2.4
+        got: 1980.4
+        err: 0.4
         limit: 158.4
         ok: true
       fat_g:
@@ -246,8 +247,10 @@ clone:
         ok: true
     sodium_mg:
       label: 1190
-      estimate: 1250.3
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 1252.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
@@ -281,7 +284,7 @@ ldl_smart:
     state: as_purchased
   - id: haloumi
     name: Haloumi
-    grams: 6.0
+    grams: 6.5
     state: as_purchased
   - id: evoo
     name: Extra virgin olive oil
@@ -293,7 +296,7 @@ ldl_smart:
     state: dry
   - id: parmesan
     name: Parmesan
-    grams: 2.2
+    grams: 2.0
     state: as_purchased
   - id: whey
     name: Whey protein concentrate, unflavoured
@@ -336,19 +339,19 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 2117.0
-    protein_g: 41.7
+    energy_kj: 2120.2
+    protein_g: 41.8
     fat_g: 18.3
-    sat_fat_g: 4.9
+    sat_fat_g: 5.0
     carbs_g: 37.9
     sugars_g: 6.8
     fibre_g: 9.6
-    sodium_mg: 1042.0
+    sodium_mg: 1045.5
   swaps:
   - from: haloumi
     to:
     - haloumi
-    grams: 12.5
+    grams: 13.0
     rule: haloumi halved
     claim: sfa_ldl
   - from: butter
@@ -360,7 +363,7 @@ ldl_smart:
   - from: cheddar
     to:
     - parmesan
-    grams: 5.5
+    grams: 5.0
     rule: cheddar halved and swapped to parmesan
     claim: sfa_ldl
   - from: stock_chicken
@@ -419,9 +422,10 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: full cream milk, haloumi, butter, tomato paste, plain flour, cheddar, unflavoured
-    whey protein concentrate, canola oil, white vinegar, chicken stock powder, vegetable stock powder and cornflour.'
-  equipment: Nutribullet
+- text: 'Make the sauce in a small pan: whisk full cream milk, haloumi, butter, tomato paste, plain flour, cheddar,
+    unflavoured whey protein concentrate, white vinegar, chicken stock powder, vegetable stock powder and cornflour
+    into about 150 mL cold water, bring to a simmer and stir 2 min until thick.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4

@@ -141,3 +141,55 @@ def test_calibration_solves_a_feasible_synthetic_recipe():
     label = totals(truth)
     res = cal.calibrate({"ingredients": lines}, label)
     assert res["pass"], res["checks"]
+
+
+# ---- Verification report fixes (2026-12-06) ----
+import re
+
+SWEET = {"shake", "cookie", "muffin", "ball", "bar", "oat_slice", "snack", "yoghurt_pot"}
+MEAT = {"chicken_breast", "chicken_thigh", "chicken_mince", "beef_diced_lean", "beef_mince_5star", "beef_rump", "lamb_diced"}
+
+
+def test_sweet_items_never_get_meat():
+    bad = [r["sku"] for r in RECIPES if r["family"] in SWEET
+           and any(l["id"] in MEAT for l in r["ldl_smart"]["ingredients"])]
+    assert not bad
+
+
+def test_protein_top_up_is_not_lost_to_rounding():
+    for r in RECIPES:
+        for s in r["ldl_smart"]["swaps"]:
+            if s.get("from") is None and s.get("claim") in ("protein_muscle", "soy_ldl") and "protein" in s["rule"]:
+                assert s["grams"] > 0, r["sku"]
+
+
+def test_shakes_make_a_full_serve_with_water():
+    for r in (r for r in RECIPES if r["family"] == "shake"):
+        for side in ("clone", "ldl_smart"):
+            total = sum(l["grams"] for l in r[side]["ingredients"])
+            assert abs(total - r["serving_g"]) <= 15, (r["sku"], side, total)
+        assert "mL cold water" in r["method"][0]["text"]
+
+
+def test_methods_name_real_things_in_a_sensible_order():
+    for r in RECIPES:
+        txt = " ".join(s["text"] for s in r["method"])
+        assert not re.search(r"\bnone\b", txt), r["sku"]
+        assert not re.search(r"(Slice|Dice)[^.]*\bmince\b", txt), r["sku"]
+        assert "the the" not in txt, r["sku"]
+        assert [s["n"] for s in r["method"]] == list(range(1, len(r["method"]) + 1))
+        if r["family"] == "pasta" and any(l["id"] == "onion" for l in r["clone"]["ingredients"]):
+            assert any("Soften" in s["text"] and "onion" in s["text"] for s in r["method"]), r["sku"]
+
+
+def test_thickened_sauces_are_heated():
+    for r in RECIPES:
+        for s in r["method"]:
+            if re.search(r"(cornflour|gravy powder)", s["text"]) and "sauce" in s["text"].lower() and r["family"] in ("tray_roast", "mash", "crumbed"):
+                assert "simmer" in s["text"], (r["sku"], s["text"])
+
+
+def test_no_trace_lines():
+    for r in RECIPES:
+        for side in ("clone", "ldl_smart"):
+            assert all(l["grams"] >= 0.2 for l in r[side]["ingredients"]), r["sku"]

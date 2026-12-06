@@ -28,7 +28,7 @@ clone:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 178.0
+    grams: 176.0
     state: raw
     label_pct: 34.0
     pct_stated_on_label: true
@@ -37,36 +37,18 @@ clone:
     start_grams: 172.1
   - id: broccoli
     name: Broccoli
-    grams: 92.0
+    grams: 112.0
     state: raw
     label_pct: 26.0
     pct_stated_on_label: true
     from_label:
     - Vegetables > Broccoli
     start_grams: 131.6
-  - id: garlic
-    name: Garlic
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Garlic
-    start_grams: 0.0
-  - id: ginger
-    name: Ginger, fresh
-    grams: 0.0
-    state: raw
-    label_pct: 0.0
-    pct_stated_on_label: false
-    from_label:
-    - Vegetables > Ginger
-    start_grams: 0.0
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 183.0
+    grams: 179.0
     state: raw
-    cooked_grams: 137
+    cooked_grams: 134
     label_pct: 34.0
     pct_stated_on_label: true
     from_label:
@@ -74,7 +56,7 @@ clone:
     start_grams: 172.1
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 12.5
+    grams: 13.0
     state: as_purchased
     label_pct: 3.0
     pct_stated_on_label: true
@@ -83,7 +65,7 @@ clone:
     start_grams: 15.2
   - id: canola_oil
     name: Canola oil
-    grams: 5.0
+    grams: 4.9
     state: as_purchased
     label_pct: 1.22
     pct_stated_on_label: false
@@ -92,7 +74,7 @@ clone:
     start_grams: 6.2
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 2.8
+    grams: 3.4
     state: as_purchased
     label_pct: 0.8
     pct_stated_on_label: true
@@ -102,7 +84,7 @@ clone:
     start_grams: 4.0
   - id: vinegar_white
     name: White vinegar
-    grams: 0.9
+    grams: 0.8
     state: as_purchased
     label_pct: 0.2
     pct_stated_on_label: false
@@ -155,14 +137,15 @@ clone:
     - Smokey BBQ Marinade
     start_grams: 0.5
   nutrition_per_serve:
-    energy_kj: 1687.9
+    energy_kj: 1696.9
     protein_g: 51.0
     fat_g: 7.7
     sat_fat_g: 0.9
     carbs_g: 27.0
-    sugars_g: 2.6
-    fibre_g: 9.0
-    sodium_mg: 556.0
+    sugars_g: 2.9
+    fibre_g: 10.0
+    sodium_mg: 558.4
+  notes: []
   calibration:
     pass: true
     ingoing_scale: 1.3
@@ -175,8 +158,8 @@ clone:
         ok: true
       energy_kj:
         target: 1680.0
-        got: 1687.9
-        err: 7.9
+        got: 1696.9
+        err: 16.9
         limit: 134.4
         ok: true
       fat_g:
@@ -193,38 +176,40 @@ clone:
         ok: true
     sodium_mg:
       label: 1190
-      estimate: 556.0
-    method: scipy lsq_linear (bvls), each ingredient within +-30% of its scaled label-derived start
+      estimate: 558.4
+    method: scipy lsq_linear (bvls), each ingredient within +-15% (label-stated percentages, where the macros allow)
+      or +-30% of its scaled label-derived start
+    stated_bound: 0.15
 ldl_smart:
   ingredients:
   - id: potato
     name: Potato, washed
-    grams: 178.0
+    grams: 176.0
     state: raw
   - id: broccoli
     name: Broccoli
-    grams: 92.0
+    grams: 112.0
     state: raw
   - id: chicken_breast
     name: Chicken breast fillet
-    grams: 183.0
+    grams: 179.0
     state: raw
-    cooked_grams: 137
+    cooked_grams: 134
   - id: hp_yoghurt
     name: High-protein yoghurt, plain
-    grams: 12.5
+    grams: 13.0
     state: as_purchased
   - id: canola_oil
     name: Canola oil
-    grams: 5.0
+    grams: 4.9
     state: as_purchased
   - id: curry_powder
     name: Curry powder or garam masala
-    grams: 2.8
+    grams: 3.4
     state: as_purchased
   - id: vinegar_white
     name: White vinegar
-    grams: 0.9
+    grams: 0.8
     state: as_purchased
   - id: oregano
     name: Oregano, dried
@@ -251,14 +236,14 @@ ldl_smart:
     grams: 60.0
     state: as_purchased
   nutrition_per_serve:
-    energy_kj: 1972.3
+    energy_kj: 1981.3
     protein_g: 54.8
-    fat_g: 8.9
+    fat_g: 9.0
     sat_fat_g: 1.0
     carbs_g: 34.9
-    sugars_g: 3.0
-    fibre_g: 12.4
-    sodium_mg: 629.6
+    sugars_g: 3.2
+    fibre_g: 13.4
+    sodium_mg: 632.1
   swaps:
   - from: salt
     grams: 0.2
@@ -288,14 +273,12 @@ fridge_days: 3
 freezer_months: 3
 freeze_note: ''
 method:
-- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and broccoli, garlic and fresh ginger
-    into even pieces.
+- text: Weigh everything. Heat the oven to 220 C (200 C fan). Cut washed potato and broccoli into even pieces.
   equipment: bench
   minutes: 12
   passive: false
   n: 1
-- text: Toss washed potato and broccoli, garlic and fresh ginger with the oil and seasoning. Roast 30 to 35 min,
-    turning once.
+- text: Toss washed potato and broccoli with the oil and seasoning. Roast 30 to 35 min, turning once.
   equipment: oven
   minutes: 35
   passive: true
@@ -307,9 +290,8 @@ method:
   minutes: 15
   passive: false
   n: 3
-- text: 'Blend or mix any sauce: plain high-protein yoghurt, canola oil, white vinegar, barbecue sauce and lemon
-    juice.'
-  equipment: Nutribullet
+- text: 'Mix the sauce: plain high-protein yoghurt, white vinegar, barbecue sauce and lemon juice.'
+  equipment: stovetop
   minutes: 3
   passive: false
   n: 4
