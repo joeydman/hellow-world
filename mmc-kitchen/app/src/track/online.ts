@@ -7,7 +7,7 @@
 import type { CustomFood, Serving } from "./db";
 import { energyFromMacros, fromRecord, type Vec } from "./nutrients";
 
-export const UA = "MMCKitchen/0.4 (personal, non-commercial)";
+export const UA = "JosephsFitnessPal/0.5 (personal, non-commercial)";
 
 type Http = (url: string, headers?: Record<string, string>) => Promise<{ status: number; data: unknown }>;
 

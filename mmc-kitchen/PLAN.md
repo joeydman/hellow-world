@@ -376,3 +376,16 @@ Not yet verified on a device: Garmin replies with real data (field names come fr
 and are mapped defensively; Progress, Garmin, Raw data shows exactly what arrives), the scanner, and widgets.
 Widgets do not refresh in the background: they update whenever the app saves, and show "New day" until
 the app is opened on a new day. Garmin sync runs when the app opens, at most every 3 hours.
+
+### 14.7 Evidence currency check (6 Dec 2026)
+
+| Topic | What is current | Change made | Confidence |
+|---|---|---|---|
+| LDL targets and diet | 2025 ESC/EAS focused update keeps the 2019 LDL goals; advises against supplements without proven safety and LDL effect | None to targets. Heart healthy preset (sat fat under 7%) stands. Supplement line added to the LDL guide | GREEN |
+| Australian CVD risk | 2023 Australian guideline (Heart Foundation, RACGP endorsed), Aus CVD Risk calculator, 5-year risk | Not used in the app. Risk scoring stays with the GP | GREEN |
+| Fatty liver (ALT) | EASL-EASD-EASO 2024 MASLD guideline: lifestyle first-line (weight loss, Mediterranean diet, exercise, little alcohol) | `liver_diet` claim now cites it (was Romero-Gomez 2017). The 7 to 10% weight-loss figure is not shown until checked against the full text | GREEN claim, YELLOW for any % figure |
+| Australian Dietary Guidelines | NHMRC review still in progress; final publication now expected 2027 | Keep 2013 ADG and NRV targets; recheck in 2027 | GREEN |
+| Protein per meal | Trommelen 2023: 100 g after training gave a larger, longer response than 25 g | Recomposition guide: daily total matters more than even splitting | GREEN |
+| Soy, psyllium, sterols | Blanco Mejia 2019; Jovanovski 2018; Gylling 2014 EAS consensus and FSANZ 2 g claim | New claims `soy_ldl`, `psyllium_ldl`, `plant_sterols`; edamame and tofu additions cite `soy_ldl` | GREEN |
+
+Searches: escardio.org (2025 focused update), MJA 2024;220(9) (Aus CVD guideline), J Hepatol doi 10.1016/j.jhep.2024.04.031, nhmrc.gov.au/ADG-review, Cell Rep Med doi 10.1016/j.xcrm.2023.101324.

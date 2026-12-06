@@ -21,33 +21,35 @@ export function Diary() {
   return (
     <div>
       <div class="datebar">
-        <button class="btn" onClick={() => go("diary", addDays(date, -1))} aria-label="Previous day">Prev</button>
+        <button class="btn ghost" onClick={() => go("diary", addDays(date, -1))} aria-label="Previous day">{"<"}</button>
         <b>{isToday ? "Today" : fmtDay(date)}</b>
-        <button class="btn" onClick={() => go("diary", addDays(date, 1))} aria-label="Next day">Next</button>
+        <button class="btn ghost" onClick={() => go("diary", addDays(date, 1))} aria-label="Next day">{">"}</button>
       </div>
 
       <div class="card">
-        <div class="eq" aria-label="Goal minus food plus exercise equals remaining">
-          <div><b>{E(dm.goal)}</b><span>Goal</span></div>
-          <div><b>{E(dm.food)}</b><span>Food</span></div>
-          <div><b>{E(dm.exercise)}</b><span>Exercise</span></div>
-          <div><b class={dm.remaining < 0 ? "bad" : "good"}>{E(dm.remaining)}</b><span>Remaining {EU()}</span></div>
-        </div>
-        <div class="row tiny" style="justify-content:space-around;margin-top:8px">
-          <span>Protein {Math.round(val(dm.v, "p"))} g</span><span>Carbs {Math.round(val(dm.v, "c"))} g</span><span>Fat {Math.round(val(dm.v, "f"))} g</span><span>Fibre {Math.round(val(dm.v, "fb"))} g</span>
+        <div class="tiny" style="margin-bottom:6px">{EU() === "kJ" ? "Kilojoules" : "Calories"} remaining</div>
+        <div class="formula" aria-label="Goal minus food plus exercise equals remaining">
+          <div><b>{E(dm.goal)}</b><span>Goal</span></div><div class="op">-</div>
+          <div><b>{E(dm.food)}</b><span>Food</span></div><div class="op">+</div>
+          <div><b>{E(dm.exercise)}</b><span>Exercise</span></div><div class="op">=</div>
+          <div class={`rem${dm.remaining < 0 ? " over" : ""}`}><b>{E(dm.remaining)}</b><span>Remaining</span></div>
         </div>
       </div>
 
       {MEALS.map((name, mi) => {
         const es = d.entries.filter((e) => e.meal === mi);
         const tot = es.reduce((a, e) => a + kc(e.n), 0);
+        const mv = es.reduce((a, e) => a.map((x, i) => (x ?? 0) + (e.n[i] ?? 0)) as Vec, KEYS.map(() => 0) as Vec);
+        const pk = (k: "c" | "f" | "p", f: number) => (tot > 0 ? Math.round((val(mv, k) * f) / tot * 100) : 0);
         const plan = planned.filter((x) => x.meal === mi);
+        const goalMeal = (dm.goal + dm.exercise) * (tset.value.mealSplit[mi] ?? 0.25);
         return (
-          <section class="card" key={mi} aria-label={name}>
-            <div class="meal-h">
+          <section class="mealcard" key={mi} aria-label={name}>
+            <div class="mh">
               <h3>{name}</h3>
-              <span class="row"><span class="kpi">{E(tot)}</span><button class="btn ghost small" onClick={() => mealMenu(date, mi)} aria-label={`${name} options`}>Options</button></span>
+              <span class="kc">{E(tot)} <span class="tiny">of {E(goalMeal)}</span></span>
             </div>
+            <div class="mm">{tot > 0 ? `Carbs ${pk("c", 4)}%, Fat ${pk("f", 9)}%, Protein ${pk("p", 4)}%` : "\u00a0"}</div>
             {es.map((e) => (
               <button class="entry" key={e.id} onClick={() => editEntry(date, e)}>
                 <span class="grow"><span class="nm">{e.name}</span><span class="sub">{[e.brand, amountText(e)].filter(Boolean).join(", ")}</span></span>
@@ -60,7 +62,10 @@ export function Diary() {
                 <button class="btn small" onClick={() => { addEntries(date, [{ id: rid(), meal: mi, name: x.name, brand: MMC_KIND_LABEL[x.kind], src: "mmc", ref: `${x.sku}:${x.kind}`, qty: 1, unit: "serve", n: planEntryVec(x.sku, x.kind) }]); say("Added"); }}>Add</button>
               </div>
             ))}
-            <a class="btn ghost" style="padding-left:0" href={`#/add/${date}/${mi}`}>Add food</a>
+            <div class="addlink">
+              <a href={`#/add/${date}/${mi}`}>Add food</a>
+              <button class="dots-btn" onClick={() => mealMenu(date, mi)} aria-label={`${name} options`}>...</button>
+            </div>
           </section>
         );
       })}
@@ -68,23 +73,31 @@ export function Diary() {
       <Exercise date={date} />
       <Water date={date} />
 
-      <div class="card stack">
-        <h3>Notes</h3>
-        <textarea rows={2} value={d.note || ""} placeholder="How training went, how you felt, anything unusual" onChange={(e) => editDay(date, (x) => { x.note = (e.target as HTMLTextAreaElement).value; })} aria-label="Notes for the day" />
+      <div class="pillrow">
+        <a class="btn" href={`#/diary/${date}/nutrition`}>Nutrition</a>
+        <button class="btn" onClick={() => notes(date)}>Notes{d.note ? " (1)" : ""}</button>
       </div>
 
-      <div class="card stack">
-        <div class="row between">
-          <span><strong>{complete ? "Counted as a complete day" : "Not counted as complete"}</strong><br /><span class="tiny">Only complete days feed your calorie burn estimate, so a half-logged day does not drag it down.</span></span>
-        </div>
-        <div class="row">
-          <button class="btn" aria-pressed={d.complete === true} onClick={() => editDay(date, (x) => { x.complete = x.complete === true ? null : true; })}>Mark complete</button>
-          <button class="btn" aria-pressed={d.complete === false} onClick={() => editDay(date, (x) => { x.complete = x.complete === false ? null : false; })}>Leave out</button>
-          <a class="btn" href={`#/diary/${date}/nutrition`}>Nutrition</a>
-        </div>
-      </div>
+      <button class={`btn block${complete ? "" : " primary"}`} onClick={() => editDay(date, (x) => { x.complete = x.complete === true ? null : true; })} aria-pressed={d.complete === true}>
+        {d.complete === true ? "Diary complete. Tap to undo" : "Complete diary"}
+      </button>
+      <p class="tiny" style="margin:8px 0 4px">{complete ? "Counted as a complete day." : "Not counted as complete."} Only complete days feed your burn estimate, so a half-logged day does not drag it down.</p>
+      <button class="btn ghost small" style="padding-left:0" aria-pressed={d.complete === false} onClick={() => editDay(date, (x) => { x.complete = x.complete === false ? null : false; })}>{d.complete === false ? "Left out of the estimate. Tap to undo" : "I missed things today: leave this day out"}</button>
     </div>
   );
+}
+
+function notes(date: string) {
+  const N = () => {
+    const [t, setTx] = useState(dayModel(date).d.note || "");
+    return (
+      <div class="stack">
+        <textarea rows={4} value={t} placeholder="How training went, how you felt, anything unusual" onInput={(e) => setTx((e.target as HTMLTextAreaElement).value)} aria-label="Notes for the day" />
+        <button class="btn primary" onClick={() => { editDay(date, (x) => { x.note = t; }); sheet.value = null; say("Note saved"); }}>Save</button>
+      </div>
+    );
+  };
+  sheet.value = { title: "Notes", body: <N /> };
 }
 
 export function amountText(e: Entry) {

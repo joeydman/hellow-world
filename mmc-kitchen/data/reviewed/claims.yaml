@@ -85,13 +85,25 @@ claims:
     url: https://doi.org/10.1093/ajcn/nqy115
   liver_diet:
     text: >-
-      Weight loss and a Mediterranean-style diet are associated with lower liver enzymes and liver
-      fat. Ask your GP how this applies to your ALT result.
-    tier: B
+      For fatty liver, the first-line treatment is gradual weight loss, a Mediterranean-style diet,
+      regular exercise and little or no alcohol. Ask your GP how this applies to your ALT result.
+    tier: A
     source: >-
-      Romero-Gomez M, Zelber-Sagi S, Trenell M. Treatment of NAFLD with diet, physical activity and
-      exercise. J Hepatol. 2017;67(4):829-846.
-    url: https://doi.org/10.1016/j.jhep.2017.05.016
+      European Association for the Study of the Liver, European Association for the Study of Diabetes,
+      European Association for the Study of Obesity. EASL-EASD-EASO Clinical Practice Guidelines on the
+      management of metabolic dysfunction-associated steatotic liver disease (MASLD). J Hepatol.
+      2024;81(3):492-542.
+    url: https://doi.org/10.1016/j.jhep.2024.04.031
+  plant_sterols:
+    text: >-
+      About 2 g a day of plant sterols or stanols (from enriched spreads, milk or yoghurt) lowers LDL
+      cholesterol by about 8 to 10%. Food, not a supplement pill. Tell your GP if you start.
+    tier: A
+    source: >-
+      Gylling H, Plat J, Turley S, et al. Plant sterols and plant stanols in the management of
+      dyslipidaemia and prevention of cardiovascular disease. Atherosclerosis. 2014;232(2):346-360.
+      FSANZ Standard 1.2.7 pre-approved claim (2 g phytosterols a day).
+    url: https://doi.org/10.1016/j.atherosclerosis.2013.11.043
   processed_meat:
     text: >-
       Processed meats (bacon, chorizo, pepperoni) are high in saturated fat and salt. Swapping them for

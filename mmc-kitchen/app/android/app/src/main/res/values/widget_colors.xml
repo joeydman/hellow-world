@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="w_bg">#FFFFFFFF</color>
-    <color name="w_ink">#FF1D1D1B</color>
-    <color name="w_ink2">#FF55534D</color>
-    <color name="w_track">#FFEFEDE6</color>
-    <color name="w_accent">#FF1F6F4A</color>
+    <color name="w_bg">#FF262838</color>
+    <color name="w_ink">#FFFFFFFF</color>
+    <color name="w_ink2">#FFB9BCCB</color>
+    <color name="w_track">#FF33364A</color>
+    <color name="w_accent">#FF3B8BEB</color>
     <color name="w_accent_ink">#FFFFFFFF</color>
-    <color name="w_series">#FF257DE0</color>
-    <color name="w_over">#FFC42F30</color>
+    <color name="w_series">#FF3B8BEB</color>
+    <color name="w_over">#FFFF6B6B</color>
 </resources>

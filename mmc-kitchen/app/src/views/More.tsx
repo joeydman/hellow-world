@@ -4,25 +4,52 @@ import { CAN_DOWNLOAD, CAN_EXPORT_FILE, download, NATIVE, toCSV } from "../logic
 import { fmtDay, fmtLong } from "../logic/dates";
 import { slotMeal } from "../logic/plan";
 import { DEFAULT_SETTINGS, importState, planFor, state, update, week } from "../store";
-import { go, money, r1, route, sheet } from "../ui";
+import { go, Icon, money, r1, route, sheet } from "../ui";
+import { MfpImport, Reminders, Appearance } from "./Extras";
+import { dailyWeights, setT, tset } from "../track/db";
+import { latestTrend, streak } from "../track/engine";
+import { today } from "../track/model";
 import { LogForm } from "./Plan";
 import { GarminSettings, MyFoods } from "./Connections";
 import { dayList, exportTrack, importTrack } from "../track/db";
 import { KEYS } from "../track/nutrients";
 import { MEALS } from "../track/model";
 
-const SECTIONS: [string, string, string][] = [
-  ["#/goals", "Goals", "Calorie goal, rate, eating style, protein, steps"],
-  ["garmin", "Garmin Connect", "Sync steps, calories, sleep, heart rate, weight and workouts"],
-  ["#/discover", "Discover", "Foods that close today's gaps, and how the app works"],
-  ["foods", "My foods", "Foods you created, scanned or found online"],
-  ["log", "Meal log", "What you cooked, ate and skipped, with ratings"],
-  ["export", "Export and backup", "CSV, PDF and a full backup file"],
-  ["settings", "Settings", "Protein target, recipes per session, foods you won't eat"],
-  ["evidence", "Evidence", "Every health claim with its tier and source"],
-  ["prices", "MMC prices and offers", "What was checked and when"],
-  ["data", "About the data", "Sources, dates and confidence tags"],
+type Sec = [string, string, string, keyof typeof Icon];
+const SECTIONS: Sec[] = [
+  ["#/progress", "Progress", "Weight trend, energy, nutrients, habits, Garmin", "progress"],
+  ["#/progress/habits", "Weekly report", "This week against your goals", "chart"],
+  ["#/goals", "Goals", "Calorie goal, rate, eating style, protein, steps", "flag"],
+  ["nutrition", "Nutrition", "Today's full nutrient breakdown", "food"],
+  ["foods", "My foods and meals", "Foods you created, scanned or found online", "book"],
+  ["garmin", "Apps and devices", "Garmin Connect: steps, calories, sleep, heart rate, weight, workouts", "link"],
+  ["mfp", "Import from MyFitnessPal", "Bring in your diary, weights and exercise history", "upload"],
+  ["reminders", "Reminders", "Weigh-in, logging and backup reminders", "bell"],
+  ["#/discover", "Learn", "Foods that close today's gaps, and how the app works", "today"],
+  ["appearance", "Appearance and diary", "Theme, your name, meal goals", "gear"],
+  ["log", "Meal log", "What you cooked, ate and skipped, with ratings", "kitchen"],
+  ["export", "Export and backup", "CSV, PDF and a full backup file", "shop"],
+  ["settings", "Kitchen settings", "Recipes per session, foods you won't eat", "gear"],
+  ["evidence", "Evidence", "Every health claim with its tier and source", "book"],
+  ["prices", "MMC prices and offers", "What was checked and when", "shop"],
+  ["data", "About the data", "Sources, dates and confidence tags", "diary"],
 ];
+
+function Profile() {
+  const s = tset.value;
+  const st = streak(dayList.value, today.value);
+  const ws = dailyWeights.value;
+  const lost = ws.length >= 2 ? (latestTrend(ws.slice(0, 7)) ?? ws[0].kg) - (latestTrend(ws) ?? ws[ws.length - 1].kg) : 0;
+  return (
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">{(s.name || "J").slice(0, 1).toUpperCase()}</div>
+      <div class="grow">
+        <h2 style="margin:0">{s.name || "Joseph"}</h2>
+        <span class="muted"><span style="color:var(--prot)">{Icon.bolt && <span style="display:inline-block;width:14px;height:14px;vertical-align:-2px">{Icon.bolt}</span>}</span> {st} day streak{ws.length >= 2 ? `, ${Math.abs(lost).toFixed(1)} kg ${lost >= 0 ? "lost" : "gained"} (trend)` : ""}</span>
+      </div>
+    </div>
+  );
+}
 
 export function More() {
   const sub = route.value[1];
@@ -34,10 +61,17 @@ export function More() {
   if (sub === "data") return <AboutData />;
   if (sub === "garmin") return <GarminSettings />;
   if (sub === "foods") return <MyFoods />;
+  if (sub === "mfp") return <MfpImport />;
+  if (sub === "reminders") return <Reminders />;
+  if (sub === "appearance") return <Appearance />;
+  if (sub === "nutrition") { go("diary", today.value, "nutrition"); return null; }
   return (
-    <ul class="list card" style="padding:0 14px">
-      {SECTIONS.map(([k, t, d]) => <li key={k}><a class="item" href={k.startsWith("#") ? k : `#/more/${k}`}><span class="grow"><span class="t">{t}</span><br /><span class="s">{d}</span></span></a></li>)}
-    </ul>
+    <div>
+      <Profile />
+      <ul class="list card mlist" style="padding:0 14px">
+        {SECTIONS.map(([k, t, d, ic]) => <li key={k}><a class="item" href={k.startsWith("#") ? k : `#/more/${k}`}><span class="ic">{Icon[ic]}</span><span class="grow"><span class="t">{t}</span><br /><span class="s">{d}</span></span></a></li>)}
+      </ul>
+    </div>
   );
 }
 
@@ -141,7 +175,7 @@ function Export() {
         <h3>Backup</h3>
         <p class="muted">Plans, food diary, weights, Garmin data, your foods and settings live on this device only{CAN_EXPORT_FILE ? "" : ", in this browser"}.{NATIVE ? " Uninstalling the app deletes them." : ""} Save a backup now and then.</p>
         <div class="row">
-          <button class="btn primary" onClick={() => download(`mmc-kitchen-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ ...state.value, track: exportTrack() }), "application/json")}>Save backup</button>
+          <button class="btn primary" onClick={() => { download(`fitness-pal-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ ...state.value, track: exportTrack() }), "application/json"); setT((x) => { x.lastBackup = today.value; }); }}>Save backup</button>
           <label class="btn">Restore backup<input type="file" accept="application/json,.json" onChange={onImport} style="display:none" /></label>
         </div>
         <p role="status" class="tiny">{msg}</p>

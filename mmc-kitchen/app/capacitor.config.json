@@ -1,6 +1,6 @@
 {
   "appId": "app.mmckitchen",
-  "appName": "MMC Kitchen",
+  "appName": "Joseph's Fitness Pal",
   "webDir": "dist-android",
   "android": {
     "adjustMarginsForEdgeToEdge": "auto",

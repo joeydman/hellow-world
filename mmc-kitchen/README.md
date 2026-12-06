@@ -1,4 +1,4 @@
-# MMC Kitchen
+# Joseph's Fitness Pal
 
 Personal, non-commercial meal-prep planner that recreates My Muscle Chef meals at home.
 See `PLAN.md` for scope, decisions and status, and `reports/` for the latest data-quality report.

@@ -100,6 +100,12 @@ const GUIDES: [string, string[]][] = [
   ["Recomposition: what to expect", [
     "With heavy lifting, high protein and a small deficit, fat can fall while muscle rises, so weight may barely move. Waist measurement, gym numbers and photos tell you more than the scale.",
     "Protein around 1.6 g per kg a day captures most of the benefit (Morton 2018). Losing faster than about 1% a week costs more muscle (Helms 2014).",
+    "A large protein meal is not wasted. After training, 100 g gave a longer muscle-building response than 25 g (Trommelen 2023), so hitting the daily total matters more than splitting it evenly.",
+  ]],
+  ["Foods that lower LDL", [
+    "Saturated fat is the biggest lever. Keeping it under 7% of energy is the heart healthy preset (ESC/EAS 2019, unchanged in the 2025 update).",
+    "Each of these adds a little on top: soy protein about 25 g a day (3 to 4%, Blanco Mejia 2019), psyllium about 10 g a day (about 0.3 mmol/L, Jovanovski 2018), oats and barley 3 g beta-glucan a day, legumes most days, and plant sterol enriched foods 2 g a day (8 to 10%, Gylling 2014).",
+    "These are food, not supplements. The 2025 ESC/EAS update advises against supplements without proven safety and LDL effect. Your GP should see your next lipid result before and after any change.",
   ]],
   ["Logging accurately", [
     "Weigh food in grams when you can. Cups and spoons are rough. Log oil and sauces: a tablespoon of oil is about 120 kcal.",

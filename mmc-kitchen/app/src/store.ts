@@ -47,7 +47,7 @@ export function update(fn: (s: State) => void) {
 export function importState(text: string): string | null {
   try {
     const x = JSON.parse(text);
-    if (!x || x.v !== 1 || typeof x.plans !== "object" || !Array.isArray(x.log)) return "That file is not an MMC Kitchen backup.";
+    if (!x || x.v !== 1 || typeof x.plans !== "object" || !Array.isArray(x.log)) return "That file is not a Joseph's Fitness Pal backup.";
     state.value = { ...x, settings: { ...DEFAULT_SETTINGS, ...(x.settings || {}) } };
     return null;
   } catch {

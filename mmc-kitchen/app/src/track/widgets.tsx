@@ -2,14 +2,14 @@
 import { useState } from "preact/hooks";
 import { toast } from "./model";
 
-export function Ring({ frac, over, children }: { frac: number; over?: boolean; children?: preact.ComponentChildren }) {
+export function Ring({ frac, over, stroke, children }: { frac: number; over?: boolean; stroke?: string; children?: preact.ComponentChildren }) {
   const r = 56, c = 2 * Math.PI * r;
   const f = Math.max(0, Math.min(1, frac));
   return (
     <div class="ring">
       <svg viewBox="0 0 132 132" aria-hidden="true">
         <circle cx="66" cy="66" r={r} fill="none" stroke="var(--surface-2)" stroke-width="12" />
-        <circle cx="66" cy="66" r={r} fill="none" stroke={over ? "var(--over)" : "var(--accent)"} stroke-width="12" stroke-linecap="round"
+        <circle cx="66" cy="66" r={r} fill="none" stroke={over ? "var(--over)" : stroke || "var(--accent)"} stroke-width="12" stroke-linecap="round"
           stroke-dasharray={`${c * f} ${c}`} />
       </svg>
       <div class="mid">{children}</div>
@@ -126,4 +126,21 @@ export function Toast() {
 
 export function Dots7({ on, label }: { on: boolean[]; label: string }) {
   return <div class="dots7" role="img" aria-label={`${label}: ${on.filter(Boolean).length} of 7 days`}>{on.map((x, i) => <i key={i} class={x ? "on" : ""} />)}</div>;
+}
+
+/** Horizontally swiped cards with page dots, like the MyFitnessPal dashboard. */
+export function Carousel({ children, labels }: { children: preact.ComponentChildren[]; labels: string[] }) {
+  const [i, setI] = useState(0);
+  let el: HTMLDivElement | null = null;
+  const onScroll = (e: Event) => {
+    const d = e.currentTarget as HTMLDivElement;
+    setI(Math.round(d.scrollLeft / Math.max(1, d.clientWidth)));
+  };
+  const goTo = (n: number) => { const d = el; if (d) d.scrollTo({ left: n * d.clientWidth, behavior: "smooth" }); };
+  return (
+    <div>
+      <div class="carousel" ref={(r) => { el = r; }} onScroll={onScroll}>{children}</div>
+      <div class="pdots">{labels.map((l, n) => <button key={l} aria-label={`Show ${l}`} aria-current={n === i ? "true" : undefined} onClick={() => goTo(n)} />)}</div>
+    </div>
+  );
 }

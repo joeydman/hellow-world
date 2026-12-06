@@ -21,6 +21,11 @@ export type TrackSettings = {
   onlineLookup: boolean; usdaKey: string;
   garmin: { key: string; lastSync: string | null; auto: boolean };
   setupDone: boolean; lastCheckIn: string | null; unit: "kcal" | "kJ";
+  name: string; theme: "dark" | "light" | "system";
+  /** Share of the daily goal per meal: breakfast, lunch, dinner, snacks. */
+  mealSplit: [number, number, number, number];
+  reminders: { weigh: string | null; log: string | null; backupDays: number };
+  lastBackup: string | null;
 };
 export const DEFAULT_TRACK: TrackSettings = {
   profile: { sex: "m", age: 30, heightCm: null, activity: 1.55 },
@@ -28,6 +33,8 @@ export const DEFAULT_TRACK: TrackSettings = {
   waterGoal: 2500, onlineLookup: true, usdaKey: "",
   garmin: { key: "", lastSync: null, auto: true },
   setupDone: false, lastCheckIn: null, unit: "kcal",
+  name: "Joseph", theme: "dark", mealSplit: [0.25, 0.35, 0.3, 0.1],
+  reminders: { weigh: null, log: null, backupDays: 14 }, lastBackup: null,
 };
 
 const SKEY = "mmck-track-v1";
@@ -36,11 +43,16 @@ function loadSettings(): TrackSettings {
     const x = JSON.parse(localStorage.getItem(SKEY) || "null");
     if (!x) return structuredClone(DEFAULT_TRACK);
     return { ...DEFAULT_TRACK, ...x, profile: { ...DEFAULT_TRACK.profile, ...x.profile }, goal: { ...DEFAULT_TRACK.goal, ...x.goal },
-      garmin: { ...DEFAULT_TRACK.garmin, ...x.garmin } };
+      garmin: { ...DEFAULT_TRACK.garmin, ...x.garmin }, reminders: { ...DEFAULT_TRACK.reminders, ...x.reminders } };
   } catch { return structuredClone(DEFAULT_TRACK); }
 }
 export const tset = signal<TrackSettings>(typeof localStorage === "undefined" ? structuredClone(DEFAULT_TRACK) : loadSettings());
 if (typeof localStorage !== "undefined") effect(() => { try { localStorage.setItem(SKEY, JSON.stringify(tset.value)); } catch { /* ignore */ } });
+if (typeof document !== "undefined") effect(() => {
+  const th = tset.value.theme;
+  const dark = th === "dark" || (th === "system" && typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: dark)").matches);
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+});
 export function setT(fn: (s: TrackSettings) => void) { const c = structuredClone(tset.value); fn(c); tset.value = c; }
 
 // ---------- IndexedDB-backed collections ----------
@@ -109,6 +121,17 @@ export function copyMeal(from: string, meal: number | null, to: string, toMeal?:
   const src = dayOf(from).entries.filter((e) => meal == null || e.meal === meal);
   addEntries(to, src.map((e) => ({ ...structuredClone(e), id: rid(), meal: toMeal ?? e.meal })));
   return src.length;
+}
+
+/** Bulk import (MyFitnessPal history). Replaces earlier imports for the same dates; keeps your own entries. */
+export function importHistory(next: Record<string, Day>, ws: Weigh[]) {
+  days.value = next; void save("days");
+  if (ws.length) mut("weights", (cur) => {
+    const key = (w: Weigh) => `${w.date}|${w.src || "manual"}`;
+    const by = new Map(cur.map((w) => [key(w), w] as const));
+    for (const w of ws) if (!by.has(key(w))) by.set(key(w), w); // never overwrite a weight you entered here
+    cur.splice(0, cur.length, ...[...by.values()].sort((a, b) => a.date.localeCompare(b.date)));
+  });
 }
 
 // ---------- weights ----------

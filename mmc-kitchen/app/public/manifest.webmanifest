@@ -1,10 +1,17 @@
 {
-  "name": "MMC Kitchen",
-  "short_name": "MMC Kitchen",
+  "name": "Joseph's Fitness Pal",
+  "short_name": "Fitness Pal",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f6f2",
-  "theme_color": "#1f6f4a",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+  "background_color": "#1b1d2a",
+  "theme_color": "#1b1d2a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

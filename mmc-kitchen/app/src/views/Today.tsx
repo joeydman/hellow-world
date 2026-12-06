@@ -1,12 +1,14 @@
 import { useState } from "preact/hooks";
 import { addEntries, dailyWeights, dayList, garminList, rid, setT, setWeight, tset } from "../track/db";
-import { addDays, checkIn, dayVec, fmtRate, gaps, habits, PRESETS, trend } from "../track/engine";
+import { addDays, checkIn, dayVec, fmtRate, gaps, habits, MACRO_PRESETS, PRESETS, trend } from "../track/engine";
 import { dayModel, E, EU, model, plannedFor, planEntryVec, say, today } from "../track/model";
 import { val } from "../track/nutrients";
-import { Meter, Ring, LineChart } from "../track/widgets";
-import { go, sheet, Tag } from "../ui";
+import { Carousel, Meter, Ring, LineChart } from "../track/widgets";
+import { go, Icon, sheet, Tag } from "../ui";
 import { weekStart } from "../logic/dates";
 import { MMC_KIND_LABEL } from "../track/foods";
+
+const MACRO_LABEL: Record<string, string> = Object.fromEntries(Object.entries(MACRO_PRESETS).map(([k, x]) => [k, (x as { label: string }).label]));
 
 export function Today() {
   const date = today.value;
@@ -28,36 +30,43 @@ export function Today() {
         </div>
       )}
 
-      <a class="card" href={`#/diary/${date}`} style="display:block;text-decoration:none;color:inherit">
-        <div class="hero">
-          <Ring frac={dm.food / Math.max(1, dm.goal + dm.exercise)} over={over}>
-            <b class={over ? "bad" : ""}>{E(Math.abs(dm.remaining))}</b><span>{over ? `${EU()} over` : `${EU()} left`}</span>
-          </Ring>
-          <div class="eq" aria-label="Goal minus food plus exercise equals remaining">
-            <div><b>{E(dm.goal)}</b><span>Goal</span></div>
-            <div><b>{E(dm.food)}</b><span>Food</span></div>
-            <div><b>{E(dm.exercise)}</b><span>Exercise</span></div>
-            <div><b class={over ? "bad" : ""}>{E(dm.remaining)}</b><span>Remaining</span></div>
+      <BackupNudge />
+      <div class="card-h" style="margin-top:-4px"><span class="sub">{s.goal.preset === "recomp" ? "Recomposition" : PRESETS[s.goal.preset].label}, {MACRO_LABEL[s.goal.macro] || "Balanced"}</span><a class="btn ghost small" href="#/goals">Edit</a></div>
+      <Carousel labels={["Calories", "Macros", "Heart healthy"]}>
+        <a class="card" href={`#/diary/${date}`} style="display:block;text-decoration:none;color:inherit">
+          <div class="card-h"><h2>Calories</h2><span class="sub">Remaining = Goal - Food + Exercise</span></div>
+          <div class="hero">
+            <Ring frac={dm.food / Math.max(1, dm.goal + dm.exercise)} over={over}>
+              <b class={over ? "bad" : ""}>{E(Math.abs(dm.remaining))}</b><span>{over ? "Over" : "Remaining"}</span>
+            </Ring>
+            <div class="legrow">
+              <div><span class="ic">{Icon.flag}</span><div><span>Base goal</span><br /><b>{E(dm.goal)}</b></div></div>
+              <div><span class="ic">{Icon.food}</span><div><span>Food</span><br /><b>{E(dm.food)}</b></div></div>
+              <div><span class="ic">{Icon.flame}</span><div><span>Exercise</span><br /><b>{E(dm.exercise)}</b></div></div>
+            </div>
           </div>
+          <p class="tiny" style="margin-top:10px">Base goal = your estimated burn {E(m.exp.kcal)} {EU()} {m.exp.confidence >= 0.6 ? "from your own data" : "(still learning)"} {PRESETS[s.goal.preset].pct === 0 ? "" : `${PRESETS[s.goal.preset].pct < 0 ? "minus" : "plus"} ${E(Math.abs(t.rateKgWeek * 7700 / 7))} for ${PRESETS[s.goal.preset].label.toLowerCase()}`}{m.offset ? `, check-in change ${m.offset > 0 ? "+" : ""}${E(m.offset)}` : ""}.</p>
+        </a>
+        <a class="card" href={`#/diary/${date}/nutrition`} style="display:block;text-decoration:none;color:inherit">
+          <div class="card-h"><h2>Macros</h2><span class="sub">grams eaten of goal</span></div>
+          <div class="macro-ring">
+            {([["Carbohydrate", "c", t.c, "var(--carb)"], ["Fat", "f", t.f, "var(--fat)"], ["Protein", "p", t.p, "var(--prot)"]] as const).map(([nm, k, tg, col]) => (
+              <div key={k}>
+                <Ring frac={val(v, k) / Math.max(1, tg)} stroke={col}><b>{Math.round(val(v, k))}</b><span>/{Math.round(tg)} g</span></Ring>
+                <span class="tiny" style={`color:${col};font-weight:700`}>{nm}</span><br />
+                <span class="tiny">{Math.max(0, Math.round(tg - val(v, k)))} g left</span>
+              </div>
+            ))}
+          </div>
+        </a>
+        <div class="card">
+          <div class="card-h"><h2>Heart healthy</h2><button class="btn ghost small" onClick={heartInfo}>Why these</button></div>
+          <Meter name="Saturated plus trans fat" v={val(v, "sf") + val(v, "tf")} target={t.satMaxG} unit="g" kind="limit" dp={1} />
+          <Meter name="Fibre" v={val(v, "fb")} target={t.fibre} unit="g" />
+          <Meter name="Sodium" v={v[12]} target={t.sodium} unit="mg" kind="limit" />
+          <Meter name="Cholesterol" v={v[7]} target={t.cholRef} unit="mg" kind="limit" note="(reference)" />
         </div>
-        <p class="tiny" style="margin-top:8px">Goal = your estimated burn {E(m.exp.kcal)} {EU()} {m.exp.confidence >= 0.6 ? "from your own data" : "(still learning)"} {PRESETS[s.goal.preset].pct === 0 ? "" : `${PRESETS[s.goal.preset].pct < 0 ? "minus" : "plus"} ${E(Math.abs(t.rateKgWeek * 7700 / 7))} for ${PRESETS[s.goal.preset].label.toLowerCase()}`}{m.offset ? `, check-in change ${m.offset > 0 ? "+" : ""}${E(m.offset)}` : ""}.</p>
-      </a>
-
-      <div class="card">
-        <div class="meal-h"><h2>Macros</h2><a class="btn ghost small" href={`#/diary/${date}/nutrition`}>All nutrients</a></div>
-        <Meter name="Protein" v={val(v, "p")} target={t.p} unit="g" fill="var(--s1)" />
-        <Meter name="Carbohydrate" v={val(v, "c")} target={t.c} unit="g" kind="ref" fill="var(--s3)" />
-        <Meter name="Fat" v={val(v, "f")} target={t.f} unit="g" kind="ref" fill="var(--s2)" />
-      </div>
-
-      <div class="card">
-        <div class="meal-h"><h2>Heart</h2><button class="btn ghost small" onClick={heartInfo}>Why these</button></div>
-        <Meter name="Saturated plus trans fat" v={val(v, "sf") + val(v, "tf")} target={t.satMaxG} unit="g" kind="limit" dp={1} />
-        <Meter name="Fibre" v={val(v, "fb")} target={t.fibre} unit="g" />
-        <Meter name="Sodium" v={v[12]} target={t.sodium} unit="mg" kind="limit" />
-        <Meter name="Cholesterol" v={v[7]} target={t.cholRef} unit="mg" kind="limit" note="(reference)" />
-        <Meter name="Trans fat" v={v[6]} target={t.transMaxG} unit="g" kind="limit" dp={1} />
-      </div>
+      </Carousel>
 
       <Gaps />
 
@@ -93,6 +102,15 @@ export function Today() {
       {!s.garmin.key && <div class="card stack"><h3>Connect Garmin</h3><p class="muted">Steps, calories burned, sleep, resting heart rate and your workouts, synced from Garmin Connect.</p><button class="btn" onClick={() => go("more", "garmin")}>Connect</button></div>}
     </div>
   );
+}
+
+function BackupNudge() {
+  const s = tset.value;
+  const n = s.reminders.backupDays;
+  if (!n || dayList.value.length < 3) return null;
+  const last = s.lastBackup;
+  if (last && last > addDays(today.value, -n)) return null;
+  return <a class="banner" href="#/more/export" style="display:block;text-decoration:none">{last ? `Last backup ${last}.` : "No backup yet."} Your diary is only on this phone. Tap to save a backup.</a>;
 }
 
 function heartInfo() {

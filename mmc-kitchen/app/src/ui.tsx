@@ -157,6 +157,18 @@ export const Icon = {
   diary: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM6 3v18M9 8h6M9 12h6")}</svg>,
   plus: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 5v14M5 12h14")}</svg>,
   progress: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 19h16M6 15l4-5 3 3 5-7")}</svg>,
+  flag: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 21V4M5 4h11l-2 4 2 4H5")}</svg>,
+  food: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16 3c-2 0-3 3-3 6s1 4 3 4v8")}</svg>,
+  flame: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 21c-4 0-6-3-6-6 0-4 4-6 4-10 3 2 4 4 4 6 1-1 2-2 2-3 2 2 2 4 2 7 0 3-2 6-6 6z")}</svg>,
+  weight: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 8h14l-1.5 12h-11zM12 8V5M9 13l3-2")}</svg>,
+  steps: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M8 3c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM6 15h4v2a2 2 0 0 1-4 0zM16 7c2 0 3 2 3 5s-1 5-3 5-3-2-3-5 1-5 3-5zM14 19h4v1a2 2 0 0 1-4 0z")}</svg>,
+  bell: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0")}</svg>,
+  gear: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 12l2-1-2-4-2 1-2-1V4h-4v3l-2 1-2-1-2 4 2 1v0l-2 1 2 4 2-1 2 1v3h4v-3l2-1 2 1 2-4z")}</svg>,
+  link: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1")}</svg>,
+  book: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 5v16")}</svg>,
+  bolt: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M13 3L5 14h6l-1 7 8-11h-6z")}</svg>,
+  chart: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 20V10M12 20V4M19 20v-7")}</svg>,
+  upload: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 16V4M7 9l5-5 5 5M5 20h14")}</svg>,
   kitchen: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 10h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2M16 7c0-1 1-1 1-2")}</svg>,
 };
 

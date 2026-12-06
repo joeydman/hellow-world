@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">MMC Kitchen</string>
-    <string name="title_activity_main">MMC Kitchen</string>
+    <string name="app_name">Joseph\'s Fitness Pal</string>
+    <string name="title_activity_main">Joseph\'s Fitness Pal</string>
     <string name="package_name">app.mmckitchen</string>
     <string name="custom_url_scheme">app.mmckitchen</string>
     <string name="wd_today">Calories left today, with protein, fibre and saturated fat</string>
     <string name="wd_quick">Add food to a meal or scan a barcode</string>
     <string name="wd_weight">Trend weight and weigh in</string>
-    <string name="wd_next">Your next planned MMC Kitchen meal</string>
+    <string name="wd_next">Your next planned home meal</string>
 </resources>

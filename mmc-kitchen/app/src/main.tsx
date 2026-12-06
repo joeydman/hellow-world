@@ -20,11 +20,11 @@ import { initNative } from "./track/boot";
 
 const KITCHEN = ["kitchen", "plan", "shop", "prep", "menu"];
 const TABS: [string, string, keyof typeof Icon][] = [
-  ["today", "Today", "today"], ["diary", "Diary", "diary"], ["add", "Add", "plus"],
-  ["progress", "Progress", "progress"], ["kitchen", "Kitchen", "kitchen"], ["more", "More", "more"],
+  ["today", "Dashboard", "today"], ["diary", "Diary", "diary"], ["add", "Add", "plus"],
+  ["kitchen", "Plan", "plan"], ["more", "More", "more"],
 ];
 const TITLES: Record<string, string> = {
-  today: "Today", diary: "Diary", add: "Add food", progress: "Progress", kitchen: "Kitchen", plan: "Weekly plan", shop: "Shopping list",
+  today: "Today", diary: "Diary", add: "Add food", progress: "Progress", kitchen: "Plan", plan: "Meal planner", shop: "Shopping list",
   prep: "Prep day", menu: "Menu", more: "More", goals: "Goals", discover: "Discover",
 };
 const VIEWS: Record<string, () => preact.JSX.Element | null> = {
@@ -33,19 +33,19 @@ const VIEWS: Record<string, () => preact.JSX.Element | null> = {
 };
 
 function KitchenNav({ tab }: { tab: string }) {
-  const items: [string, string][] = [["kitchen", "Week"], ["plan", "Plan"], ["shop", "Shop"], ["prep", "Prep"], ["menu", "Menu"]];
+  const items: [string, string][] = [["kitchen", "This week"], ["plan", "Meal planner"], ["shop", "Groceries"], ["prep", "Prep day"], ["menu", "Recipes"]];
   return <div class="subnav">{items.map(([k, l]) => <a key={k} class="chip" href={`#/${k}`} aria-pressed={tab === k} style="display:inline-flex;align-items:center;text-decoration:none;color:inherit">{l}</a>)}</div>;
 }
 
 function App() {
   const tab = route.value[0] || "today";
   const View = VIEWS[tab] || Today;
-  const group = KITCHEN.includes(tab) || tab === "home" ? "kitchen" : tab === "goals" || tab === "discover" ? "more" : tab;
+  const group = KITCHEN.includes(tab) || tab === "home" ? "kitchen" : ["goals", "discover", "progress"].includes(tab) ? "more" : tab;
   const needsData = !["kitchen", "home", "plan", "shop", "prep", "menu"].includes(tab);
   return (
     <>
       <div class="app">
-        <header class="top"><h1>{TITLES[tab] || "MMC Kitchen"}</h1></header>
+        <header class="top"><h1>{TITLES[tab] || "Joseph's Fitness Pal"}</h1></header>
         {(KITCHEN.includes(tab) || tab === "home") && <KitchenNav tab={tab === "home" ? "kitchen" : tab} />}
         <main>{needsData && !ready.value ? <p class="muted">Loading...</p> : <View />}</main>
         <GpFooter />

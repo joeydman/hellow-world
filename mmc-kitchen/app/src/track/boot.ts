@@ -32,6 +32,13 @@ export async function initNative() {
   const { App } = await import("@capacitor/app");
   App.addListener("resume", () => { void maybeSync(); });
   App.addListener("appUrlOpen", ({ url }) => { void routeFromUrl(url); });
+  try {
+    const { LocalNotifications } = await import("@capacitor/local-notifications");
+    void LocalNotifications.addListener("localNotificationActionPerformed", (a) => {
+      const url = (a.notification.extra as { url?: string } | undefined)?.url;
+      if (url) void routeFromUrl(url);
+    });
+  } catch { /* plugin missing in a browser build */ }
   const launch = await App.getLaunchUrl();
   if (launch?.url) await routeFromUrl(launch.url);
   void maybeSync();
