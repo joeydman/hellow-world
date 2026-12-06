@@ -242,3 +242,4 @@ nav.tabs a.fab { font-size: 0; gap: 0; }
 .big-input { font-size: 1.6rem !important; text-align: center; font-variant-numeric: tabular-nums; }
 .hero .eq { grid-template-columns: 1fr 1fr; gap: 10px 8px; text-align: left; }
 .hero .eq div b { font-size: 1.15rem; }
+@media (max-width: 380px) { .hero .eq { width: 100%; text-align: center; } }

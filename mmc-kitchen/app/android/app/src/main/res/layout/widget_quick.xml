@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal"
+    android:gravity="center_vertical" android:padding="8dp" android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/q_scan" android:layout_width="0dp" android:layout_weight="1.2" android:layout_height="44dp" android:layout_margin="3dp"
+        android:gravity="center" android:background="@drawable/widget_btn" android:text="Scan" android:textStyle="bold" android:textColor="@color/w_accent_ink" android:textSize="14sp" />
+    <TextView android:id="@+id/q_b" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_margin="3dp"
+        android:gravity="center" android:background="@drawable/widget_btn2" android:text="Bkfst" android:textColor="@color/w_ink" android:textSize="13sp" />
+    <TextView android:id="@+id/q_l" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_margin="3dp"
+        android:gravity="center" android:background="@drawable/widget_btn2" android:text="Lunch" android:textColor="@color/w_ink" android:textSize="13sp" />
+    <TextView android:id="@+id/q_d" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_margin="3dp"
+        android:gravity="center" android:background="@drawable/widget_btn2" android:text="Dinner" android:textColor="@color/w_ink" android:textSize="13sp" />
+    <TextView android:id="@+id/q_s" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_margin="3dp"
+        android:gravity="center" android:background="@drawable/widget_btn2" android:text="Snack" android:textColor="@color/w_ink" android:textSize="13sp" />
+</LinearLayout>

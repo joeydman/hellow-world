@@ -24,6 +24,7 @@ export function AddFood() {
   useEffect(() => { if (!DB) loadFoods().then((d) => { DB = d; setDb(d); }); }, []);
   useEffect(() => { if (mode === "") inp.current?.focus(); }, [mode]);
 
+  useEffect(() => { if (mode === "scan") { go("add", date, String(meal)); void scan(); } }, [mode]);
   if (mode === "quick") return <QuickAdd date={date} meal={meal} />;
   if (mode === "create") return <CreateFood date={date} meal={meal} barcode={route.value[4]} />;
 

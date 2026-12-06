@@ -13,18 +13,27 @@ export async function maybeSync() {
 }
 
 /** mmck://diary/2026-12-06 and similar links from widgets open that screen. */
-export function routeFromUrl(url: string) {
+export async function routeFromUrl(url: string) {
   const m = url.match(/^mmck:\/\/(?:app\/)?(.+)$/);
-  if (m) location.hash = "#/" + m[1].replace(/^\/+/, "");
+  if (!m) return;
+  const { today, defaultMeal } = await import("./model");
+  const parts = m[1].replace(/^\/+/, "").split("/").map((p) => (p === "today" ? today.value : p === "now" ? String(defaultMeal()) : p));
+  if (parts[0] === "weigh") {
+    location.hash = "#/today";
+    const { weighIn } = await import("../views/Today");
+    weighIn(today.value);
+    return;
+  }
+  location.hash = "#/" + parts.join("/");
 }
 
 export async function initNative() {
   if (!IS_ANDROID) return;
   const { App } = await import("@capacitor/app");
   App.addListener("resume", () => { void maybeSync(); });
-  App.addListener("appUrlOpen", ({ url }) => routeFromUrl(url));
+  App.addListener("appUrlOpen", ({ url }) => { void routeFromUrl(url); });
   const launch = await App.getLaunchUrl();
-  if (launch?.url) routeFromUrl(launch.url);
+  if (launch?.url) await routeFromUrl(launch.url);
   void maybeSync();
   const { pushWidgets } = await import("./widgetdata");
   effect(() => { pushWidgets(); });

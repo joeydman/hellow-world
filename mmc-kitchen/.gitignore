@@ -10,3 +10,4 @@ app/node_modules/
 app/dist/
 app/dist-single/
 app/dist-android/
+dist-apk/

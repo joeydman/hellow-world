@@ -355,3 +355,24 @@ through Capacitor's native HTTP, so they only work in the Android app. Field map
 
 1. Food database pipeline. 2. Tracker data layer and engine with tests. 3. Screens. 4. Garmin sync, barcode
 scanner, online lookups. 5. Widgets, deep links, APK, end-to-end checks, screenshots.
+
+### 14.6 Status (6 Dec 2026)
+
+Built and shipped as Android 0.4.0 (versionCode 2, same signing key, installs over 0.3.0 and keeps data).
+
+| Part | State | Tests |
+|---|---|---|
+| Food database: AUSNUT 2023 + AFCD R3, 4,128 foods, 6,207 measures | done | pytest test_foods |
+| Full nutrients for MMC recipes (19 nutrients) | done | pytest |
+| Engine: trend, adaptive expenditure, targets, check-in, habits, gaps | done | vitest track.test.ts |
+| Search ranking, MMC foods, Open Food Facts and USDA mapping | done | vitest |
+| Diary, quick add, label entry, saved meals, copy, water, exercise, notes | done | screenshots |
+| Progress (weight, energy, nutrients, habits, Garmin), Goals, Discover | done | screenshots |
+| Garmin Personal API sync, defensive field mapping, raw view | done against a fake server | vitest garmin.test.ts |
+| Barcode scanner (ML Kit code scanner) | built, needs a phone to test | none possible here |
+| Widgets (Today, Quick add, Weight, Next meal) and mmck:// deep links | built, needs a phone to test | APK manifest checked |
+
+Not yet verified on a device: Garmin replies with real data (field names come from Garmin's sample client
+and are mapped defensively; Progress, Garmin, Raw data shows exactly what arrives), the scanner, and widgets.
+Widgets do not refresh in the background: they update whenever the app saves, and show "New day" until
+the app is opened on a new day. Garmin sync runs when the app opens, at most every 3 hours.
