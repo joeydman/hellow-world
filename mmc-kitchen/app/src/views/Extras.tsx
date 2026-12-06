@@ -44,7 +44,7 @@ export function MfpImport() {
             <li key={name}><div class="item"><span class="grow"><span class="t">{name}</span><br />
               <span class="s">{KIND[r.kind]}{r.rows ? `, ${r.rows.toLocaleString("en-AU")} rows` : ""}{r.skipped ? `, ${r.skipped} skipped` : ""}</span></span></div></li>
           ))}</ul>
-          <p class="tiny">Imported meals are marked "MyFitnessPal import". Importing again replaces them. Weights you entered here are never overwritten. Days are not marked complete, so check any day you know was partly logged.</p>
+          <p class="tiny">Imported meals are marked "MyFitnessPal import". Importing again replaces them. Weights you entered here are never overwritten. Past days with at least 3 meals and 1,200 kcal count as complete, so your burn estimate can learn from your MyFitnessPal history straight away. Open any day you know was partly logged and tap "leave this day out".</p>
           <button class="btn primary" disabled={!ok.length} onClick={apply}>Import</button>
         </div>
       )}

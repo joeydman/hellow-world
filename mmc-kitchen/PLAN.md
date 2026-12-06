@@ -389,3 +389,7 @@ the app is opened on a new day. Garmin sync runs when the app opens, at most eve
 | Soy, psyllium, sterols | Blanco Mejia 2019; Jovanovski 2018; Gylling 2014 EAS consensus and FSANZ 2 g claim | New claims `soy_ldl`, `psyllium_ldl`, `plant_sterols`; edamame and tofu additions cite `soy_ldl` | GREEN |
 
 Searches: escardio.org (2025 focused update), MJA 2024;220(9) (Aus CVD guideline), J Hepatol doi 10.1016/j.jhep.2024.04.031, nhmrc.gov.au/ADG-review, Cell Rep Med doi 10.1016/j.xcrm.2023.101324.
+
+### 14.8 Version 0.5.0 (6 Dec 2026)
+
+MyFitnessPal-style restyle and rename to Joseph's Fitness Pal; MyFitnessPal CSV import; reminders; backup nudge; recipe method and protein fixes across all 117 recipes; evidence check (14.7). Tests: app 100 passed, e2e passed, pipeline 23 of 24 recipe tests (the label calibration test lists the 26 known misses, as before). Devil's advocate review in `reports/devils-advocate-2026-12-06.md`.

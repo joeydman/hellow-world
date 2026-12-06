@@ -22,6 +22,11 @@ To install on a phone, serve `app/dist/` over HTTPS (for example GitHub Pages) a
 
 ## Tracker (replaces MyFitnessPal)
 
+Version 0.5.0 (6 Dec 2026): dark navy layout modelled on MyFitnessPal, five tabs (Dashboard, Diary, add, Plan, More),
+MyFitnessPal history import (More, Import from MyFitnessPal), weigh-in and logging reminders, backup reminder,
+theme and meal-goal settings. Installs over 0.4.0 and keeps your data (same app id and signing key).
+Review: `reports/devils-advocate-2026-12-06.md`.
+
 Tabs: Today, Diary, Add (+), Progress, Kitchen (the meal planner), More.
 
 - Food search across 4,128 foods: AUSNUT 2023 and AFCD Release 3 (FSANZ, offline, with household measures),
