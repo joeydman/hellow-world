@@ -6,8 +6,16 @@ import { slotMeal } from "../logic/plan";
 import { DEFAULT_SETTINGS, importState, planFor, state, update, week } from "../store";
 import { go, money, r1, route, sheet } from "../ui";
 import { LogForm } from "./Plan";
+import { GarminSettings, MyFoods } from "./Connections";
+import { dayList, exportTrack, importTrack } from "../track/db";
+import { KEYS } from "../track/nutrients";
+import { MEALS } from "../track/model";
 
 const SECTIONS: [string, string, string][] = [
+  ["#/goals", "Goals", "Calorie goal, rate, eating style, protein, steps"],
+  ["garmin", "Garmin Connect", "Sync steps, calories, sleep, heart rate, weight and workouts"],
+  ["#/discover", "Discover", "Foods that close today's gaps, and how the app works"],
+  ["foods", "My foods", "Foods you created, scanned or found online"],
   ["log", "Meal log", "What you cooked, ate and skipped, with ratings"],
   ["export", "Export and backup", "CSV, PDF and a full backup file"],
   ["settings", "Settings", "Protein target, recipes per session, foods you won't eat"],
@@ -24,9 +32,11 @@ export function More() {
   if (sub === "evidence") return <Evidence />;
   if (sub === "prices") return <Prices />;
   if (sub === "data") return <AboutData />;
+  if (sub === "garmin") return <GarminSettings />;
+  if (sub === "foods") return <MyFoods />;
   return (
     <ul class="list card" style="padding:0 14px">
-      {SECTIONS.map(([k, t, d]) => <li key={k}><a class="item" href={`#/more/${k}`}><span class="grow"><span class="t">{t}</span><br /><span class="s">{d}</span></span></a></li>)}
+      {SECTIONS.map(([k, t, d]) => <li key={k}><a class="item" href={k.startsWith("#") ? k : `#/more/${k}`}><span class="grow"><span class="t">{t}</span><br /><span class="s">{d}</span></span></a></li>)}
     </ul>
   );
 }
@@ -96,10 +106,16 @@ function Export() {
   const recipesCsv = () => toCSV([["sku", "name", "category", "version", "ingredient", "grams"],
     ...DATA.products.flatMap((p) => [...p.clone.ing.map(([id, g]) => [p.sku, p.name, p.category, "mmc_copy", ING[id]?.name || id, g]),
       ...p.smart.ing.map(([id, g]) => [p.sku, p.name, p.category, "ldl_smart", ING[id]?.name || id, g])])]);
+  const diaryCsv = () => toCSV([["date", "meal", "food", "brand", "source", "quantity", "unit", "grams", ...KEYS],
+    ...dayList.value.flatMap((d) => d.entries.map((e) => [d.date, MEALS[e.meal], e.name, e.brand, e.src, e.qty, e.unit, e.grams, ...e.n.map((x) => (x == null ? "" : Math.round(x * 100) / 100))]))]);
   const onImport = async (e: Event) => {
     const f = (e.target as HTMLInputElement).files?.[0];
     if (!f) return;
-    const err = importState(await f.text());
+    let text = await f.text();
+    let track;
+    try { const x = JSON.parse(text); track = x.track; delete x.track; text = JSON.stringify(x); } catch { /* importState reports it */ }
+    const err = importState(text);
+    if (!err) importTrack(track);
     setMsg(err || "Backup restored.");
   };
   return (
@@ -112,6 +128,7 @@ function Export() {
           <button class="btn" onClick={() => download(`plan-${plan.week}.csv`, planCsv())}>This week's plan</button>
           <button class="btn" onClick={() => download("meal-log.csv", logCsv())}>Meal log</button>
           <button class="btn" onClick={() => download("recipes.csv", recipesCsv())}>All recipes</button>
+          <button class="btn" onClick={() => download("food-diary.csv", diaryCsv())}>Food diary</button>
         </div>
         <p class="tiny">The shopping list and prep timeline have their own CSV buttons.</p>
       </div>
@@ -122,9 +139,9 @@ function Export() {
       </div>}
       <div class="card stack">
         <h3>Backup</h3>
-        <p class="muted">Plans, log, ticks and settings live on this device only{CAN_EXPORT_FILE ? "" : ", in this browser"}.{NATIVE ? " Uninstalling the app deletes them." : ""} Save a backup now and then.</p>
+        <p class="muted">Plans, food diary, weights, Garmin data, your foods and settings live on this device only{CAN_EXPORT_FILE ? "" : ", in this browser"}.{NATIVE ? " Uninstalling the app deletes them." : ""} Save a backup now and then.</p>
         <div class="row">
-          <button class="btn primary" onClick={() => download(`mmc-kitchen-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(state.value, null, 1), "application/json")}>Save backup</button>
+          <button class="btn primary" onClick={() => download(`mmc-kitchen-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ ...state.value, track: exportTrack() }), "application/json")}>Save backup</button>
           <label class="btn">Restore backup<input type="file" accept="application/json,.json" onChange={onImport} style="display:none" /></label>
         </div>
         <p role="status" class="tiny">{msg}</p>

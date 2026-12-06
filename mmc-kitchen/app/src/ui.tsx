@@ -9,7 +9,7 @@ import { setDownloadFallback } from "./logic/csv";
 export const route = signal<string[]>(parseHash());
 function parseHash(): string[] {
   const h = (typeof location !== "undefined" ? location.hash : "").replace(/^#\/?/, "");
-  return h ? h.split("/").map(decodeURIComponent) : ["home"];
+  return h ? h.split("/").map(decodeURIComponent) : ["today"];
 }
 if (typeof window !== "undefined") window.addEventListener("hashchange", () => { route.value = parseHash(); window.scrollTo(0, 0); });
 export const go = (...parts: string[]) => { location.hash = "#/" + parts.map(encodeURIComponent).join("/"); };
@@ -153,6 +153,11 @@ export const Icon = {
   prep: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z")}</svg>,
   menu: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 6h16M4 12h16M4 18h10")}</svg>,
   more: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M5 12h.01M12 12h.01M19 12h.01")}</svg>,
+  today: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5h4")}</svg>,
+  diary: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM6 3v18M9 8h6M9 12h6")}</svg>,
+  plus: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M12 5v14M5 12h14")}</svg>,
+  progress: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 19h16M6 15l4-5 3 3 5-7")}</svg>,
+  kitchen: <svg viewBox="0 0 24 24" aria-hidden="true">{P("M4 10h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zM8 7c0-1 1-1 1-2M12 7c0-1 1-1 1-2M16 7c0-1 1-1 1-2")}</svg>,
 };
 
 export const r0 = (x: number | null | undefined) => (x === null || x === undefined ? "?" : Math.round(x).toString());

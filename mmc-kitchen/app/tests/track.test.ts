@@ -246,3 +246,12 @@ describe("online lookups", () => {
     expect(f.per100[KEYS.indexOf("tf")]).toBe(0);
   });
 });
+
+describe("search ranking", () => {
+  const db = foodsJson as unknown as FoodsDb;
+  it("puts whole-word matches ahead of longer words that start the same", () => {
+    const r = search(db, [], "egg boiled").slice(0, 3).map((f) => f.name);
+    expect(r[0]).toMatch(/^Egg, chicken/);
+    expect(r.some((n) => /^Eggplant/.test(n))).toBe(false);
+  });
+});

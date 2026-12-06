@@ -73,7 +73,8 @@ export function score(name: string, q: string[]): number {
   }
   // AUSNUT names lead with the food ("Egg, chicken, whole, boiled"); a match on the first term is worth more
   const first = n.trim().split(/[ ,]/)[0];
-  if (q.some((w) => first.startsWith(w))) s += 8;
+  if (q.some((w) => first === w || first === w + "s")) s += 8;
+  else if (q.some((w) => first.startsWith(w))) s += 2;
   return s - n.length / 40;
 }
 

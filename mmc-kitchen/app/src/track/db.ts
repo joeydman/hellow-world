@@ -20,14 +20,14 @@ export type TrackSettings = {
   profile: Profile; goal: Goal; waterGoal: number;
   onlineLookup: boolean; usdaKey: string;
   garmin: { key: string; lastSync: string | null; auto: boolean };
-  setupDone: boolean; lastCheckIn: string | null;
+  setupDone: boolean; lastCheckIn: string | null; unit: "kcal" | "kJ";
 };
 export const DEFAULT_TRACK: TrackSettings = {
   profile: { sex: "m", age: 30, heightCm: null, activity: 1.55 },
-  goal: { preset: "recomp", macro: "heart", proteinG: 150, stepGoal: 8000, exerciseCredit: 0 },
+  goal: { preset: "recomp", macro: "heart", proteinG: 150, stepGoal: 8000, exerciseCredit: 0, offset: 0 },
   waterGoal: 2500, onlineLookup: true, usdaKey: "",
   garmin: { key: "", lastSync: null, auto: true },
-  setupDone: false, lastCheckIn: null,
+  setupDone: false, lastCheckIn: null, unit: "kcal",
 };
 
 const SKEY = "mmck-track-v1";

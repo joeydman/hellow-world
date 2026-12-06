@@ -1,0 +1,228 @@
+import { useState } from "preact/hooks";
+import { addEntries, dailyWeights, dayList, garminList, rid, setT, setWeight, tset } from "../track/db";
+import { addDays, checkIn, dayVec, fmtRate, gaps, habits, PRESETS, trend } from "../track/engine";
+import { dayModel, E, EU, model, plannedFor, planEntryVec, say, today } from "../track/model";
+import { val } from "../track/nutrients";
+import { Meter, Ring, LineChart } from "../track/widgets";
+import { go, sheet, Tag } from "../ui";
+import { weekStart } from "../logic/dates";
+import { MMC_KIND_LABEL } from "../track/foods";
+
+export function Today() {
+  const date = today.value;
+  const m = model.value;
+  const dm = dayModel(date);
+  const t = m.t;
+  const s = tset.value;
+  const v = dm.v;
+  const over = dm.remaining < 0;
+  const g = dm.garmin;
+
+  return (
+    <div>
+      {!s.setupDone && (
+        <div class="card stack" style="border-color:var(--accent)">
+          <h2>Set your goal</h2>
+          <p class="muted">Two minutes: height, the rate you want, and how you like to eat. Targets then adjust to your own data over the first four weeks.</p>
+          <button class="btn primary" onClick={() => go("goals")}>Set up goals</button>
+        </div>
+      )}
+
+      <a class="card" href={`#/diary/${date}`} style="display:block;text-decoration:none;color:inherit">
+        <div class="hero">
+          <Ring frac={dm.food / Math.max(1, dm.goal + dm.exercise)} over={over}>
+            <b class={over ? "bad" : ""}>{E(Math.abs(dm.remaining))}</b><span>{over ? `${EU()} over` : `${EU()} left`}</span>
+          </Ring>
+          <div class="eq" aria-label="Goal minus food plus exercise equals remaining">
+            <div><b>{E(dm.goal)}</b><span>Goal</span></div>
+            <div><b>{E(dm.food)}</b><span>Food</span></div>
+            <div><b>{E(dm.exercise)}</b><span>Exercise</span></div>
+            <div><b class={over ? "bad" : ""}>{E(dm.remaining)}</b><span>Remaining</span></div>
+          </div>
+        </div>
+        <p class="tiny" style="margin-top:8px">Goal = your estimated burn {E(m.exp.kcal)} {EU()} {m.exp.confidence >= 0.6 ? "from your own data" : "(still learning)"} {PRESETS[s.goal.preset].pct === 0 ? "" : `${PRESETS[s.goal.preset].pct < 0 ? "minus" : "plus"} ${E(Math.abs(t.rateKgWeek * 7700 / 7))} for ${PRESETS[s.goal.preset].label.toLowerCase()}`}{m.offset ? `, check-in change ${m.offset > 0 ? "+" : ""}${E(m.offset)}` : ""}.</p>
+      </a>
+
+      <div class="card">
+        <div class="meal-h"><h2>Macros</h2><a class="btn ghost small" href={`#/diary/${date}/nutrition`}>All nutrients</a></div>
+        <Meter name="Protein" v={val(v, "p")} target={t.p} unit="g" fill="var(--s1)" />
+        <Meter name="Carbohydrate" v={val(v, "c")} target={t.c} unit="g" kind="ref" fill="var(--s3)" />
+        <Meter name="Fat" v={val(v, "f")} target={t.f} unit="g" kind="ref" fill="var(--s2)" />
+      </div>
+
+      <div class="card">
+        <div class="meal-h"><h2>Heart</h2><button class="btn ghost small" onClick={heartInfo}>Why these</button></div>
+        <Meter name="Saturated plus trans fat" v={val(v, "sf") + val(v, "tf")} target={t.satMaxG} unit="g" kind="limit" dp={1} />
+        <Meter name="Fibre" v={val(v, "fb")} target={t.fibre} unit="g" />
+        <Meter name="Sodium" v={v[12]} target={t.sodium} unit="mg" kind="limit" />
+        <Meter name="Cholesterol" v={v[7]} target={t.cholRef} unit="mg" kind="limit" note="(reference)" />
+        <Meter name="Trans fat" v={v[6]} target={t.transMaxG} unit="g" kind="limit" dp={1} />
+      </div>
+
+      <Gaps />
+
+      <div class="tiles" style="margin-bottom:12px">
+        <a class="tile" href="#/progress/weight">
+          <span>Trend weight</span>
+          <b>{m.trendKg == null ? "None yet" : `${m.trendKg.toFixed(1)} kg`}</b>
+          <span>{m.exp.kgWeek == null ? "Weigh in daily" : fmtRate(m.exp.kgWeek)}</span>
+        </a>
+        <button class="tile" onClick={() => weighIn(date)}>
+          <span>Weigh in</span>
+          <b>{dailyWeights.value.find((w) => w.date === date)?.kg.toFixed(1) ?? "Add"}</b>
+          <span>Morning, after the toilet</span>
+        </button>
+        <a class="tile" href="#/progress/garmin">
+          <span>Steps</span>
+          <b>{g?.steps != null ? g.steps.toLocaleString("en-AU") : "No data"}</b>
+          <span>Goal {s.goal.stepGoal.toLocaleString("en-AU")}</span>
+        </a>
+        <a class="tile" href="#/progress/garmin">
+          <span>Active calories</span>
+          <b>{g?.active != null ? E(g.active) : "No data"}</b>
+          <span>{g?.total != null ? `Total ${E(g.total)} ${EU()}, watch` : "Garmin not synced"}</span>
+        </a>
+        {g?.sleepMin != null && <a class="tile" href="#/progress/garmin"><span>Sleep</span><b>{Math.floor(g.sleepMin / 60)} h {g.sleepMin % 60} m</b><span>{g.sleepScore != null ? `Score ${g.sleepScore}` : "Last night"}</span></a>}
+        {g?.rhr != null && <a class="tile" href="#/progress/garmin"><span>Resting heart rate</span><b>{g.rhr}</b><span>beats a minute</span></a>}
+      </div>
+
+      <CheckInCard />
+      <Planned date={date} />
+      <HabitsCard />
+      <WeightSpark />
+      {!s.garmin.key && <div class="card stack"><h3>Connect Garmin</h3><p class="muted">Steps, calories burned, sleep, resting heart rate and your workouts, synced from Garmin Connect.</p><button class="btn" onClick={() => go("more", "garmin")}>Connect</button></div>}
+    </div>
+  );
+}
+
+function heartInfo() {
+  sheet.value = { title: "Heart targets", body: (
+    <div class="stack">
+      <p><strong>Saturated plus trans fat</strong> is the dietary change with the clearest effect on LDL. The cap follows your eating style in Goals: 7% of energy for Heart healthy, 10% otherwise (NHMRC, WHO). <Tag c="checked" /></p>
+      <p><strong>Fibre</strong> 30 g a day is the NHMRC adequate intake for men. Soluble fibre (oats, barley, legumes, psyllium) lowers LDL a little more.</p>
+      <p><strong>Sodium</strong> under 2,000 mg is the NHMRC suggested dietary target for blood pressure.</p>
+      <p><strong>Cholesterol</strong> in food has a smaller effect on blood LDL than saturated fat for most people, so 300 mg is shown as a reference, not a hard limit.</p>
+      <p><strong>Trans fat</strong> under 1% of energy (WHO). Most Australian foods are low, but some baked and fried foods are not.</p>
+      <p class="tiny">These support, not replace, the plan you have with your GP.</p>
+    </div>) };
+}
+
+export function weighIn(date: string) {
+  const W = () => {
+    const last = dailyWeights.value.filter((w) => w.date <= date).slice(-1)[0];
+    const [kg, setKg] = useState(last ? last.kg.toFixed(1) : "83.0");
+    const [d, setD] = useState(date);
+    const save = () => {
+      const x = parseFloat(kg);
+      if (!(x > 30 && x < 300)) { say("Enter a weight between 30 and 300 kg"); return; }
+      setWeight({ date: d, kg: Math.round(x * 10) / 10, src: "manual" });
+      sheet.value = null; say("Weight saved");
+    };
+    const step = (n: number) => setKg((Math.round((parseFloat(kg || "0") + n) * 10) / 10).toFixed(1));
+    return (
+      <div class="stack">
+        <div class="row" style="justify-content:center">
+          <button class="btn" onClick={() => step(-0.1)} aria-label="Minus 0.1 kg">-0.1</button>
+          <input class="big-input" style="max-width:140px" type="number" inputMode="decimal" step="0.1" value={kg} onInput={(e) => setKg((e.target as HTMLInputElement).value)} aria-label="Weight in kg" />
+          <button class="btn" onClick={() => step(0.1)} aria-label="Plus 0.1 kg">+0.1</button>
+        </div>
+        <label class="field"><span>Date</span><input type="date" value={d} max={today.value} onChange={(e) => setD((e.target as HTMLInputElement).value)} /></label>
+        <p class="tiny">Weigh daily, same time, same scale. One reading means little; the 10-day trend is what the app uses.</p>
+        <button class="btn primary" onClick={save}>Save</button>
+      </div>
+    );
+  };
+  sheet.value = { title: "Weigh in", body: <W /> };
+}
+
+function Gaps() {
+  const date = today.value;
+  const h = new Date().getHours();
+  const v = dayModel(date).v;
+  const g = gaps(v, model.value.t).filter((x) => x.key !== "kcal" || h >= 12);
+  if (!g.length || h < 11) return null;
+  return (
+    <a class="card" href="#/discover" style="display:block;text-decoration:none;color:inherit">
+      <div class="meal-h"><h3>Close today's gaps</h3><span class="btn ghost small">Ideas</span></div>
+      <p class="muted">{g.map((x) => `${x.label} ${x.amount.toLocaleString("en-AU")} ${x.unit}`).join(". ")}.</p>
+    </a>
+  );
+}
+
+function CheckInCard() {
+  const date = today.value;
+  const s = tset.value;
+  const c = checkIn(dayList.value, dailyWeights.value, garminList.value, s.goal, date);
+  const applied = s.lastCheckIn && s.lastCheckIn > addDays(date, -6);
+  const apply = () => {
+    setT((x) => {
+      if (c.kcalChange) x.goal.offset = (x.goal.offset || 0) + c.kcalChange;
+      if (c.stepsChange) x.goal.stepGoal += c.stepsChange;
+      x.lastCheckIn = date;
+    });
+    say("Check-in applied");
+  };
+  const cls = c.status === "on_track" ? "good" : c.status === "wrong_way" ? "bad" : "";
+  return (
+    <div class="card stack">
+      <div class="meal-h"><h2>Weekly check-in</h2><Tag c="estimate" /></div>
+      <p><strong class={cls}>{c.headline}</strong></p>
+      <p class="muted">{c.detail}</p>
+      <p class="tiny">Logged {Math.round(c.adherence * 7)} of the last 7 days. Goal {fmtRate(c.goalKgWeek)}{c.actualKgWeek != null ? `, trend ${fmtRate(c.actualKgWeek)} over 3 weeks` : ""}.</p>
+      {model.value.offsetDropped && <p class="tiny">Your earlier check-in change is now built into the estimate from your own data, so it no longer stacks on top.</p>}
+      {(c.kcalChange !== 0 || c.stepsChange !== 0) && (applied
+        ? <p class="tiny">Applied this week. Next check-in from {addDays(s.lastCheckIn!, 7)}.</p>
+        : <div class="row"><button class="btn primary" onClick={apply}>Apply this change</button><a class="btn" href="#/progress/energy">See the numbers</a></div>)}
+    </div>
+  );
+}
+
+function Planned({ date }: { date: string }) {
+  const p = plannedFor(date);
+  const d = dayModel(date).d;
+  const left = p.filter((x) => !d.entries.some((e) => e.src === "mmc" && e.ref?.startsWith(x.sku)));
+  if (!left.length) return null;
+  const add = (x: (typeof p)[number]) => {
+    addEntries(date, [{ id: rid(), meal: x.meal, name: x.name, brand: MMC_KIND_LABEL[x.kind], src: "mmc", ref: `${x.sku}:${x.kind}`, qty: 1, unit: "serve", n: planEntryVec(x.sku, x.kind) }]);
+    say("Added to your diary");
+  };
+  return (
+    <div class="card">
+      <h2>From your meal plan</h2>
+      <ul class="list">
+        {left.map((x) => (
+          <li key={x.sku + x.meal}><div class="item">
+            <span class="grow"><span class="t">{x.name}</span><br /><span class="s">{x.meal === 1 ? "Lunch" : "Dinner"}, {MMC_KIND_LABEL[x.kind]}, {E(val(planEntryVec(x.sku, x.kind), "kj") / 4.184)} {EU()}</span></span>
+            <button class="btn small" onClick={() => add(x)}>Add</button>
+          </div></li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function HabitsCard() {
+  const date = today.value;
+  const ws = weekStart(new Date(date + "T00:00:00"));
+  const h = habits(dayList.value, dailyWeights.value, garminList.value, model.value.t, tset.value.goal, ws, date, tset.value.waterGoal);
+  const items: [string, number][] = [["Logged", h.logged], ["Protein", h.protein], ["Fibre", h.fibre], ["Sat fat in range", h.sat], ["Weighed", h.weighed], ["Steps", h.steps]];
+  return (
+    <a class="card" href="#/progress/habits" style="display:block;text-decoration:none;color:inherit">
+      <div class="meal-h"><h2>This week</h2><span class="tiny">{h.streak} day logging streak</span></div>
+      <div class="kv">{items.map(([k, n]) => <div key={k}><b class="kpi">{n}/7</b><div class="tiny">{k}</div></div>)}</div>
+    </a>
+  );
+}
+
+function WeightSpark() {
+  const t = trend(dailyWeights.value).slice(-30);
+  if (t.length < 3) return null;
+  return (
+    <a class="card" href="#/progress/weight" style="display:block;text-decoration:none;color:inherit">
+      <h2>Weight, last 30 days</h2>
+      <LineChart pts={t.map((p) => ({ x: p.date, y: p.kg, y2: p.trend }))} label="Weight and trend, last 30 days" unit="kg" dotsLabel="Scale" lineLabel="Trend" h={140} />
+    </a>
+  );
+}
+
+export { dayVec };

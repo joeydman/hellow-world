@@ -198,7 +198,7 @@ export function watchBias(e: Expenditure): number | null {
 }
 
 // ---------- goals ----------
-export type Goal = { preset: Preset; macro: MacroPreset; proteinG: number; stepGoal: number; exerciseCredit: 0 | 0.5 | 1 };
+export type Goal = { preset: Preset; macro: MacroPreset; proteinG: number; stepGoal: number; exerciseCredit: 0 | 0.5 | 1; offset?: number };
 export type Targets = {
   kcal: number; floorApplied: boolean; rateKgWeek: number;
   p: number; f: number; c: number; satMaxG: number; satPct: number; fibre: number; sodium: number; cholRef: number; transMaxG: number;
